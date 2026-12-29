@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>أخبار الزمالك</title>
+<style>
+  @font-face{font-family:'ZSC';src:url('fonts/cairo400.ttf') format('truetype');font-weight:400}
+  @font-face{font-family:'ZSC';src:url('fonts/cairo700.ttf') format('truetype');font-weight:700}
+  :root{--red:#c8102e;--bg:#f8f8f8;--text:#1a1a1a;--muted:#666;--stroke:#f4e6e9}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'ZSC',system-ui,sans-serif}
+  .top{background:#fff;padding:12px 14px;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--stroke)}
+  .logo{width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px}
+  .ttl{font-size:14px;font-weight:700}
+  .sub{font-size:10.5px;color:var(--muted);margin-top:2px}
+  .list{padding:12px 14px 24px}
+  .card{background:#fff;border:1px solid var(--stroke);border-radius:16px;padding:12px;margin-bottom:9px}
+  .card .src{font-size:10px;color:var(--red);font-weight:700;margin-bottom:6px}
+  .card .t{font-size:13px;font-weight:700;line-height:1.5}
+  .card .d{font-size:10px;color:var(--muted);margin-top:8px}
+  .msg{padding:30px 20px;text-align:center;color:var(--muted);font-size:12px;line-height:1.8}
+  .btn{display:inline-block;margin-top:14px;background:var(--red);color:#fff;border-radius:12px;padding:9px 18px;font-size:12px;font-weight:700}
+</style>
+</head>
+<body>
+<div class="top"><div class="logo">ZSC</div><div><div class="ttl">أخبار الزمالك</div><div class="sub" id="sub">بيتحدث لوحده من النت</div></div></div>
+<div class="list" id="out"><div class="msg">جاري التحميل…</div></div>
+<script>
+try{if(location.protocol==='file:'&&navigator.onLine){location.replace('https://amini66744-ui.github.io/zsc/news.html');}}catch(e){}
+var MON={'Jan':'يناير','Feb':'فبراير','Mar':'مارس','Apr':'أبريل','May':'مايو','Jun':'يونيو','Jul':'يوليو','Aug':'أغسطس','Sep':'سبتمبر','Oct':'أكتوبر','Nov':'نوفمبر','Dec':'ديسمبر'};
+var FEED='https://news.google.com/rss/search?q=%D9%86%D8%A7%D8%AF%D9%8A+%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83&hl=ar&gl=EG&ceid=EG:ar';
+function load(){
+  var out=document.getElementById('out');
+  fetch('https://r.jina.ai/'+FEED).then(function(r){return r.text()}).then(function(txt){
+    var lines=txt.split('\n'),items=[],cur=null;
+    lines.forEach(function(l){
+      var m=l.match(/^###\s*\[(.+?)\]\((.+?)\)\s*$/);
+      if(m){ if(cur)items.push(cur); cur={t:m[1],u:m[2],d:''}; return; }
+      if(cur&&!cur.d){ var d=l.match(/(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4})/); if(d){var pp=d[1].split(/\s+/);cur.d=pp[0]+' '+(MON[pp[1]]||pp[1])+' '+pp[2];} }
+    });
+    if(cur)items.push(cur);
+    items=items.slice(0,40);
+    if(!items.length){fail();return;}
+    document.getElementById('sub').textContent=items.length+' خبر · بيتحدث تلقائي';
+    var h='';
+    items.forEach(function(x,i){
+      var parts=x.t.split(' - ');
+      var src=(parts.length>1?parts.pop():'').trim();
+      var title=parts.join(' - ');
+      h+='<div class="card" onclick="open_('+i+')"><div class="src">'+src+'</div><div class="t">'+title+'</div>'+(x.d?('<div class="d">'+x.d+'</div>'):'')+'</div>';
+    });
+    out.innerHTML=h;
+    window.ITEMS=items;
+  }).catch(fail);
+}
+function open_(i){var x=(window.ITEMS||[])[i];if(x)location.href=x.u;}
+function fail(){
+  document.getElementById('out').innerHTML='<div class="msg">مش قادر أجيب الأخبار دلوقتي. اتأكد من النت وجرب تاني.<div><span class="btn" onclick="load()">جرب تاني</span></div></div>';
+}
+load();
+</script>
+</body>
+</html>
