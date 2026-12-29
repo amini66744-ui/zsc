@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 <title>بيانات اللاعب</title>
 <style>
-@font-face{font-family:'ZSC';src:url('file:///android_asset/fonts/cairo400.ttf') format('truetype');font-weight:400;font-display:swap}@font-face{font-family:'ZSC';src:url('file:///android_asset/fonts/cairo700.ttf') format('truetype');font-weight:700;font-display:swap}
+@font-face{font-family:'ZSC';src:url('fonts/cairo400.ttf') format('truetype');font-weight:400;font-display:swap}@font-face{font-family:'ZSC';src:url('fonts/cairo700.ttf') format('truetype');font-weight:700;font-display:swap}
 
   :root{--red:#c8102e;--maroon:#7d0e1e;--bg:#f8f8f8;--text:#1a1a1a;--muted:#666;--stroke:#f4e6e9;--gold:#d4af37}
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -36,7 +36,7 @@
 <div class="top"><div class="back" onclick="goBack()">&#8594;</div><h1>بيانات اللاعب</h1></div>
 <div id="app"></div>
 <script src="players_data.js"></script>
-<script>
+<script>try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/player.html"+location.search);}}catch(e){}
 function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
 function q(k){var m=new RegExp('[?&]'+k+'=([^&]*)').exec(location.search);return m?decodeURIComponent(m[1].replace(/\+/g,' ')):''}
 function norm(s){return (s||'').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/\s+/g,' ').trim()}

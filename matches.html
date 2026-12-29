@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 <title>الماتشات</title>
 <style>
-@font-face{font-family:'ZSC';src:url('file:///android_asset/fonts/cairo400.ttf') format('truetype');font-weight:400;font-display:swap}@font-face{font-family:'ZSC';src:url('file:///android_asset/fonts/cairo700.ttf') format('truetype');font-weight:700;font-display:swap}
+@font-face{font-family:'ZSC';src:url('fonts/cairo400.ttf') format('truetype');font-weight:400;font-display:swap}@font-face{font-family:'ZSC';src:url('fonts/cairo700.ttf') format('truetype');font-weight:700;font-display:swap}
 
   :root{--red:#c8102e;--bg:#f8f8f8;--text:#1a1a1a;--muted:#666;--stroke:#f4e6e9}
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -60,11 +60,11 @@
 <div class="list" id="out"></div>
 <div class="note" id="note">البيانات من يلا كورة وويكيبيديا. الشعارات والقنوات بتتحدث كل مرة تفتح الشاشة.</div>
 <script src="matches_data.js"></script>
-<script>
+<script>try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/matches.html"+location.search);}}catch(e){}
 function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
 var AR=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
 var MON={january:1,february:2,march:3,april:4,may:5,june:6,july:7,august:8,september:9,october:10,november:11,december:12};
-var LOCAL={'يانغ أفريكانز':'file:///android_asset/crests/young-africans.png'};
+var LOCAL={'يانغ أفريكانز':'crests/young-africans.png'};
 var COMP={'Egyptian Premier League':'الدوري المصري','Egypt Cup':'كأس مصر','Egyptian League Cup':'كأس الرابطة','Egyptian Super Cup':'السوبر المصري','CAF Champions League':'دوري أبطال أفريقيا','CAF Confederation Cup':'كأس الكونفدرالية','Friendly':'ودية'};
 function cmp(n){return COMP[n]||n}
 var VEN={'ستاد القاهرة الدولي':'cairo-international.jpg','ستاد الجيش ببرج العرب':'borg-el-arab.jpg','ستاد برج العرب':'borg-el-arab.jpg','ستاد هيئة قناة السويس':'suez-canal-authority.jpg','ستاد السلام':'al-salam.jpg','ستاد الإسكندرية':'alexandria.jpg','ستاد الكلية الحربية':'military-academy.jpg','ستاد 30 يونيو':'30-june.jpg','ستاد بتروسبورت':'petrosport.jpg','ستاد عثمان أحمد عثمان':'osman-ahmed-osman.jpg','استاد الإسماعيلية':'ismailia.jpg','استاد أمان':'aman.jpg'};
@@ -95,7 +95,7 @@ function row(l,v){return v?'<div class="kv"><span class="k">'+l+'</span><span cl
 function fill(i){
   var x=curList()[i],el=document.getElementById('d'+i);if(!el||el.dataset.done)return;el.dataset.done='1';
   var f=VEN[x.venue]||'',h='';
-  if(f)h+='<img class="ph" src="file:///android_asset/stadiums/'+f+'">';
+  if(f)h+='<img class="ph" src="stadiums/'+f+'">';
   h+='<h4>معلومات اللقاء</h4><div class="kvs">';
   h+=row('البطولة',cmp(x.comp))+row('الجولة',x.round)+row('ملعب المباراة',x.venue);
   h+=row('القناة الناقلة',x.channel)+row('المعلق',x.commentator)+row('الحكم',x.referee);
