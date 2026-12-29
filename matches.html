@@ -64,7 +64,7 @@
 function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
 var AR=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
 var MON={january:1,february:2,march:3,april:4,may:5,june:6,july:7,august:8,september:9,october:10,november:11,december:12};
-var LOCAL={'يانغ أفريكانز':'crests/young-africans.png'};
+var LOCAL={'يانغ أفريكانز':'crests/young-africans.png','بيراميدز':'crests/pyramids.png','Pyramids':'crests/pyramids.png'};
 var COMP={'Egyptian Premier League':'الدوري المصري','Egypt Cup':'كأس مصر','Egyptian League Cup':'كأس الرابطة','Egyptian Super Cup':'السوبر المصري','CAF Champions League':'دوري أبطال أفريقيا','CAF Confederation Cup':'كأس الكونفدرالية','Friendly':'ودية'};
 function cmp(n){return COMP[n]||n}
 var VEN={'ستاد القاهرة الدولي':'cairo-international.jpg','ستاد الجيش ببرج العرب':'borg-el-arab.jpg','ستاد برج العرب':'borg-el-arab.jpg','ستاد هيئة قناة السويس':'suez-canal-authority.jpg','ستاد السلام':'al-salam.jpg','ستاد الإسكندرية':'alexandria.jpg','ستاد الكلية الحربية':'military-academy.jpg','ستاد 30 يونيو':'30-june.jpg','ستاد بتروسبورت':'petrosport.jpg','ستاد عثمان أحمد عثمان':'osman-ahmed-osman.jpg','استاد الإسماعيلية':'ismailia.jpg','استاد أمان':'aman.jpg'};
@@ -74,7 +74,8 @@ function tf(t){if(!t)return '';var p=t.split(':');var h=+p[0];var ap=h<12?'ص':'
 function fmt(x){var d=x._d;return d.getDate()+' '+AR[d.getMonth()]+' '+d.getFullYear();}
 function played(x){return x.hs!==null&&x.hs!==undefined;}
 function upcoming(x){var t=new Date();t.setHours(0,0,0,0);return !played(x)&&x._d>=t;}
-function side(n,l,cls){var src=LOCAL[n]||l;var img=src?'<img src="'+src+'">':'<span class="mono">'+n.replace(/^(ال|نادي )/,'').slice(0,3)+'</span>';return '<div class="side '+cls+'">'+img+'<span class="nm">'+n+'</span></div>';}
+function crestFallback(el,n){var s=document.createElement('span');s.className='mono';s.textContent=n.replace(/^(ال|نادي )/,'').slice(0,3);el.parentNode.replaceChild(s,el);}
+function side(n,l,cls){var src=LOCAL[n]||l;var m=n.replace(/^(ال|نادي )/,'').slice(0,3);var img=src?'<img src="'+src+'" onerror="crestFallback(this,this.alt)" alt="'+n+'">':'<span class="mono">'+m+'</span>';return '<div class="side '+cls+'">'+img+'<span class="nm">'+n+'</span></div>';}
 function show(w){cur=w;document.getElementById('tabU').className='tab'+(w==='u'?' on':'');document.getElementById('tabF').className='tab'+(w==='f'?' on':'');render();}
 function curList(){var l=M.filter(function(x){return cur==='u'?upcoming(x):!upcoming(x)});l.sort(function(a,b){return cur==='u'?a._d-b._d:b._d-a._d});return l;}
 function render(){
