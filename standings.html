@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>الدوريات والهدافين</title>
+<style>
+@font-face{font-family:'ZSC';src:url('file:///android_asset/fonts/cairo400.ttf') format('truetype');font-weight:400;font-display:swap}@font-face{font-family:'ZSC';src:url('file:///android_asset/fonts/cairo700.ttf') format('truetype');font-weight:700;font-display:swap}
+
+  :root{--red:#c8102e;--maroon:#7d0e1e;--bg:#f8f8f8;--text:#1a1a1a;--muted:#666;--stroke:#f4e6e9}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'ZSC',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+  .top{display:flex;align-items:center;gap:10px;background:#fff;padding:10px 14px}
+  .back{width:38px;height:38px;border-radius:50%;border:1px solid var(--stroke);display:flex;align-items:center;justify-content:center;background:#fff;font-size:18px;color:var(--red)}
+  .tabs{display:flex;gap:5px;padding:4px 10px 10px;background:#fff}
+  .tab{flex:1;text-align:center;padding:9px 2px;border-radius:16px;background:#fff;border:1px solid var(--stroke);color:var(--red);font-size:10.5px;font-weight:700;line-height:1.3}
+  .tab.on{background:var(--red);color:#fff;border-color:var(--red)}
+  .wrap{margin:12px 14px 20px;background:#fff;border:1px solid var(--stroke);border-radius:18px;overflow:hidden}
+  .head{margin:12px 14px 0;border-radius:16px;background:linear-gradient(90deg,var(--maroon),var(--red));color:#fff;padding:12px 14px;font-size:12.5px;font-weight:700;text-align:center}
+  table{width:100%;border-collapse:collapse;font-size:12px}
+  thead th{background:var(--red);color:#fff;font-weight:700;padding:9px 4px;font-size:11px}
+  tbody td{padding:8px 4px;text-align:center;border-bottom:1px solid var(--stroke)}
+  tbody tr:last-child td{border-bottom:0}
+  td.team{text-align:right;font-weight:700;padding-right:8px}
+  .rank{display:inline-block;min-width:22px;height:22px;line-height:22px;border-radius:50%;background:#f3e6e8;color:var(--red);font-weight:700;font-size:11px}
+  .rank.r1{background:var(--red);color:#fff}
+  .rank.r2{background:#e8b4bd;color:#6d0c1c}
+  .rank.r3{background:#f6d9de;color:#6d0c1c}
+  tr.zsc td{background:#fdeaee;color:#8c0d22;font-weight:700}
+  tr.zsc td.team{color:var(--red)}
+  .sc .item{display:flex;align-items:center;gap:10px;padding:11px 12px;border-bottom:1px solid var(--stroke)}
+  .sc .item:last-child{border-bottom:0}
+  .sc .pos{width:24px;height:24px;border-radius:50%;background:#f3e6e8;color:var(--red);font-weight:700;font-size:11px;display:flex;align-items:center;justify-content:center;flex:none}
+  .sc .nm{flex:1;font-size:12.5px;font-weight:700}
+  .sc .nm small{display:block;color:var(--muted);font-weight:400;font-size:11px;margin-top:2px}
+  .sc .g{font-weight:700;color:var(--red);font-size:13px}
+  .sc .item.zsc{background:#fdeaee}
+  .sc .item.hdr{background:var(--red);padding:9px 12px}
+  .note{margin:0 14px 22px;font-size:11px;color:var(--muted);line-height:1.7}
+  .load{padding:18px;text-align:center;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<div class="top"><div class="back" onclick="goBack()">&#8594;</div></div>
+<div class="tabs">
+  <div class="tab on" id="tabS" onclick="show('s')">الترتيب</div>
+  <div class="tab" id="tabG" onclick="show('g')">هدافي الدوري</div>
+  <div class="tab" id="tabA" onclick="show('a')">أفريقيا</div>
+  <div class="tab" id="tabC" onclick="show('c')">هدافي الأبطال</div>
+</div>
+<div id="out"><div class="load">جاري التحميل…</div></div>
+<div class="note" id="note"></div>
+<script src="standings_data.js"></script>
+<script>
+function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
+var CLUB={'Al Ahly':'الأهلي','Zamalek':'الزمالك','Pyramids':'بيراميدز','Al Masry':'المصري','Ceramica Cleopatra':'سيراميكا كليوباترا','Modern Sport':'مودرن سبورت','Al Ittihad Alexandria':'الاتحاد السكندري','Al Mokawloon Al Arab':'المقاولون العرب','El Qanah':'القناة','Petrojet':'بتروجت','Enppi':'إنبي','Smouha':'سموحة','Tala\'ea El Gaish':'طلائع الجيش','Wadi Degla':'وادي دجلة','National Bank of Egypt':'البنك الأهلي','ZED':'زد','El Gouna':'الجونة','Ghazl El Mahalla':'غزل المحلة','Abou Qir Fertilizers':'أبو قير للأسمدة','Batrool Asyout':'بترول أسيوط','Ismaily':'الإسماعيلي','Pharco':'فاركو','MC Alger':'مولودية الجزائر','Club Africain':'النادي الإفريقي','Young Africans':'يانغ أفريكانز','Espérance de Tunis':'الترجي التونسي','RS Berkane':'نهضة بركان','Maghreb Fez':'المغرب الفاسي','Mamelodi Sundowns':'صن داونز','Al Hilal':'الهلال السوداني','Simba':'سيمبا','AS FAR':'الجيش الملكي','Djoliba':'جوليبا','US Monastir':'الاتحاد المنستيري','FC Nouadhibou':'نواذيبو','Red Arrows':'ريد أروز','Al Ahly Tripoli':'الأهلي طرابلس','Stade d\'Abidjan':'ستاد أبيدجان','Al Merrikh':'المريخ','APR':'أبريل','Vipers':'فايبرز'};
+var PL={'Mahmoud Mamdouh':'محمود ممدوح','Salah Mohsen':'صلاح محسن','Hossam Hassan':'حسام حسن','Idrissa Thiam':'إدريسا ثيام','Mawuli Wayo':'ماوولي وايو','Zizo':'زيزو','Mohamed Reda':'محمد رضا','Mostafa El Badry':'مصطفى البدري','Ahmed Sherif':'أحمد شريف','Mostafa Ziko':'مصطفى زيكو','Oussama Lamlioui':'أسامة لملوي','Anas El Mahraoui':'أنس المحراوي','Youcef Belaïli':'يوسف بلايلي'};
+var D={standings:[],scorers:[],africa:null,cafscorers:[],updated:''},cur='s';
+function tr(t){return CLUB[t]||t}
+function show(w){cur=w;['s','g','a','c'].forEach(function(k){document.getElementById('tab'+k.toUpperCase()).className='tab'+(k===w?' on':'');});render();}
+function tableHTML(rows,note){
+  var h='';
+  if(note) h+='<div class="head">'+note+'</div>';
+  h+='<div class="wrap"><table><thead><tr><th>#</th><th style="text-align:right">الفريق</th><th>لعب</th><th>ف</th><th>ت</th><th>خ</th><th>+/-</th><th>نقاط</th></tr></thead><tbody>';
+  rows.forEach(function(r){
+    var nm=tr(r.team);
+    var isZ=/زمالك/.test(nm);
+    var cls='rank'+(r.rank===1?' r1':r.rank===2?' r2':r.rank===3?' r3':'');
+    h+='<tr class="'+(isZ?'zsc':'')+'"><td><span class="'+cls+'">'+r.rank+'</span></td><td class="team">'+nm+'</td><td>'+r.p+'</td><td>'+r.w+'</td><td>'+r.d+'</td><td>'+r.l+'</td><td dir="ltr" style="unicode-bidi:isolate">'+r.gd+'</td><td><b>'+r.pts+'</b></td></tr>';
+  });
+  return h+'</tbody></table></div>';
+}
+function scHTML(list){
+  if(!list.length) return '<div class="load">مفيش بيانات دلوقتي.</div>';
+  var h='<div class="wrap sc">';
+  h+='<div class="item hdr"><div class="pos" style="background:transparent;color:#fff;font-size:11px">#</div><div class="nm" style="font-size:11px;color:#fff;font-weight:700">اللاعب</div><div class="g" style="font-size:11px;color:#fff;font-weight:700">الأهداف</div></div>';
+  list.forEach(function(s,i){
+    var club=tr(s.club);
+    var isZ=/زمالك/.test(club);
+    h+='<div class="item'+(isZ?' zsc':'')+'"><div class="pos">'+(i+1)+'</div><div class="nm">'+(PL[s.player]||s.player)+'<small>'+club+'</small></div><div class="g">'+s.goals+'</div></div>';
+  });
+  return h+'</div>';
+}
+function render(){
+  var o=document.getElementById('out');
+  if(cur==='s') o.innerHTML=D.standings.length?tableHTML(D.standings,''):'<div class="load">مفيش بيانات ترتيب دلوقتي.</div>';
+  else if(cur==='g') o.innerHTML=scHTML(D.scorers);
+  else if(cur==='a') o.innerHTML=(D.africa&&D.africa.table.length)?tableHTML(D.africa.table,'دوري أبطال أفريقيا · مجموعة '+D.africa.group):'<div class="load">مفيش بيانات المجموعة دلوقتي.</div>';
+  else o.innerHTML=scHTML(D.cafscorers);
+}
+function api(lang,page){
+  return fetch('https://'+lang+'.wikipedia.org/w/api.php?action=parse&page='+encodeURIComponent(page)+'&prop=text&format=json&formatversion=2&origin=*')
+    .then(function(r){return r.json()}).then(function(j){return j.parse.text});
+}
+function rowCells(tr){
+  return [].filter.call(tr.children,function(el){return el.tagName==='TD'||el.tagName==='TH'}).map(function(el){return el.textContent.replace(/\s+/g,' ').trim()});
+}
+function rowsFrom(tbl){
+  var out=[];
+  [].forEach.call(tbl.querySelectorAll('tr'),function(tr){
+    var c=rowCells(tr);
+    if(c.length>=10&&/^\d+$/.test(c[0])) out.push({rank:+c[0],team:c[1],p:c[2],w:c[3],d:c[4],l:c[5],gd:c[8],pts:c[9]});
+  });
+  return out;
+}
+function parseStandings(html){
+  var doc=new DOMParser().parseFromString(html,'text/html');
+  var h=doc.getElementById('ترتيب_الدوري');
+  var tbl=h?h.parentNode.querySelector('table'):doc.querySelector('table.wikitable');
+  var r=tbl?rowsFrom(tbl):[];
+  return r.length?r:null;
+}
+function parseAfrica(html){
+  var doc=new DOMParser().parseFromString(html,'text/html');
+  var tabs=doc.querySelectorAll('table');
+  for(var i=0;i<tabs.length;i++){
+    var t=tabs[i];
+    if(t.textContent.indexOf('Zamalek')<0) continue;
+    var head=t.querySelector('tr');
+    if(!head||head.textContent.indexOf('Pts')<0) continue;
+    var r=rowsFrom(t);
+    if(r.length>=3) return {group:'B',table:r};
+  }
+  return null;
+}
+function parseScorers(html,id){
+  var doc=new DOMParser().parseFromString(html,'text/html');
+  var h=doc.getElementById(id);
+  var tbl=h?h.parentNode.querySelector('table'):null;
+  if(!tbl)return null;
+  var out=[],carry=null;
+  [].forEach.call(tbl.querySelectorAll('tr'),function(row){
+    var cells=[].map.call(row.children,function(td){return td.textContent.replace(/\s+/g,' ').trim()});
+    if(!cells.length||cells[0]==='Rank'||cells[0]==='Player')return;
+    if(!/^\d+$/.test(cells[0])&&carry!=null) cells.unshift(String(carry));
+    if(cells.length>=4&&/^\d+$/.test(cells[0])){
+      carry=+cells[0];
+      out.push({rank:+cells[0],player:cells[1],club:cells[2],goals:cells[cells.length-1]});
+    }
+  });
+  return out.length?out:null;
+}
+function boot(){
+  if(window.SNAPSHOT){
+    D.standings=window.SNAPSHOT.standings||[];
+    D.scorers=window.SNAPSHOT.scorers||[];
+    D.africa=window.SNAPSHOT.africa||null;
+    D.cafscorers=window.SNAPSHOT.cafscorers||[];
+    D.updated=window.SNAPSHOT.updated||'';
+  }
+  render();
+  Promise.all([
+    api('ar','الدوري المصري الممتاز 2026–27').then(parseStandings).catch(function(){return null}),
+    api('en','2026–27 Egyptian Premier League').then(function(h){return parseScorers(h,'Top_scorers')}).catch(function(){return null}),
+    api('en','2026–27 CAF Champions League group stage').then(parseAfrica).catch(function(){return null}),
+    api('en','2026–27 CAF Champions League').then(function(h){return parseScorers(h,'Top_goalscorers')}).catch(function(){return null})
+  ]).then(function(res){
+    var live=false;
+    if(res[0]&&res[0].length){D.standings=res[0];live=true;}
+    if(res[1]&&res[1].length){D.scorers=res[1];live=true;}
+    if(res[2]&&res[2].table.length){D.africa=res[2];live=true;}
+    if(res[3]&&res[3].length){D.cafscorers=res[3];live=true;}
+    document.getElementById('note').textContent=(live?'بيانات محدّثة من ويكيبيديا. ':'لسه مفيش نت، دي آخر بيانات محفوظة. ')+'المصدر: ويكيبيديا.';
+    render();
+  });
+}
+boot();
+</script>
+</body>
+</html>

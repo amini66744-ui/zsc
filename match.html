@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>الماتش</title>
+<style>
+  @font-face{font-family:'ZSC';src:url('file:///android_asset/fonts/cairo400.ttf') format('truetype');font-weight:400}
+  @font-face{font-family:'ZSC';src:url('file:///android_asset/fonts/cairo700.ttf') format('truetype');font-weight:700}
+  :root{--red:#c8102e;--bg:#f8f8f8;--text:#1a1a1a;--muted:#666;--stroke:#f4e6e9}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'ZSC',system-ui,sans-serif}
+  .top{display:flex;align-items:center;gap:10px;background:#fff;padding:10px 14px}
+  .back{width:38px;height:38px;border-radius:50%;border:1px solid var(--stroke);display:flex;align-items:center;justify-content:center;background:#fff;font-size:18px;color:var(--red)}
+  .head{background:#fff;padding:6px 14px 18px;text-align:center}
+  .comp{font-size:11px;color:var(--muted);margin-bottom:10px}
+  .teams{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .t{flex:1;text-align:center}
+  .t img{width:54px;height:54px;object-fit:contain}
+  .t .n{font-size:12px;font-weight:700;margin-top:6px}
+  .mid{flex:none;text-align:center;min-width:80px}
+  .mid .sc{font-size:22px;font-weight:800;color:var(--red)}
+  .mid .tm{font-size:14px;font-weight:700;color:#8c0d22;background:#f7ebee;border-radius:10px;padding:5px 12px}
+  .mid .dt{font-size:10px;color:var(--muted);margin-top:6px}
+  .wrap{padding:14px}
+  .ph{width:100%;height:150px;object-fit:cover;border-radius:14px;border:1px solid var(--stroke)}
+  h4{margin:16px 0 6px;font-size:12.5px;color:var(--red)}
+  .kvs{background:#fff;border:1px solid var(--stroke);border-radius:14px;padding:2px 12px}
+  .kv{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--stroke);font-size:12px}
+  .kv:last-child{border-bottom:0}
+  .kv .k{color:var(--muted)}
+  .kv .v{font-weight:700;text-align:left}
+  .h2h{list-style:none;margin:0;padding:0;background:#fff;border:1px solid var(--stroke);border-radius:14px}
+  .h2h li{display:flex;justify-content:space-between;gap:8px;padding:9px 12px;border-bottom:1px solid var(--stroke);font-size:11.5px}
+  .h2h li:last-child{border-bottom:0}
+  .h2h .r{font-weight:700;color:#8c0d22}
+  .empty{padding:30px;text-align:center;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="top"><div class="back" onclick="goBack()">&#8594;</div></div>
+<div id="out"></div>
+<script src="matches_data.js"></script>
+<script>
+function goBack(){try{if(history.length>1){history.back();return}}catch(e){}try{ZSC.close()}catch(e){}}
+var AR=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+var MON={january:1,february:2,march:3,april:4,may:5,june:6,july:7,august:8,september:9,october:10,november:11,december:12};
+var COMP={'Egyptian Premier League':'الدوري المصري','Egypt Cup':'كأس مصر','Egyptian League Cup':'كأس الرابطة','Egyptian Super Cup':'السوبر المصري','CAF Champions League':'دوري أبطال أفريقيا','CAF Confederation Cup':'كأس الكونفدرالية','Friendly':'ودية','كأس عاصمة مصر':'كأس عاصمة مصر'};
+var VEN={'ستاد القاهرة الدولي':'cairo-international.jpg','ستاد الجيش ببرج العرب':'borg-el-arab.jpg','ستاد برج العرب':'borg-el-arab.jpg','ستاد هيئة قناة السويس':'suez-canal-authority.jpg','ستاد السلام':'al-salam.jpg','ستاد الإسكندرية':'alexandria.jpg','ستاد الكلية الحربية':'military-academy.jpg','ستاد 30 يونيو':'30-june.jpg','ستاد بتروسبورت':'petrosport.jpg','ستاد عثمان أحمد عثمان':'osman-ahmed-osman.jpg','استاد الإسماعيلية':'ismailia.jpg','استاد أمان':'aman.jpg'};
+var LOCAL={'يانغ أفريكانز':'file:///android_asset/crests/young-africans.png'};
+function cmp(n){return COMP[n]||n}
+function pdate(s){var y=(s.match(/\d{4}/)||['2026'])[0];var m=s.toLowerCase().match(/[a-z]+/g)||[];var mo=1;for(var i=0;i<m.length;i++){if(MON[m[i]]){mo=MON[m[i]];break;}}var d=(s.match(/\d{1,2}/)||['1'])[0];return new Date(+y,mo-1,+d);}
+function fmt(d){return d.getDate()+' '+AR[d.getMonth()]+' '+d.getFullYear()}
+function tf(t){if(!t)return '';var p=t.split(':');var h=+p[0];var ap=h<12?'ص':'م';var hh=h%12;if(hh===0)hh=12;return hh+':'+p[1]+' '+ap;}
+function row(l,v){return v?'<div class="kv"><span class="k">'+l+'</span><span class="v">'+v+'</span></div>':'';}
+function logo(n,l){var s=LOCAL[n]||l;return s?'<img src="'+s+'">':'';}
+function qs(k){var m=location.search.match(new RegExp('[?&]'+k+'=([^&]*)'));return m?decodeURIComponent(m[1]):'';}
+function boot(){
+  var snap=window.SNAPSHOT||{matches:[]};
+  var d=qs('d'), h=qs('h'), x=null;
+  snap.matches.forEach(function(m){if(!x&&m.date===d&&m.home===h)x=m;});
+  if(!x){document.getElementById('out').innerHTML='<div class="empty">مفيش بيانات للماتش ده.</div>';return;}
+  var dt=pdate(x.date), f=VEN[x.venue]||'';
+  var s='<div class="head"><div class="comp">'+cmp(x.comp)+(x.round?(' · '+x.round):'')+'</div>';
+  s+='<div class="teams"><div class="t">'+logo(x.home,x.hl)+'<div class="n">'+x.home+'</div></div>';
+  s+='<div class="mid">'+((x.hs!==null&&x.hs!==undefined)?('<div class="sc">'+x.hs+' - '+x.as+'</div>'):(x.time?('<div class="tm">'+tf(x.time)+'</div>'):''))+'<div class="dt">'+fmt(dt)+'</div></div>';
+  s+='<div class="t">'+logo(x.away,x.al)+'<div class="n">'+x.away+'</div></div></div></div>';
+  var b='<div class="wrap">';
+  if(f) b+='<img class="ph" src="file:///android_asset/stadiums/'+f+'">';
+  b+='<h4>معلومات اللقاء</h4><div class="kvs">';
+  b+=row('البطولة',cmp(x.comp))+row('الجولة',x.round)+row('ملعب المباراة',x.venue);
+  b+=row('القناة الناقلة',x.channel)+row('المعلق',x.commentator)+row('الحكم',x.referee);
+  b+=row('وقت المباراة',x.time?tf(x.time)+' (GMT+2)':'')+row('التاريخ',fmt(dt))+row('نتيجة الذهاب',x.agg);
+  b+='</div>';
+  if(x.h2h&&x.h2h.length){
+    b+='<h4>آخر '+x.h2h.length+' مواجهات</h4><ul class="h2h">';
+    x.h2h.forEach(function(p){b+='<li><span>'+p.d+'</span><span class="r">'+p.h+' '+p.hs+' - '+p.as+' '+p.a+'</span></li>';});
+    b+='</ul>';
+  }
+  b+='</div>';
+  document.getElementById('out').innerHTML=s+b;
+}
+boot();
+</script>
+</body>
+</html>

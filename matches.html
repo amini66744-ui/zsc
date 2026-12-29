@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>الماتشات</title>
+<style>
+@font-face{font-family:'ZSC';src:url('file:///android_asset/fonts/cairo400.ttf') format('truetype');font-weight:400;font-display:swap}@font-face{font-family:'ZSC';src:url('file:///android_asset/fonts/cairo700.ttf') format('truetype');font-weight:700;font-display:swap}
+
+  :root{--red:#c8102e;--bg:#f8f8f8;--text:#1a1a1a;--muted:#666;--stroke:#f4e6e9}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'ZSC',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+  .top{display:flex;align-items:center;gap:10px;background:#fff;padding:10px 14px}
+  .back{width:38px;height:38px;border-radius:50%;border:1px solid var(--stroke);display:flex;align-items:center;justify-content:center;background:#fff;font-size:18px;color:var(--red)}
+  .tabs{display:flex;gap:7px;padding:6px 14px 10px;background:#fff}
+  .tab{flex:1;text-align:center;padding:10px;border-radius:18px;background:#fff;border:1px solid var(--stroke);color:var(--red);font-size:12.5px;font-weight:700}
+  .tab.on{background:var(--red);color:#fff;border-color:var(--red)}
+  .list{padding:12px 14px 24px}
+  .m{background:#fff;border:1px solid var(--stroke);border-radius:16px;padding:11px 12px;margin-bottom:9px}
+  .m .r1{display:flex;align-items:center;justify-content:space-between;font-size:10.5px;color:var(--muted)}
+  .m .r2{display:flex;align-items:center;justify-content:space-between;margin-top:9px;gap:6px}
+  .side{display:flex;align-items:center;gap:6px;flex:1;min-width:0}
+  .side.l{justify-content:flex-start}
+  .side.r{justify-content:flex-end}
+  .side img{width:27px;height:27px;object-fit:contain;flex:none}
+  .side .mono{width:27px;height:27px;border-radius:50%;background:#f7ebee;color:#8c0d22;font-size:9px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
+  .side .nm{font-size:11.5px;font-weight:700;line-height:1.2;max-height:2.4em;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+  .mid{flex:none;text-align:center;min-width:64px}
+  .mid .sc{font-weight:800;color:var(--red);font-size:15px;letter-spacing:.5px}
+  .mid .tm{font-size:12px;font-weight:700;color:#8c0d22;background:#f7ebee;border-radius:8px;padding:3px 9px}
+  .mid .d{font-size:9px;color:var(--muted);margin-top:2px}
+  .det{display:none;margin-top:11px;border-top:1px solid var(--stroke);padding-top:10px;font-size:12px;line-height:1.9;color:#333}
+  .m.open .det{display:block}
+  .det h4{margin:12px 0 5px;font-size:12px;color:var(--red)}
+  .venue{display:flex;gap:9px;align-items:center;margin-top:8px}
+  .venue img{width:64px;height:48px;border-radius:10px;object-fit:cover;flex:none;border:1px solid var(--stroke)}
+  .venue .vn{font-size:12px;font-weight:700}
+  .venue .vc{font-size:10.5px;color:var(--muted);margin-top:2px}
+  .ph{width:100%;height:110px;object-fit:cover;border-radius:12px;margin-bottom:6px;border:1px solid var(--stroke)}
+  .kvs{background:#faf7f8;border-radius:12px;padding:2px 10px}
+  .kv{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--stroke);font-size:11.5px}
+  .kv:last-child{border-bottom:0}
+  .kv .k{color:var(--muted)}
+  .kv .v{font-weight:700;text-align:left}
+  .h2h{list-style:none
+;margin:0;padding:0}
+  .h2h li{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid var(--stroke);font-size:11px}
+  .h2h li:last-child{border-bottom:0}
+  .h2h .r{font-weight:700;color:#8c0d22}
+  .vote{display:flex;gap:6px;margin-top:8px}
+  .vote div{flex:1;text-align:center;border:1px solid var(--stroke);border-radius:12px;padding:8px 4px;font-size:10.5px;font-weight:700;color:var(--red)}
+  .vote div.on{background:var(--red);color:#fff;border-color:var(--red)}
+  .note{padding:0 14px 20px;font-size:10.5px;color:var(--muted);line-height:1.7}
+  .empty{padding:20px;text-align:center;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<div class="top"><div class="back" onclick="goBack()">&#8594;</div></div>
+<div class="tabs"><div class="tab on" id="tabU" onclick="show('u')">الجايّة</div><div class="tab" id="tabF" onclick="show('f')">المنتهية</div></div>
+<div class="list" id="out"></div>
+<div class="note" id="note">البيانات من يلا كورة وويكيبيديا. الشعارات والقنوات بتتحدث كل مرة تفتح الشاشة.</div>
+<script src="matches_data.js"></script>
+<script>
+function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
+var AR=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+var MON={january:1,february:2,march:3,april:4,may:5,june:6,july:7,august:8,september:9,october:10,november:11,december:12};
+var LOCAL={'يانغ أفريكانز':'file:///android_asset/crests/young-africans.png'};
+var COMP={'Egyptian Premier League':'الدوري المصري','Egypt Cup':'كأس مصر','Egyptian League Cup':'كأس الرابطة','Egyptian Super Cup':'السوبر المصري','CAF Champions League':'دوري أبطال أفريقيا','CAF Confederation Cup':'كأس الكونفدرالية','Friendly':'ودية'};
+function cmp(n){return COMP[n]||n}
+var VEN={'ستاد القاهرة الدولي':'cairo-international.jpg','ستاد الجيش ببرج العرب':'borg-el-arab.jpg','ستاد برج العرب':'borg-el-arab.jpg','ستاد هيئة قناة السويس':'suez-canal-authority.jpg','ستاد السلام':'al-salam.jpg','ستاد الإسكندرية':'alexandria.jpg','ستاد الكلية الحربية':'military-academy.jpg','ستاد 30 يونيو':'30-june.jpg','ستاد بتروسبورت':'petrosport.jpg','ستاد عثمان أحمد عثمان':'osman-ahmed-osman.jpg','استاد الإسماعيلية':'ismailia.jpg','استاد أمان':'aman.jpg'};
+var M=[],cur='u';
+function pdate(s){var y=(s.match(/\d{4}/)||['2026'])[0];var m=s.toLowerCase().match(/[a-z]+/g)||[];var mo=1;for(var i=0;i<m.length;i++){if(MON[m[i]]){mo=MON[m[i]];break;}}var d=(s.match(/\d{1,2}/)||['1'])[0];return new Date(+y,mo-1,+d);}
+function tf(t){if(!t)return '';var p=t.split(':');var h=+p[0];var ap=h<12?'ص':'م';var hh=h%12;if(hh===0)hh=12;return hh+':'+p[1]+' '+ap;}
+function fmt(x){var d=x._d;return d.getDate()+' '+AR[d.getMonth()]+' '+d.getFullYear();}
+function played(x){return x.hs!==null&&x.hs!==undefined;}
+function upcoming(x){var t=new Date();t.setHours(0,0,0,0);return !played(x)&&x._d>=t;}
+function side(n,l,cls){var src=LOCAL[n]||l;var img=src?'<img src="'+src+'">':'<span class="mono">'+n.replace(/^(ال|نادي )/,'').slice(0,3)+'</span>';return '<div class="side '+cls+'">'+img+'<span class="nm">'+n+'</span></div>';}
+function show(w){cur=w;document.getElementById('tabU').className='tab'+(w==='u'?' on':'');document.getElementById('tabF').className='tab'+(w==='f'?' on':'');render();}
+function curList(){var l=M.filter(function(x){return cur==='u'?upcoming(x):!upcoming(x)});l.sort(function(a,b){return cur==='u'?a._d-b._d:b._d-a._d});return l;}
+function render(){
+  var o=document.getElementById('out'),list=curList();
+  if(!list.length){o.innerHTML='<div class="empty">مفيش ماتشات هنا دلوقتي.</div>';return;}
+  var h='';
+  list.forEach(function(x,i){
+    var mid = played(x)? '<div class="sc">'+x.hs+' - '+x.as+'</div>' : (x.time?'<div class="tm">'+tf(x.time)+'</div>':'<div class="tm">لسه</div>');
+    h+='<div class="m" id="m'+i+'"><div class="r1"><span>'+fmt(x)+'</span><span>'+cmp(x.comp)+'</span></div>';
+    h+='<div class="r2" onclick="openMatch('+i+')">'+side(x.home,x.hl,'r')+'<div class="mid">'+mid+'</div>'+side(x.away,x.al,'l')+'</div>';
+    h+='<div class="det" id="d'+i+'"></div></div>';
+  });
+  o.innerHTML=h;
+}
+function openMatch(i){var x=curList()[i];location.href='match.html?d='+encodeURIComponent(x.date)+'&h='+encodeURIComponent(x.home);}
+function tog(i){var m=document.getElementById('m'+i);m.classList.toggle('open');if(m.classList.contains('open'))fill(i);}
+function row(l,v){return v?'<div class="kv"><span class="k">'+l+'</span><span class="v">'+v+'</span></div>':'';}
+function fill(i){
+  var x=curList()[i],el=document.getElementById('d'+i);if(!el||el.dataset.done)return;el.dataset.done='1';
+  var f=VEN[x.venue]||'',h='';
+  if(f)h+='<img class="ph" src="file:///android_asset/stadiums/'+f+'">';
+  h+='<h4>معلومات اللقاء</h4><div class="kvs">';
+  h+=row('البطولة',cmp(x.comp))+row('الجولة',x.round)+row('ملعب المباراة',x.venue);
+  h+=row('القناة الناقلة',x.channel)+row('المعلق',x.commentator)+row('الحكم',x.referee);
+  h+=row('وقت المباراة',x.time?tf(x.time)+' (GMT+2)':'')+row('التاريخ',fmt(x))+row('نتيجة الذهاب',x.agg);
+  h+='</div>';
+  if(x.h2h&&x.h2h.length){
+    h+='<h4>آخر '+x.h2h.length+' مواجهات</h4><ul class="h2h">';
+    x.h2h.forEach(function(p){h+='<li><span>'+p.d+'</span><span class="r">'+p.h+' '+p.hs+' - '+p.as+' '+p.a+'</span></li>';});
+    h+='</ul>';
+  }
+  el.innerHTML=h;
+}
+function ymd(d){var m=('0'+(d.getMonth()+1)).slice(-2),dd=('0'+d.getDate()).slice(-2);return d.getFullYear()+'-'+m+'-'+dd;}
+function parseRow(txt){
+  var re=/\[([^\]]{0,400}?\u0627\u0644\u0632\u0645\u0627\u0644\u0643[^\]]{0,400}?)\]/g,m,out=[];
+  while((m=re.exec(txt))){
+    var row=m[1];
+    if(row.indexOf('\u0627\u0644\u0632\u0645\u0627\u0644\u0643')<0)continue;
+    var t=row.match(/(\d{1,2}:\d{2})/);
+    var sc=row.match(/(\d+)\s*-\s*(\d+)/);
+    var ch=(row.match(/^([A-Za-z][A-Za-z0-9 +]{1,18})\s/)||[])[1]||'';
+    var played=row.indexOf('\u0627\u0646\u062a\u0647\u062a')>=0;
+    out.push({time:t?t[1]:'',hs:sc&&played?+sc[1]:null,as:sc&&played?+sc[2]:null,ch:ch});
+  }
+  return out;
+}
+function refresh(){
+  var up=M.filter(upcoming).slice(0,6);
+  var seen={},dates=[];
+  up.forEach(function(x){var k=ymd(x._d);if(!seen[k]){seen[k]=1;dates.push({k:k,items:[]});} });
+  dates.forEach(function(d){up.forEach(function(x){if(ymd(x._d)===d.k)d.items.push(x);});});
+  var note=document.getElementById('note');
+  if(note)note.textContent='\u0628\u064a\u062a\u062d\u062f\u062b \u0645\u0646 \u0627\u0644\u0646\u062a...';
+  var i=0;
+  function step(){
+    if(i>=dates.length){if(note)note.textContent='\u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a \u0628\u062a\u062a\u062d\u062f\u062b \u0644\u0648\u062d\u062f\u0647\u0627 \u0643\u0644 \u0645\u0627 \u062a\u0641\u062a\u062d \u0627\u0644\u0634\u0627\u0634\u0629.';render();return;}
+    var d=dates[i++];
+    fetch('https://r.jina.ai/https://www.yallakora.com/match-center/?date='+d.k)
+      .then(function(r){return r.text()})
+      .then(function(t){
+        var rows=parseRow(t);
+        d.items.forEach(function(x){
+          var hit=null;
+          for(var j=0;j<rows.length;j++){var r=rows[j];if(r.time&&r.time===x.time){hit=r;break;}}
+          if(!hit&&rows.length===1)hit=rows[0];
+          if(hit){
+            if(hit.hs!==null&&hit.hs!==undefined){x.hs=hit.hs;x.as=hit.as;}
+            if(hit.time)x.time=hit.time;
+            if(hit.ch&&!x.channel)x.channel=hit.ch;
+          }
+        });
+        render();step();
+      }).catch(function(){step();});
+  }
+  step();
+}
+
+function boot(){
+  var snap=window.SNAPSHOT||{matches:[]};
+  M=snap.matches.map(function(x){x._d=pdate(x.date);return x;});
+  render();setTimeout(refresh,600);
+}
+boot();
+</script>
+</body>
+</html>

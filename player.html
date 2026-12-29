@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>بيانات اللاعب</title>
+<style>
+@font-face{font-family:'ZSC';src:url('file:///android_asset/fonts/cairo400.ttf') format('truetype');font-weight:400;font-display:swap}@font-face{font-family:'ZSC';src:url('file:///android_asset/fonts/cairo700.ttf') format('truetype');font-weight:700;font-display:swap}
+
+  :root{--red:#c8102e;--maroon:#7d0e1e;--bg:#f8f8f8;--text:#1a1a1a;--muted:#666;--stroke:#f4e6e9;--gold:#d4af37}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'ZSC',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+  .top{display:flex;align-items:center;gap:10px;background:#fff;padding:14px}
+  .back{width:38px;height:38px;border-radius:50%;border:1px solid var(--stroke);display:flex;align-items:center;justify-content:center;background:#fff;font-size:18px;color:var(--red);cursor:pointer}
+  .top h1{font-size:16px;color:var(--red);margin:0}
+  .hero{margin:14px;border-radius:20px;background:linear-gradient(90deg,var(--maroon),var(--red));color:#fff;padding:20px;text-align:center}
+  .hero img{width:96px;height:96px;border-radius:50%;background:#fff;object-fit:cover;border:3px solid rgba(255,255,255,.5)}
+  .hero .num{display:inline-block;margin-top:8px;background:rgba(255,255,255,.18);border-radius:10px;padding:2px 10px;font-size:12px}
+  .hero h2{margin:8px 0 2px;font-size:18px}
+  .hero p{margin:0;font-size:12px;color:#ffdede}
+  .card{margin:10px 14px;background:#fff;border:1px solid var(--stroke);border-radius:18px;padding:14px}
+  .card h3{margin:0 0 8px;font-size:14px}
+  .row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--stroke);font-size:13px}
+  .row:last-child{border-bottom:0}
+  .row span:first-child{color:var(--muted)}
+  .row span:last-child{font-weight:700;color:var(--red)}
+  .clubs{list-style:none;margin:0;padding:0}
+  .clubs li{display:flex;align-items:center;gap:8px;padding:7px 0;font-size:13px;border-bottom:1px solid var(--stroke)}
+  .clubs li:last-child{border-bottom:0}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--red);flex:none}
+  .note{margin:12px 14px 24px;font-size:11px;color:var(--muted);line-height:1.7}
+  .empty{margin:14px;background:#fff;border:1px solid var(--stroke);border-radius:18px;padding:18px;text-align:center;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="top"><div class="back" onclick="goBack()">&#8594;</div><h1>بيانات اللاعب</h1></div>
+<div id="app"></div>
+<script src="players_data.js"></script>
+<script>
+function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
+function q(k){var m=new RegExp('[?&]'+k+'=([^&]*)').exec(location.search);return m?decodeURIComponent(m[1].replace(/\+/g,' ')):''}
+function norm(s){return (s||'').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/\s+/g,' ').trim()}
+var DB=(window.PLAYERS||{});
+var byKey={};Object.keys(DB).forEach(function(k){byKey[norm(k)]=DB[k];});
+var name=q('n'), num=q('num'), pos=q('pos'), nat=q('nat');
+var p=byKey[norm(name)]||null;
+var app=document.getElementById('app');
+var photo=num?('players/'+num+'.jpg'):'';
+var html='';
+html+='<div class="hero">';
+if(photo){html+='<img src="'+photo+'" onerror="this.style.display=\'none\'">';}
+if(num){html+='<div class="num">رقم '+num+'</div>';}
+html+='<h2>'+(name||'')+'</h2><p>'+(p&&p.position?p.position:(pos||''))+(nat?(' · '+nat):'')+'</p></div>';
+if(p){
+  html+='<div class="card"><h3>البيانات</h3>';
+  if(p.age!=null)html+='<div class="row"><span>السن</span><span>'+p.age+' سنة</span></div>';
+  if(p.dob)html+='<div class="row"><span>تاريخ الميلاد</span><span>'+p.dob+'</span></div>';
+  if(p.position)html+='<div class="row"><span>المركز</span><span>'+p.position+'</span></div>';
+  if(nat)html+='<div class="row"><span>الجنسية</span><span>'+nat+'</span></div>';
+  if(p.market_value_eur)html+='<div class="row"><span>القيمة التسويقية</span><span>'+fmt(p.market_value_eur)+'</span></div>';
+  html+='</div>';
+  if(p.previous_clubs&&p.previous_clubs.length){
+    html+='<div class="card"><h3>لعب قبل كده في</h3><ul class="clubs">';
+    p.previous_clubs.forEach(function(c){html+='<li><span class="dot"></span>'+c+'</li>';});
+    html+='</ul></div>';
+  }
+  html+='<div class="note">القيمة التسويقية محدّثة بتاريخ '+(p.market_value_as_of||'')+' من ترانسفير ماركت.</div>';
+}else{
+  html+='<div class="empty">لسه مفيش بيانات مفصّلة للاعب ده. هتتضاف في التحديث الجاي.</div>';
+}
+app.innerHTML=html;
+function fmt(v){if(!v)return '-';if(v>=1000000)return (Math.round(v/100000)/10)+' مليون يورو';if(v>=1000)return Math.round(v/1000)+' ألف يورو';return v+' يورو';}
+</script>
+</body>
+</html>
