@@ -19,9 +19,9 @@ body{margin:0;background:var(--bg);font-family:'ZSC',system-ui,sans-serif;color:
 .side{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}
 .side img{width:52px;height:52px;object-fit:contain}
 .side .nm{font-size:13px;font-weight:700;text-align:center}
-.mid{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:76px}
+.mid{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:118px;max-width:118px}
 .side .num{font-size:28px;font-weight:700;color:var(--red);line-height:1}
-.mid .st{font-size:11px;color:var(--mut)}
+.mid .st{font-size:10.5px;color:var(--mut);text-align:center;line-height:1.45}
 .live{display:inline-flex;align-items:center;gap:5px;background:var(--red);color:#fff;font-size:10px;padding:2px 8px;border-radius:99px}
 .dot{width:6px;height:6px;border-radius:50%;background:#fff;animation:p 1.1s infinite}
 @keyframes p{0%,100%{opacity:1}50%{opacity:.25}}
@@ -91,18 +91,20 @@ function render(m,doc,lu){
   var hs=bs.length>0?bs[0].textContent.trim():'0';
   var as_=bs.length>1?bs[1].textContent.trim():'0';
   var stTxt=det&&det.querySelector('.main-result span')?det.querySelector('.main-result span').textContent.trim():'';
-  if(!stTxt){var md=doc.querySelector('[id^="match_datetime"]');if(md&&md.value){try{var kd=new Date(md.value.replace(' GMT','Z'));stTxt=kd.toLocaleString('ar-EG',{weekday:'long',hour:'2-digit',minute:'2-digit'})}catch(e){}}}
+  if(!stTxt){var md=doc.querySelector('[id^="match_datetime"]');if(md&&md.value){try{var kd=new Date(md.value.replace(' GMT','Z'));stTxt=kd.toLocaleString('ar-EG',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}catch(e){}}}
   var minEl=doc.querySelector('[id^="match-detail-time"] span')||doc.querySelector('.match-inner-progress-wrap');
   var minute=minEl?(minEl.getAttribute('data-minutes')||minEl.textContent||'').trim():'';
   var poss=doc.querySelectorAll('.stats-text-item.poss-row span');
   var h='';
   h+='<div class="card"><div class="score">';
-  h+='<div class="side"><img src="'+esc(m.hi)+'" onerror="this.style.visibility=\'hidden\'"><span class="nm">'+esc(m.home)+'</span><span class="num">'+esc(hs)+'</span></div>';
+  var started=live||ht||fin;
+  var hn=started?esc(hs):'–', an=started?esc(as_):'–';
+  h+='<div class="side"><img src="'+esc(m.hi)+'" onerror="this.style.visibility=\'hidden\'"><span class="nm">'+esc(m.home)+'</span><span class="num">'+hn+'</span></div>';
   h+='<div class="mid">';
   if(live){h+='<div class="live"><span class="dot"></span> مباشر '+esc(minute)+'</div>'}
   else{h+='<div class="st">'+esc(stTxt||(fin?'انتهت':''))+'</div>'}
   h+='</div>';
-  h+='<div class="side"><img src="'+esc(m.ai)+'" onerror="this.style.visibility=\'hidden\'"><span class="nm">'+esc(m.away)+'</span><span class="num">'+esc(as_)+'</span></div>';
+  h+='<div class="side"><img src="'+esc(m.ai)+'" onerror="this.style.visibility=\'hidden\'"><span class="nm">'+esc(m.away)+'</span><span class="num">'+an+'</span></div>';
   h+='</div>';
   if(ht){h+='<div class="st" style="text-align:center;margin-top:8px">بين الشوطين</div>'}
   h+='</div>';
