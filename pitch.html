@@ -185,7 +185,7 @@ function arName(n){var k=norm(n).toLowerCase();return LAT2AR[k]||n}
 function nmKey(s){return norm(arName(s)).replace(/[أإآ]/g,'ا').replace(/[ىي]/g,'ي').replace(/ة/g,'ه').replace(/[كق]/g,'ك').replace(/[^\u0621-\u064A]/g,'')}
 function sameNm(a,b){return nmKey(a)===nmKey(b)&&nmKey(a)!==''}
 
-(function(){for(var k in AR2EN){AR2EN_N[nmKey(k)]=AR2EN[k]}})();
+function buildArEn(){for(var k in AR2EN){AR2EN_N[nmKey(k)]=AR2EN[k]}}
 var S={mid:MID||'',kickMs:0,kickText:'',phase:(qs('fin')==='1'?'ft':'pre'),score:'',info:[],venue:'',
   events:'',lu:null,luConf:false,luNote:'',fallback:false,side:'home',tab:'',err:'',
   stadImg:'',stadUrl:'',poll:null,lpoll:null,tick:null,built:false,league:null,leagueTried:false};
@@ -641,6 +641,7 @@ function loadLineup(){
 
 /* ---------- boot ---------- */
 function boot(){
+  buildArEn();
   document.getElementById('head').innerHTML=headHTML();
   document.getElementById('out').innerHTML='<div class="loading">بجيب بيانات الماتش…</div>';
   setTimeout(function(){
