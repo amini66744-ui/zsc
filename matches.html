@@ -169,7 +169,7 @@ function afterFin(rows){
   var seen={};FDAYS=[];
   FIDX.forEach(function(e){if(!seen[e.key]){seen[e.key]=1;FDAYS.push(e.key)}});
   FDAYS.sort();
-  if(!fdayKey||!seen[fdayKey])fdayKey=FDAYS[FDAYS.length-1]||ymd(new Date());
+  if(!FIDXERR&&(!fdayKey||!seen[fdayKey]))fdayKey=FDAYS[FDAYS.length-1]||ymd(new Date());
   if(cur==='f'){var l=document.getElementById('daylbl');if(l)l.textContent=fmtDay(fdayKey);var p=document.getElementById('dpick');if(p)p.value=fdayKey;render();}
 }
 function finRow(e){
