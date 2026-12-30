@@ -1088,6 +1088,16 @@ boot();
     }
   };
 })();
+
+/* the header clock ticks on its own: one ticker for the page, started once, independent of
+   how the page got its data, so it keeps counting even if the fetch chain is still running */
+(function(){
+  setInterval(function(){
+    try{
+      if(S.phase==='live'||S.phase==='ht')paintClock();
+    }catch(e){}
+  },1000);
+})();
 </script>
 </body>
 </html>
