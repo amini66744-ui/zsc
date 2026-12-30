@@ -114,13 +114,16 @@ html.theme-dark .mc .cc .ckt{background:#3a1f24;color:#ffc2cb}
 html.theme-dark .mc .cc .cdot{background:#3a1f24;color:#ffc2cb}
 html.theme-dark .mc .cc .cdot.run{background:var(--red);color:#fff}
 html.theme-dark .mc .csd .mono{background:#3a1f24;color:#ffc2cb}
+
+/* the live filter is gone: a match in play lives in القادمة with its score and clock */
+.tabs.two .tab{flex:1}
 </style>
 <script src="zsc-back.js?v=1"></script>
 <script src="zsc-clock.js?v=1"></script>
 </head>
 <body>
 <div class="top"><div class="back" onclick="goBack()">&#8594;</div></div>
-<div class="tabs"><div class="tab on" id="tabU" onclick="show('u')">المباريات القادمة</div><div class="tab" id="tabF" onclick="show('f')">المنتهية</div><a class="live" href="live.html" onclick="return nav(event,this)"><span class="lvd"></span>المباريات المباشرة</a></div>
+<div class="tabs two"><div class="tab on" id="tabU" onclick="show('u')">المباريات القادمة</div><div class="tab" id="tabF" onclick="show('f')">المنتهية</div></div>
 <div id="livebar" class="livebar" style="display:none"></div>
 <div class="daybar" id="daybar"><div class="daynav"><span class="ic" onclick="dayStep(-1)">&#8249;</span><span class="ic cal" onclick="pickDay()"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M4 7.2h16v12.3H4zM4 10.6h16M8 4.4v3.6M16 4.4v3.6"/></svg></span><span class="ic" onclick="dayStep(1)">&#8250;</span><input type="date" id="dpick" onchange="jumpDay(this.value)"></div><div class="daylbl" id="daylbl">&#8212;</div></div>
 <div class="list" id="out"></div>
