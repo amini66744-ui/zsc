@@ -5,7 +5,7 @@ Everything here is fetched on the build side (this script), never by the phone:
 the app only ever reads data/*.json from the repo. Source: ysscores, read through
 the Google translate proxy because the site sends no CORS headers.
 """
-import json, re, subprocess, sys, time, datetime, os
+import hashlib, json, re, subprocess, sys, time, datetime, os
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -18,6 +18,9 @@ COMPS = {
     'lc':   ('560100', 'Egyptian-League-Cup'),
 }
 CAIRO = datetime.timezone(datetime.timedelta(hours=2))
+
+COMP_NAMES = {'الدوري المصري': 'lge', 'كأس مصر': 'cup', 'كأس الرابطة': 'lc',
+              'دوري أبطال أفريقيا': 'acl', 'كأس الكونفيدرالية': 'conf'}
 
 CREST_PATH = os.path.join(DATA, 'crests.json')
 
@@ -49,12 +52,39 @@ def crest_fill(rows, crests):
     return rows
 
 
+CACHE_DIR = '/tmp/zsc-cache'
+
+
+def _cache_key(path):
+    return os.path.join(CACHE_DIR, hashlib.md5(path.encode()).hexdigest()[:16])
+
+
 def get(path, tries=3):
+    """Source page, cached on disk for the paths that are re-read across a run.
+
+    Team pages carry the full fixture run and change slowly; a match page is only worth
+    re-reading when the match is near. The cache is what keeps a refresh inside one go.
+    """
+    ttl = 6 * 3600 if path.startswith('team/') else (900 if path.startswith('match/') else 0)
+    key = None
+    if ttl:
+        key = _cache_key(path)
+        try:
+            if os.path.exists(key + '.html') and time.time() - os.path.getmtime(key + '.html') < ttl:
+                return open(key + '.html', encoding='utf-8', errors='ignore').read()
+        except Exception:
+            pass
     url = ('https://www-ysscores-com.translate.goog/ar/' + path +
            '?_x_tr_sl=ar&_x_tr_tl=en&_x_tr_hl=en&cb=%d' % int(time.time() * 1000))
     for i in range(tries):
         r = subprocess.run(['curl', '-s', '-L', '-m', '40', url], capture_output=True, text=True)
         if r.stdout and len(r.stdout) > 20000:
+            if key:
+                try:
+                    os.makedirs(CACHE_DIR, exist_ok=True)
+                    open(key + '.html', 'w', encoding='utf-8').write(r.stdout)
+                except Exception:
+                    pass
             return r.stdout
         time.sleep(1 + i)
     return ''
@@ -66,9 +96,8 @@ def iso(d):
     m = re.search(r'(\d{1,2})-(\d{1,2})-(\d{4})', d or '')
     return '%s-%s-%s' % (m.group(3), m.group(2), m.group(1)) if m else ''
 
-def championship(key):
-    _, slug = COMPS[key]
-    h = get('championship/%s/%s' % (COMPS[key][0], slug))
+def parse_matches(h):
+    """Every match row on a championship or team page, with its week date and round."""
     marks = []
     for m in re.finditer(r'<span class="date">([^<]*)</span>', h):
         marks.append((m.start(), 'date', m.group(1).strip()))
@@ -79,19 +108,23 @@ def championship(key):
         hm = re.search(r'home_name="([^"]*)"', tag)
         if not hm:
             continue
+
         def at(name):
             mm = re.search(name + r'="([^"]*)"', tag)
             return mm.group(1) if mm else ''
+
         body = h[m.start():m.start() + 2500]
         a = re.search(r'class="first-team-result[^"]*"[^>]*>(.*?)</', body, re.S)
         b = re.search(r'class="second-team-result[^"]*"[^>]*>(.*?)</', body, re.S)
+        rnd = at('title')
         marks.append((m.start(), 'match', {
             'id': m.group(1), 'home': at('home_name'), 'away': at('away_name'),
             'hi': at('home_image'), 'ai': at('away_image'),
             'status': at('data-status'),
             'hs': clean(a.group(1)) if a else '', 'as': clean(b.group(1)) if b else '',
+            'hl': at('home_link'), 'al': at('away_link'), 'row_round': rnd,
         }))
-    marks.sort()
+    marks.sort(key=lambda x: x[0])
     date = rnd = ''
     out = []
     for _, kind, val in marks:
@@ -101,11 +134,61 @@ def championship(key):
             rnd = val
         else:
             val['date'] = iso(date)
-            val['round'] = rnd
-            val['comp'] = key
+            val['round'] = val.get('row_round') or rnd
             if val['date']:
                 out.append(val)
     return out
+
+
+def team_ids(h):
+    ids = []
+    for m in re.finditer(r'<a [^>]*match_id="\d+"[^>]*>', h):
+        for attr in ('home_link', 'away_link'):
+            mm = re.search(attr + r'="[^"]*/team/(\d+)/', m.group(0))
+            if mm and mm.group(1) not in ids:
+                ids.append(mm.group(1))
+    return ids
+
+
+TEAM_CACHE = {}
+
+
+def team_fixtures(tid):
+    """A team page lists that team's whole fixture run, which is how we get past the two
+    rounds the competition page shows."""
+    if tid in TEAM_CACHE:
+        return TEAM_CACHE[tid]
+    h = get('team/%s/x' % tid)
+    rows = parse_matches(h) if h else []
+    TEAM_CACHE[tid] = rows
+    return rows
+
+
+def championship(key):
+    _, slug = COMPS[key]
+    h = get('championship/%s/%s' % (COMPS[key][0], slug))
+    own = parse_matches(h)
+    for m in own:
+        m['comp_known'] = True
+    ids = team_ids(h)
+    extra = []
+    if ids:
+        with ThreadPoolExecutor(max_workers=6) as ex:
+            for rows in ex.map(team_fixtures, ids):
+                extra += rows
+    seen = {}
+    for m in own + extra:
+        m['comp'] = key
+        cur = seen.get(m['id'])
+        if cur is None:
+            seen[m['id']] = m
+            continue
+        for k in ('hs', 'as', 'status', 'round'):
+            if not cur.get(k) and m.get(k):
+                cur[k] = m[k]
+    print(key, len(own), 'on the competition page,', len(seen), 'with the team pages')
+    return list(seen.values())
+
 
 def details(mid):
     h = get('match/%s/x' % mid)
@@ -478,6 +561,51 @@ def main():
         got = championship(key)
         print(key, len(got))
         fixtures += got
+    by_id = {}
+    for f in fixtures:
+        cur = by_id.get(f['id'])
+        if cur is None:
+            by_id[f['id']] = f
+            continue
+        for k in ('hs', 'as', 'status', 'round'):
+            if not cur.get(k) and f.get(k):
+                cur[k] = f[k]
+    fixtures = list(by_id.values())
+    print('fixtures', len(fixtures), 'across', len(COMPS), 'competitions')
+
+    # A competition whose page came back empty keeps what we already published for it,
+    # so a throttled source can never drop a whole competition from the app.
+    have = set(f['comp'] for f in fixtures)
+    missing = [k for k in COMPS if k not in have]
+    if missing:
+        prev = {'up': [], 'res': []}
+        for name, bucket in (('matches.json', 'up'), ('results.json', 'res')):
+            try:
+                prev[bucket] = json.load(open(os.path.join(DATA, name), encoding='utf-8')).get('matches') or []
+            except Exception:
+                prev[bucket] = []
+        for key in missing:
+            added = 0
+            for m in prev['up']:
+                if m.get('comp') != key:
+                    continue
+                fixtures.append({'id': str(m.get('id')), 'home': m.get('home', ''), 'away': m.get('away', ''),
+                                 'hi': m.get('hi', ''), 'ai': m.get('ai', ''), 'hs': '', 'as': '',
+                                 'status': '1' if m.get('live') else '0', 'date': m.get('date', ''),
+                                 'round': m.get('round', ''), 'comp': key})
+                added += 1
+            for m in prev['res']:
+                if m.get('comp') != key:
+                    continue
+                sc = (m.get('score') or '').split(' - ')
+                fixtures.append({'id': str(m.get('id')), 'home': m.get('home', ''), 'away': m.get('away', ''),
+                                 'hi': m.get('hi', ''), 'ai': m.get('ai', ''),
+                                 'hs': sc[0] if len(sc) == 2 else '', 'as': sc[1] if len(sc) == 2 else '',
+                                 'status': '4', 'date': m.get('date', ''), 'round': m.get('round', ''),
+                                 'comp': key})
+                added += 1
+            print('kept %d previous %s fixtures (the source returned none)' % (added, key))
+
     det = {}
     prev_path = os.path.join(DATA, 'details.json')
     if os.path.exists(prev_path):
@@ -486,32 +614,57 @@ def main():
         except Exception:
             det = {}
     today = datetime.datetime.now(CAIRO).date()
-    ids = []
+    # Every fixture gets a match page once: that is where the kickoff time, stadium, channel,
+    # commentator and referee live. A page already stored is only re-read when the match is
+    # near or it is still missing something the source may have published since.
+    ranked = []
     for f in fixtures:
         old = det.get(f['id']) or {}
         try:
             d0 = datetime.date.fromisoformat(f['date'])
         except Exception:
             d0 = today
-        near = abs((d0 - today).days) <= 3
-        gaps = not (old.get('t') and old.get('v'))
-        if not old.get('events') and f['status'] == '4':
-            gaps = True
-        if near or gaps or not old:
-            ids.append(f['id'])
+        days = abs((d0 - today).days)
+        need = 0
+        if not old:
+            need = 3
+        elif f['status'] == '4' and not old.get('events'):
+            need = 3
+        elif days <= 3:
+            need = 3
+        elif not (old.get('t') and old.get('v')) and days <= 45:
+            need = 2
+        elif not old.get('t') and days <= 45:
+            need = 1
+        if need:
+            ranked.append((need, 0 if f.get('comp_known') else 1, d0, f['id']))
+    ranked.sort(key=lambda x: (-x[0], x[1], x[2]))
+    ids = [x[3] for x in ranked[:140]]
+    if len(ranked) > len(ids):
+        print('match pages deferred to the next run:', len(ranked) - len(ids))
     print('match pages to read', len(ids))
-    with ThreadPoolExecutor(max_workers=5) as ex:
+    with ThreadPoolExecutor(max_workers=8) as ex:
         for mid, d in zip(ids, ex.map(details, ids)):
             if d:
                 det[mid] = d
     print('details', len(det))
     up, res = [], []
+    unconfirmed = 0
     for f in fixtures:
         d = det.get(f['id'], {})
-        rec = {'id': f['id'], 'comp': f['comp'], 'round': f['round'] or d.get('round', ''),
+        comp = COMP_NAMES.get(d.get('competition', ''))
+        if not comp:
+            comp = f['comp'] if f.get('comp_known') else None
+        if not comp:
+            unconfirmed += 1
+            continue
+        rec = {'id': f['id'], 'comp': comp,
+               'round': f['round'] or d.get('round', ''),
                'date': f['date'], 'time': d.get('t', ''), 'home': f['home'], 'away': f['away'],
                'hi': f['hi'], 'ai': f['ai'], 'venue': d.get('v', ''), 'channel': d.get('c', ''),
                'commentator': d.get('m', ''), 'referee': d.get('r', '')}
+        if not rec['time'] and d:
+            rec['tba'] = True
         if f['status'] == '4':
             rec['score'] = ('%s - %s' % (f.get('hs', ''), f.get('as', ''))).strip(' -') or d.get('score', '')
             res.append(rec)
@@ -534,6 +687,8 @@ def main():
                 pass
         json.dump(payload, open(path, 'w'), ensure_ascii=False, indent=0)
 
+    if unconfirmed:
+        print('fixtures left out until their competition is confirmed:', unconfirmed)
     up.sort(key=lambda r: (r['date'], r['time'] or '99:99'))
     res.sort(key=lambda r: r['date'], reverse=True)
     stamp = datetime.datetime.now(CAIRO).strftime('%Y-%m-%dT%H:%M:%S+02:00')
