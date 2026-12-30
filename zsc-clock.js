@@ -164,14 +164,14 @@
     /* The seconds always advance: they are counted from the moment the record was written and
        they wrap at sixty, so a poll that fails, stalls or comes back unchanged can never leave
        the clock sitting still. The minute above only changes when a poll changes it. */
+    /* The anchor for the seconds is the moment this minute was first seen for this match, kept
+       with the minute itself. Re-entering the page reads that anchor, so the seconds continue
+       from where they were instead of starting again at zero. */
     var written=Date.parse(e.updated||'')||0;
     var memo=memoRead(id);
-    if(memo&&mval(memo.b,memo.p)>mval(base,plus)){
-      base=memo.b;plus=memo.p;
-      if(memo.at)written=memo.at;
-    }else{
-      memoWrite(id,base,plus,written);
-    }
+    if(memo&&mval(memo.b,memo.p)>mval(base,plus)){base=memo.b;plus=memo.p}
+    var rec=memoWrite(id,base,plus,written);
+    if(rec&&rec.at)written=rec.at;
     var age=written?Math.max(0,Math.floor((Date.now()-written)/1000)):0;
     var extra=age;
     r.secs=extra%60;
