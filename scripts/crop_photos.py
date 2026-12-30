@@ -45,7 +45,7 @@ def main():
     ph = load(PH, {})
     rej = load(REJ, {})
     face = cv2.CascadeClassifier(CASCADE)
-    order = [k for k in ph if k not in rej and not str(ph[k]).startswith('photos/')]
+    order = [k for k in ph if k not in rej and not str(ph[k]).startswith('data/photos/')]
     print('to crop', len(order), 'capped', min(len(order), CAP))
     made = dropped = 0
     for key in order[:CAP]:
@@ -83,7 +83,7 @@ def main():
         crop = cv2.resize(crop, (SIZE, SIZE), interpolation=cv2.INTER_AREA)
         name = hashlib.sha1((key + url).encode()).hexdigest()[:16] + '.jpg'
         cv2.imwrite(os.path.join(OUT, name), crop, [int(cv2.IMWRITE_JPEG_QUALITY), 84])
-        ph[key] = 'photos/' + name
+        ph[key] = 'data/photos/' + name
         made += 1
         if made % 50 == 0:
             save(PH, ph); save(REJ, rej); print('  cropped', made, 'dropped', dropped)

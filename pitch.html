@@ -827,7 +827,7 @@ function pitchHTML(side){
      eleven men is not shown at all rather than sitting above a shape it does not describe */
   var counts=[], total=0;
   for(var q=0;q<rows.length;q++){counts.push(rows[q].length);total+=rows[q].length}
-  var label=counts.join('-');
+  var label=counts.slice().reverse().slice(1).join('-');   /* keeper first in the drawing, so read it back to front and drop him */
   if(total===11)h+='<div class="fmline"><span class="fm">'+esc(label)+'</span></div>';
   h+='<div class="pitch"><div class="box"></div><div class="box2"></div>';
   for(var i=0;i<rows.length;i++){

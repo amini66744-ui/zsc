@@ -159,8 +159,19 @@ def main():
         if not p or p.get('totals') or p.get('ls'):
             continue
         key = nk(p.get('name'))
-        if key in index:
-            todo.append((f, p, index[key]))
+        pid = index.get(key)
+        if not pid:
+            parts = re.split(r'[،,]', p.get('name') or '')
+            if len(parts) == 2:
+                pid = index.get(nk(parts[1] + ' ' + parts[0]))
+            if not pid and len(key.split()) >= 2:
+                # the source writes many players surname-first; try the surname alone
+                tail = key.split()[-1]
+                cands = [v for k, v in index.items() if k.split() and k.split()[-1] == tail]
+                if len(cands) == 1:
+                    pid = cands[0]
+        if pid:
+            todo.append((f, p, pid))
     print('players needing numbers', len(todo), 'of', len(files))
     made = 0
     for f, p, pid in todo[:BATCH]:
