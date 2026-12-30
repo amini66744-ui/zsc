@@ -74,35 +74,27 @@
     return 0;
   }
 
-  /* the seconds inside the source's current minute are counted from the moment that minute
-     first appeared, and kept per match, so a twenty-second file refresh does not restart the
-     count and both surfaces read the same anchor */
-  function anchor(id, base, written, half){
-    var key='zsc_anchor_'+id+'_'+(half||''), now=Date.now(), cur=null;
-    try{cur=JSON.parse(localStorage.getItem(key)||'null')}catch(e){}
-    if(!cur||String(cur.m)!==String(base)||now-cur.at>900000||cur.at>now+120000){
-      cur={m:String(base),at:(written&&written<=now+120000)?written:now};
-      try{localStorage.setItem(key,JSON.stringify(cur))}catch(e){}
-    }
-    return cur;
-  }
-
-  /* one reading per match: everything a surface needs, already decided */
+  /* one reading per match, by arithmetic that cannot be wrong:
+       base  = the minute the live record carries
+       extra = the seconds since that record was written, and only while the record is under
+               ninety seconds old and the match is in play; otherwise zero
+       shown = base plus those seconds, as mm:ss
+     No kick-off maths, no half mapping, no extrapolation. The phase is the record's own words. */
   function read(id, e){
     if(e===undefined)e=M[String(id==null?'':id)];
     if(!e)return null;
     if(id===undefined||id===null||id==='')id=String(e.id||'');
     id=String(id);
-    var now=Date.now();
-    var h=halfOf(e), st=String(e.state||''), base=num(e.minute);
-    /* the source stops the match at the break and drops its phase words; its stopped state is
-       then the only thing that says so. The phase words still win when both are present. */
-    if(st==='ht'&&h!=='ft'&&h!==1&&h!==2)h='ht';
-    var fin=(st==='finished')||h==='ft';
+    var st=String(e.state||'');
+    var ph=String(e.phase||'').trim();
+    var mm=String(e.minute||'').match(/^(\d+)(?:\+(\d+))?$/);
+    var base=mm?parseInt(mm[1],10):0;
+    var plus=mm&&mm[2]?parseInt(mm[2],10):0;
+    var fin=(st==='finished')||/انتهت|نهاية المباراة/.test(ph);
+    var ht=(st==='ht')||/بين الشوطين|بين شوط|استراحة/.test(ph);
     var kick=Date.parse(e.ts||'')||0;
-    var started=fin||h===1||h===2||h==='ht'||st==='live'||st==='ht'||(kick&&now>=kick);
     var sc=String(e.score||'').split('-');
-    var r={id:id,entry:e,live:!!started&&!fin,finished:fin,half:h,minute:base,stoppage:0,
+    var r={id:id,entry:e,live:false,finished:fin,half:0,minute:base,stoppage:plus,
            text:'',phase:'',hs:(sc[0]||'').trim(),as:(sc[1]||'').trim(),secs:0,marker:''};
     var ev=(e.events||[])[0];
     if(ev){
@@ -111,27 +103,26 @@
       else if(/أصفر|yellow/i.test(n))r.marker='🟨';
       else if(/أحمر|red/i.test(n))r.marker='🟥';
     }
-    if(fin){r.text='انتهت';r.phase='انتهت المباراة';return r}
-    if(h==='ht'){r.text='استراحة';r.phase='استراحة';return r}
-    if(!started)return r;
-    r.phase=(h===2?'الشوط الثاني':'الشوط الأول');
-    if(base){
-      var edge=(h===2)?90:(h===1?45:(base>=90?90:(base>=45?45:0)));
-      var a=anchor(id, base, Date.parse(e.updated||'')||0, h);
-      var secs=Math.max(0,Math.floor((now-a.at)/1000));
-      r.secs=secs%60;
-      if(edge&&base>=edge){
-        /* the source sits on 45 or 90 while the half runs out: that is stoppage, and it is
-           printed as 45+1, 45+2, 90+3 - never as 46 or 91 */
-        var k=(base>edge?base-edge:0)+Math.floor(secs/60);
-        if(k>9)k=9;
-        r.minute=edge;r.stoppage=k;
-        r.text=k?(edge+'+'+k):String(edge);
-      }else{
-        var roll=Math.min(Math.floor(secs/60),2);
-        r.minute=base+roll;
-        r.text=String(r.minute);
-      }
+    if(fin){r.text='انتهت';r.phase='انتهت';return r}
+    if(ht){r.live=true;r.half='ht';r.text='استراحة';r.phase='استراحة';return r}
+    if(!(st==='live'||base||plus||(kick&&Date.now()>=kick)))return r;
+    r.live=true;
+    r.half=/الشوط الثاني/.test(ph)?2:1;
+    r.phase=ph||(r.half===2?'الشوط الثاني':'الشوط الأول');
+    var written=Date.parse(e.updated||'')||0;
+    var age=written?Math.floor((Date.now()-written)/1000):9999;
+    var extra=(written&&age>=0&&age<=90)?age:0;
+    r.secs=Math.min(extra,59);
+    if(plus){
+      /* the source printed the stoppage minute itself: keep it as printed */
+      r.text=base+'+'+plus;
+    }else if(extra>=60&&(base===45||base===90)){
+      /* the record sat on the last minute of a half for over a minute: that is stoppage, and
+         it is printed as 45+1, 90+2 - never as 46 or 91 */
+      r.stoppage=Math.floor(extra/60);
+      r.text=base+'+'+r.stoppage;
+    }else{
+      r.text=String(base);
     }
     return r;
   }

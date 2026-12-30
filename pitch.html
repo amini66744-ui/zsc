@@ -906,7 +906,7 @@ function staticDetails(){
 /* ---------- polling ---------- */
 /* the live feed is a file in this repo, written by the generator while a match is on,
    so a blocked third-party source can never blank the screen */
-function liveStatic(){
+function liveStatic(quiet){
   if(!S.mid)return Promise.resolve(false);
   var p=(window.ZSC_CLOCK&&ZSC_CLOCK.fetchLive)?ZSC_CLOCK.fetchLive()
         :fetch('data/live.json?t='+Math.floor(Date.now()/15000)).then(function(r){return r.json()});
@@ -933,7 +933,7 @@ function liveStatic(){
       }catch(x){}
     }
     S.liveAt=Date.now();
-    render();
+    if(!quiet)render();
     return true;
   }).catch(function(){
     S.liveFail=(S.liveFail||0)+1;
@@ -944,16 +944,19 @@ function liveStatic(){
   });
 }
 function tickLive(){
-  /* Both feeds run on every tick: the file gives an instant answer and survives a proxy
-     failure, and the source page gives the true live minute and score. Whichever has the
-     newer minute wins, so a goal shows within twenty seconds instead of two minutes. */
-  var before=S.liveMinute||'';
-  return liveStatic().then(function(ok){
-    if(S.staticOnly)return ok;
-    return refreshMatch().then(function(){return true});
+  /* One rhythm for the whole page: the file and the source page are read together, both are
+     applied, and the page is painted once with one timestamp. Nothing on this screen has a
+     timer of its own, so everything on it is always from the same instant. */
+  var stamp=Date.now();
+  var a=liveStatic(true).catch(function(){return false});
+  var b=S.staticOnly?Promise.resolve(false):refreshMatch(true).catch(function(){return false});
+  return Promise.all([a,b]).then(function(){
+    S.stamp=stamp;
+    try{render()}catch(e){}
+    return true;
   }).catch(function(){return false});
 }
-function refreshMatch(){
+function refreshMatch(quiet){
   if(!S.mid)return Promise.resolve();
   return get(J+'https://www.ysscores.com/ar/match/'+S.mid+'/x',true).then(function(mh){
     if(!mh)return;
@@ -973,18 +976,14 @@ function refreshMatch(){
     if(!S.events&&keep.events){S.events=keep.events;S.items=keep.items}
     S.built=true;
     if(S.stadUrl&&!S.stadImg)loadStadium();
-    render();
+    if(!quiet)render();
   }).catch(function(){});
 }
 function loop(){
   clearTimeout(S.poll);
   var wait=0;
-  if(S.phase==='live'||S.phase==='ht')wait=20000;
-  else if(S.phase==='pre'&&S.kickMs){
-    var ms=S.kickMs-Date.now();
-    if(ms>0&&ms<=7200000)wait=60000;
-    else if(ms>0&&ms<=21600000)wait=300000;
-  }
+  /* twenty seconds for the whole page, whatever it is showing: one rhythm, one timestamp */
+  if(S.phase!=='ft')wait=20000;
   if(!wait)return;
   S.poll=setTimeout(function(){tickLive().then(loop)},wait);
 }
