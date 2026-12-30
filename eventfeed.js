@@ -65,12 +65,18 @@
     return items;
   }
 
+  function nkp(x){return String(x||'').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/["'«»\(\)]/g,' ').replace(/\s+/g,' ').trim()}
   /* a player named in an event opens his page */
   document.addEventListener('click', function(e){
     var el = e.target && e.target.closest ? e.target.closest('[data-p]') : null;
     if (!el) return;
     var n = el.getAttribute('data-p');
-    if (n) location.href = 'player.html?n=' + encodeURIComponent(n);
+    if (!n) return;
+    /* the event names the player but carries no id: the name index gives the page
+       something to fetch, so it opens with his crest, card and tabs */
+    var pid = (window.PIDX || {})[nkp(n)] || '';
+    location.href = 'player.html?' + (pid ? ('id=' + encodeURIComponent(pid) + '&') : '')
+      + 'n=' + encodeURIComponent(n);
   });
 
   function listHTML(items){

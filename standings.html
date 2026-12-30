@@ -70,6 +70,7 @@ html.theme-dark{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;
 <div class="note" id="note"></div>
 <script>document.write('<scr'+'ipt src="standings_data.js?t='+Math.floor(Date.now()/60000)+'"><\/scr'+'ipt>')</script>
 <script>document.write('<scr'+'ipt src="standings-live.js?t='+Math.floor(Date.now()/86400000)+'"><\/scr'+'ipt>')</script>
+<script src="data/player_index.js"></script>
 <script src="media-map.js?v=1"></script>
 <script>try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/standings.html"+location.search);}}catch(e){}
 function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
@@ -109,7 +110,10 @@ function scHTML(list){
     var club=tr(s.club);
     var pn=PL[s.player]||s.player;
     var isZ=/زمالك/.test(club);
-    var plink='player.html?n='+encodeURIComponent(pn)+(s.id?('&id='+encodeURIComponent(s.id)):'');
+    var pid=s.id||((window.PIDX||{})[nrm(pn)]||'');
+    var cru=look(CI,club);
+    var plink='player.html?'+(pid?('id='+encodeURIComponent(pid)+'&'):'')+'n='+encodeURIComponent(pn)
+      +'&t='+encodeURIComponent(club)+(cru?('&cr='+encodeURIComponent(cru)):'');
     h+='<div class="item'+(isZ?' zsc':'')+'" onclick="location.href=\''+plink+'\'"><div class="pos">'+(i+1)+'</div>'+avHTML(pn,s.img)+'<div class="nm">'+pn+'<small>'+club+'</small></div><div class="g">'+s.goals+'</div></div>';
   });
   return h+'</div>';

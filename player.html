@@ -87,6 +87,7 @@ html.theme-dark{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;
 <script src="players_data.js"></script>
 <script src="media-map.js"></script>
 <script src="squad_photos.js"></script>
+<script src="data/player_index.js"></script>
 <script>try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/player.html"+location.search);}}catch(e){}
 function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
 function q(k){var m=new RegExp('[?&]'+k+'=([^&]*)').exec(location.search);return m?decodeURIComponent(m[1].replace(/\+/g,' ')):''}
@@ -117,7 +118,7 @@ function photoFor(nm,nb,en){
 
 /* The page paints from the link itself first, so a tap shows the player at once with no
    waiting; the stored file then fills in the season numbers, clubs and height. */
-var PID=q('id'),PN=q('n'),PNUM=q('num'),PPOS=q('pos'),PTEAM=q('t'),PIMG=q('img');
+var PID=q('id'),PN=q('n'),PNUM=q('num'),PPOS=q('pos'),PTEAM=q('t'),PIMG=q('img'),PCR=q('cr');
 var IC_BACK='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 var IC_SHARE='<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M18 15.5a3 3 0 0 0-2.3 1.1l-6.4-3.4a3 3 0 0 0 0-1.4l6.4-3.4a3 3 0 1 0-.9-1.6L8.4 10.2a3 3 0 1 0 0 3.6l6.4 3.4a3 3 0 1 0 3.2-1.7z"/></svg>';
 function toast(msg){
@@ -229,29 +230,28 @@ function fullHTML(p){
   return h;
 }
 if(!PID && (PN||PNUM)){
-  /* the tap carried a name but no id: find him in the data so he still gets the full page.
-     only accept an unambiguous match, otherwise keep the honest card. */
-  var _cand=[];
-  if(typeof PLAYERS!=='undefined'&&PN){
-    for(var _k in PLAYERS){ var _r=PLAYERS[_k]; if(_r&&_r.name&&_r.name===PN)_cand.push(_r); }
-    if(_cand.length>1&&PNUM){ var _n2=_cand.filter(function(r){return String(r.num||'')===String(PNUM);}); if(_n2.length)_cand=_n2; }
-    if(_cand.length===1&&_cand[0].id){ PID=String(_cand[0].id); }
+  /* the tap carried a name but no id: look him up in the name index so he still gets
+     his stats and tabs. A name that points at two players is left alone. */
+  if(PN){
+    var _hit=(window.PIDX||{})[nkey(PN)];
+    if(_hit)PID=String(_hit);
   }
   if(!PID){
     var appEl0=document.getElementById('app');
-    appEl0.innerHTML=heroHTML({name:PN,num:PNUM,position:PPOS,team:PTEAM,img:PIMG})
+    appEl0.innerHTML=heroHTML({name:PN,num:PNUM,position:PPOS,team:PTEAM,img:PIMG,crest:PCR})
       +'<div class="scard"><div class="shdr">إحصائيات</div><div class="sempty">أرقام اللاعب لسه ما نزلتش من المصدر. بياناته الأساسية فوق، وهتتضاف أول ما تتنزل.</div></div>';
   }
 }
 if(PID){
   var appEl=document.getElementById('app');
   /* paint immediately from the link, no waiting */
-  appEl.innerHTML=heroHTML({name:PN,num:PNUM,position:PPOS,team:PTEAM,img:PIMG});
+  appEl.innerHTML=heroHTML({name:PN,num:PNUM,position:PPOS,team:PTEAM,img:PIMG,crest:PCR});
   fetch('data/players/'+encodeURIComponent(PID)+'.json?t='+(q('v')||Math.floor(Date.now()/600000))).then(function(r){
     if(!r.ok)throw new Error('missing');return r.json();
   }).then(function(p){
     if(!p.img)p.img=PIMG; if(!p.name)p.name=PN; if(!p.num)p.num=PNUM;
     if(!p.position)p.position=PPOS; if(!p.team)p.team=PTEAM;
+    if(!p.crest&&PCR)p.crest=PCR;
     appEl.innerHTML=fullHTML(p);
   }).catch(function(){});
 }

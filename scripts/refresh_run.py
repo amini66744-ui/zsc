@@ -57,6 +57,11 @@ def main():
         print('generator failed (exit %d); nothing pushed' % gen.returncode)
         return 1
 
+    idx = subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'build_player_index.py')],
+                         cwd=ROOT)
+    if idx.returncode != 0:
+        print('player index failed (exit %d); keeping the previous index' % idx.returncode)
+
     changed = subprocess.run(['git', 'status', '--porcelain', '--', 'data'],
                              cwd=ROOT, capture_output=True, text=True).stdout.strip()
     if not changed:
