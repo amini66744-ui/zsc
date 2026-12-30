@@ -112,14 +112,19 @@ function renderOther(){
       var href='pitch.html?m='+encodeURIComponent(x.id)+'&h='+encodeURIComponent(x.home)+'&a='+encodeURIComponent(x.away)
         +'&ch='+encodeURIComponent(x.hi||'')+'&ca='+encodeURIComponent(x.ai||'')+'&th='+encodeURIComponent(th)+'&ta='+encodeURIComponent(ta)
         +'&d='+encodeURIComponent(g.date+(t&&t!=='لسه'?' · '+t:''));
-      h+='<a class="m" href="'+href+'"><div class="r2">'+side(x.home,x.hi,'r')+'<div class="mid"><div class="more">التفاصيل ›</div></div>'+side(x.away,x.ai,'l')+'</div></a>';
+      var midHtml=x.time?'<div class="tm">'+esc2(x.time)+'</div>':'<div class="more">التفاصيل ›</div>';
+      h+='<a class="m" href="'+href+'"><div class="r2">'+side(x.home,x.hi,'r')+'<div class="mid">'+midHtml+'</div>'+side(x.away,x.ai,'l')+'</div></a>';
     });
   });
   o.innerHTML=h;
 }
 function loadFixtures(){
   if(!window.ZSCFixtures){if(cur==='o')document.getElementById('out').innerHTML='<div class="empty">مش قادر أجيب مباريات الدوري دلوقتي.</div>';return}
-  window.ZSCFixtures.fetchLive().then(function(d){FIX=d||[];if(cur==='o')renderOther()})
+  window.ZSCFixtures.fetchLive().then(function(d){
+    FIX=d||[];
+    if(cur==='o')renderOther();
+    if(window.ZSCFixtures.fillTimes)window.ZSCFixtures.fillTimes(FIX,function(){if(cur==='o')renderOther()});
+  })
     .catch(function(){if(cur==='o'&&!FIX)document.getElementById('out').innerHTML='<div class="empty">مش قادر أجيب مباريات الدوري دلوقتي.</div>'});
 }
 setInterval(function(){if(cur==='o')loadFixtures()},300000);

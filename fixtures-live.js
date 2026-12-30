@@ -55,5 +55,53 @@
       .then(function (t) { return group(rows(parse(t))); });
   }
 
-  global.ZSCFixtures = { fetchLive: fetchLive, parse: parse, rows: rows, group: group };
+  /* Kickoff time: the league row's own time field renders in US Eastern time (+7h off Cairo),
+     so each fixture's time comes from its match page (#match_datetime, GMT) converted to Cairo.
+     Cached for 6 hours so the tab stays fast; a fixture whose fetch fails keeps no time. */
+  var TTL = 6 * 3600 * 1000;
+
+  function cacheGet(id) {
+    try { var s = localStorage.getItem('zsc_mt_' + id); if (!s) return null;
+      var o = JSON.parse(s); if (!o || !o.at || Date.now() - o.at > TTL) return null; return o.t; } catch (e) { return null; }
+  }
+  function cacheSet(id, t) { try { localStorage.setItem('zsc_mt_' + id, JSON.stringify({ t: t, at: Date.now() })); } catch (e) {} }
+
+  function fetchTime(id) {
+    return fetch(JINA + 'https://www.ysscores.com/ar/match/' + id + '/x',
+      { headers: { 'X-Return-Format': 'html', 'X-No-Cache': 'true' }, cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then(function (t) {
+        var doc = parse(t), el = doc.querySelector('[id^="match_datetime"]');
+        if (!el || !el.value) return '';
+        var d = new Date(String(el.value).trim());
+        if (isNaN(d.getTime())) return '';
+        return d.toLocaleTimeString('ar-EG', { timeZone: 'Africa/Cairo', hour: '2-digit', minute: '2-digit' });
+      });
+  }
+
+  function fillTimes(list, onOne) {
+    var todo = [];
+    list.forEach(function (g) {
+      g.items.forEach(function (x) {
+        if (x.time) return;
+        var c = cacheGet(x.id);
+        if (c) { x.time = c; return; }
+        todo.push(x);
+      });
+    });
+    if (onOne) onOne();
+    var i = 0;
+    function next() {
+      if (i >= todo.length) return;
+      var x = todo[i++];
+      fetchTime(x.id).then(function (t) {
+        if (t) { x.time = t; cacheSet(x.id, t); }
+        if (onOne) onOne();
+      }).catch(function () { if (onOne) onOne(); })
+        .then(function () { setTimeout(next, 150); });
+    }
+    next();
+  }
+
+  global.ZSCFixtures = { fetchLive: fetchLive, parse: parse, rows: rows, group: group, fillTimes: fillTimes, fetchTime: fetchTime };
 })(window);
