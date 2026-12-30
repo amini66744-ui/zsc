@@ -150,18 +150,17 @@ function render(){
   renderLiveBar();
 }
 function loadFin(){
-  if(!window.ZSCFixtures||!window.ZSCFixtures.fetchResults){FIDX=[];FIDXERR=1;render();return}
-  var rows=[];
-  (function next(i){
-    if(i>=CHS.length){afterFin(rows);return}
-    var c=CHS[i];
-    window.ZSCFixtures.fetchResults(c[0]).then(function(groups){
-      (groups||[]).forEach(function(g){
-        var d=gd(g.date);if(!d)return;
-        (g.items||[]).forEach(function(x){rows.push({x:x,comp:c[0],name:c[1],d:d,key:ymd(d),date:g.date,round:g.round||''})});
-      });
-    }).catch(function(){}).then(function(){setTimeout(function(){next(i+1)},350)});
-  })(0);
+  fetch('data/results.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(d){
+    var rows=[];
+    (d.matches||[]).forEach(function(f){
+      var p=String(f.date||'').split('-'),dt=(p.length===3)?new Date(+p[0],+p[1]-1,+p[2]):null;
+      if(!dt||isNaN(dt.getTime()))return;
+      var sc=String(f.score||'').split('-');
+      rows.push({x:{id:f.id,home:f.home,away:f.away,hi:f.hi||'',ai:f.ai||'',hs:(sc[0]||'').trim(),as:(sc[1]||'').trim()},
+                 comp:f.comp,name:nameOf(f.comp),d:dt,key:ymd(dt),date:f.date,round:f.round||''});
+    });
+    afterFin(rows);
+  }).catch(function(){afterFin([])});
 }
 function afterFin(rows){
   FIDXERR=(!rows||!rows.length)?1:0;
@@ -316,22 +315,25 @@ function staticIndex(){
   }
   return out;
 }
+function rowFromData(f){
+  var p=String(f.date||'').split('-'),d=(p.length===3)?new Date(+p[0],+p[1]-1,+p[2]):null;
+  if(!d||isNaN(d.getTime()))return null;
+  return {x:{id:f.id,home:f.home,away:f.away,hi:f.hi||'',ai:f.ai||'',time:f.time||'',venue:f.venue||'',
+             channel:f.channel||'',commentator:f.commentator||'',referee:f.referee||'',fixed:true},
+          comp:f.comp,name:nameOf(f.comp),d:d,key:ymd(d),date:f.date,round:f.round||''};
+}
+/* the list is read from the repo's own data files: no request ever leaves the phone */
 function loadIndex(){
-  var cached=idxCacheGet();
-  if(cached&&!IDX){IDX=mergeConf(cached);IDXERR=0;buildDays();if(cur==='u'){render();fillDayTimes();prefetchTimes();}}
-  if(!window.ZSCFixtures){if(!IDX){IDX=[];IDXERR=1;render()}return}
-  var rows=[],ok={};
-  (function next(i){
-    if(i>=CHS.length){afterIndex(rows,ok);return}
-    var c=CHS[i];
-    window.ZSCFixtures.fetchLive(c[0]).then(function(groups){
-      (groups||[]).forEach(function(g){
-        var d=gd(g.date);if(!d)return;
-        (g.items||[]).forEach(function(x){rows.push({x:x,comp:c[0],name:c[1],d:d,key:ymd(d),date:g.date,round:g.round||''})});
-      });
-      if((groups||[]).length)ok[c[0]]=1;
-    }).catch(function(){}).then(function(){setTimeout(function(){next(i+1)},350)});
-  })(0);
+  fetch('data/matches.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(d){
+    var rows=(d.matches||[]).map(rowFromData).filter(Boolean);
+    if(!rows.length)throw new Error('empty');
+    IDX=mergeConf(rows);IDXERR=0;buildDays();
+    if(cur==='u')render();
+  }).catch(function(){
+    var fb=staticIndex();
+    if(fb.length){IDX=mergeConf(fb);IDXERR=0;buildDays();if(cur==='u')render();return}
+    IDX=IDX||[];IDXERR=1;buildDays();if(cur==='u')render();
+  });
 }
 function afterIndex(rows,ok){
   if(IDX&&IDX.length){

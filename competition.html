@@ -126,6 +126,16 @@ function groupsHTML(list,fn){
 function isCaf(){return key==='acl'||key==='conf'}
 var KN={groups:null,tried:false};
 function loadGroups(){
+  if(KN.tried)return;
+  KN.tried=true;
+  fetch('data/standings.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(d){
+    KN.groups=d[key]||[];
+    if(tab==='k')render();
+  }).catch(function(){
+    if(!window.ZSCLeague||!window.ZSCLeague.fetchComp){KN.groups=[];if(tab==='k')render();return}
+    window.ZSCLeague.fetchComp(key).then(function(d){KN.groups=(d&&d.groups)||[];if(tab==='k')render()}).catch(function(){KN.groups=[];if(tab==='k')render()});
+  });
+  return;
   if(KN.tried||!window.ZSCLeague||!window.ZSCLeague.fetchComp)return;
   KN.tried=true;
   window.ZSCLeague.fetchComp(key).then(function(d){KN.groups=(d&&d.groups)||[];if(tab==='k')render()})
@@ -198,6 +208,23 @@ function render(){
 function setTab(t){tab=t;render()}
 function setSub(s){sub=s;render();if(s==='u'&&UP&&window.ZSCFixtures)window.ZSCFixtures.fillTimes(UP,function(){if(tab==='m'&&sub==='u')render()})}
 function loadMatches(){
+  var st=Math.floor(Date.now()/300000);
+  fetch('data/matches.json?t='+st).then(function(r){return r.json()}).then(function(d){
+    var g={};
+    (d.matches||[]).forEach(function(f){if(f.comp!==key)return;(g[f.date]=g[f.date]||[]).push(f)});
+    UP=Object.keys(g).sort().map(function(k){return {date:k,round:(g[k][0]||{}).round||'',items:g[k].map(function(f){
+      return {id:f.id,home:f.home,away:f.away,hi:f.hi,ai:f.ai,time:f.time};})}});
+    if(tab==='m')render();
+  }).catch(function(){UP=[];if(tab==='m')render()});
+  fetch('data/results.json?t='+st).then(function(r){return r.json()}).then(function(d){
+    var g={};
+    (d.matches||[]).forEach(function(f){if(f.comp!==key)return;(g[f.date]=g[f.date]||[]).push(f)});
+    FIN=Object.keys(g).sort().reverse().map(function(k){return {date:k,round:(g[k][0]||{}).round||'',items:g[k].map(function(f){
+      var sc=String(f.score||'').split('-');
+      return {id:f.id,home:f.home,away:f.away,hi:f.hi,ai:f.ai,hs:(sc[0]||'').trim(),as:(sc[1]||'').trim()};})}});
+    if(tab==='m')render();
+  }).catch(function(){FIN=[];if(tab==='m')render()});
+  return;
   if(!window.ZSCFixtures){UP=[];FIN=[];render();return}
   window.ZSCFixtures.fetchLive(key).then(function(d){UP=d||[]}).catch(function(){UP=[]}).then(function(){
     if(tab==='m')render();
@@ -206,6 +233,10 @@ function loadMatches(){
   window.ZSCFixtures.fetchResults(key).then(function(d){FIN=d||[]}).catch(function(){FIN=[]}).then(function(){if(tab==='m')render()});
 }
 function loadScorers(){
+  fetch('data/scorers.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(d){
+    var l=d[key]||[];
+    if(l.length){SCORERS=l;render()}
+  }).catch(function(){});
   if(!window.ZSCLeague)return;
   var p=null;
   if(key==='acl'||key==='conf')p=window.ZSCLeague.fetchComp(key).then(function(d){return d.scorers||[]});

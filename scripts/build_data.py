@@ -1,0 +1,267 @@
+#!/usr/bin/env python3
+"""Build the static data files the app reads.
+
+Everything here is fetched on the build side (this script), never by the phone:
+the app only ever reads data/*.json from the repo. Source: ysscores, read through
+the Google translate proxy because the site sends no CORS headers.
+"""
+import json, re, subprocess, sys, time, datetime, os
+from concurrent.futures import ThreadPoolExecutor
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, 'data')
+COMPS = {
+    'lge':  ('58553', 'Egyptian-League'),
+    'acl':  ('77783', 'CAF-Champions-League'),
+    'conf': ('76684', 'CAF-Confederation-Cup'),
+    'cup':  ('58881', 'Egypt-Cup'),
+    'lc':   ('560100', 'Egyptian-League-Cup'),
+}
+CAIRO = datetime.timezone(datetime.timedelta(hours=2))
+
+def get(path, tries=3):
+    url = ('https://www-ysscores-com.translate.goog/ar/' + path +
+           '?_x_tr_sl=ar&_x_tr_tl=en&_x_tr_hl=en&cb=%d' % int(time.time() * 1000))
+    for i in range(tries):
+        r = subprocess.run(['curl', '-s', '-L', '-m', '40', url], capture_output=True, text=True)
+        if r.stdout and len(r.stdout) > 20000:
+            return r.stdout
+        time.sleep(1 + i)
+    return ''
+
+def clean(s):
+    return re.sub(r'\s+', ' ', re.sub('<[^>]+>', ' ', s or '')).strip()
+
+def iso(d):
+    m = re.search(r'(\d{1,2})-(\d{1,2})-(\d{4})', d or '')
+    return '%s-%s-%s' % (m.group(3), m.group(2), m.group(1)) if m else ''
+
+def championship(key):
+    _, slug = COMPS[key]
+    h = get('championship/%s/%s' % (COMPS[key][0], slug))
+    marks = []
+    for m in re.finditer(r'<span class="date">([^<]*)</span>', h):
+        marks.append((m.start(), 'date', m.group(1).strip()))
+    for m in re.finditer(r'class="champ-title"[^>]*>\s*<b>([^<]*)</b>', h):
+        marks.append((m.start(), 'round', m.group(1).strip()))
+    for m in re.finditer(r'<a [^>]*match_id="(\d+)"[^>]*>', h):
+        tag = m.group(0)
+        hm = re.search(r'home_name="([^"]*)"', tag)
+        if not hm:
+            continue
+        def at(name):
+            mm = re.search(name + r'="([^"]*)"', tag)
+            return mm.group(1) if mm else ''
+        body = h[m.start():m.start() + 2500]
+        a = re.search(r'class="first-team-result[^"]*"[^>]*>(.*?)</', body, re.S)
+        b = re.search(r'class="second-team-result[^"]*"[^>]*>(.*?)</', body, re.S)
+        marks.append((m.start(), 'match', {
+            'id': m.group(1), 'home': at('home_name'), 'away': at('away_name'),
+            'hi': at('home_image'), 'ai': at('away_image'),
+            'status': at('data-status'),
+            'hs': clean(a.group(1)) if a else '', 'as': clean(b.group(1)) if b else '',
+        }))
+    marks.sort()
+    date = rnd = ''
+    out = []
+    for _, kind, val in marks:
+        if kind == 'date':
+            date = val
+        elif kind == 'round':
+            rnd = val
+        else:
+            val['date'] = iso(date)
+            val['round'] = rnd
+            val['comp'] = key
+            if val['date']:
+                out.append(val)
+    return out
+
+def details(mid):
+    h = get('match/%s/x' % mid)
+    if not h:
+        return None
+    o = {'t': '', 'v': '', 'c': '', 'm': '', 'r': '', 'competition': '', 'round': '', 'score': '', 'state': ''}
+    mm = re.search(r'id="match_datetime"[^>]*value="([^"]+)"', h)
+    if mm:
+        try:
+            dt = datetime.datetime.strptime(mm.group(1).strip(), '%a, %d %b %Y %H:%M:%S GMT')
+            dt = dt.replace(tzinfo=datetime.timezone.utc).astimezone(CAIRO)
+            o['t'] = dt.strftime('%H:%M')
+            o['ts'] = dt.strftime('%Y-%m-%dT%H:%M:%S+02:00')
+        except Exception:
+            pass
+    for blk in re.split(r'<div class="match-info-item">', h)[1:]:
+        k = re.search(r'class="title">([^<]*)', blk)
+        v = re.search(r'class="content">(.*?)</div>', blk, re.S)
+        if not k:
+            continue
+        key = k.group(1).strip()
+        val = clean(v.group(1) if v else '')
+        if not val:
+            continue
+        if 'ملعب' in key:
+            o['v'] = o['v'] or val
+        elif 'قناة' in key:
+            o['c'] = o['c'] or val
+        elif 'معلق' in key:
+            o['m'] = o['m'] or val
+        elif 'حكم' in key:
+            o['r'] = o['r'] or val
+        elif 'بطولة' in key:
+            o['competition'] = o['competition'] or val
+        elif 'جولة' in key:
+            o['round'] = o['round'] or val
+    det = re.search(r'id="detail[^"]*"[^>]*class="([^"]*)"', h) or re.search(r'class="([^"]*)"[^>]*id="detail', h)
+    cls = det.group(1) if det else ''
+    if 'full-match' in cls:
+        o['state'] = 'finished'
+    elif 'live-match' in cls:
+        o['state'] = 'live'
+    bs = re.findall(r'class="main-result[^"]*">\s*<b>([^<]*)</b>', h)
+    if len(bs) > 1:
+        o['score'] = '%s - %s' % (bs[0].strip(), bs[1].strip())
+    return o
+
+def league_table():
+    h = get('championship/58553/Egyptian-League-rank')
+    scope = h[h.find('standing_rank0'):]
+    rows = []
+    for blk in re.split(r'<div class="rank-row', scope)[1:]:
+        def cell(cls):
+            mm = re.search(r'class="rank-col ' + cls + r'[^"]*">(.*?)</div>', blk, re.S)
+            return clean(mm.group(1)) if mm else ''
+        team = cell('name')
+        if not team:
+            continue
+        rows.append({'rank': cell('number'), 'team': team, 'p': cell('played'), 'w': cell('win'),
+                     'd': cell('equal'), 'l': cell('lose'), 'gd': cell('diff'), 'pts': cell('points')})
+    seen = set(); out = []
+    for r in rows:
+        if r['team'] in seen:
+            continue
+        seen.add(r['team']); out.append(r)
+    return out[:20]
+
+def group_tables(key):
+    _, slug = COMPS[key]
+    h = get('championship/%s/%s-rank' % (COMPS[key][0], slug))
+    groups = []
+    parts = re.split(r'class="collapse-item-wrap groups-item ([A-Z])"', h)
+    for i in range(1, len(parts), 2):
+        letter, body = parts[i], parts[i + 1]
+        rows = []
+        for blk in re.split(r'<div class="rank-row', body)[1:]:
+            def cell(cls):
+                mm = re.search(r'class="rank-col ' + cls + r'[^"]*">(.*?)</div>', blk, re.S)
+                return clean(mm.group(1)) if mm else ''
+            team = cell('name')
+            if not team or not re.match(r'^\d+$', cell('number')):
+                continue
+            rows.append({'rank': cell('number'), 'team': team, 'p': cell('played'), 'w': cell('win'),
+                         'd': cell('equal'), 'l': cell('lose'), 'gd': cell('diff'), 'pts': cell('points')})
+        seen = set(); uniq = []
+        for r in rows:
+            if r['team'] in seen:
+                continue
+            seen.add(r['team']); uniq.append(r)
+        if uniq and letter not in [g['group'] for g in groups]:
+            groups.append({'group': letter, 'rows': uniq[:4]})
+    return groups
+
+def scorers(key):
+    _, slug = COMPS[key]
+    h = get('championship/%s/%s-goals' % (COMPS[key][0], slug))
+    out = []
+    scope = h[h.find('goals_rank_player_champ'):] if 'goals_rank_player_champ' in h else h
+    for blk in re.split(r'<div class="rank-row', scope)[1:]:
+        nm = re.search(r'rank-col name.*?title="([^"]+)"', blk, re.S)
+        club = re.search(r'<p>([^<]*)</p>', blk)
+        goals = re.search(r'class="rank-col white">(\d+)<', blk)
+        if not nm:
+            continue
+        out.append({'player': clean(nm.group(1)), 'club': clean(club.group(1)) if club else '',
+                    'goals': goals.group(1) if goals else ''})
+        if len(out) >= 15:
+            break
+    return out
+
+
+def main():
+    os.makedirs(DATA, exist_ok=True)
+    fixtures = []
+    for key in COMPS:
+        got = championship(key)
+        print(key, len(got))
+        fixtures += got
+    det = {}
+    prev_path = os.path.join(DATA, 'details.json')
+    if os.path.exists(prev_path):
+        try:
+            det = json.load(open(prev_path)).get('matches', {}) or {}
+        except Exception:
+            det = {}
+    today = datetime.datetime.now(CAIRO).date()
+    ids = []
+    for f in fixtures:
+        old = det.get(f['id']) or {}
+        try:
+            d0 = datetime.date.fromisoformat(f['date'])
+        except Exception:
+            d0 = today
+        near = abs((d0 - today).days) <= 3
+        gaps = not (old.get('t') and old.get('v'))
+        if near or gaps or not old:
+            ids.append(f['id'])
+    print('match pages to read', len(ids))
+    with ThreadPoolExecutor(max_workers=5) as ex:
+        for mid, d in zip(ids, ex.map(details, ids)):
+            if d:
+                det[mid] = d
+    print('details', len(det))
+    up, res = [], []
+    for f in fixtures:
+        d = det.get(f['id'], {})
+        rec = {'id': f['id'], 'comp': f['comp'], 'round': f['round'] or d.get('round', ''),
+               'date': f['date'], 'time': d.get('t', ''), 'home': f['home'], 'away': f['away'],
+               'hi': f['hi'], 'ai': f['ai'], 'venue': d.get('v', ''), 'channel': d.get('c', ''),
+               'commentator': d.get('m', ''), 'referee': d.get('r', '')}
+        if f['status'] == '4':
+            rec['score'] = ('%s - %s' % (f.get('hs', ''), f.get('as', ''))).strip(' -') or d.get('score', '')
+            res.append(rec)
+        elif f['status'] == '0':
+            up.append(rec)
+    def keep(name, payload):
+        path = os.path.join(DATA, name)
+        if not payload.get('matches') and os.path.exists(path):
+            try:
+                if json.load(open(path)).get('matches'):
+                    print('keeping previous', name)
+                    return
+            except Exception:
+                pass
+        json.dump(payload, open(path, 'w'), ensure_ascii=False, indent=0)
+
+    up.sort(key=lambda r: (r['date'], r['time'] or '99:99'))
+    res.sort(key=lambda r: r['date'], reverse=True)
+    stamp = datetime.datetime.now(CAIRO).strftime('%Y-%m-%dT%H:%M:%S+02:00')
+    keep('matches.json', {'updated': stamp, 'matches': up})
+    keep('results.json', {'updated': stamp, 'matches': res})
+    keep('details.json', {'updated': stamp, 'matches': det})
+    st = {'updated': stamp, 'league': league_table(), 'acl': group_tables('acl'), 'conf': group_tables('conf')}
+    sc = {'updated': stamp, 'lge': scorers('lge'), 'acl': scorers('acl'), 'conf': scorers('conf')}
+    scp = os.path.join(DATA, 'scorers.json')
+    if sc['lge'] or sc['acl'] or not os.path.exists(scp):
+        json.dump(sc, open(scp, 'w'), ensure_ascii=False, indent=0)
+    else:
+        print('keeping previous scorers.json')
+    sp = os.path.join(DATA, 'standings.json')
+    if st['league'] or st['acl'] or st['conf'] or not os.path.exists(sp):
+        json.dump(st, open(sp, 'w'), ensure_ascii=False, indent=0)
+    else:
+        print('keeping previous standings.json')
+    print('upcoming', len(up), 'results', len(res), 'league rows', len(st['league']),
+          'acl groups', len(st['acl']), 'conf groups', len(st['conf']))
+
+if __name__ == '__main__':
+    main()

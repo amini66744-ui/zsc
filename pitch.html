@@ -652,6 +652,39 @@ function render(){
   if(S.built&&started())ZSCEV.sync(S.items||[],{home:arOf(H),away:arOf(A)});
 }
 
+/* ---------- static data ---------- */
+/* the phone reads the repo's own data files; it never asks a third-party source */
+function staticDetails(){
+  if(!S.mid)return Promise.resolve(false);
+  return fetch('data/details.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(d){
+    var e=(d.matches||{})[S.mid];
+    if(!e)return false;
+    S.staticOnly=true;
+    S.info=[];
+    if(e.competition)S.info.push({k:'البطولة',v:e.competition});
+    if(e.round)S.info.push({k:'الجولة',v:e.round});
+    if(e.v)S.info.push({k:'ملعب المباراة',v:e.v});
+    if(e.c)S.info.push({k:'القناة',v:e.c});
+    if(e.m)S.info.push({k:'المعلق',v:e.m});
+    if(e.r)S.info.push({k:'الحكم',v:e.r});
+    S.venue=e.v||'';
+    if(e.ts){
+      var dt=new Date(e.ts);
+      if(!isNaN(dt.getTime())){
+        S.kickMs=dt.getTime();
+        S.kickText=dt.toLocaleString('ar-EG',{timeZone:'Africa/Cairo',weekday:'long',day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit'});
+      }
+    }
+    if(e.state==='finished')S.phase='ft';
+    else if(e.state==='live')S.phase='live';
+    else if(S.phase!=='ft')S.phase='pre';
+    if(e.score)S.score=e.score;
+    S.built=true;
+    render();
+    return true;
+  }).catch(function(){return false});
+}
+
 /* ---------- polling ---------- */
 function refreshMatch(){
   if(!S.mid)return Promise.resolve();
@@ -664,6 +697,7 @@ function refreshMatch(){
 }
 function loop(){
   clearTimeout(S.poll);
+  if(S.staticOnly)return;
   var wait=0;
   if(S.phase==='live'||S.phase==='ht')wait=30000;
   else if(S.phase==='pre'&&S.kickMs){
@@ -676,6 +710,7 @@ function loop(){
 }
 function luLoop(){
   clearTimeout(S.lpoll);
+  if(S.staticOnly)return;
   if(S.luConf||!S.mid||S.phase==='ft')return;
   var ms=S.kickMs?S.kickMs-Date.now():0,wait=0;
   if(ms<=5400000&&ms>=-10800000)wait=60000;
@@ -726,10 +761,13 @@ function boot(){
       if(hid&&aid){if(sameNm(found.hn,H)){TH=hid;TA=aid}else{TH=aid;TA=hid}}
     }
     if(!S.mid)return fallbackAll();
-    var p=get(J+'https://www.ysscores.com/ar/match/'+S.mid+'/x',true).then(function(mh){
-      applyMatch(parse(mh));S.built=true;render();
-      if(S.stadUrl)loadStadium();
-    }).catch(function(){});
+    var p=staticDetails().then(function(ok){
+      if(ok)return true;
+      return get(J+'https://www.ysscores.com/ar/match/'+S.mid+'/x',true).then(function(mh){
+        applyMatch(parse(mh));S.built=true;render();
+        if(S.stadUrl)loadStadium();
+      }).catch(function(){});
+    });
     var q=(S.phase==='ft')?Promise.resolve():loadLineup();
     return Promise.all([p,q]).then(function(){
       S.built=true;

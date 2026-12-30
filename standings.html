@@ -222,6 +222,7 @@ function boot(){
   });
 }
 function pullLive(){
+  if(window.ZSC_STATIC)return;
   if(!window.ZSCLeague)return;
   window.ZSCLeague.fetchLive().then(function(d){
     var got=false;
@@ -233,8 +234,28 @@ function pullLive(){
   }).catch(function(){});
 }
 setInterval(pullLive,300000);
+/* everything on this screen comes from the repo's own data files */
+function loadStatic(){
+  var t=Math.floor(Date.now()/300000);
+  return Promise.all([
+    fetch('data/standings.json?t='+t).then(function(r){return r.json()}).catch(function(){return null}),
+    fetch('data/scorers.json?t='+t).then(function(r){return r.json()}).catch(function(){return null})
+  ]).then(function(res){
+    var st=res[0],sc=res[1]||{};
+    if(!st)return false;
+    window.ZSC_STATIC=true;
+    if(st.league&&st.league.length)D.standings=st.league;
+    C.acl={name:'دوري أبطال أفريقيا',groups:st.acl||[],scorers:sc.acl||[]};
+    C.conf={name:'كأس الكونفدرالية',groups:st.conf||[],scorers:sc.conf||[]};
+    if(sc.lge&&sc.lge.length)D.scorers=sc.lge;
+    var n=document.getElementById('note');
+    if(n)n.textContent='البيانات من ملفات التطبيق، بتتحدث لوحدها. آخر تحديث: '+(st.updated||'').slice(0,16).replace('T',' ');
+    render();
+    return true;
+  }).catch(function(){return false});
+}
 buildIdx();
-boot();
+loadStatic().then(function(ok){ if(!ok)boot(); });
 </script>
 </body>
 </html>
