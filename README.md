@@ -22,8 +22,8 @@ file is kept, so a bad run can never blank the app.
 
 ### News on a short cadence
 
-`scripts/news_refresh.py` refreshes only `data/news.json` (one request to the Google News feed)
-and runs every five minutes, apart from the three-hour full refresh. It keeps the previous file
+`scripts/news_refresh.py` refreshes only `data/news.json` (one request to the Google News feed).
+It is not on its own schedule: news refreshes with the three-hour full refresh. It keeps the previous file
 when the feed comes back empty or short, doubles the wait between attempts (5 -> 60 minutes) while
 the feed stays refused, and drops back to five minutes after two clean runs. It shares
 `/tmp/zsc-pipeline.lock` with the full refresh so the two never rewrite the tree at once.
