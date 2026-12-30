@@ -1,0 +1,1806 @@
+{
+"info": {
+"home_team": 1111245,
+"away_team": 8153,
+"home_coach": {
+"id": 2092913,
+"title": "خافيير لوبيز",
+"image": "https://imgs.ysscores.com/coach/48/17877146409027.png",
+"link": "https://www.ysscores.com/ar/coach/2092913/Javier-López"
+},
+"away_coach": {
+"id": 1702871,
+"title": "بابلو فرانكو",
+"image": "https://imgs.ysscores.com/coach/48/17977195239100.png",
+"link": "https://www.ysscores.com/ar/coach/1702871/Pablo-Franco"
+},
+"home_r_coach": 6.4,
+"away_r_coach": 7,
+"home_formation": "4-2-3-1",
+"away_formation": "3-4-1-2",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"1111245": {
+"G": {
+"1": {
+"team_id": 1111245,
+"player": {
+"row_id": 1794843,
+"title": "أبيبولاي",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/1361759951988.png",
+"age": 22,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1794843/Younoussa-Abiboulaye",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 1111245,
+"player": {
+"row_id": 306863958,
+"title": "ديوب",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17959714395574.png",
+"age": 25,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/306863958/Mohamed-Diop",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 1111245,
+"player": {
+"row_id": 1454955,
+"title": "السالك",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/6141749572735.png",
+"age": 32,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1454955/Demini-Saleck",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 1111245,
+"player": {
+"row_id": 1845449,
+"title": "سار",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/111762978619.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1845449/Mohamed-Sarr",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 1111245,
+"player": {
+"row_id": 1792228,
+"title": "سعيد",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/8041755104602.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1792228/Mohamed-Saïd",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 1111245,
+"player": {
+"row_id": 6743453371,
+"title": "سوماري",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17699626925535.png",
+"age": 22,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/6743453371/Amadou-Mbarakou-Soumare",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 1111245,
+"player": {
+"row_id": 1372117,
+"title": "سيدي أحمد",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/3081705415148.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1372117/Mohamed-El-Abd-Sidi-Ahmed",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 1111245,
+"player": {
+"row_id": 513253381,
+"title": "ديمبيلي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17659622855573.png",
+"age": 24,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/513253381/Kartier-Dembélé",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 1111245,
+"player": {
+"row_id": 7861591319,
+"title": "ساكو",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17959659069562.png",
+"age": null,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/7861591319/Mamadou-Sacko",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 1111245,
+"player": {
+"row_id": 931992,
+"title": "الوِلي",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17659623921665.png",
+"age": 28,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/931992/Yassin-El-Welly",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 1111245,
+"player": {
+"row_id": 962102,
+"title": "محمود",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17822301402760.png",
+"age": 26,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/962102/Abdallahi-Mahmoud",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"8153": {
+"D": {
+"1": {
+"team_id": 8153,
+"player": {
+"row_id": 1131912,
+"title": "عليلات",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17974916285465.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1131912/Adem-Alilet",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8153,
+"player": {
+"row_id": 1721242,
+"title": "الشيخاوي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17986243658153.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1721242/Raed-Chikhaoui",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8153,
+"player": {
+"row_id": 680276,
+"title": "الجلاصي",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17648546787517.png",
+"age": 35,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/680276/Hamza-Jelassi",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8153,
+"player": {
+"row_id": 1496951,
+"title": "كوناتي",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17977184778514.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1496951/Abdramane-Konaté",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8153,
+"player": {
+"row_id": 1131896,
+"title": "بلحاج",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17977180311726.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1131896/Mohamed-Belhadj",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8153,
+"player": {
+"row_id": 1031121,
+"title": "كاستيلو",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17977168751842.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1031121/Jesús-Castillo",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8153,
+"player": {
+"row_id": 673428,
+"title": "دراغر",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/8621697537644.png",
+"age": 30,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/673428/Mohamed-Dräger",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 8153,
+"player": {
+"row_id": 959416,
+"title": "ريبيرو",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17977162754798.png",
+"age": 28,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/959416/Lucas-Ribeiro",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8153,
+"player": {
+"row_id": 535523,
+"title": "بلايلي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17977174048319.png",
+"age": 34,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/535523/Youcef-Belaïli",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "7.6",
+"captain": 1,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8153,
+"player": {
+"row_id": 866160,
+"title": "فراج",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17977173341957.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/866160/Imad-Faraj",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 2,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 8153,
+"player": {
+"row_id": 1293713,
+"title": "بن سعيد",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/5551692794955.png",
+"age": 34,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1293713/Bechir-Ben-Said",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"1111245": {
+"sub": [
+{
+"team_id": 1111245,
+"player": {
+"row_id": 447134966,
+"title": "مبودج",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17659624588728.png",
+"age": 27,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/447134966/Mamadou-Mbodj",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 1111245,
+"player": {
+"row_id": 6985291335,
+"title": "ندوي",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17959664769412.png",
+"age": null,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/6985291335/Pape-Ndoye",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 1111245,
+"player": {
+"row_id": 1593033,
+"title": "هابوت",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/3611720439885.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1593033/Mohamed-Lemine-Hawbott",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 70,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 6743453371,
+"title": "سوماري",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17699626925535.png",
+"age": 22,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/6743453371/Amadou-Mbarakou-Soumare",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+}
+},
+{
+"team_id": 1111245,
+"player": {
+"row_id": 256064158,
+"title": "حطاب",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17645801642658.png",
+"age": 29,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/256064158/Cheikh-Hattab",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 60,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 513253381,
+"title": "ديمبيلي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17659622855573.png",
+"age": 24,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/513253381/Kartier-Dembélé",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+}
+},
+{
+"team_id": 1111245,
+"player": {
+"row_id": 8491091334,
+"title": "فال",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17959664681925.png",
+"age": null,
+"position": "مدافع",
+"link": "https://www.ysscores.com/ar/player/8491091334/Pape-Fall",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 1111245,
+"player": {
+"row_id": 1414892294,
+"title": "محيمر",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17978801096173.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/1414892294/Ethmane-MHeimar",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 1111245,
+"player": {
+"row_id": 5470191321,
+"title": "با",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17959789161802.png",
+"age": 19,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/5470191321/Amadou-Ba",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1792228,
+"title": "سعيد",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/8041755104602.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1792228/Mohamed-Saïd",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+}
+},
+{
+"team_id": 1111245,
+"player": {
+"row_id": 906767608,
+"title": "العبدي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17828471719373.png",
+"age": 25,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/906767608/Moulaye-Idriss",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "5.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 81,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 962102,
+"title": "محمود",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17822301402760.png",
+"age": 26,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/962102/Abdallahi-Mahmoud",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+}
+},
+{
+"team_id": 1111245,
+"player": {
+"row_id": 6307492295,
+"title": "بال",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17978800424595.png",
+"age": null,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/6307492295/Moussa-Ball",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 81,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 931992,
+"title": "الوِلي",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17659623921665.png",
+"age": 28,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/931992/Yassin-El-Welly",
+"team": {
+"row_id": 1111245,
+"title": "نواذيبو",
+"short_title": "نواذيبو",
+"full_title": "نواذيبو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692284131.png",
+"link": "https://www.ysscores.com/ar/team/1111245/FC-Nouadhibou"
+}
+}
+}
+]
+},
+"8153": {
+"sub": [
+{
+"team_id": 8153,
+"player": {
+"row_id": 1520094,
+"title": "مميش",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17977181651981.png",
+"age": 22,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1520094/Amanallah-Memmiche",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8153,
+"player": {
+"row_id": 612306,
+"title": "بن علي",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17977184384052.png",
+"age": 31,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/612306/Mohamed-Ben-Ali",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8153,
+"player": {
+"row_id": 1093766,
+"title": "رفيعة",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/9651690283284.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1093766/Hamza-Rafia",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 81,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 959416,
+"title": "ريبيرو",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17977162754798.png",
+"age": 28,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/959416/Lucas-Ribeiro",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+}
+},
+{
+"team_id": 8153,
+"player": {
+"row_id": 1504092,
+"title": "قنيشي",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17816256785977.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1504092/Khalil-Guenichi",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8153,
+"player": {
+"row_id": 2742236662,
+"title": "معز",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17977183197441.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/2742236662/Moez-Haj-Ali",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 64,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1496951,
+"title": "كوناتي",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17977184778514.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1496951/Abdramane-Konaté",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+}
+},
+{
+"team_id": 8153,
+"player": {
+"row_id": 1680387,
+"title": "الجابري",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/9891729435222.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1680387/Achref-Jabri",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 81,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 535523,
+"title": "بلايلي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17977174048319.png",
+"age": 34,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/535523/Youcef-Belaïli",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+}
+},
+{
+"team_id": 8153,
+"player": {
+"row_id": 919720,
+"title": "الجبالي",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17977183896185.png",
+"age": 30,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/919720/Chiheb-Jebali",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 90,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 866160,
+"title": "فراج",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17977173341957.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/866160/Imad-Faraj",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+}
+},
+{
+"team_id": 8153,
+"player": {
+"row_id": 1311408,
+"title": "مستوري",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17977191021619.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1311408/Hazem-Mastouri",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8153,
+"player": {
+"row_id": 1520064,
+"title": "بشة",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/111725175008.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1520064/Youssef-Becha",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 90,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1131896,
+"title": "بلحاج",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17977180311726.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1131896/Mohamed-Belhadj",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"8153": [
+{
+"team_id": 8153,
+"player": {
+"row_id": 724071842,
+"title": "أرقم الطبوبي",
+"player_number": 36,
+"image": "https://imgs.ysscores.com/player/64/17680561051566.png",
+"age": 20,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/724071842/Arkem-Taboubi",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "تمزق الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "حتى نهاية الموسم"
+}
+]
+},
+{
+"team_id": 8153,
+"player": {
+"row_id": 1415888,
+"title": "فلوريان دانهو",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/1991708124396.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1415888/Florian-Danho",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "15/12/2026"
+}
+]
+},
+{
+"team_id": 8153,
+"player": {
+"row_id": 2190038,
+"title": "مايل فيرنانديز",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/17881004616997.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/2190038/Maël-Fernandez-Monyebe",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "15/12/2026"
+}
+]
+},
+{
+"team_id": 8153,
+"player": {
+"row_id": 664150,
+"title": "مروان صحراوي",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/6121729436535.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/664150/Marouane-Sahraoui",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "06/04/2027"
+}
+]
+}
+]
+}
+}

@@ -1,0 +1,1707 @@
+{
+"info": {
+"home_team": 101757,
+"away_team": 101765,
+"home_coach": {
+"id": 1821936,
+"title": "سامي قمصان",
+"image": "https://imgs.ysscores.com/coach/48/6441760718453.png",
+"link": "https://www.ysscores.com/ar/coach/1821936/Samy-Komsan"
+},
+"away_coach": {
+"id": 2280455,
+"title": "علاء عبده",
+"image": "https://imgs.ysscores.com/coach/48/17911618957649.png",
+"link": "https://www.ysscores.com/ar/coach/2280455/Alaa-Abdo"
+},
+"home_r_coach": 6.9,
+"away_r_coach": 6.5,
+"home_formation": "4-2-3-1",
+"away_formation": "4-2-3-1",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"101757": {
+"G": {
+"1": {
+"team_id": 101757,
+"player": {
+"row_id": 6739219398,
+"title": "أبو السعود",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17962686593083.png",
+"age": 39,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/6739219398/Mahmoud-Aboul-Saoud",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 101757,
+"player": {
+"row_id": 3588549345,
+"title": "هشام",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17875839204489.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/3588549345/Nader-Hesham",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101757,
+"player": {
+"row_id": 470757057,
+"title": "سفينة",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17875839892433.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/470757057/Youssef-Safina",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101757,
+"player": {
+"row_id": 1200929,
+"title": "عمار",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17874089843724.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1200929/Mohamed-Ammar",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 101757,
+"player": {
+"row_id": 1435086,
+"title": "عبد الفتاح",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17977285295564.png",
+"age": 27,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1435086/Khaled-Abdelfattah",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 101757,
+"player": {
+"row_id": 731957,
+"title": "جمال",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17943521601125.png",
+"age": 36,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/731957/Mostafa-Gamal",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101757,
+"player": {
+"row_id": 199884198,
+"title": "علي",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/17943231447921.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/199884198/Karim-Ali",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 101757,
+"player": {
+"row_id": 968481196,
+"title": "رفعت",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17883560841190.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/968481196/Mohamed-Refaat",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101757,
+"player": {
+"row_id": 1465088,
+"title": "فؤاد",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/3101695299742.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1465088/Ahmed-Fouad",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101757,
+"player": {
+"row_id": 21829879,
+"title": "أولاد باهي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/8921729951813.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/21829879/Ahmed-Ouled-Behi",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 101757,
+"player": {
+"row_id": 1217315,
+"title": "حسين",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/17913583848688.png",
+"age": 33,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1217315/Shady-Hussein",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "7.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"101765": {
+"D": {
+"1": {
+"team_id": 101765,
+"player": {
+"row_id": 476974268,
+"title": "البساطي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/476974268/Mohamed-Al-Basati",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101765,
+"player": {
+"row_id": 773453833,
+"title": "محمد عزت",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 31,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/773453833/Mohamed-Ezzat",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101765,
+"player": {
+"row_id": 836456981,
+"title": "معاذ",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/836456981/Moaz-Ateya",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 101765,
+"player": {
+"row_id": 844675334,
+"title": "سعيد",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/17986236387009.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/844675334/Hazem-Said",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 101765,
+"player": {
+"row_id": 820534961,
+"title": "أبوالفتوح",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/411751324252.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/820534961/Mahmoud-Manga",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101765,
+"player": {
+"row_id": 481672565,
+"title": "زحلق",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/481672565/Zohlek",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 1,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 101765,
+"player": {
+"row_id": 795973688,
+"title": "عفروتو",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/795973688/Afroto",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101765,
+"player": {
+"row_id": 451155339,
+"title": "سمكة",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17986236347809.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/451155339/Mahmoud-Samaka",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101765,
+"player": {
+"row_id": 74688,
+"title": "أوكيشوكوو",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/74688/Nwanna-Okechukwu",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 101765,
+"player": {
+"row_id": 411252657,
+"title": "علاء",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17986236479727.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/411252657/Adham-Alaa",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 101765,
+"player": {
+"row_id": 1368419677,
+"title": "أشرف",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/17986236399954.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1368419677/Mohamed-Ashraf",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"101757": {
+"sub": [
+{
+"team_id": 101757,
+"player": {
+"row_id": 1624649751,
+"title": "الحضري",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17875838865018.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1624649751/Mahmoud-El-Hadary",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101757,
+"player": {
+"row_id": 1818551206,
+"title": "شاكوش",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17955746582406.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1818551206/Hassan-Shakosh",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 79,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1200929,
+"title": "عمار",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17874089843724.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1200929/Mohamed-Ammar",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+}
+},
+{
+"team_id": 101757,
+"player": {
+"row_id": 414538902,
+"title": "بني عودة",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/9431758816854.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/414538902/Anas-Baniouwda",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 65,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1465088,
+"title": "فؤاد",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/3101695299742.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1465088/Ahmed-Fouad",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+}
+},
+{
+"team_id": 101757,
+"player": {
+"row_id": 688348,
+"title": "سالم",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/9251694618786.png",
+"age": 32,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/688348/Mohamed-Salem",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101757,
+"player": {
+"row_id": 540957154,
+"title": "صبحي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/211758644639.png",
+"age": 28,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/540957154/Mostafa-Sobhi",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101757,
+"player": {
+"row_id": 7379619445,
+"title": "جابر",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/4811722412278.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/7379619445/Islam-Gaber",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101757,
+"player": {
+"row_id": 675890,
+"title": "أوتشايا",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17875836862964.png",
+"age": 33,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/675890/Joseph-Ochaya",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 88,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 3588549345,
+"title": "هشام",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17875839204489.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/3588549345/Nader-Hesham",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+}
+},
+{
+"team_id": 101757,
+"player": {
+"row_id": 1120117,
+"title": "أوجيرا",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17875841522374.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1120117/Joackiam-Ojera",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 65,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 21829879,
+"title": "أولاد باهي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/8921729951813.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/21829879/Ahmed-Ouled-Behi",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+}
+},
+{
+"team_id": 101757,
+"player": {
+"row_id": 103670712,
+"title": "عادل",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17875841634808.png",
+"age": 20,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/103670712/Ibrahim-Adel",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 87,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1217315,
+"title": "حسين",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/17913583848688.png",
+"age": 33,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1217315/Shady-Hussein",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+}
+}
+]
+},
+"101765": {
+"sub": [
+{
+"team_id": 101765,
+"player": {
+"row_id": 74685,
+"title": "معوض",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 26,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/74685/Hamza-Moawad",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101765,
+"player": {
+"row_id": 9060084091,
+"title": "هاني",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/9060084091/Youssef-Hany",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101765,
+"player": {
+"row_id": 847453195,
+"title": "بهاء",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17986236509373.png",
+"age": 32,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/847453195/Mohamed-Bahaa",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 89,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 481672565,
+"title": "زحلق",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/481672565/Zohlek",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+}
+},
+{
+"team_id": 101765,
+"player": {
+"row_id": 907358064,
+"title": "حسام",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 30,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/907358064/Hossam-Ahmed",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 88,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 795973688,
+"title": "عفروتو",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/795973688/Afroto",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+}
+},
+{
+"team_id": 101765,
+"player": {
+"row_id": 380874270,
+"title": "أحمد سليم",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/380874270/Ahmed-Selim",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 89,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 411252657,
+"title": "علاء",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17986236479727.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/411252657/Adham-Alaa",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+}
+},
+{
+"team_id": 101765,
+"player": {
+"row_id": 2821620339,
+"title": "طارق",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17986236632735.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/2821620339/Ziad-Tarek",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 88,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 74688,
+"title": "أوكيشوكوو",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/74688/Nwanna-Okechukwu",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+}
+},
+{
+"team_id": 101765,
+"player": {
+"row_id": 3415219253,
+"title": "شعبان",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/4941694662769.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/3415219253/Youssef-Shaaban",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 88,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 820534961,
+"title": "أبوالفتوح",
+"player_number": 35,
+"image": "https://imgs.ysscores.com/player/64/411751324252.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/820534961/Mahmoud-Manga",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+}
+},
+{
+"team_id": 101765,
+"player": {
+"row_id": 364988537,
+"title": "ربيعة",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17943236853341.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/364988537/Abdul-Rahman-Rabiah",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101765,
+"player": {
+"row_id": 563856159,
+"title": "عمرو",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17986236733134.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/563856159/Amr-Abdel-Hamid",
+"team": {
+"row_id": 101765,
+"title": "وي",
+"short_title": "وي",
+"full_title": "المصرية للإتصالات",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521696285165.png",
+"link": "https://www.ysscores.com/ar/team/101765/WE-Sports-Club"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"101757": [
+{
+"team_id": 101757,
+"player": {
+"row_id": 3597047699,
+"title": "محمد صندوقة",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17874090454814.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/3597047699/Mohammed-Sandouqa",
+"team": {
+"row_id": 101757,
+"title": "المقاولون العرب",
+"short_title": "المقاولون العرب",
+"full_title": "المقاولون العرب",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2721694082551.png",
+"link": "https://www.ysscores.com/ar/team/101757/El-Mokawloon-SC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+]
+}
+}

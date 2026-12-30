@@ -1,0 +1,1712 @@
+{
+"info": {
+"home_team": 101747,
+"away_team": 608449,
+"home_coach": {
+"id": 1862232,
+"title": "جمعة مشهور",
+"image": "https://imgs.ysscores.com/coach/48/17704003135687.png",
+"link": "https://www.ysscores.com/ar/coach/1862232/Gomaa-Mashhour"
+},
+"away_coach": {
+"id": 1811664,
+"title": "مؤمن سليمان",
+"image": "https://imgs.ysscores.com/coach/48/2811759170636.png",
+"link": "https://www.ysscores.com/ar/coach/1811664/Momen-Soliman"
+},
+"home_r_coach": 6.6,
+"away_r_coach": 6.7,
+"home_formation": "4-2-3-1",
+"away_formation": "4-4-2",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"101747": {
+"G": {
+"1": {
+"team_id": 101747,
+"player": {
+"row_id": 7538519478,
+"title": "رضوان",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17874086798682.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/7538519478/Omar-Radwan",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 101747,
+"player": {
+"row_id": 655191,
+"title": "طارق",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/561695027266.png",
+"age": 34,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/655191/Amro-Tarek",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101747,
+"player": {
+"row_id": 1231076,
+"title": "كماتشو",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17875871101335.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1231076/Mohamed-Camacho",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101747,
+"player": {
+"row_id": 8566151422,
+"title": "مؤمن",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17874086993650.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/8566151422/Moamen-Mahmoud",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 101747,
+"player": {
+"row_id": 918255719,
+"title": "الزغبي",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17735776181757.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/918255719/Zaghloul-El-Zoughbi",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 101747,
+"player": {
+"row_id": 1436329,
+"title": "الخواجة",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17874087541888.png",
+"age": 33,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1436329/Mostafa-El-Khawaga",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101747,
+"player": {
+"row_id": 9114661371,
+"title": "طارق",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17986235272047.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/9114661371/Ahmed-Tarek",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 101747,
+"player": {
+"row_id": 652552661,
+"title": "الجابري",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17875872817762.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/652552661/Hamed-El-Gabry",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101747,
+"player": {
+"row_id": 635600,
+"title": "محارب",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17875871219275.png",
+"age": 34,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/635600/Islam-Mohareb",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101747,
+"player": {
+"row_id": 9430331015,
+"title": "عاطف",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17874087612138.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/9430331015/Mohamed-Atef",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 101747,
+"player": {
+"row_id": 938387,
+"title": "ريغا",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17968260194147.png",
+"age": 32,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/938387/Rajab-Omran",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"608449": {
+"D": {
+"1": {
+"team_id": 608449,
+"player": {
+"row_id": 886247,
+"title": "الحناوي",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17875541401778.png",
+"age": 28,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/886247/Fawzi-El-Henawy",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 608449,
+"player": {
+"row_id": 1334777,
+"title": "المغربي",
+"player_number": 66,
+"image": "https://imgs.ysscores.com/player/64/2791722410718.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1334777/Mohamed-El-Maghraby",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 608449,
+"player": {
+"row_id": 688157,
+"title": "بيكهام",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/5621758297548.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/688157/Beckham",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 608449,
+"player": {
+"row_id": 5761419256,
+"title": "هاني",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17947153929867.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/5761419256/Ahmed-Hany",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.8",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 608449,
+"player": {
+"row_id": 1381091,
+"title": "النبريص",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17875541047571.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1381091/Khaled-Al-Nabris",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 608449,
+"player": {
+"row_id": 792647,
+"title": "بلحاج",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17947142862075.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/792647/Ahmed-Belhadji",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 608449,
+"player": {
+"row_id": 1426407,
+"title": "قلاوة",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17913558817376.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1426407/Amr-Kalawa",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 608449,
+"player": {
+"row_id": 738265683,
+"title": "العراقي",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17875543172539.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/738265683/Samir-El-Eraki",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "7.1",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 608449,
+"player": {
+"row_id": 1553109,
+"title": "جراديشار",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17947155482884.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1553109/Nejc-Gradišar",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 608449,
+"player": {
+"row_id": 1613568,
+"title": "أوتاكا",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17875541935555.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1613568/Marwan-Otaka",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 608449,
+"player": {
+"row_id": 2762832118,
+"title": "طارق",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17947158108608.png",
+"age": 27,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/2762832118/Mohamed-Tarek",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"101747": {
+"sub": [
+{
+"team_id": 101747,
+"player": {
+"row_id": 6116919460,
+"title": "السيد",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17874086922395.png",
+"age": 40,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/6116919460/Emad-El-Sayed",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101747,
+"player": {
+"row_id": 641443,
+"title": "سطوحي",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17875871289577.png",
+"age": 37,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/641443/Khaled-Sotohi",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101747,
+"player": {
+"row_id": 1039254,
+"title": "زولا",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17874087229943.png",
+"age": 33,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1039254/Ahmed-Zola",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101747,
+"player": {
+"row_id": 639064,
+"title": "كريم",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17875867849610.png",
+"age": 34,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/639064/Kareem-Tarek",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 69,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 938387,
+"title": "ريغا",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17968260194147.png",
+"age": 32,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/938387/Rajab-Omran",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+}
+},
+{
+"team_id": 101747,
+"player": {
+"row_id": 1827038,
+"title": "كوملافي",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17874087868641.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1827038/Komi-Arnaud-Komlavi",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101747,
+"player": {
+"row_id": 1797195,
+"title": "وحيد",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17874087476284.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1797195/Ahmed-Wahid",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 83,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1436329,
+"title": "الخواجة",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17874087541888.png",
+"age": 33,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1436329/Mostafa-El-Khawaga",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+}
+},
+{
+"team_id": 101747,
+"player": {
+"row_id": 1689155,
+"title": "أبو زيادة",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17968261623702.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1689155/Khaled-Aboziada",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 78,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 635600,
+"title": "محارب",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17875871219275.png",
+"age": 34,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/635600/Islam-Mohareb",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+}
+},
+{
+"team_id": 101747,
+"player": {
+"row_id": 1239994,
+"title": "أغورو",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17962694199652.png",
+"age": 30,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1239994/Ismaïl-Ouro-Agoro",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 69,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 9114661371,
+"title": "طارق",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17986235272047.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/9114661371/Ahmed-Tarek",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+}
+},
+{
+"team_id": 101747,
+"player": {
+"row_id": 613373743,
+"title": "مصطفى",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17718759522904.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/613373743/Yehia-Mostafa",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "7.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 655191,
+"title": "طارق",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/561695027266.png",
+"age": 34,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/655191/Amro-Tarek",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+}
+}
+]
+},
+"608449": {
+"sub": [
+{
+"team_id": 608449,
+"player": {
+"row_id": 249094106,
+"title": "سامبو",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/249094106/Youssef-Sambou",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 608449,
+"player": {
+"row_id": 1344583,
+"title": "موكا",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17876164908028.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1344583/Ayman-Mukka",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 90,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1381091,
+"title": "النبريص",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17875541047571.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1381091/Khaled-Al-Nabris",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+}
+},
+{
+"team_id": 608449,
+"player": {
+"row_id": 915171461,
+"title": "محمد",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17875543287797.png",
+"age": 21,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/915171461/Fathi-Mohamed",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 608449,
+"player": {
+"row_id": 997652576,
+"title": "شيكا",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17647951553776.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/997652576/Mohamed-Shika",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 608449,
+"player": {
+"row_id": 649844,
+"title": "نبيل",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17947153343336.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/649844/Ragab-Nabil",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 608449,
+"player": {
+"row_id": 545891,
+"title": "السيد",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17947144043323.png",
+"age": 35,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/545891/Hussein-El-Sayed",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 60,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 886247,
+"title": "الحناوي",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17875541401778.png",
+"age": 28,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/886247/Fawzi-El-Henawy",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+}
+},
+{
+"team_id": 608449,
+"player": {
+"row_id": 1311683,
+"title": "أوجولا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17875539112173.png",
+"age": 26,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1311683/Sodiq-Awujoola",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 60,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1613568,
+"title": "أوتاكا",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17875541935555.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1613568/Marwan-Otaka",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+}
+},
+{
+"team_id": 608449,
+"player": {
+"row_id": 1689378,
+"title": "عماد",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17947154932344.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1689378/Mohamed-Emad",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 78,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 792647,
+"title": "بلحاج",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17947142862075.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/792647/Ahmed-Belhadji",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+}
+},
+{
+"team_id": 608449,
+"player": {
+"row_id": 7601831561,
+"title": "إبراهيم",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17875540649960.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/7601831561/Hema-Mohamed",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"608449": [
+{
+"team_id": 608449,
+"player": {
+"row_id": 889720,
+"title": "إسلام عيسى",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17947148434507.png",
+"age": 30,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/889720/Islam-Issa",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابه الرباط الداخلى"
+},
+{
+"label": "العودة المتوقعة",
+"value": "31/12/2026"
+}
+]
+},
+{
+"team_id": 608449,
+"player": {
+"row_id": 1757819275,
+"title": "محمد بسام",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17947143663294.png",
+"age": 36,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1757819275/Mohamed-Bassam",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+}
+]
+}
+}

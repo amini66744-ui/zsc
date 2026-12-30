@@ -1,0 +1,1729 @@
+{
+"info": {
+"home_team": 178268,
+"away_team": 101754,
+"home_coach": {
+"id": 1553791,
+"title": "علاء عبدالعال",
+"image": "https://imgs.ysscores.com/coach/48/5781695224848.png",
+"link": "https://www.ysscores.com/ar/coach/1553791/Alaa-Abdelaal"
+},
+"away_coach": {
+"id": 1988375,
+"title": "محمد بركات",
+"image": "https://imgs.ysscores.com/coach/48/17809162409271.png",
+"link": "https://www.ysscores.com/ar/coach/1988375/Mohamed-Barakat"
+},
+"home_r_coach": 6.6,
+"away_r_coach": 7,
+"home_formation": "3-5-2",
+"away_formation": "4-2-3-1",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"178268": {
+"D": {
+"1": {
+"team_id": 178268,
+"player": {
+"row_id": 1500166,
+"title": "توري",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/17938242366037.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1500166/Alpha-Turay",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 178268,
+"player": {
+"row_id": 1411461365,
+"title": "الشيمي",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17875902942350.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1411461365/Saber-El-Shimi",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 178268,
+"player": {
+"row_id": 1426161360,
+"title": "بلية",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17875902867075.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1426161360/Ahmed-Belia",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 178268,
+"player": {
+"row_id": 1471733,
+"title": "السيد",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17875896277102.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1471733/Belal-El-Sayed",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 178268,
+"player": {
+"row_id": 477765573,
+"title": "الجزار",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17875903102840.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/477765573/Omar-El-Gazar",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 178268,
+"player": {
+"row_id": 248653860,
+"title": "إجبيمبا",
+"player_number": 42,
+"image": "https://imgs.ysscores.com/player/64/17875901975888.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/248653860/Michael-Egbemba",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 178268,
+"player": {
+"row_id": 1855949347,
+"title": "رضا",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17875898694352.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1855949347/Mohamed-Reda",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"5": {
+"team_id": 178268,
+"player": {
+"row_id": 4180531817,
+"title": "تعلب",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17875898188849.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/4180531817/Abdelgawad-Taalab",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 5,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 178268,
+"player": {
+"row_id": 9650621646,
+"title": "جمال",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/17887087975885.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/9650621646/Ahmed-Gamal",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 178268,
+"player": {
+"row_id": 6626219510,
+"title": "زايد",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17875896893555.png",
+"age": 26,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/6626219510/Salah-Zayed",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 178268,
+"player": {
+"row_id": 9666119270,
+"title": "ريشة",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17875896372283.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/9666119270/Islam-Reisha",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.3",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"101754": {
+"D": {
+"1": {
+"team_id": 101754,
+"player": {
+"row_id": 1510386,
+"title": "حمدي",
+"player_number": 47,
+"image": "https://imgs.ysscores.com/player/64/17945202788060.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1510386/Mohamed-Hamdi",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101754,
+"player": {
+"row_id": 917384390,
+"title": "عبد الواحد",
+"player_number": 74,
+"image": "https://imgs.ysscores.com/player/64/17962207964629.png",
+"age": null,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/917384390/Youssef-Abdel-Wahed",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101754,
+"player": {
+"row_id": 1418920,
+"title": "كالوشا",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17973815464835.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1418920/Ahmed-Kalosha",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.9",
+"captain": 0,
+"man_match": 1,
+"yellow": 1,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 101754,
+"player": {
+"row_id": 8457861362,
+"title": "تمساح",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17875850254299.png",
+"age": 25,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/8457861362/Hazem-Temsah",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 101754,
+"player": {
+"row_id": 1333020,
+"title": "ميهوب",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17954828519892.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1333020/Emad-Mayhoub",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101754,
+"player": {
+"row_id": 1290477,
+"title": "كمال",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17945204765729.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1290477/Ziad-Kamal",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 101754,
+"player": {
+"row_id": 905475515,
+"title": "أحمد",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/17933816295585.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/905475515/Omar-Ahmed-El-Azab",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101754,
+"player": {
+"row_id": 1401072,
+"title": "حسام",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17945206828967.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1401072/Hossam-Ghanem",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101754,
+"player": {
+"row_id": 481722,
+"title": "كهربا",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/5861722263752.png",
+"age": 32,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/481722/Kahraba",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.9",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 101754,
+"player": {
+"row_id": 6264021650,
+"title": "النحاس",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17945207617090.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/6264021650/Mohamed-El-Nahas",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 101754,
+"player": {
+"row_id": 3035519509,
+"title": "السيد",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17973788887687.png",
+"age": 34,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/3035519509/Reda-El-Sayed",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"178268": {
+"sub": [
+{
+"team_id": 178268,
+"player": {
+"row_id": 1721561369,
+"title": "عسكر",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/17672055275979.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1721561369/Ziad-Askar",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 178268,
+"player": {
+"row_id": 6041330919,
+"title": "صلاح",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17875897935233.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/6041330919/Reda-Salah",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 178268,
+"player": {
+"row_id": 7376354901,
+"title": "زكي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17840481911425.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/7376354901/Ahmed-Zaki",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 71,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 477765573,
+"title": "الجزار",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17875903102840.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/477765573/Omar-El-Gazar",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+}
+},
+{
+"team_id": 178268,
+"player": {
+"row_id": 5311719697,
+"title": "حسونة",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17875897641528.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/5311719697/Mahmoud-Hassouna",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 178268,
+"player": {
+"row_id": 1390350,
+"title": "الزاهدي",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17966865505443.png",
+"age": 30,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1390350/Ali-El-Zahdi",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 6626219510,
+"title": "زايد",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17875896893555.png",
+"age": 26,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/6626219510/Salah-Zayed",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+}
+},
+{
+"team_id": 178268,
+"player": {
+"row_id": 1833661408,
+"title": "متولي",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17875903028163.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1833661408/Mostafa-Metawea",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 178268,
+"player": {
+"row_id": 7602319249,
+"title": "أوجو",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17875896791851.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/7602319249/Tolulope-Samuel-Ojo",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 62,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 4180531817,
+"title": "تعلب",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17875898188849.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/4180531817/Abdelgawad-Taalab",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+}
+},
+{
+"team_id": 178268,
+"player": {
+"row_id": 7070931563,
+"title": "شعبان",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17875898105398.png",
+"age": 26,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/7070931563/Alaa-Shaaban",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 63,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 9650621646,
+"title": "جمال",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/17887087975885.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/9650621646/Ahmed-Gamal",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+}
+},
+{
+"team_id": 178268,
+"player": {
+"row_id": 258284197,
+"title": "زعزع",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17914652127388.png",
+"age": 19,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/258284197/Ismail-Zazaa",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 80,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1471733,
+"title": "السيد",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17875896277102.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1471733/Belal-El-Sayed",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+}
+}
+]
+},
+"101754": {
+"sub": [
+{
+"team_id": 101754,
+"player": {
+"row_id": 1321422,
+"title": "داوود",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/4721694622732.png",
+"age": 29,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1321422/Marwan-Daoud",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101754,
+"player": {
+"row_id": 894647923,
+"title": "عبد الحفيظ",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17973790428817.png",
+"age": 21,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/894647923/Youssef-Abdelhafiz",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101754,
+"player": {
+"row_id": 2293948651,
+"title": "إيهاب",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17973810883056.png",
+"age": 20,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/2293948651/Ali-Ehab",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 82,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1401072,
+"title": "حسام",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17945206828967.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1401072/Hossam-Ghanem",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+}
+},
+{
+"team_id": 101754,
+"player": {
+"row_id": 978894,
+"title": "العجوز",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17964273944870.png",
+"age": 33,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/978894/Ahmed-El-Agouz",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 68,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1333020,
+"title": "ميهوب",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17954828519892.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1333020/Emad-Mayhoub",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+}
+},
+{
+"team_id": 101754,
+"player": {
+"row_id": 9686558583,
+"title": "حسن",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17875849552347.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/9686558583/Omar-Osama-Hassan",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 88,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 6264021650,
+"title": "النحاس",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17945207617090.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/6264021650/Mohamed-El-Nahas",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+}
+},
+{
+"team_id": 101754,
+"player": {
+"row_id": 1759340,
+"title": "عبد الله",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17973817603139.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1759340/Hamed-Abdallah",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 68,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 905475515,
+"title": "أحمد",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/17933816295585.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/905475515/Omar-Ahmed-El-Azab",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+}
+},
+{
+"team_id": 101754,
+"player": {
+"row_id": 1462844,
+"title": "حواش",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17973818883936.png",
+"age": 23,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1462844/Ahmed-Nader-Hawash",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 68,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 481722,
+"title": "كهربا",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/5861722263752.png",
+"age": 32,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/481722/Kahraba",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+}
+},
+{
+"team_id": 101754,
+"player": {
+"row_id": 1484015,
+"title": "سمير",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17973821794186.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1484015/Mohamed-Samir",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101754,
+"player": {
+"row_id": 1425600,
+"title": "فوزي",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17875845067640.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1425600/Mostafa-Fawzy",
+"team": {
+"row_id": 101754,
+"title": "الشرقية إنبي",
+"short_title": "الشرقية إنبي",
+"full_title": "الشرقية إنبي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17874779322765.png",
+"link": "https://www.ysscores.com/ar/team/101754/El-Sharkia-Enppi-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"178268": [
+{
+"team_id": 178268,
+"player": {
+"row_id": 125447147,
+"title": "خالد أحمد",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17875898609355.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/125447147/Khaled-Ahmed",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 178268,
+"player": {
+"row_id": 1771819591,
+"title": "أحمد مسعود",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17875897535126.png",
+"age": 35,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1771819591/Ahmed-Masoud",
+"team": {
+"row_id": 178268,
+"title": "الجونة",
+"short_title": "الجونة",
+"full_title": "الجونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3751731169729.png",
+"link": "https://www.ysscores.com/ar/team/178268/El-Gouna-FC"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+}
+]
+}
+}

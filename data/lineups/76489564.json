@@ -1,0 +1,1721 @@
+{
+"info": {
+"home_team": 585662,
+"away_team": 101747,
+"home_coach": {
+"id": 1771190,
+"title": "محمد شوقي",
+"image": "https://imgs.ysscores.com/coach/48/7681750431063.png",
+"link": "https://www.ysscores.com/ar/coach/1771190/Mohamed-Shawky"
+},
+"away_coach": {
+"id": 1862232,
+"title": "جمعة مشهور",
+"image": "https://imgs.ysscores.com/coach/48/17704003135687.png",
+"link": "https://www.ysscores.com/ar/coach/1862232/Gomaa-Mashhour"
+},
+"home_r_coach": 6.5,
+"away_r_coach": 6.4,
+"home_formation": "3-4-3",
+"away_formation": "4-3-3",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"585662": {
+"G": {
+"1": {
+"team_id": 585662,
+"player": {
+"row_id": 6022520148,
+"title": "مزيكا",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17962092919944.png",
+"age": 32,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/6022520148/Mohamed-Mazzika",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 585662,
+"player": {
+"row_id": 664264643,
+"title": "حسين",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17875888227151.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/664264643/Mohamed-Hussein",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 585662,
+"player": {
+"row_id": 1689385,
+"title": "جودة",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17947141832610.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1689385/Abdo-Gouda",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 585662,
+"player": {
+"row_id": 1689085,
+"title": "ربيعة",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/17876206459641.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1689085/Mohamed-Rabia",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 585662,
+"player": {
+"row_id": 1131947,
+"title": "عادل",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17971956262051.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1131947/Ahmed-Adel",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 585662,
+"player": {
+"row_id": 7936719272,
+"title": "نبيل",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17875883728644.png",
+"age": 28,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/7936719272/Mahmoud-Bolbol",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 585662,
+"player": {
+"row_id": 1686363,
+"title": "ماجاسا",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/17793869619265.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1686363/Maata-Magassa",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 585662,
+"player": {
+"row_id": 1689101,
+"title": "علاء",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17877067767787.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1689101/Tarek-Alaa",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 585662,
+"player": {
+"row_id": 7833980263,
+"title": "حجيج",
+"player_number": 72,
+"image": "https://imgs.ysscores.com/player/64/17971952022563.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/7833980263/Marwane-Hajij",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 585662,
+"player": {
+"row_id": 1245750,
+"title": "عاطف",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/2791722361236.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1245750/Ahmed-Atef",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 585662,
+"player": {
+"row_id": 1292839,
+"title": "سعد",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17914149486466.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1292839/Mostafa-Saad",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"101747": {
+"D": {
+"1": {
+"team_id": 101747,
+"player": {
+"row_id": 652552661,
+"title": "الجابري",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17875872817762.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/652552661/Hamed-El-Gabry",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101747,
+"player": {
+"row_id": 8566151422,
+"title": "مؤمن",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17874086993650.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/8566151422/Moamen-Mahmoud",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101747,
+"player": {
+"row_id": 1231076,
+"title": "كماتشو",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17875871101335.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1231076/Mohamed-Camacho",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 101747,
+"player": {
+"row_id": 918255719,
+"title": "الزغبي",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17735776181757.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/918255719/Zaghloul-El-Zoughbi",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 101747,
+"player": {
+"row_id": 635600,
+"title": "محارب",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17875871219275.png",
+"age": 34,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/635600/Islam-Mohareb",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101747,
+"player": {
+"row_id": 613373743,
+"title": "مصطفى",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17718759522904.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/613373743/Yehia-Mostafa",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101747,
+"player": {
+"row_id": 1436329,
+"title": "الخواجة",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17874087541888.png",
+"age": 33,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1436329/Mostafa-El-Khawaga",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 101747,
+"player": {
+"row_id": 1827038,
+"title": "كوملافي",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17874087868641.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1827038/Komi-Arnaud-Komlavi",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101747,
+"player": {
+"row_id": 1239994,
+"title": "أغورو",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17962694199652.png",
+"age": 30,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1239994/Ismaïl-Ouro-Agoro",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101747,
+"player": {
+"row_id": 1689155,
+"title": "أبو زيادة",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17968261623702.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1689155/Khaled-Aboziada",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "5.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": 1,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 101747,
+"player": {
+"row_id": 1013015,
+"title": "مجدي",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17875872627714.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1013015/Mohamed-Magdy",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"585662": {
+"sub": [
+{
+"team_id": 585662,
+"player": {
+"row_id": 5436819201,
+"title": "السيد",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/17945257159878.png",
+"age": 23,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/5436819201/Ahmed-Nader-El-Sayed",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 585662,
+"player": {
+"row_id": 641784992,
+"title": "حجي",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/17945029918623.png",
+"age": 21,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/641784992/Marwan-Hegy",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 585662,
+"player": {
+"row_id": 1689083,
+"title": "بستانجي",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17868778888112.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1689083/Abdallah-Bostangy",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 585662,
+"player": {
+"row_id": 1260383,
+"title": "الصغيري",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17945251844561.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1260383/Ahmed-El-Saghiri",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1245750,
+"title": "عاطف",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/2791722361236.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1245750/Ahmed-Atef",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+}
+},
+{
+"team_id": 585662,
+"player": {
+"row_id": 6543632125,
+"title": "محمد عز",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17945247307613.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/6543632125/Mohamed-Ezz",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 585662,
+"player": {
+"row_id": 1561572,
+"title": "هاني",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17945043382971.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1561572/Maged-Hany",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 88,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 7936719272,
+"title": "نبيل",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17875883728644.png",
+"age": 28,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/7936719272/Mahmoud-Bolbol",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+}
+},
+{
+"team_id": 585662,
+"player": {
+"row_id": 1347023,
+"title": "فرج",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17938255062843.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1347023/Walid-Farag",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 66,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1686363,
+"title": "ماجاسا",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/17793869619265.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1686363/Maata-Magassa",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+}
+},
+{
+"team_id": 585662,
+"player": {
+"row_id": 1696450,
+"title": "خضر",
+"player_number": 35,
+"image": "https://imgs.ysscores.com/player/64/7981745756404.png",
+"age": 20,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1696450/Omar-Khedr",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 66,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 7833980263,
+"title": "حجيج",
+"player_number": 72,
+"image": "https://imgs.ysscores.com/player/64/17971952022563.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/7833980263/Marwane-Hajij",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+}
+},
+{
+"team_id": 585662,
+"player": {
+"row_id": 1400986,
+"title": "خليل",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17876207054278.png",
+"age": 22,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1400986/Rafaat-Khalil",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 13,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1131947,
+"title": "عادل",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17971956262051.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1131947/Ahmed-Adel",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+}
+}
+]
+},
+"101747": {
+"sub": [
+{
+"team_id": 101747,
+"player": {
+"row_id": 6116919460,
+"title": "السيد",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17874086922395.png",
+"age": 40,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/6116919460/Emad-El-Sayed",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101747,
+"player": {
+"row_id": 9044336655,
+"title": "السويسي",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17874087306328.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/9044336655/Houssem-Eddine-Souissi",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101747,
+"player": {
+"row_id": 639064,
+"title": "كريم",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17875867849610.png",
+"age": 34,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/639064/Kareem-Tarek",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 71,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 635600,
+"title": "محارب",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17875871219275.png",
+"age": 34,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/635600/Islam-Mohareb",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+}
+},
+{
+"team_id": 101747,
+"player": {
+"row_id": 5815080274,
+"title": "بن بلا",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17875873192633.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/5815080274/Walid-Benbella",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101747,
+"player": {
+"row_id": 2591161363,
+"title": "عبد العزيز",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17874087393842.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/2591161363/Mahmoud-Abdelaziz",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101747,
+"player": {
+"row_id": 9114661371,
+"title": "طارق",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17986235272047.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/9114661371/Ahmed-Tarek",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1827038,
+"title": "كوملافي",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17874087868641.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1827038/Komi-Arnaud-Komlavi",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+}
+},
+{
+"team_id": 101747,
+"player": {
+"row_id": 9430331015,
+"title": "عاطف",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17874087612138.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/9430331015/Mohamed-Atef",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1239994,
+"title": "أغورو",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17962694199652.png",
+"age": 30,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1239994/Ismaïl-Ouro-Agoro",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+}
+},
+{
+"team_id": 101747,
+"player": {
+"row_id": 472648453,
+"title": "أيمن",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17875872706568.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/472648453/Ayman-Amir-Abdelaziz",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 90,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 9114661371,
+"title": "طارق",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17986235272047.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/9114661371/Ahmed-Tarek",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+}
+},
+{
+"team_id": 101747,
+"player": {
+"row_id": 404487405,
+"title": "مصطفى",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/17938054086376.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/404487405/Mostafa-Mahmoud",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"585662": [
+{
+"team_id": 585662,
+"player": {
+"row_id": 1553360,
+"title": "وجدي نبهان",
+"player_number": 73,
+"image": "https://imgs.ysscores.com/player/64/17828436382409.png",
+"age": 25,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1553360/Wajdi-Nabhan",
+"team": {
+"row_id": 585662,
+"title": "زد",
+"short_title": "زد",
+"full_title": "زد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8411694619351.png",
+"link": "https://www.ysscores.com/ar/team/585662/Zed-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "حتى نهاية الموسم"
+}
+]
+}
+],
+"101747": [
+{
+"team_id": 101747,
+"player": {
+"row_id": 655191,
+"title": "عمرو طارق",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/561695027266.png",
+"age": 34,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/655191/Amro-Tarek",
+"team": {
+"row_id": 101747,
+"title": "طلائع الجيش",
+"short_title": "طلائع الجيش",
+"full_title": "طلائع الجيش",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5871731000840.png",
+"link": "https://www.ysscores.com/ar/team/101747/Talaea-El-Gaish"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كدمة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "25/11/2026"
+}
+]
+}
+]
+}
+}

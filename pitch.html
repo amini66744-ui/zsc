@@ -541,10 +541,15 @@ function loadStaticAux(){
     fetch('data/lineups.json?t='+t).then(function(r){return r.json()}).catch(function(){return null}),
     fetch('data/crests.json?t='+t).then(function(r){return r.json()}).catch(function(){return null})
   ]).then(function(res){
-    if(res[0]&&res[0].matches)LU=res[0].matches;
+    var idx=res[0]||{};
+    if(idx.ids)for(var i=0;i<idx.ids.length;i++)LU[String(idx.ids[i])]=1;
     if(res[1]&&typeof res[1]==='object'){ZCX=res[1];for(var k in ZCX){if(ZCX[k])ZCXI[nk(k)]=ZCX[k]}}
     LULOADED=true;
   }).catch(function(){LULOADED=true});
+}
+function staticLineup(mid){
+  if(!LU[String(mid)])return Promise.resolve(null);
+  return fetch('data/lineups/'+encodeURIComponent(mid)+'.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null});
 }
 function headHTML(){
   var mid='';
@@ -768,8 +773,12 @@ function applyLineup(lu){
 }
 function loadLineup(){
   if(!S.mid)return Promise.resolve();
-  var st=LU[String(S.mid)];
-  if(st){applyLineup(parseLineup(JSON.stringify(st)));return Promise.resolve();}
+  if(LU[String(S.mid)])return staticLineup(S.mid).then(function(st){
+    if(st){applyLineup(parseLineup(JSON.stringify(st)));return}
+    return get(J+'https://www.ysscores.com/ar/match_lineup?match_code='+S.mid).then(function(x){
+      var lu=parseLineup(x);if(lu)applyLineup(lu);
+    }).catch(function(){});
+  });
   return get(J+'https://www.ysscores.com/ar/match_lineup?match_code='+S.mid).then(function(x){
     var lu=parseLineup(x);
     if(!lu)return;

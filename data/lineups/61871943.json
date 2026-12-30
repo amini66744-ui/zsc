@@ -1,0 +1,1771 @@
+{
+"info": {
+"home_team": 316480,
+"away_team": 608449,
+"home_coach": {
+"id": 2440628,
+"title": "ياسر الكناني",
+"image": "https://imgs.ysscores.com/coach/48/17931336847157.png",
+"link": "https://www.ysscores.com/ar/coach/2440628/Yasser-El-Kinany"
+},
+"away_coach": {
+"id": 1811664,
+"title": "مؤمن سليمان",
+"image": "https://imgs.ysscores.com/coach/48/2811759170636.png",
+"link": "https://www.ysscores.com/ar/coach/1811664/Momen-Soliman"
+},
+"home_r_coach": 6.5,
+"away_r_coach": 6.8,
+"home_formation": "3-5-2",
+"away_formation": "4-3-3",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"316480": {
+"G": {
+"1": {
+"team_id": 316480,
+"player": {
+"row_id": 2072564205,
+"title": "هجرس",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17986207033335.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/2072564205/Mohamed-Hagras",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 316480,
+"player": {
+"row_id": 876058778,
+"title": "جابر",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17986206896012.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/876058778/Islam-Gaber",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 316480,
+"player": {
+"row_id": 441358509,
+"title": "عوض",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17986206838274.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/441358509/Ibrahim-Awad",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 316480,
+"player": {
+"row_id": 1694326,
+"title": "نامجبيما",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17986206788166.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1694326/Léance-Roméo-Namgbema",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 316480,
+"player": {
+"row_id": 352558510,
+"title": "الفيومي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17986206808705.png",
+"age": 33,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/352558510/Essam-El-Fayoumi",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 316480,
+"player": {
+"row_id": 5004988465,
+"title": "شحتة",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/5004988465/Mahmoud-Shehta",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 316480,
+"player": {
+"row_id": 4774749343,
+"title": "حمادة",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17986206724471.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/4774749343/Adham-Hamada",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 316480,
+"player": {
+"row_id": 574067188,
+"title": "جلال",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17986206583346.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/574067188/Youssef-Galal",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"5": {
+"team_id": 316480,
+"player": {
+"row_id": 656490,
+"title": "عبد النعيم",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17986206531716.png",
+"age": 34,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/656490/Islam-Abdelnaim",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 5,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 316480,
+"player": {
+"row_id": 5244988466,
+"title": "محمود",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/5244988466/Mahmoud-Abdallah",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 316480,
+"player": {
+"row_id": 725165663,
+"title": "عمرو",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17986206385524.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/725165663/Amr-Mostafa",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"608449": {
+"D": {
+"1": {
+"team_id": 608449,
+"player": {
+"row_id": 545891,
+"title": "السيد",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17947144043323.png",
+"age": 35,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/545891/Hussein-El-Sayed",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 608449,
+"player": {
+"row_id": 1424754,
+"title": "آرثر",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17947166697682.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1424754/Justice-Arthur",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 608449,
+"player": {
+"row_id": 688157,
+"title": "بيكهام",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/5621758297548.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/688157/Beckham",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 608449,
+"player": {
+"row_id": 5761419256,
+"title": "هاني",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17947153929867.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/5761419256/Ahmed-Hany",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 608449,
+"player": {
+"row_id": 590365,
+"title": "السولية",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17951842707973.png",
+"age": 36,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/590365/Amr-El-Solia",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 608449,
+"player": {
+"row_id": 1426407,
+"title": "قلاوة",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17913558817376.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1426407/Amr-Kalawa",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 608449,
+"player": {
+"row_id": 1116944,
+"title": "بوبو",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/5791722327778.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1116944/Bobo",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 608449,
+"player": {
+"row_id": 1311683,
+"title": "أوجولا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17875539112173.png",
+"age": 26,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1311683/Sodiq-Awujoola",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 608449,
+"player": {
+"row_id": 1553109,
+"title": "جراديشار",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17947155482884.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1553109/Nejc-Gradišar",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 608449,
+"player": {
+"row_id": 132852977,
+"title": "شيكا",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/17945141569953.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/132852977/Ashour-Shika",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 608449,
+"player": {
+"row_id": 1757819275,
+"title": "بسام",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17947143663294.png",
+"age": 36,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1757819275/Mohamed-Bassam",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"316480": {
+"sub": [
+{
+"team_id": 316480,
+"player": {
+"row_id": 8919764207,
+"title": "مدحت",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17986206942176.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/8919764207/Mohamed-Medhat",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 74,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 441358509,
+"title": "عوض",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17986206838274.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/441358509/Ibrahim-Awad",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+}
+},
+{
+"team_id": 316480,
+"player": {
+"row_id": 5758351179,
+"title": "ماردونا",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17986206506968.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/5758351179/Abdallah-Maradona",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 5244988466,
+"title": "محمود",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/5244988466/Mahmoud-Abdallah",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+}
+},
+{
+"team_id": 316480,
+"player": {
+"row_id": 3903988467,
+"title": "عبد المنعم",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "مدافع",
+"link": "https://www.ysscores.com/ar/player/3903988467/Mohamed-El-Sayed-Abdelmoniem",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 116,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 656490,
+"title": "عبد النعيم",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17986206531716.png",
+"age": 34,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/656490/Islam-Abdelnaim",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+}
+},
+{
+"team_id": 316480,
+"player": {
+"row_id": 542776332,
+"title": "عبد الله",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 21,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/542776332/Ahmed-Abdallah",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 316480,
+"player": {
+"row_id": 504851407,
+"title": "دعبسة",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17986206355916.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/504851407/Mahmoud-Daabasa",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 70,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 5004988465,
+"title": "شحتة",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/5004988465/Mahmoud-Shehta",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+}
+},
+{
+"team_id": 316480,
+"player": {
+"row_id": 2141920195,
+"title": "أشرف",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17986206443551.png",
+"age": 32,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/2141920195/Karim-Ashraf",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 725165663,
+"title": "عمرو",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17986206385524.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/725165663/Amr-Mostafa",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+}
+},
+{
+"team_id": 316480,
+"player": {
+"row_id": 3122569912,
+"title": "بودي",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17986206657940.png",
+"age": 32,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/3122569912/Abdelrahaman-Body",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 91,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 574067188,
+"title": "جلال",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17986206583346.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/574067188/Youssef-Galal",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+}
+},
+{
+"team_id": 316480,
+"player": {
+"row_id": 5062188468,
+"title": "عبده",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/5062188468/Moamen-Abdo",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 316480,
+"player": {
+"row_id": 2497719493,
+"title": "مجدي",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17986206636801.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/2497719493/Gerges-Magdy",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 83,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 4774749343,
+"title": "حمادة",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17986206724471.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/4774749343/Adham-Hamada",
+"team": {
+"row_id": 316480,
+"title": "كهرباء الإسماعيلية",
+"short_title": "كهرباء الإسماعيلية",
+"full_title": "كهرباء الإسماعيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2391753649516.png",
+"link": "https://www.ysscores.com/ar/team/316480/Kahraba-Ismailia"
+}
+}
+}
+]
+},
+"608449": {
+"sub": [
+{
+"team_id": 608449,
+"player": {
+"row_id": 2762832118,
+"title": "طارق",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17947158108608.png",
+"age": 27,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/2762832118/Mohamed-Tarek",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 608449,
+"player": {
+"row_id": 649844,
+"title": "نبيل",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17947153343336.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/649844/Ragab-Nabil",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 608449,
+"player": {
+"row_id": 1334777,
+"title": "المغربي",
+"player_number": 66,
+"image": "https://imgs.ysscores.com/player/64/2791722410718.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1334777/Mohamed-El-Maghraby",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 104,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 5761419256,
+"title": "هاني",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17947153929867.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/5761419256/Ahmed-Hany",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+}
+},
+{
+"team_id": 608449,
+"player": {
+"row_id": 886247,
+"title": "الحناوي",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17875541401778.png",
+"age": 28,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/886247/Fawzi-El-Henawy",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 74,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 545891,
+"title": "السيد",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17947144043323.png",
+"age": 35,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/545891/Hussein-El-Sayed",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+}
+},
+{
+"team_id": 608449,
+"player": {
+"row_id": 647414,
+"title": "نيدفيد",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/8951727304152.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/647414/Karim-Nedved",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 96,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1116944,
+"title": "بوبو",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/5791722327778.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1116944/Bobo",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+}
+},
+{
+"team_id": 608449,
+"player": {
+"row_id": 792647,
+"title": "بلحاج",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17947142862075.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/792647/Ahmed-Belhadji",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 59,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1311683,
+"title": "أوجولا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17875539112173.png",
+"age": 26,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1311683/Sodiq-Awujoola",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+}
+},
+{
+"team_id": 608449,
+"player": {
+"row_id": 1613568,
+"title": "أوتاكا",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17875541935555.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1613568/Marwan-Otaka",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1553109,
+"title": "جراديشار",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17947155482884.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1553109/Nejc-Gradišar",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+}
+},
+{
+"team_id": 608449,
+"player": {
+"row_id": 1344583,
+"title": "موكا",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17876164908028.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1344583/Ayman-Mukka",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 74,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1426407,
+"title": "قلاوة",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17913558817376.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1426407/Amr-Kalawa",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+}
+},
+{
+"team_id": 608449,
+"player": {
+"row_id": 858342,
+"title": "جورجيس",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17937226596189.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/858342/Peter-Gwargis",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 59,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 132852977,
+"title": "شيكا",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/17945141569953.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/132852977/Ashour-Shika",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"608449": [
+{
+"team_id": 608449,
+"player": {
+"row_id": 889720,
+"title": "إسلام عيسى",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17947148434507.png",
+"age": 30,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/889720/Islam-Issa",
+"team": {
+"row_id": 608449,
+"title": "سيراميكا",
+"short_title": "سيراميكا",
+"full_title": "سيراميكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/631694081965.png",
+"link": "https://www.ysscores.com/ar/team/608449/Cleopatra-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابه الرباط الداخلى"
+},
+{
+"label": "العودة المتوقعة",
+"value": "31/12/2026"
+}
+]
+}
+]
+}
+}

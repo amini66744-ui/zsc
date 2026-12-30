@@ -327,12 +327,18 @@ def lineup(mid):
 
 
 def build_lineups(fixtures, det):
-    """Static lineups so the match page never depends on the phone reaching the source."""
-    have = lineups_store()
+    """Static lineups so the match page never depends on the phone reaching the source.
+    One small file per match plus a tiny index, so a phone never downloads them all."""
+    d = os.path.join(DATA, 'lineups')
+    os.makedirs(d, exist_ok=True)
+    ids = set()
+    for fn in os.listdir(d):
+        if fn.endswith('.json'):
+            ids.add(fn[:-5])
     today = datetime.datetime.now(CAIRO).date()
     want = []
     for f in fixtures:
-        if f['id'] in have:
+        if f['id'] in ids:
             continue
         try:
             d0 = datetime.date.fromisoformat(f['date'])
@@ -344,17 +350,19 @@ def build_lineups(fixtures, det):
     got = 0
     if want:
         with ThreadPoolExecutor(max_workers=4) as ex:
-            for mid, d in zip(want, ex.map(lineup, want)):
-                if d:
-                    have[mid] = d
+            for mid, lu in zip(want, ex.map(lineup, want)):
+                if lu:
+                    json.dump(lu, open(os.path.join(d, '%s.json' % mid), 'w'), ensure_ascii=False, indent=0)
+                    ids.add(mid)
                     got += 1
-    print('lineups', len(have), 'new', got)
+    print('lineups', len(ids), 'new', got)
     try:
         json.dump({'updated': datetime.datetime.now(CAIRO).strftime('%Y-%m-%dT%H:%M:%S+02:00'),
-                   'matches': have}, open(LINEUP_PATH, 'w'), ensure_ascii=False, indent=0)
+                   'ids': sorted(ids)}, open(LINEUP_PATH, 'w'), ensure_ascii=False, indent=0)
     except Exception:
         pass
-    return have
+    return ids
+
 
 def main():
     os.makedirs(DATA, exist_ok=True)
