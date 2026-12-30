@@ -10,3 +10,6 @@ Photos in this folder are used inside the app's match cards.
 - mogadishu.jpg - Mogadishu Stadium; AMISOM Public Information, CC0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:2012_01_12_MGD_Stadiums_h_(8393531525).jpg
 - soccer-city.jpg - Soccer City / FNB Stadium, Johannesburg; photo by Magharebia, CC BY 2.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Angola_vs_Morocco_2013_AFCON.jpg
 - omar-hamadi.jpg - Stade Omar Hamadi, Algiers; photo by Muhammed amine benloulou, CC BY-SA 4.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Omar_Hamadi_Stadium_%EF%B8%8Fin_Algiers.jpg
+- moulay-abdellah.jpg - Prince Moulay Abdellah Stadium, Rabat; photo by Reda benkhadra, CC BY-SA 4.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Moulay_Abdellah_Stadium_-_interior.jpg
+- kegue.jpg - Stade de Kégué, Lomé; photo by Baname LARE, CC BY 4.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Stade_de_Kegu%C3%A9_01.jpg
+- mabhida.jpg - Moses Mabhida Stadium, Durban; photo by Blastworlddbn, CC BY 4.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Moses_Mabhida_stadium_in_Durban.jpg
