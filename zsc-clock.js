@@ -35,16 +35,36 @@
     }catch(x){}
     return 'مباشر';
   }
+  function mins(id, e){
+    /* the minute the card shows: the source's own minute counted from the moment that record
+       was written, or the time since kick-off when the source has no minute yet */
+    if(e.minute&&String(e.minute)!=='0'){
+      var base=parseInt(e.minute,10);
+      var written=Date.parse(e.updated||'')||at;
+      var m=base+Math.floor((Date.now()-written)/60000);
+      return m;
+    }
+    var k=Date.parse(e.ts||'');
+    if(!k)return -1;
+    return Math.floor((Date.now()-k)/60000);
+  }
+  function label(m){
+    if(m<0)return '';
+    if(m<45)return 'د '+(m+1);
+    if(m<60)return 'بين الشوطين';
+    if(m<105)return 'د '+(m-14);
+    return '90+'+Math.min(m-104,12);
+  }
   function state(id){
     var e=M[String(id||'')];
     if(!e)return null;
     var sc=String(e.score||'').split('-');
     var hs=(sc[0]||'').trim(), as_=(sc[1]||'').trim();
-    var live=(e.state==='live'||e.state==='ht');
+    var kick=Date.parse(e.ts||'');
+    var started=(e.state==='live'||e.state==='ht'||(kick&&Date.now()>=kick&&e.state!=='finished'));
     var fin=(e.state==='finished');
     var ph=e.phase||'';
-    if(live&&/شوطين/.test(ph))ph='بين الشوطين';
-    else if(live&&ph)ph=ph;
+    if(/شوطين/.test(ph))ph='بين الشوطين';
     var mark='';
     var ev=(e.events||[])[0];
     if(ev){
@@ -53,7 +73,9 @@
       else if(/أصفر|yellow/i.test(n))mark='🟨';
       else if(/أحمر|red/i.test(n))mark='🟥';
     }
-    return {live:live,finished:fin,hs:hs||'0',as:as_||'0',clock:text(id),phase:live?ph:'',marker:mark};
+    var m=started?mins(id,e):-1;
+    return {live:!!started&&!fin,finished:fin,hs:hs||'0',as:as_||'0',
+            clock:started?label(m):'',phase:(started&&!fin)?(ph||''):'',marker:mark};
   }
   window.ZSC_CLOCK={state:state,
     text:text,
