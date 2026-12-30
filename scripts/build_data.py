@@ -296,6 +296,66 @@ def news_only():
     return 0
 
 
+LINEUP_PATH = os.path.join(DATA, 'lineups.json')
+
+
+def lineups_store():
+    try:
+        d = json.load(open(LINEUP_PATH, encoding='utf-8'))
+        return d.get('matches', {}) if isinstance(d, dict) else {}
+    except Exception:
+        return {}
+
+
+def lineup(mid):
+    """The source's own lineup payload for one match, or None when it has not published one."""
+    url = 'https://www.ysscores.com/ar/match_lineup?match_code=%s' % mid
+    for i in range(2):
+        r = subprocess.run(['curl', '-s', '-L', '-m', '25', url], capture_output=True, text=True)
+        txt = (r.stdout or '').strip()
+        if txt.startswith('{'):
+            try:
+                d = json.loads(txt)
+            except Exception:
+                d = None
+            if isinstance(d, dict) and d.get('lineup') and d.get('info'):
+                lu = d['lineup'] or {}
+                if any(isinstance(v, dict) and any(k in v for k in ('G', 'D', 'M', 'F', 'S')) for v in lu.values()):
+                    return d
+        time.sleep(1 + i)
+    return None
+
+
+def build_lineups(fixtures, det):
+    """Static lineups so the match page never depends on the phone reaching the source."""
+    have = lineups_store()
+    today = datetime.datetime.now(CAIRO).date()
+    want = []
+    for f in fixtures:
+        if f['id'] in have:
+            continue
+        try:
+            d0 = datetime.date.fromisoformat(f['date'])
+        except Exception:
+            d0 = today
+        if f['status'] == '4' or abs((d0 - today).days) <= 2:
+            want.append(f['id'])
+    print('lineups to read', len(want))
+    got = 0
+    if want:
+        with ThreadPoolExecutor(max_workers=4) as ex:
+            for mid, d in zip(want, ex.map(lineup, want)):
+                if d:
+                    have[mid] = d
+                    got += 1
+    print('lineups', len(have), 'new', got)
+    try:
+        json.dump({'updated': datetime.datetime.now(CAIRO).strftime('%Y-%m-%dT%H:%M:%S+02:00'),
+                   'matches': have}, open(LINEUP_PATH, 'w'), ensure_ascii=False, indent=0)
+    except Exception:
+        pass
+    return have
+
 def main():
     os.makedirs(DATA, exist_ok=True)
     fixtures = []
@@ -380,6 +440,10 @@ def main():
         json.dump(st, open(sp, 'w'), ensure_ascii=False, indent=0)
     else:
         print('keeping previous standings.json')
+    try:
+        build_lineups(fixtures, det)
+    except Exception as e:
+        print('lineups skipped:', e)
     print('upcoming', len(up), 'results', len(res), 'league rows', len(st['league']),
           'acl groups', len(st['acl']), 'conf groups', len(st['conf']))
 

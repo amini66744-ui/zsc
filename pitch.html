@@ -32,7 +32,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'ZSC',system-ui,
 .sw{flex:1;text-align:center;padding:10px 6px;border-radius:14px;background:#fff;border:1px solid var(--stroke);color:var(--red);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px}
 .sw img{width:20px;height:20px;object-fit:contain}
 .sw.on{background:var(--red);color:#fff;border-color:var(--red)}
-.sw.on img{filter:brightness(0) invert(1)}
+.sw.on img{filter:none;background:#fff;border-radius:50%;padding:2px;box-sizing:content-box}
 .tabs{display:flex;gap:7px;padding:10px 14px;background:#fff}
 .tab{flex:1;text-align:center;padding:9px 4px;border-radius:18px;background:#fff;border:1px solid var(--stroke);color:var(--red);font-size:12px;font-weight:700}
 .tab.on{background:var(--red);color:#fff;border-color:var(--red)}
@@ -75,6 +75,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'ZSC',system-ui,
 .kv .k{color:var(--mut)}
 .kv .v{font-weight:700;text-align:left}
 .note{text-align:center;font-size:10.5px;color:var(--mut);margin-top:10px;line-height:1.6}
+.retry{padding:10px 0 14px;text-align:center}.retry .btn{display:inline-block;background:var(--red);color:#fff;border:0;border-radius:10px;padding:9px 22px;font:700 13px ZSC,system-ui;cursor:pointer}
 .err{background:#fff3f4;border:1px solid #f6d3d8;color:var(--red-d);border-radius:12px;padding:12px;font-size:12.5px;text-align:center;line-height:1.7}
 .loading{text-align:center;font-size:12px;color:var(--mut);padding:18px 0}
 @media (max-height:700px){
@@ -515,8 +516,35 @@ function curTab(){
 }
 function pickTab(k){S.tab=k;render()}
 function pick(s){S.side=s;render()}
+var LU={},ZCX={},ZCXI={},LULOADED=false;
+function nk(s){return String(s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[\s\-_.·()]/g,'').replace(/^نادي/,'').replace(/^ال/,'')}
+function crestOf(name){
+  var k=nk(name);if(!k)return '';
+  if(ZCXI[k])return ZCXI[k];
+  var best='',bl=0,kk;
+  for(kk in ZCXI){if(k.indexOf(kk)>=0&&kk.length>bl){bl=kk.length;best=ZCXI[kk]}}
+  return best||'';
+}
+function crestImg(u,name){
+  var alt=crestOf(name),src=u||alt;
+  if(!src)return '';
+  var fb=(alt&&alt!==src)?"this.onerror=null;this.src='"+esc(alt)+"'":"this.onerror=null;this.style.display='none'";
+  return '<img src="'+esc(src)+'" onerror="'+fb+'">';
+}
 function crest(u,name){
-  return u?'<img src="'+esc(u)+'" onerror="this.style.display=\'none\'">':'<span class="mono">'+esc(initials(name))+'</span>';
+  var im=crestImg(u,name);
+  return im||'<span class="mono">'+esc(initials(name))+'</span>';
+}
+function loadStaticAux(){
+  var t=Math.floor(Date.now()/300000);
+  return Promise.all([
+    fetch('data/lineups.json?t='+t).then(function(r){return r.json()}).catch(function(){return null}),
+    fetch('data/crests.json?t='+t).then(function(r){return r.json()}).catch(function(){return null})
+  ]).then(function(res){
+    if(res[0]&&res[0].matches)LU=res[0].matches;
+    if(res[1]&&typeof res[1]==='object'){ZCX=res[1];for(var k in ZCX){if(ZCX[k])ZCXI[nk(k)]=ZCX[k]}}
+    LULOADED=true;
+  }).catch(function(){LULOADED=true});
 }
 function headHTML(){
   var mid='';
@@ -612,12 +640,13 @@ function lineupPane(){
   var pill=S.luConf?'<span class="st ok">التشكيلة المؤكدة</span>':'<span class="st">التشكيلة المتوقعة</span>';
   var h='<div class="lubar">'+pill+'</div>';
   h+='<div class="switch">'
-    +'<div class="sw'+(side==='home'?' on':'')+'" onclick="pick(\'home\')">'+(CH?'<img src="'+esc(CH)+'" onerror="this.style.display=\'none\'">':'')+esc(H)+'</div>'
-    +'<div class="sw'+(side==='away'?' on':'')+'" onclick="pick(\'away\')">'+(CA?'<img src="'+esc(CA)+'" onerror="this.style.display=\'none\'">':'')+esc(A)+'</div>'
+    +'<div class="sw'+(side==='home'?' on':'')+'" onclick="pick(\'home\')">'+crestImg(CH,H)+esc(H)+'</div>'
+    +'<div class="sw'+(side==='away'?' on':'')+'" onclick="pick(\'away\')">'+crestImg(CA,A)+esc(A)+'</div>'
     +'</div>';
   var t=DATA&&DATA[side];
   if(!t||!t.team||!t.team.lines.length){
-    h+='<div class="err">مفيش تشكيلة متاحة للفريق ده دلوقتي.</div>';
+    h+='<div class="err">التشكيلة لسه ما نزلتش للماتش ده.</div>'
+      +'<div class="retry"><button class="btn" onclick="retryLineup()">حاول تاني</button></div>';
   }else{
     h+=pitchHTML(side)+benchHTML(side)+absentHTML(side);
   }
@@ -730,19 +759,34 @@ function loadStadium(){
     if(imgs.length){S.stadImg=imgs[0].getAttribute('src');render()}
   }).catch(function(){});
 }
+function applyLineup(lu){
+  if(!lu)return false;
+  S.lu=lu;S.luConf=!!lu.conf;
+  if(setDataFrom(lu)){S.fallback=false;S.luNote=''}
+  render();
+  return true;
+}
 function loadLineup(){
   if(!S.mid)return Promise.resolve();
+  var st=LU[String(S.mid)];
+  if(st){applyLineup(parseLineup(JSON.stringify(st)));return Promise.resolve();}
   return get(J+'https://www.ysscores.com/ar/match_lineup?match_code='+S.mid).then(function(x){
     var lu=parseLineup(x);
     if(!lu)return;
-    S.lu=lu;S.luConf=!!lu.conf;
-    if(setDataFrom(lu)){S.fallback=false;S.luNote=''}
-    render();
+    applyLineup(lu);
   }).catch(function(){});
+}
+function retryLineup(){
+  S.lu=null;DATA={home:null,away:null};
+  render();
+  loadLineup().then(function(){render()}).catch(function(){render()});
 }
 
 /* ---------- boot ---------- */
 function boot(){
+  loadStaticAux().then(boot2);
+}
+function boot2(){
   buildArEn();
   try{ZSCEV.init()}catch(e){}
   document.getElementById('head').innerHTML=headHTML();
@@ -791,6 +835,7 @@ function boot(){
 
   function fallbackAll(){
     S.fallback=true;
+    if(LULOADED){setFallback(null,null);return Promise.resolve()}
     var p1=TH?lastLineup(TH):Promise.resolve(null);
     var p2=TA?lastLineup(TA):Promise.resolve(null);
     return Promise.all([p1,p2]).then(function(r){setFallback(r[0],r[1])}).catch(function(){setFallback(null,null)});
