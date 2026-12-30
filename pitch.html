@@ -660,7 +660,8 @@ function playerCell(p,side){
   var img=p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.display=\'none\';this.nextElementSibling&&(this.nextElementSibling.style.display=\'flex\')">'
                 +'<span class="noimg" style="display:none">'+esc(p.n||initials(p.name))+'</span>'
               :'<span class="noimg">'+esc(p.n||initials(p.name))+'</span>';
-  var go=(' onclick="location.href=\''+plinkFor(p,side)+'"');
+  var _u=plinkFor(p,side);
+  var go=(' data-ph="'+_u.replace(/"/g,'&quot;')+'" onclick="location.href=\''+_u+'\'"');
   return '<div class="p"'+go+'>'+(p.n?'<span class="n">'+esc(p.n)+'</span>':'')+(p.cap?'<span class="cap">C</span>':'')
     +img+'<b>'+esc(p.name)+'</b>'+(p.pos?'<em>'+esc(p.pos)+'</em>':'')+'</div>';
 }
@@ -678,6 +679,14 @@ function pitchHTML(side){
   }
   return h+'</div>';
 }
+/* a tap anywhere on a player cell opens his page: capture phase, so no other
+   handler on the pitch can swallow it, and it does not depend on the inline attribute */
+document.addEventListener('click',function(e){
+  var el=(e.target&&e.target.closest)?e.target.closest('.p[data-ph],.abs[data-ph]'):null;
+  if(!el)return;
+  var u=el.getAttribute('data-ph');
+  if(u){e.preventDefault();location.href=u;}
+},true);
 function tidOf(side){return S.lu?String(side==='home'?S.lu.info.home_team:S.lu.info.away_team):''}
 function benchHTML(side){
   var arr=(S.lu&&S.lu.subs[tidOf(side)])||[];
@@ -685,7 +694,8 @@ function benchHTML(side){
   var h='<div class="card"><h2>الاحتياطي</h2>';
   for(var i=0;i<arr.length;i++){
     var p=arr[i];
-    var gb=(' onclick="location.href=\''+plinkFor(p,side)+'"');
+    var _ugb=plinkFor(p,side);
+    var gb=(' data-ph="'+_ugb.replace(/"/g,'&quot;')+'" onclick="location.href=\''+_ugb+'\'"');
     h+='<div class="abs"'+gb+'>'+(p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="noimg">'+esc(initials(p.name))+'</span>')
       +'<span><b>'+esc(p.name)+'</b><em>'+esc((p.n?p.n+' · ':'')+(p.pos||''))+'</em></span>'
       +(p.on?'<span class="ty">دخل</span>':'')+'</div>';
@@ -698,7 +708,8 @@ function absentHTML(side){
   var h='<div class="card"><h2>الغيابات</h2>';
   for(var i=0;i<arr.length;i++){
     var p=arr[i];
-    var ga=(' onclick="location.href=\''+plinkFor(p,side)+'"');
+    var _uga=plinkFor(p,side);
+    var ga=(' data-ph="'+_uga.replace(/"/g,'&quot;')+'" onclick="location.href=\''+_uga+'\'"');
     h+='<div class="abs"'+ga+'>'+(p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="noimg">'+esc(initials(p.name))+'</span>')
       +'<span><b>'+esc(p.name)+'</b>'+(p.detail?'<em>'+esc(p.detail)+'</em>':'')+'</span>'
       +(p.type?'<span class="ty">'+esc(p.type)+'</span>':'')+'</div>';
