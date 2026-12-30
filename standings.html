@@ -245,6 +245,7 @@ function loadStatic(){
     var st=res[0],sc=res[1]||{};
     if(!st)return false;
     window.ZSC_STATIC=true;
+    if(st.crests){for(var k in st.crests){if(st.crests[k])CI[nrm(k)]=st.crests[k]}}
     if(st.league&&st.league.length)D.standings=st.league;
     C.acl={name:'دوري أبطال أفريقيا',groups:st.acl||[],scorers:sc.acl||[]};
     C.conf={name:'كأس الكونفدرالية',groups:st.conf||[],scorers:sc.conf||[]};

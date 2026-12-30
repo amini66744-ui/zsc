@@ -19,6 +19,36 @@ COMPS = {
 }
 CAIRO = datetime.timezone(datetime.timedelta(hours=2))
 
+CREST_PATH = os.path.join(DATA, 'crests.json')
+
+
+def crest_store():
+    """Team name -> crest URL. Kept across runs so a refresh can never strip a crest."""
+    try:
+        m = json.load(open(CREST_PATH, encoding='utf-8'))
+        return m if isinstance(m, dict) else {}
+    except Exception:
+        return {}
+
+
+def crest_save(m):
+    try:
+        json.dump(m, open(CREST_PATH, 'w'), ensure_ascii=False, indent=0, sort_keys=True)
+    except Exception:
+        pass
+
+
+def crest_fill(rows, crests):
+    """Use the crest found on the page, else the one we already know for that team."""
+    for r in rows:
+        url = (r.get('img') or '').strip()
+        if url:
+            crests[r['team']] = url
+        else:
+            r['img'] = crests.get(r['team'], '')
+    return rows
+
+
 def get(path, tries=3):
     url = ('https://www-ysscores-com.translate.goog/ar/' + path +
            '?_x_tr_sl=ar&_x_tr_tl=en&_x_tr_hl=en&cb=%d' % int(time.time() * 1000))
@@ -136,7 +166,7 @@ def details(mid):
         o['score'] = '%s - %s' % (bs[0].strip(), bs[1].strip())
     return o
 
-def league_table():
+def league_table(crests=None):
     h = get('championship/58553/Egyptian-League-rank')
     scope = h[h.find('standing_rank0'):]
     rows = []
@@ -156,9 +186,11 @@ def league_table():
         if r['team'] in seen:
             continue
         seen.add(r['team']); out.append(r)
+    if crests is not None:
+        crest_fill(out, crests)
     return out[:20]
 
-def group_tables(key):
+def group_tables(key, crests=None):
     _, slug = COMPS[key]
     h = get('championship/%s/%s-rank' % (COMPS[key][0], slug))
     groups = []
@@ -182,6 +214,8 @@ def group_tables(key):
             if r['team'] in seen:
                 continue
             seen.add(r['team']); uniq.append(r)
+        if crests is not None:
+            crest_fill(uniq, crests)
         if uniq and letter not in [g['group'] for g in groups]:
             groups.append({'group': letter, 'rows': uniq[:4]})
     return groups
@@ -325,7 +359,10 @@ def main():
     keep('matches.json', {'updated': stamp, 'matches': up})
     keep('results.json', {'updated': stamp, 'matches': res})
     keep('details.json', {'updated': stamp, 'matches': det})
-    st = {'updated': stamp, 'league': league_table(), 'acl': group_tables('acl'), 'conf': group_tables('conf')}
+    crests = crest_store()
+    st = {'updated': stamp, 'league': league_table(crests), 'acl': group_tables('acl', crests),
+          'conf': group_tables('conf', crests), 'crests': crests}
+    crest_save(crests)
     nw = news()
     npath = os.path.join(DATA, 'news.json')
     if nw or not os.path.exists(npath):
