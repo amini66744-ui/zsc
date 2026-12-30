@@ -86,7 +86,7 @@ try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://
 function goBack(){
   var r=document.referrer||'',h=location.host;
   if(r&&r.indexOf(h)>=0&&history.length>1){history.back();return}
-  location.href='matches.html';
+  location.replace('matches.html');
 }
 window.ZSC_BACK=goBack;   /* the shell can call this for its own toolbar arrow */
 var AR=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];

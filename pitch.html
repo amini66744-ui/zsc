@@ -156,7 +156,9 @@ function goBack(){
   if(tb)q+='&tab='+encodeURIComponent(tb);
   var r=document.referrer||'',h=location.host;
   if(!q&&r&&r.indexOf(h)>=0&&history.length>1){history.back();return}
-  location.href='matches.html'+(q?'?'+q.slice(1):'');
+  /* replace, not push: pushing a list entry on top of the match page is what made
+     the next back press land inside the match again */
+  location.replace('matches.html'+(q?'?'+q.slice(1):''));
 }
 window.ZSC_BACK=goBack;   /* the shell can call this for its own toolbar arrow */
 var J='https://r.jina.ai/';
