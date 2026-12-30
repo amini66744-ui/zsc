@@ -131,7 +131,9 @@ var REG={'lge':{'n':'الدوري المصري','c':'https://imgs.ysscores.com/c
          'epl':{'n':'الدوري الإنجليزي الممتاز','c':'https://imgs.ysscores.com/championship/150/3411694791422.png','f':'epl.json'},
          'cl':{'n':'دوري أبطال أوروبا','c':'https://storage.lsmedia1.com/images/competition/high/2023-champions-league.png','f':'','w':1}};
 var LIVEK={'epl':'epl','cl':'cl'};
-var LS=null,MT=[],LOADING=false;
+var LS=null,MT=[],LOADING=false,PH={};
+function phKey(x){return String(x||'').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^\w\u0600-\u06FF ]/g,' ').replace(/\s+/g,' ').trim()}
+function photoOf(n){return PH[phKey(n)]||''}
 var WD=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
 function dayLabel(d){
   var p=String(d||'').split('-');if(p.length!==3)return String(d||'');
@@ -257,8 +259,9 @@ function render(){
     if(!sc.length){b.innerHTML=empty('المصدر مش ناشر قائمة هدافين للبطولة دي.');return}
     var h='<div class="card"><h3>الهدافون</h3>';
     sc.forEach(function(s){
+      var pu=photoOf(s.player);
       h+='<a class="srow" href="player.html?'+(s.id?('id='+encodeURIComponent(s.id)+'&'):'')+'n='+encodeURIComponent(s.player||'')+'&t='+encodeURIComponent(s.club||'')+'">'
-        +(s.img?'<img src="'+esc(s.img)+'" alt="" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="noimg">'+esc((s.player||'').slice(0,2))+'</span>')
+        +(pu?'<img src="'+esc(pu)+'" alt="" loading="lazy" onerror="this.onerror=null;this.replaceWith(Object.assign(document.createElement(\'span\'),{className:\'noimg\',textContent:\''+esc((s.player||'').slice(0,2))+'\'}))">':'<span class="noimg">'+esc((s.player||'').slice(0,2))+'</span>')
         +'<span class="nm"><b>'+esc(s.player||'')+'</b><span>'+esc(s.club||'')+'</span></span><span class="g">'+esc(s.goals||'')+'</span></a>';
     });
     b.innerHTML=h+'</div>';return;
@@ -277,6 +280,7 @@ function boot(){
   var f=reg().f||((window.ZCOMPS||{})[K]||{}).f||'';
   var jobs=[];
   if(f)jobs.push(fetch('data/comps/'+f).then(function(r){return r.json()}).then(function(d){D=d}).catch(function(){}));
+  jobs.push(fetch('data/player_photos.json?t='+Math.floor(Date.now()/3600000)).then(function(r){return r.json()}).then(function(d){PH=d||{}}).catch(function(){}));
   jobs.push(fetch('data/matches.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
     .then(function(r){return r.json()}).then(function(d){MT=(d.matches||[]).filter(function(m){return m.comp===K})})
     .catch(function(){}));
