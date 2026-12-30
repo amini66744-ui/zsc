@@ -1,87 +1,102 @@
-/* The source, read straight from the phone. The repository file is only a safety net: GitHub
-   serves a build that can be minutes old, so anything that must be live to the second comes
-   from the source page itself, fetched through the reader proxy the match page already uses.
+/* The source, read straight from the phone: livescore's public JSON, one small request for
+   every live football match in the world, filtered to the leagues this app carries.
 
-   One queue, one request in flight, a gap between requests: a sweep of the live matches never
-   opens seven connections at once and never trips the proxy's rate limit. */
+   One poll answers every card at once (about 20 KB), where the old source needed a 267 KB page
+   per match. The repository file is still the first paint and still the fallback when a poll
+   fails: nothing here can blank a card.
+
+   The ids are different, so data/lsmap.json holds the one-time pairing from our fixture id to
+   livescore's Eid. A match with no pair keeps whatever the file says. */
 (function(){
-  var J='https://r.jina.ai/';
-  var GAP=3000, TMO=9000;
-  var CACHE={};          // mid -> {at, rec}
-  var queue=[], busy=false, last=0;
-  var waiters=[];
+  var API='https://prod-public-api.livescore.com/v1/api/app/';
+  var PROXY='https://r.jina.ai/';
+  var SIDS={'25545':1,'26043':1};      // England, Egypt
+  var MAP={}, LIVE={}, at=0, busy=false, waiters=[], fails=0;
 
-  function read(html, mid){
-    if(!html)return null;
-    var hs=html.match(new RegExp('id="home-score-'+mid+'"[^>]*>([^<]*)<'));
-    var as_=html.match(new RegExp('id="away-score-'+mid+'"[^>]*>([^<]*)<'));
-    if(!hs||!as_)return null;
-    var mn=html.match(/data-minutes="([^"]*)"/);
-    var st=html.match(new RegExp('id="result-detail-status-'+mid+'"[^>]*>([^<]*)<'));
-    var det=html.match(/id="detail[^"]*"[^>]*class="([^"]*)"/)||html.match(/class="([^"]*)"[^>]*id="detail/);
-    var cls=det?det[1]:'';
-    var state=/full-match/.test(cls)?'finished':(/stopped-match/.test(cls)?'ht':(/live-match/.test(cls)?'live':''));
-    var a=String(hs[1]).replace(/<[^>]*>/g,'').trim(), b=String(as_[1]).replace(/<[^>]*>/g,'').trim();
-    if(!/^\d+$/.test(a)||!/^\d+$/.test(b))return null;
-    return {id:String(mid), score:a+' - '+b,
-            minute:mn?mn[1]:'',
-            phase:st?String(st[1]).replace(/<[^>]*>/g,'').replace(/\s+/g,' ').trim():'',
-            state:state, at:Date.now()};
+  function loadMap(){
+    return fetch('data/lsmap.json?t='+Math.floor(Date.now()/600000),{cache:'no-store'})
+      .then(function(r){return r.json()})
+      .then(function(d){MAP=(d&&d.pairs)||{};return MAP})
+      .catch(function(){return MAP});
   }
 
-  function one(mid){
-    var url=J+'https://www.ysscores.com/ar/match/'+mid+'/x';
-    var opt={cache:'no-store',headers:{'X-Return-Format':'html','X-No-Cache':'true'}};
+  function getJson(url){
+    var opt={cache:'no-store',headers:{'X-Return-Format':'text'}};
     var ctrl=null,timer=null;
     if(window.AbortController){
       ctrl=new AbortController();opt.signal=ctrl.signal;
-      timer=setTimeout(function(){try{ctrl.abort()}catch(e){}},TMO);
+      timer=setTimeout(function(){try{ctrl.abort()}catch(e){}},8000);
     }
-    return fetch(url,opt).then(function(r){
+    return fetch(PROXY+url,opt).then(function(r){
       if(timer)clearTimeout(timer);
       if(!r.ok)throw new Error('http '+r.status);
       return r.text();
-    }).then(function(txt){
-      var rec=read(txt,mid);
-      if(!rec)throw new Error('unparsed');
-      CACHE[mid]=rec;
-      if(window.ZSC_CLOCK&&ZSC_CLOCK.setLive)ZSC_CLOCK.setLive(mid,rec);
-      return rec;
+    }).then(function(t){
+      var d=JSON.parse(t);
+      if(!d||!d.Stages)throw new Error('shape');
+      return d;
     }).catch(function(e){
       if(timer)clearTimeout(timer);
-      if(window.console&&console.log)console.log('zsc-src',mid,e&&e.message);
-      return null;
+      throw e;
     });
   }
 
-  function drain(){
-    if(busy||!queue.length)return;
-    var now=Date.now(), wait=Math.max(0,GAP-(now-last));
-    busy=true;
-    setTimeout(function(){
-      var mid=queue.shift();
-      last=Date.now();
-      one(mid).then(function(rec){
-        busy=false;
-        for(var i=0;i<waiters.length;i++){try{waiters[i](mid,rec)}catch(e){}}
-        drain();
-      });
-    },wait);
-  }
-
-  function sweep(ids){
-    for(var i=0;i<ids.length;i++){
-      var id=String(ids[i]);
-      if(queue.indexOf(id)<0)queue.push(id);
+  /* Eps is the source's own clock: "86'", "90+3'", "HT", "FT". Nothing is computed from it
+     beyond splitting the minute from its stoppage part. */
+  function rec(e){
+    var eps=String(e.Eps||''), score=(e.Tr1!=null?e.Tr1:'')+' - '+(e.Tr2!=null?e.Tr2:'');
+    var r={score:score,at:Date.now(),updated:new Date().toISOString(),phase:'',state:'live',minute:''};
+    if(/^HT$/i.test(eps)){r.state='ht';r.phase='استراحة';r.minute='45';return r}
+    if(/^FT$/i.test(eps)){r.state='finished';r.phase='انتهت';r.minute='90';return r}
+    var m=eps.match(/^(\d+)(?:\+(\d+))?/);
+    if(m){
+      r.minute=m[2]?(m[1]+'+'+m[2]):m[1];
+      r.phase=(Number(m[1])>45?'الشوط الثاني':'الشوط الأول');
     }
-    drain();
+    return r;
   }
 
-  function get(mid){
-    var c=CACHE[String(mid)];
-    return (c&&Date.now()-c.at<90000)?c:null;
+  function apply(d){
+    LIVE={};
+    var st=d.Stages||[], n=0;
+    for(var i=0;i<st.length;i++){
+      if(!SIDS[String(st[i].Sid)])continue;
+      var ev=st[i].Events||[];
+      for(var j=0;j<ev.length;j++)LIVE[String(ev[j].Eid)]=ev[j];
+    }
+    at=Date.now();
+    for(var mid in MAP){
+      var e=LIVE[String(MAP[mid].eid)];
+      if(!e)continue;
+      if(window.ZSC_CLOCK&&ZSC_CLOCK.setLive){ZSC_CLOCK.setLive(mid,rec(e));n++}
+    }
+    return n;
   }
 
-  window.ZSC_SRC={sweep:sweep,get:get,read:read,onUpdate:function(fn){waiters.push(fn)},
-    cache:function(){return CACHE},gap:GAP};
+  function poll(){
+    if(busy)return Promise.resolve(false);
+    busy=true;
+    return getJson(API+'live/soccer/0?locale=ar&MD=1').then(function(d){
+      busy=false;fails=0;
+      apply(d);
+      for(var i=0;i<waiters.length;i++){try{waiters[i]()}catch(e){}}
+      return true;
+    }).catch(function(e){
+      busy=false;fails++;
+      if(window.console&&console.log)console.log('zsc-src poll failed',e&&e.message,'fails',fails);
+      return false;
+    });
+  }
+
+  /* the list asks for a sweep; one poll answers every card, so the ids only say whether
+     anything is worth fetching at all */
+  function sweep(ids){
+    if(!ids||!ids.length)return Promise.resolve(false);
+    if(at&&Date.now()-at<10000)return Promise.resolve(true);
+    return poll();
+  }
+
+  window.ZSC_SRC={sweep:sweep,poll:poll,loadMap:loadMap,onUpdate:function(fn){waiters.push(fn)},
+    map:function(){return MAP},live:function(){return LIVE},at:function(){return at},
+    fails:function(){return fails}};
 })();
