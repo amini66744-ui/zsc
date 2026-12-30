@@ -1289,7 +1289,30 @@ function boot2(){
   /* A match in play has everything the page needs in the live record: score, minute, phase,
      events and statistics. Paint from it at once, so a missing details.json entry can never
      leave the page on a loading line while the rest fills in behind it. */
-  liveStatic().then(function(ok){ if(ok){ S.built=true; render(); } }).catch(function(){});
+  liveStatic().then(function(ok){
+    if(ok){ S.built=true; render(); return; }
+    /* a match the live file has no record for (the Champions League fixtures we now carry) is
+       painted from the source's own scoreboard, so the page never opens empty */
+    var m=(window.ZSC_SRC&&ZSC_SRC.map)?ZSC_SRC.map():null;
+    var pair=m&&m[String(S.mid)];
+    if(!pair||!pair.eid)return;
+    fetch('https://r.jina.ai/https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/'+pair.eid+'?locale=ar',
+          {headers:{'X-Return-Format':'text'},cache:'no-store'})
+      .then(function(r){return r.text()})
+      .then(function(t){
+        var d=JSON.parse(t);if(!d||!d.Eid)return;
+        var t1=(d.T1||[])[0]||{},t2=(d.T2||[])[0]||{};
+        if(t1.Nm&&!H)H=t1.Nm; if(t2.Nm&&!A)A=t2.Nm;
+        if(t1.Img&&!CH)CH='https://storage.lsmedia1.com/images/team/high/'+t1.Img;
+        if(t2.Img&&!CA)CA='https://storage.lsmedia1.com/images/team/high/'+t2.Img;
+        if(d.Tr1!=null&&d.Tr2!=null)S.score=d.Tr1+' - '+d.Tr2;
+        var eps=String(d.Eps||'').toUpperCase();
+        if(eps==='FT'){S.phase='ft';S.liveState='finished'}
+        else if(eps==='HT'){S.phase='ht'}
+        else if(/^\d/.test(eps)){S.phase='live'}
+        S.built=true;render();
+      }).catch(function(){});
+  }).catch(function(){});
   /* the poll runs on its own timer, not after the fetch chain: a chain that stalls waiting on
      the source used to mean the page never polled again and kept its first paint forever */
   if(!S.pollTimer)S.pollTimer=setInterval(function(){try{tickLive()}catch(e){}},20000);

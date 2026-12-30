@@ -561,8 +561,10 @@ function loadIndex(){
   fetch('data/matches.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(d){
     var rows=(d.matches||[]).map(rowFromData).filter(Boolean);
     if(!rows.length)throw new Error('empty');
-    IDX=mergeConf(rows);IDXERR=0;buildDays();
-    if(cur==='u')render();
+    mergeCl(rows).then(function(rr){
+      IDX=mergeConf(rr);IDXERR=0;buildDays();
+      if(cur==='u')render();
+    });
   }).catch(function(){
     var fb=staticIndex();
     if(fb.length){IDX=mergeConf(fb);IDXERR=0;buildDays();if(cur==='u')render();return}
@@ -580,9 +582,11 @@ function afterIndex(rows,ok){
     if(fb.length){IDX=mergeConf(fb);IDXERR=0;buildDays();if(cur==='u')render();return}
     IDX=[];IDXERR=1;buildDays();if(cur==='u')render();return;
   }
-  IDX=mergeConf(rows);IDXERR=0;
-  idxCacheSet(IDX);buildDays();
-  if(cur==='u'){render();fillDayTimes();prefetchTimes();}
+  mergeCl(rows).then(function(rr){
+    IDX=mergeConf(rr);IDXERR=0;
+    idxCacheSet(IDX);buildDays();
+    if(cur==='u'){render();fillDayTimes();prefetchTimes();}
+  });
 }
 var prefetchRun=false;
 function prefetchTimes(){
