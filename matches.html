@@ -320,7 +320,7 @@ function dayRow(e){
     var kt=x.time?('<div class="ckt">'+esc2(tf(x.time))+'</div>'):(x.win?('<div class="ckt">'+esc2(x.win)+'</div>'):'<div class="cph">الوقت مش معلن</div>');
     mid='<div class="cc">'+kt+'</div>';
   }
-  return '<a class="m'+(st&&st.live?' lv':'')+(isZ(x)?' z':'')+'" href="'+pitchHref(x,e)+'" onclick="return nav(event,this)">'
+  return '<a class="m'+(st&&st.live?' lv':'')+(isZ(x)?' z':'')+'" data-mid="'+esc2(x.id)+'" href="'+pitchHref(x,e)+'" onclick="return nav(event,this)">'
     +'<div class="mc">'+teamBox(x.home,x.hi)+mid+teamBox(x.away,x.ai)+'</div></a>';
 }
 function esc2(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -593,6 +593,24 @@ function boot(){
 boot();
 </script>
 <script src="team-link.js"></script>
-<script src="theme.js"></script>
+<script src="theme.js">
+/* the circle turns over on the same second the detail header does: one tick a second, using
+   the shared clock function, and only the text inside the circle is touched */
+setInterval(function(){
+  if(document.hidden||cur!=='u'||!window.ZSC_CLOCK)return;
+  var cards=document.querySelectorAll('.m[data-mid]');
+  for(var i=0;i<cards.length;i++){
+    var id=cards[i].getAttribute('data-mid');
+    var dot=cards[i].querySelector('.cdot');
+    if(!dot)continue;
+    var st=ZSC_CLOCK.state(id);
+    var txt=(st&&st.live)?(st.clock||''):(st&&st.finished?'-':'');
+    if(txt&&dot.textContent!==txt){
+      dot.textContent=txt;
+      dot.className='cdot'+(st&&st.live?' run':'')+(txt.length>5?' xs':(txt.length>3?' sm':''));
+    }
+  }
+},1000);
+</script>
 </body>
 </html>
