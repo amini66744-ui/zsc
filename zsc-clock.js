@@ -96,13 +96,25 @@
   function memoRead(id){
     try{return JSON.parse(localStorage.getItem('zsc_memo_'+id)||'null')}catch(e){return null}
   }
-  function memoWrite(id,b,p,written){
-    var cur=memoRead(id), v=mval(b,p);
-    if(cur&&mval(cur.b,cur.p)>=v)return cur;
+  function memoWrite(id,b,p,written,finished){
+    var cur=memoRead(id);
+    if(cur&&cur.f)return cur;                       // once finished, it stays finished
+    var v=mval(b,p);
+    if(cur&&mval(cur.b,cur.p)>=v&&!finished)return cur;
     var rec={b:b,p:p,at:written||Date.now()};
+    if(finished||(cur&&cur.f))rec.f=1;
     try{localStorage.setItem('zsc_memo_'+id,JSON.stringify(rec))}catch(e){}
     return rec;
   }
+  /* a match that has finished is locked: no later record can make it look live again */
+  function lockFinished(id,score){
+    var cur=memoRead(id)||{b:0,p:0,at:Date.now()};
+    cur.f=1;
+    if(score)cur.s=score;
+    try{localStorage.setItem('zsc_memo_'+id,JSON.stringify(cur))}catch(e){}
+    return cur;
+  }
+  function isFinished(id){var m=memoRead(id);return !!(m&&m.f)}
 
   /* one reading per match, by arithmetic that cannot be wrong:
        base  = the minute the live record carries
@@ -112,7 +124,17 @@
      No kick-off maths, no half mapping, no extrapolation. The phase is the record's own words. */
   function read(id, e){
     if(e===undefined)e=entryFor(id);
-    if(!e)return null;
+    if(!e){
+      /* no record at all, but this device knows the match finished: say so rather than nothing */
+      var fm=memoRead(String(id==null?'':id));
+      if(fm&&fm.f){
+        var sc0=String(fm.s||'').split('-');
+        return {id:String(id==null?'':id),entry:null,live:false,finished:true,half:0,
+                minute:fm.b,stoppage:fm.p||0,text:'انتهت',phase:'انتهت',
+                hs:(sc0[0]||'').trim(),as:(sc0[1]||'').trim(),secs:0,marker:''};
+      }
+      return null;
+    }
     if(id===undefined||id===null||id==='')id=String(e.id||'');
     id=String(id);
     var st=String(e.state||'');
@@ -133,7 +155,7 @@
       else if(/أصفر|yellow/i.test(n))r.marker='🟨';
       else if(/أحمر|red/i.test(n))r.marker='🟥';
     }
-    if(fin){r.text='انتهت';r.phase='انتهت';return r}
+    if(fin||isFinished(id)){memoWrite(id,base,plus,0,true);r.finished=true;r.live=false;r.text='انتهت';r.phase='انتهت';return r}
     if(ht){r.live=true;r.half='ht';r.text='استراحة';r.phase='استراحة';return r}
     if(!(st==='live'||base||plus||(kick&&Date.now()>=kick)))return r;
     r.live=true;
@@ -190,7 +212,7 @@
     return {minute:r.minute,secs:r.minute*60+r.secs,stale:false,text:r.text,stoppage:r.stoppage};
   }
 
-  window.ZSC_CLOCK={read:read,state:state,text:text,clockFrom:clockFrom,setLive:setLive,
+  window.ZSC_CLOCK={read:read,state:state,text:text,clockFrom:clockFrom,setLive:setLive,lockFinished:lockFinished,isFinished:isFinished,
     fetchLive:fetchLive,
     entry:function(id){return M[String(id==null?'':id)]||null},
     all:function(){return M},

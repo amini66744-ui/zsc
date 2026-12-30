@@ -56,6 +56,7 @@
     return r;
   }
 
+  var SEEN={};        // what this page last saw for a mapped match
   function apply(d){
     LIVE={};
     var st=d.Stages||[], n=0;
@@ -67,8 +68,23 @@
     at=Date.now();
     for(var mid in MAP){
       var e=LIVE[String(MAP[mid].eid)];
-      if(!e)continue;
-      if(window.ZSC_CLOCK&&ZSC_CLOCK.setLive){ZSC_CLOCK.setLive(mid,rec(e));n++}
+      if(e){
+        var r=rec(e);
+        SEEN[mid]=r;
+        if(window.ZSC_CLOCK&&ZSC_CLOCK.setLive){ZSC_CLOCK.setLive(mid,r);n++}
+        if(r.state==='finished'&&ZSC_CLOCK.lockFinished)ZSC_CLOCK.lockFinished(mid,r.score);
+        continue;
+      }
+      /* a match that was in play and is no longer in the live list has finished: it must show
+         its final state, never the older live minute a stale file still carries */
+      var prev=SEEN[mid];
+      if(prev&&prev.state!=='finished'){
+        var fin={score:prev.score,state:'finished',phase:'انتهت',minute:prev.minute,at:Date.now(),updated:new Date().toISOString()};
+        SEEN[mid]=fin;
+        if(window.ZSC_CLOCK&&ZSC_CLOCK.setLive)ZSC_CLOCK.setLive(mid,fin);
+        if(ZSC_CLOCK.lockFinished)ZSC_CLOCK.lockFinished(mid,fin.score);
+        n++;
+      }
     }
     return n;
   }
