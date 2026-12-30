@@ -195,10 +195,12 @@ def scorers(key):
         nm = re.search(r'rank-col name.*?title="([^"]+)"', blk, re.S)
         club = re.search(r'<p>([^<]*)</p>', blk)
         goals = re.search(r'class="rank-col white">(\d+)<', blk)
+        pic = re.search(r'<div class="img">\s*<img[^>]+src="([^"]+)"', blk, re.S)
         if not nm:
             continue
         out.append({'player': clean(nm.group(1)), 'club': clean(club.group(1)) if club else '',
-                    'goals': goals.group(1) if goals else ''})
+                    'goals': goals.group(1) if goals else '',
+                    'img': (pic.group(1) if pic else '').replace('&amp;', '&')})
         if len(out) >= 15:
             break
     return out
