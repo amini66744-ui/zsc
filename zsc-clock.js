@@ -74,8 +74,10 @@
       else if(/أحمر|red/i.test(n))mark='🟥';
     }
     var m=started?mins(id,e):-1;
+    var half=(e.state==='ht')||/شوطين/.test(ph);
     return {live:!!started&&!fin,finished:fin,hs:hs||'0',as:as_||'0',
-            clock:started?label(m):'',phase:(started&&!fin)?(ph||''):'',marker:mark};
+            clock:fin?'':(half?'HT':(started?label(m):'')),
+            phase:(started&&!fin)?(half?'استراحة':(ph||'')):'',marker:mark};
   }
   window.ZSC_CLOCK={state:state,
     text:text,

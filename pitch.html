@@ -308,6 +308,7 @@ function clockText(){
   /* The clock is measured from kick-off, never accumulated from the last anchor: an anchor
      taken from a stale minute field is what produced 90+147 two minutes into a match.
      Kick-off is stored in Cairo time, so the difference is real elapsed time. */
+  if(S.phase==='ht'||/شوطين/.test(S.livePhase||''))return 'استراحة';
   if(S.liveMinute&&String(S.liveMinute)!=='0'){
     /* the header clock counts in minutes and seconds, from the source's own minute, and keeps
        ticking on the page without a reload */
@@ -565,13 +566,15 @@ function tabsList(){
   return t;
 }
 function curTab(){
-  if(S.tab===undefined||S.tab===''){try{var t0=q('dt');if(t0&&'edls'.indexOf(t0)>=0)S.tab=t0}catch(e){}}
+  /* a match in play opens on الأحداث, every time, whatever the link carried */
+  if(started()){if(S.tab!=='e'&&!S._tabPicked)S.tab='e'}
+  else if(S.tab===undefined||S.tab===''){S.tab='d'}
   var t=tabsList(),ok=false;
   for(var i=0;i<t.length;i++)if(t[i][0]===S.tab)ok=true;
   if(!ok)S.tab=started()?'e':'d';
   return S.tab;
 }
-function pickTab(k){S.tab=k;render()}
+function pickTab(k){S.tab=k;S._tabPicked=true;render()}
 function pick(s){S.side=s;render()}
 var LU={},ZCX={},ZCXI={},LULOADED=false;
 var LXI=null,LXI_LOADED=false,LXI_WAIT=null;
