@@ -120,6 +120,11 @@ function goBack(){
 try{if(window.ZSC_BACK){window.ZSC_BACK();return}}catch(e){}try{if(history.length>1){history.back();return}}catch(e){}location.href='matches.html'}
 function shareT(){var n=T||'',u=location.href;if(navigator.share){try{navigator.share({title:n,text:n,url:u});return}catch(e){}}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u);}}
 var T=q('t'),CR=q('cr'),D=null,CUR='m',SUB='next';
+/* a raw source id must never be printed as a club name: if the link carried only an id we
+   show the crest and no name until the stored file gives us a real one */
+function isRawId(s){return /^\s*\d{5,}\s*$/.test(String(s||''))}
+var TID=T;if(isRawId(T))T='';
+function tname(){return (D&&D.name)||T||''}
 var TABS=[['m','المباريات'],['n','الأخبار'],['t','الترتيب'],['p','اللاعبين'],['s','الإحصائيات']];
 var WD=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
 var MO=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
@@ -143,9 +148,9 @@ function crestImg(u,cls,alt){
 }
 function head(){
   document.getElementById('crestBox').innerHTML=crestImg((D&&D.crest)||CR,'tcrest',T);
-  document.getElementById('tname').textContent=(D&&D.name)||T||'النادي';
+  document.getElementById('tname').textContent=tname();
   document.getElementById('tcountry').textContent=(D&&D.country)||'';
-  document.title=((D&&D.name)||T||'النادي');
+  document.title=tname()||'النادي';
   var h='';TABS.forEach(function(t){h+='<div class="ttab'+(CUR===t[0]?' on':'')+'" onclick="pick(\''+t[0]+'\')">'+t[1]+'</div>'});
   document.getElementById('tabs').innerHTML=h;
 }
@@ -241,6 +246,7 @@ function boot(){
   s.onload=function(){
     var idx=window.ZTEAMS||{},f='';
     if(T&&idx[T])f=idx[T].f;
+    if(!f&&TID&&idx[TID])f=idx[TID].f;
     if(!f&&T){var k=nk(T),name='';for(var n in idx){if(nk(n)===k){name=n;break}}if(name)f=idx[name].f}
     if(!f){render();return}
     fetch('data/teams/'+f).then(function(r){return r.json()}).then(function(d){D=d;head();render()})
