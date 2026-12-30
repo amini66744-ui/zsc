@@ -711,6 +711,32 @@ def player_profile(pid):
     return o if o.get('name') else None
 
 
+def extra_lineup_players(lu):
+    """Players the source names in a lineup file outside the XI/bench groups: the substitutes
+    it brought on and the players on its injury list. Both are shown in the app and tapped."""
+    out = []
+    subs = lu.get('substitutions') or {}
+    for team in subs.values():
+        rows = (team or {}).get('sub') or []
+        items = rows.items() if isinstance(rows, dict) else enumerate(rows or [])
+        for _, row in items:
+            pl = (row or {}).get('player') or {}
+            if pl.get('row_id'):
+                out.append(pl)
+    inj = lu.get('lineup_injureds') or {}
+    for team in inj.values():
+        items = team.items() if isinstance(team, dict) else enumerate(team or [])
+        for _, row in items:
+            pl = (row or {}).get('player') or {}
+            if pl.get('row_id'):
+                out.append(pl)
+    return out
+
+
+def extra_lineup_ids(lu):
+    return [str(pl['row_id']) for pl in extra_lineup_players(lu)]
+
+
 def build_players(limit=120):
     """One small file per player, from the ids already in the stored lineups."""
     os.makedirs(PLAYERS_DIR, exist_ok=True)
@@ -739,6 +765,10 @@ def build_players(limit=120):
                         pid = pl.get('row_id')
                         if pid:
                             want[str(pid)] = 1
+            # a player the source only names as a substitute or on the injury list still needs
+            # a page: those names are tappable too
+            for pid in extra_lineup_ids(lu):
+                want[pid] = 1
     # Baseline for every player the app can reach, built only from data we already hold, so a
     # player page always opens; the source page then fills the season numbers in over time.
     base = {}
@@ -767,6 +797,16 @@ def build_players(limit=120):
                                           'img': pl.get('image') or '',
                                           'team': (pl.get('team') or {}).get('title') or '',
                                           'link': pl.get('link') or ''}
+            for pl in extra_lineup_players(lu):
+                pid = str(pl.get('row_id') or '')
+                if not pid or not pl.get('title'):
+                    continue
+                base.setdefault(pid, {'id': pid, 'name': pl.get('title') or '',
+                                      'num': str(pl.get('player_number') or ''),
+                                      'position': pl.get('position') or '',
+                                      'img': pl.get('image') or '',
+                                      'team': (pl.get('team') or {}).get('title') or '',
+                                      'link': pl.get('link') or ''})
     for pid, rec in base.items():
         path = os.path.join(PLAYERS_DIR, '%s.json' % pid)
         if os.path.exists(path):

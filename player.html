@@ -254,7 +254,12 @@ if(PID){
     if(!p.position)p.position=PPOS; if(!p.team)p.team=PTEAM;
     if(!p.crest&&PCR)p.crest=PCR;
     appEl.innerHTML=fullHTML(p);
-  }).catch(function(){});
+  }).catch(function(){
+    /* no stored file for him: keep the header and the card with the honest line, never a
+       page that stops after the header */
+    appEl.innerHTML=heroHTML({name:PN,num:PNUM,position:PPOS,team:PTEAM,img:PIMG,crest:PCR})
+      +'<div class="scard"><div class="shdr">إحصائيات</div><div class="sempty">أرقام اللاعب لسه ما نزلتش من المصدر. بياناته الأساسية فوق، وهتتضاف أول ما تتنزل.</div></div>';
+  });
 }
 function fmt(v){if(!v)return '-';if(v>=1000000)return (Math.round(v/100000)/10)+' مليون يورو';if(v>=1000)return Math.round(v/1000)+' ألف يورو';return v+' يورو';}
 </script>
