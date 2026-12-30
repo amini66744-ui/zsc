@@ -174,7 +174,8 @@ function afterFin(rows){
 function finRow(e){
   var x=e.x;
   var href='pitch.html?m='+encodeURIComponent(x.id)+'&h='+encodeURIComponent(x.home)+'&a='+encodeURIComponent(x.away)
-    +'&ch='+encodeURIComponent(x.hi||'')+'&ca='+encodeURIComponent(x.ai||'')+'&fin=1';
+    +'&ch='+encodeURIComponent(x.hi||'')+'&ca='+encodeURIComponent(x.ai||'')+'&fin=1'
+    +'&day='+encodeURIComponent(e.key||'')+'&tab=f';
   var mid='<div class="tm sc">'+esc2(x.hs)+' - '+esc2(x.as)+'</div>';
   return '<a class="m'+(isZ(x)?' z':'')+'" href="'+href+'" onclick="return nav(event,this)"><div class="r2">'+side(x.home,x.hi,'r')+'<div class="mid">'+mid+'</div>'+side(x.away,x.ai,'l')+'</div></a>';
 }
@@ -224,6 +225,7 @@ function pitchHref(x,e){
   return 'pitch.html?m='+encodeURIComponent(x.id)+'&h='+encodeURIComponent(x.home)+'&a='+encodeURIComponent(x.away)
     +'&ch='+encodeURIComponent(x.hi||'')+'&ca='+encodeURIComponent(x.ai||'')+'&th='+encodeURIComponent(th)+'&ta='+encodeURIComponent(ta)
     +ex
+    +'&day='+encodeURIComponent(e&&e.key||'')+'&tab=u'
     +'&d='+encodeURIComponent((e&&e.date||'')+(x.time?' · '+x.time:''));
 }
 function dayRow(e){
@@ -474,6 +476,8 @@ function refresh(){
 function boot(){
   var dm=/[?&]day=(\d{4}-\d{2}-\d{2})/.exec(location.search);
   if(dm)dayKey=dm[1];
+  var tm=/[?&]tab=([uf])/.exec(location.search);
+  if(tm){cur=tm[1];if(tm[1]==='f')fdayKey=dayKey;}
   var snap=window.SNAPSHOT||{matches:[]};
   M=snap.matches.map(function(x){x._d=pdate(x.date);return x;});
   render();loadIndex();setTimeout(refresh,600);

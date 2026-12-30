@@ -150,9 +150,13 @@ try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://
 /* Back means one step back, never 'jump to the app's first screen'. The shell used to
    take over here through ZSC.close(), which is why the arrow landed on the news list. */
 function goBack(){
+  /* back to the list he came from: same day, same tab, not the default list */
+  var d=qs('day'),tb=qs('tab'),q='';
+  if(d)q+='&day='+encodeURIComponent(d);
+  if(tb)q+='&tab='+encodeURIComponent(tb);
   var r=document.referrer||'',h=location.host;
-  if(r&&r.indexOf(h)>=0&&history.length>1){history.back();return}
-  location.href='matches.html';
+  if(!q&&r&&r.indexOf(h)>=0&&history.length>1){history.back();return}
+  location.href='matches.html'+(q?'?'+q.slice(1):'');
 }
 window.ZSC_BACK=goBack;   /* the shell can call this for its own toolbar arrow */
 var J='https://r.jina.ai/';

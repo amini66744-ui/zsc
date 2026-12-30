@@ -83,7 +83,12 @@ html.theme-dark{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;
 <script>document.write('<scr'+'ipt src="eventfeed.js?t='+Math.floor(Date.now()/3600000)+'"><\/scr'+'ipt>')</script>
 <script>
 try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/live.html"+location.search);}}catch(e){}
-function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
+function goBack(){
+  var r=document.referrer||'',h=location.host;
+  if(r&&r.indexOf(h)>=0&&history.length>1){history.back();return}
+  location.href='matches.html';
+}
+window.ZSC_BACK=goBack;
 function nav(e,a){try{e.preventDefault();e.stopPropagation()}catch(x){}location.href=a.getAttribute('href');return false}
 var TEST=/[?&]test=1/.test(location.search);
 var TEAM='https://r.jina.ai/https://www.ysscores.com/ar/team/80591/Zamalek-SC';
