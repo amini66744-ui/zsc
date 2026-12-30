@@ -4,17 +4,43 @@
 "img": "https://imgs.ysscores.com/player/original/17875896372283.png",
 "team": "الجونة",
 "num": "16",
+"dob": "1997-09-19",
 "sub": "لاعب كرة قدم من دولة مصر يلعب لنادي الجونة",
 "position": "حارس المرمى",
 "age": "29 عام",
 "height": "190 سم",
 "foot": "اليمنى",
 "value": "€ 150K",
+"comps": [
+{
+"name": "الدوري المصري",
+"apps": "9",
+"goals": "0",
+"assists": "0",
+"yellow": "1",
+"red": "0"
+},
+{
+"name": "كأس الرابطة المصرية",
+"apps": "2",
+"goals": "0",
+"assists": "0",
+"yellow": "0",
+"red": "0"
+}
+],
+"totals": {
 "apps": "11",
 "goals": "0",
 "assists": "0",
-"comps_count": "2",
 "yellow": "1",
-"red": "0",
-"link": "https://www.ysscores.com/ar/player/9666119270/x"
+"red": "0"
+},
+"clubs": [
+"سيراميكا",
+"الجونة",
+"ديروط"
+],
+"link": "https://www.ysscores.com/ar/player/9666119270/x",
+"fetched": "2026-12-30T18:48:10+02:00"
 }

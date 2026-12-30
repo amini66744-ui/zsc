@@ -4,17 +4,43 @@
 "img": "https://imgs.ysscores.com/player/original/17955584525676.png",
 "team": "نهضة بركان",
 "num": "20",
+"dob": "2001-04-18",
 "sub": "لاعب كرة قدم من دولة المغرب يلعب لنادي نهضة بركان",
 "position": "الظهير الأيمن",
 "age": "25 عام",
 "height": "179 سم",
 "foot": "اليمنى",
 "value": "€ 1.2M",
+"comps": [
+{
+"name": "الدوري المغربي",
+"apps": "8",
+"goals": "0",
+"assists": "1",
+"yellow": "0",
+"red": "0"
+},
+{
+"name": "دوري أبطال أفريقيا",
+"apps": "3",
+"goals": "0",
+"assists": "0",
+"yellow": "2",
+"red": "0"
+}
+],
+"totals": {
 "apps": "11",
 "goals": "0",
 "assists": "1",
-"comps_count": "2",
 "yellow": "2",
-"red": "0",
-"link": "https://www.ysscores.com/ar/player/1499813/x"
+"red": "0"
+},
+"clubs": [
+"إتحاد تواركة",
+"نهضة بركان",
+"أكاديمية محمد السادس"
+],
+"link": "https://www.ysscores.com/ar/player/1499813/x",
+"fetched": "2026-12-30T18:48:10+02:00"
 }

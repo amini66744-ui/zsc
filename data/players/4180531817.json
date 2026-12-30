@@ -4,16 +4,41 @@
 "img": "https://imgs.ysscores.com/player/original/17875898188849.png",
 "team": "الجونة",
 "num": "2",
+"dob": "2002-01-26",
 "sub": "لاعب كرة قدم من دولة مصر يلعب لنادي الجونة",
 "position": "الظهير الأيمن",
 "age": "24 عام",
 "foot": "اليمنى",
 "value": "€ 300K",
+"comps": [
+{
+"name": "الدوري المصري",
+"apps": "9",
+"goals": "0",
+"assists": "0",
+"yellow": "1",
+"red": "0"
+},
+{
+"name": "كأس الرابطة المصرية",
+"apps": "1",
+"goals": "0",
+"assists": "0",
+"yellow": "0",
+"red": "0"
+}
+],
+"totals": {
 "apps": "10",
 "goals": "0",
 "assists": "0",
-"comps_count": "2",
 "yellow": "1",
-"red": "0",
-"link": "https://www.ysscores.com/ar/player/4180531817/x"
+"red": "0"
+},
+"clubs": [
+"بني مزار",
+"الجونة"
+],
+"link": "https://www.ysscores.com/ar/player/4180531817/x",
+"fetched": "2026-12-30T18:48:10+02:00"
 }

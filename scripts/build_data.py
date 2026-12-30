@@ -747,7 +747,7 @@ def build_players(limit=120):
             cur = json.load(open(path, encoding='utf-8'))
         except Exception:
             cur = {}
-        if cur.get('apps') is not None or cur.get('fetched'):
+        if cur.get('dob') and (cur.get('comps') or cur.get('fetched')):
             continue
         todo.append(pid)
     todo = todo[:limit]

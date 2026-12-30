@@ -4,6 +4,7 @@
 "img": "https://imgs.ysscores.com/player/150/5861722263752.png",
 "team": "الشرقية إنبي",
 "num": "10",
+"dob": "1994-04-13",
 "sub": "لاعب كرة قدم من دولة مصر يلعب لنادي الشرقية إنبي",
 "position": "قلب الهجوم",
 "age": "32 عام",
@@ -11,11 +12,43 @@
 "height": "182 سم",
 "foot": "اليمنى",
 "value": "€ 200K",
+"comps": [
+{
+"name": "الدوري المصري",
+"apps": "11",
+"goals": "2",
+"assists": "1",
+"yellow": "1",
+"red": "0"
+},
+{
+"name": "كأس الرابطة المصرية",
+"apps": "1",
+"goals": "0",
+"assists": "0",
+"yellow": "0",
+"red": "0"
+}
+],
+"totals": {
 "apps": "12",
 "goals": "2",
 "assists": "1",
-"comps_count": "2",
 "yellow": "1",
-"red": "0",
-"link": "https://www.ysscores.com/ar/player/481722/x"
+"red": "0"
+},
+"clubs": [
+"القادسية",
+"الشرقية إنبي",
+"الاتحاد",
+"الأهلي",
+"هاتاي سبور",
+"آفيس",
+"الزمالك",
+"جراسهوبرز",
+"لوسرن",
+"إنبي U21"
+],
+"link": "https://www.ysscores.com/ar/player/481722/x",
+"fetched": "2026-12-30T18:48:10+02:00"
 }

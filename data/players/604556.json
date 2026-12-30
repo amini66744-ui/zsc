@@ -4,17 +4,43 @@
 "img": "https://imgs.ysscores.com/player/original/17724060052082.png",
 "team": "نهضة بركان",
 "num": "19",
+"dob": "1993-04-07",
 "sub": "لاعب كرة قدم من دولة المغرب يلعب لنادي نهضة بركان",
 "position": "الظهير الأيسر",
 "age": "33 عام",
 "height": "181 سم",
 "foot": "اليسرى",
 "value": "€ 650K",
+"comps": [
+{
+"name": "الدوري المغربي",
+"apps": "9",
+"goals": "0",
+"assists": "2",
+"yellow": "0",
+"red": "0"
+},
+{
+"name": "دوري أبطال أفريقيا",
+"apps": "3",
+"goals": "0",
+"assists": "0",
+"yellow": "0",
+"red": "0"
+}
+],
+"totals": {
 "apps": "12",
 "goals": "0",
 "assists": "2",
-"comps_count": "2",
 "yellow": "0",
-"red": "0",
-"link": "https://www.ysscores.com/ar/player/604556/x"
+"red": "0"
+},
+"clubs": [
+"المغرب التطواني",
+"نهضة بركان",
+"الجيش الملكي"
+],
+"link": "https://www.ysscores.com/ar/player/604556/x",
+"fetched": "2026-12-30T18:48:10+02:00"
 }

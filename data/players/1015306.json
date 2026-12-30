@@ -4,6 +4,7 @@
 "img": "https://imgs.ysscores.com/player/original/17724059187448.png",
 "team": "نهضة بركان",
 "num": "27",
+"dob": "1997-11-12",
 "sub": "لاعب كرة قدم من دولة المغرب يلعب لنادي نهضة بركان",
 "position": "قلب دفاع",
 "age": "29 عام",
@@ -11,11 +12,43 @@
 "height": "192 سم",
 "foot": "اليمنى",
 "value": "€ 1.5M",
+"comps": [
+{
+"name": "الدوري المغربي",
+"apps": "10",
+"goals": "0",
+"assists": "1",
+"yellow": "0",
+"red": "0"
+},
+{
+"name": "دوري أبطال أفريقيا",
+"apps": "3",
+"goals": "0",
+"assists": "0",
+"yellow": "1",
+"red": "0"
+}
+],
+"totals": {
 "apps": "13",
 "goals": "0",
 "assists": "1",
-"comps_count": "2",
 "yellow": "1",
-"red": "0",
-"link": "https://www.ysscores.com/ar/player/1015306/x"
+"red": "0"
+},
+"clubs": [
+"جينت",
+"نهضة بركان",
+"العروبة",
+"سان جيلواز",
+"دينكيرك",
+"دنكيرك ب",
+"دنكيرك U19",
+"أراس U19",
+"واسكيهال U17",
+"أكاديمية واسكيهال"
+],
+"link": "https://www.ysscores.com/ar/player/1015306/x",
+"fetched": "2026-12-30T18:48:10+02:00"
 }

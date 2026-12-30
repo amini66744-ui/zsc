@@ -4,16 +4,43 @@
 "img": "https://imgs.ysscores.com/player/original/17945204765729.png",
 "team": "الشرقية إنبي",
 "num": "6",
+"dob": "2001-07-05",
 "sub": "لاعب كرة قدم من دولة مصر يلعب لنادي الشرقية إنبي",
 "position": "خط وسط مدافع",
 "age": "25 عام",
 "foot": "اليمنى",
 "value": "€ 350K",
+"comps": [
+{
+"name": "الدوري المصري",
+"apps": "12",
+"goals": "0",
+"assists": "1",
+"yellow": "3",
+"red": "0"
+},
+{
+"name": "كأس الرابطة المصرية",
+"apps": "2",
+"goals": "0",
+"assists": "0",
+"yellow": "0",
+"red": "0"
+}
+],
+"totals": {
 "apps": "14",
 "goals": "0",
 "assists": "1",
-"comps_count": "2",
 "yellow": "3",
-"red": "0",
-"link": "https://www.ysscores.com/ar/player/1290477/x"
+"red": "0"
+},
+"clubs": [
+"الزمالك",
+"الشرقية إنبي",
+"المصري",
+"إنبي U21"
+],
+"link": "https://www.ysscores.com/ar/player/1290477/x",
+"fetched": "2026-12-30T18:48:10+02:00"
 }

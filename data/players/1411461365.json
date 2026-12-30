@@ -4,16 +4,43 @@
 "img": "https://imgs.ysscores.com/player/original/17875902942350.png",
 "team": "الجونة",
 "num": "5",
+"dob": "1993-01-30",
 "sub": "لاعب كرة قدم من دولة مصر يلعب لنادي الجونة",
 "position": "قلب دفاع",
 "age": "33 عام",
 "foot": "اليمنى",
 "value": "€ 125K",
+"comps": [
+{
+"name": "الدوري المصري",
+"apps": "11",
+"goals": "1",
+"assists": "0",
+"yellow": "1",
+"red": "1"
+},
+{
+"name": "كأس الرابطة المصرية",
+"apps": "1",
+"goals": "0",
+"assists": "0",
+"yellow": "0",
+"red": "0"
+}
+],
+"totals": {
 "apps": "12",
 "goals": "1",
 "assists": "0",
-"comps_count": "2",
 "yellow": "1",
-"red": "1",
-"link": "https://www.ysscores.com/ar/player/1411461365/x"
+"red": "1"
+},
+"clubs": [
+"أسوان",
+"الجونة",
+"إيسترن كومباني",
+"فيوم"
+],
+"link": "https://www.ysscores.com/ar/player/1411461365/x",
+"fetched": "2026-12-30T18:48:10+02:00"
 }

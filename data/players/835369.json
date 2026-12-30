@@ -4,6 +4,7 @@
 "img": "https://imgs.ysscores.com/player/original/17955584292104.png",
 "team": "نهضة بركان",
 "num": "17",
+"dob": "1994-06-13",
 "sub": "لاعب كرة قدم من دولة المغرب يلعب لنادي نهضة بركان",
 "position": "خط وسط مهاجم",
 "age": "32 عام",
@@ -11,11 +12,41 @@
 "height": "178 سم",
 "foot": "اليمنى",
 "value": "€ 550K",
+"comps": [
+{
+"name": "الدوري المغربي",
+"apps": "9",
+"goals": "1",
+"assists": "0",
+"yellow": "0",
+"red": "0"
+},
+{
+"name": "دوري أبطال أفريقيا",
+"apps": "3",
+"goals": "0",
+"assists": "0",
+"yellow": "0",
+"red": "0"
+}
+],
+"totals": {
 "apps": "12",
 "goals": "1",
 "assists": "0",
-"comps_count": "2",
 "yellow": "0",
-"red": "0",
-"link": "https://www.ysscores.com/ar/player/835369/x"
+"red": "0"
+},
+"clubs": [
+"مولودية وجدة",
+"نهضة بركان",
+"نهضة الزمامرة",
+"بواسي",
+"أولمبيك خريبيكة",
+"إتحاد طنجة",
+"الريف الحسيمي",
+"رشاد البرنوصي"
+],
+"link": "https://www.ysscores.com/ar/player/835369/x",
+"fetched": "2026-12-30T18:48:10+02:00"
 }

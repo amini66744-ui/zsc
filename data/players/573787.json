@@ -4,6 +4,7 @@
 "img": "https://imgs.ysscores.com/player/150/6591691163040.png",
 "team": "نهضة بركان",
 "num": "1",
+"dob": "1989-05-10",
 "sub": "لاعب كرة قدم من دولة المغرب يلعب لنادي نهضة بركان",
 "position": "حارس المرمى",
 "age": "37 عام",
@@ -11,11 +12,50 @@
 "height": "190 سم",
 "foot": "اليمنى",
 "value": "€ 550K",
+"comps": [
+{
+"name": "تصفيات كأس أمم أفريقيا",
+"goals": "0",
+"assists": "0",
+"yellow": "0",
+"red": "0"
+},
+{
+"name": "الدوري المغربي",
+"apps": "9",
+"goals": "0",
+"assists": "0",
+"yellow": "0",
+"red": "0"
+},
+{
+"name": "دوري أبطال أفريقيا",
+"apps": "3",
+"goals": "0",
+"assists": "0",
+"yellow": "0",
+"red": "0"
+}
+],
+"totals": {
 "apps": "12",
 "goals": "0",
 "assists": "0",
-"comps_count": "3",
 "yellow": "0",
-"red": "0",
-"link": "https://www.ysscores.com/ar/player/573787/x"
+"red": "0"
+},
+"clubs": [
+"الوحدة",
+"نهضة بركان",
+"هاتاي سبور",
+"ملقا",
+"نومانسيا",
+"مليلية",
+"مليلية ب",
+"ألميريا ب",
+"سبتة ب",
+"سيوتا U19"
+],
+"link": "https://www.ysscores.com/ar/player/573787/x",
+"fetched": "2026-12-30T18:48:10+02:00"
 }
