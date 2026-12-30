@@ -21,6 +21,7 @@ CAIRO = datetime.timezone(datetime.timedelta(hours=2))
 
 COMP_NAMES = {'الدوري المصري': 'lge', 'كأس مصر': 'cup', 'كأس الرابطة': 'lc',
               'دوري أبطال أفريقيا': 'acl', 'كأس الكونفيدرالية': 'conf'}
+COMP_BY_ID = {v[0]: k for k, v in COMPS.items()}
 
 CREST_PATH = os.path.join(DATA, 'crests.json')
 
@@ -101,8 +102,11 @@ def parse_matches(h):
     marks = []
     for m in re.finditer(r'<span class="date">([^<]*)</span>', h):
         marks.append((m.start(), 'date', m.group(1).strip()))
-    for m in re.finditer(r'class="champ-title"[^>]*>\s*<b>([^<]*)</b>', h):
-        marks.append((m.start(), 'round', m.group(1).strip()))
+    for m in re.finditer(r'class="champ-title"[^>]*>(.{0,400}?)<b>([^<]*)</b>', h, re.S):
+        seg = h[max(0, m.start() - 700):m.start()]
+        cid = re.search(r'championship/(\d+)/', seg)
+        marks.append((m.start(), 'round', {'title': m.group(2).strip(),
+                                           'cid': cid.group(1) if cid else ''}))
     for m in re.finditer(r'<a [^>]*match_id="(\d+)"[^>]*>', h):
         tag = m.group(0)
         hm = re.search(r'home_name="([^"]*)"', tag)
@@ -125,16 +129,17 @@ def parse_matches(h):
             'hl': at('home_link'), 'al': at('away_link'), 'row_round': rnd,
         }))
     marks.sort(key=lambda x: x[0])
-    date = rnd = ''
+    date = rnd = cid = ''
     out = []
     for _, kind, val in marks:
         if kind == 'date':
             date = val
         elif kind == 'round':
-            rnd = val
+            rnd, cid = val['title'], val['cid']
         else:
             val['date'] = iso(date)
             val['round'] = val.get('row_round') or rnd
+            val['comp_id'] = cid
             if val['date']:
                 out.append(val)
     return out
@@ -653,6 +658,8 @@ def main():
     for f in fixtures:
         d = det.get(f['id'], {})
         comp = COMP_NAMES.get(d.get('competition', ''))
+        if not comp:
+            comp = COMP_BY_ID.get(f.get('comp_id') or '')
         if not comp:
             comp = f['comp'] if f.get('comp_known') else None
         if not comp:

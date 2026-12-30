@@ -1,0 +1,1628 @@
+{
+"info": {
+"home_team": 80591,
+"away_team": 93310370,
+"home_coach": {
+"id": 1572849,
+"title": "معتمد جمال",
+"image": "https://imgs.ysscores.com/coach/48/9181699460006.png",
+"link": "https://www.ysscores.com/ar/coach/1572849/Moatamed-Gamal"
+},
+"away_coach": {
+"id": 2428514,
+"title": "أحمد رضوان",
+"image": "https://imgs.ysscores.com/coach/48/17931336847157.png",
+"link": "https://www.ysscores.com/ar/coach/2428514/Ahmed-Radwan"
+},
+"home_r_coach": 6.8,
+"away_r_coach": 6.5,
+"home_formation": "4-3-1-2",
+"away_formation": "4-3-3",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"93310370": {
+"G": {
+"1": {
+"team_id": 93310370,
+"player": {
+"row_id": 8004532127,
+"title": "إسماعيل",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/8381722414510.png",
+"age": 22,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/8004532127/Mahmoud-Ismail",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 93310370,
+"player": {
+"row_id": 6231687512,
+"title": "سيد",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 31,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/6231687512/Islam-Sayed",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 93310370,
+"player": {
+"row_id": 8484787511,
+"title": "فتحي",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "مدافع",
+"link": "https://www.ysscores.com/ar/player/8484787511/Hesham-Fathy",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 93310370,
+"player": {
+"row_id": 7526687509,
+"title": "أوفا",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "مدافع",
+"link": "https://www.ysscores.com/ar/player/7526687509/Mohamed-Khaled-Ofa",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 93310370,
+"player": {
+"row_id": 6652087509,
+"title": "حفظي",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 32,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/6652087509/Mohamed-Hefzey",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 93310370,
+"player": {
+"row_id": 1726387512,
+"title": "أحمد",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/1726387512/Mohannad-Ahmed",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 93310370,
+"player": {
+"row_id": 6658287515,
+"title": "عرفات",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/6658287515/Mahmoud-Arafat",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 93310370,
+"player": {
+"row_id": 9101087514,
+"title": "تيكا",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/9101087514/Mostafa-Tika",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 93310370,
+"player": {
+"row_id": 3939287517,
+"title": "جلال",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/3939287517/Galal-Ahmed",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 93310370,
+"player": {
+"row_id": 5369287515,
+"title": "كامارا",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/5369287515/Daouda-Camara",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 93310370,
+"player": {
+"row_id": 4798887517,
+"title": "محمد",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/4798887517/Nour-Mohamed",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"80591": {
+"D": {
+"1": {
+"team_id": 80591,
+"player": {
+"row_id": 216972744,
+"title": "خضري",
+"player_number": 97,
+"image": "https://imgs.ysscores.com/player/64/17945275977659.png",
+"age": 21,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/216972744/Ahmed-Khodary",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 80591,
+"player": {
+"row_id": 1705121,
+"title": "إسماعيل",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17945267822823.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1705121/Mohamed-Ismail",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 80591,
+"player": {
+"row_id": 612480,
+"title": "الونش",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17941850454638.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/612480/Mahmoud-El-Wensh",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 80591,
+"player": {
+"row_id": 339988,
+"title": "جابر",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/2181711907940.png",
+"age": 34,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/339988/Omar-Gaber",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.0",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 80591,
+"player": {
+"row_id": 1843861,
+"title": "حمد",
+"player_number": 55,
+"image": "https://imgs.ysscores.com/player/64/17875579281356.png",
+"age": 18,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1843861/Mohamed-Hamad",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 80591,
+"player": {
+"row_id": 1037631562,
+"title": "ربيع",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17945270962583.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1037631562/Ahmed-Rabie",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 80591,
+"player": {
+"row_id": 1120992,
+"title": "شحاتة",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17941849337852.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1120992/Mohamed-Shehata",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.6",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 80591,
+"player": {
+"row_id": 127294,
+"title": "السعيد",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17983957705409.png",
+"age": 41,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/127294/Abdallah-El-Said",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 80591,
+"player": {
+"row_id": 884271,
+"title": "منسي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17945275244108.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/884271/Nasser-Mansy",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 80591,
+"player": {
+"row_id": 1284613,
+"title": "شريف",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17945263303648.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1284613/Ahmed-Sherif",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 2,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 80591,
+"player": {
+"row_id": 653688,
+"title": "سليمان",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/17983045521955.png",
+"age": 39,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/653688/El-Mahdi-Soliman",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"80591": {
+"sub": [
+{
+"team_id": 80591,
+"player": {
+"row_id": 875741158,
+"title": "عبد العزيز",
+"player_number": 38,
+"image": "https://imgs.ysscores.com/player/64/17875577398832.png",
+"age": 18,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/875741158/Omar-Abdelaziz",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 80591,
+"player": {
+"row_id": 1611567,
+"title": "حسام",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17945299289530.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1611567/Ahmed-Hossam",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 80591,
+"player": {
+"row_id": 242571526,
+"title": "فرج",
+"player_number": 58,
+"image": "https://imgs.ysscores.com/player/64/17875580466583.png",
+"age": 18,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/242571526/Mohamed-Farag",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1037631562,
+"title": "ربيع",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17945270962583.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1037631562/Ahmed-Rabie",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+}
+},
+{
+"team_id": 80591,
+"player": {
+"row_id": 818671347,
+"title": "أسامة",
+"player_number": 43,
+"image": "https://imgs.ysscores.com/player/64/17945276827745.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/818671347/El-Sayed-Osama",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 80591,
+"player": {
+"row_id": 1333452,
+"title": "جهاد",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17945288006832.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1333452/Mahmoud-Gehad",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 90,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1843861,
+"title": "حمد",
+"player_number": 55,
+"image": "https://imgs.ysscores.com/player/64/17875579281356.png",
+"age": 18,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1843861/Mohamed-Hamad",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+}
+},
+{
+"team_id": 80591,
+"player": {
+"row_id": 1254150,
+"title": "كايد",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17875576946689.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1254150/Adam-Kaied",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 77,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 127294,
+"title": "السعيد",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17983957705409.png",
+"age": 41,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/127294/Abdallah-El-Said",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+}
+},
+{
+"team_id": 80591,
+"player": {
+"row_id": 4794619246,
+"title": "جعفر",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17945296607302.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/4794619246/Seif-Gaafar",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 70,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1284613,
+"title": "شريف",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17945263303648.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1284613/Ahmed-Sherif",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+}
+},
+{
+"team_id": 80591,
+"player": {
+"row_id": 522270675,
+"title": "وائل",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/17875579433016.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/522270675/Youssef-Wael",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 90,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1120992,
+"title": "شحاتة",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17941849337852.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1120992/Mohamed-Shehata",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+}
+}
+]
+},
+"93310370": {
+"sub": [
+{
+"team_id": 93310370,
+"player": {
+"row_id": 9278487535,
+"title": "الشافعي",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/9278487535/Hamada-El-Shafei",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 64,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 5369287515,
+"title": "كامارا",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/5369287515/Daouda-Camara",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+}
+},
+{
+"team_id": 93310370,
+"player": {
+"row_id": 5459587536,
+"title": "جلال",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 30,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/5459587536/Hossam-Galal",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 64,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 7526687509,
+"title": "أوفا",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "مدافع",
+"link": "https://www.ysscores.com/ar/player/7526687509/Mohamed-Khaled-Ofa",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+}
+},
+{
+"team_id": 93310370,
+"player": {
+"row_id": 9862087537,
+"title": "شيتوس",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/9862087537/Abdelrahman-Shitos",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 64,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 9101087514,
+"title": "تيكا",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/9101087514/Mostafa-Tika",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+}
+},
+{
+"team_id": 93310370,
+"player": {
+"row_id": 8319987538,
+"title": "أبو هشام",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/8319987538/Ahmed-Abu-Hesham",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 90,
+"substitute_plus": 1,
+"player_lineup": {
+"row_id": 6231687512,
+"title": "سيد",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 31,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/6231687512/Islam-Sayed",
+"team": {
+"row_id": 93310370,
+"title": "مصر للتأمين",
+"short_title": "مصر للتأمين",
+"full_title": "مصر للتأمين",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17934689914103.png",
+"link": "https://www.ysscores.com/ar/team/93310370/Masr-Lel-Taamen-Club"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"80591": [
+{
+"team_id": 80591,
+"player": {
+"row_id": 545890,
+"title": "محمد عواد",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/1461727305855.png",
+"age": 34,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/545890/Mohamed-Awad",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الظهر"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 80591,
+"player": {
+"row_id": 1433278,
+"title": "محمود بنتايك",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17947120229831.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1433278/Mahmoud-Bentayg",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "شهر"
+}
+]
+},
+{
+"team_id": 80591,
+"player": {
+"row_id": 210948454,
+"title": "محمد إبراهيم",
+"player_number": 52,
+"image": "https://imgs.ysscores.com/player/64/17942138396887.png",
+"age": 21,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/210948454/Mohamed-Ibrahim",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 80591,
+"player": {
+"row_id": 1233527,
+"title": "عمرو ناصر",
+"player_number": 90,
+"image": "https://imgs.ysscores.com/player/64/17890815043982.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1233527/Amr-Nasser",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+},
+{
+"team_id": 80591,
+"player": {
+"row_id": 1700472,
+"title": "محمد السيد",
+"player_number": 39,
+"image": "https://imgs.ysscores.com/player/64/17945277937521.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1700472/Mohamed-El-Sayed",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة القدم"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 80591,
+"player": {
+"row_id": 855623,
+"title": "عدي الدباغ",
+"player_number": 98,
+"image": "https://imgs.ysscores.com/player/64/4941696041838.png",
+"age": 28,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/855623/Oday-Dabbagh",
+"team": {
+"row_id": 80591,
+"title": "الزمالك",
+"short_title": "الزمالك",
+"full_title": "الزمالك",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7971694082496.png",
+"link": "https://www.ysscores.com/ar/team/80591/Zamalek-SC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "شهر"
+}
+]
+}
+]
+}
+}

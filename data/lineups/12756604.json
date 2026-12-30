@@ -1,0 +1,1720 @@
+{
+"info": {
+"home_team": 102105,
+"away_team": 102106,
+"home_coach": {
+"id": 1586854,
+"title": "عماد بن يونس",
+"image": "https://imgs.ysscores.com/coach/48/17807935894929.png",
+"link": "https://www.ysscores.com/ar/coach/1586854/Imed-Ben-Younes"
+},
+"away_coach": {
+"id": 1644098,
+"title": "محمد الكوكي",
+"image": "https://imgs.ysscores.com/coach/48/1211750355288.png",
+"link": "https://www.ysscores.com/ar/coach/1644098/Mohamed-Kouki"
+},
+"home_r_coach": 6.7,
+"away_r_coach": 7,
+"home_formation": "4-3-3",
+"away_formation": "4-4-1-1",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"102106": {
+"G": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 982855,
+"title": "دحمان",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/9691725175443.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/982855/Aymen-Dahmen",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 915756211,
+"title": "محمد",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17816264255542.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/915756211/Mohamed-Amine-Ben-Ali",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102106,
+"player": {
+"row_id": 9873554145,
+"title": "حبشية",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17816264058443.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/9873554145/Youssef-Habchia",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "8.4",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102106,
+"player": {
+"row_id": 896871,
+"title": "مونديكو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/8021692204557.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/896871/Kévin-Mondeko",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102106,
+"player": {
+"row_id": 525488,
+"title": "المثلوثي",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/5791711225423.png",
+"age": 34,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/525488/Hamza-Mathlouthi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 525489,
+"title": "معلول",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17915807027298.png",
+"age": 36,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/525489/Ali-Maâloul",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.7",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102106,
+"player": {
+"row_id": 884874,
+"title": "مبي",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17977193066445.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/884874/Jacques-Mbé",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102106,
+"player": {
+"row_id": 2510036761,
+"title": "الطرابلسي",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17816264331813.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/2510036761/Mohamed-Trabelsi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102106,
+"player": {
+"row_id": 596172348,
+"title": "ديارا",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17729030424037.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/596172348/Boua-Diarra",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 847341,
+"title": "الصغير",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17816259257196.png",
+"age": 31,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/847341/Ghaith-Sghaier",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 1510378,
+"title": "لوليندو",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/1431709214342.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1510378/Josna-Loulendo",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"102105": {
+"D": {
+"1": {
+"team_id": 102105,
+"player": {
+"row_id": 1695996,
+"title": "الجبالي",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/2801758729489.png",
+"age": 25,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1695996/Oussama-Jebali",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102105,
+"player": {
+"row_id": 9270436815,
+"title": "كشيش",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/17880815458626.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/9270436815/Mohamed-Amine-Kechiche",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102105,
+"player": {
+"row_id": 1421509,
+"title": "البحري",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17880812715684.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1421509/Oussama-Bahri",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": 1,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102105,
+"player": {
+"row_id": 2328036752,
+"title": "الشاوش",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17880814104909.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/2328036752/Mohamed-Aziz-Chaouch",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 102105,
+"player": {
+"row_id": 973212,
+"title": "الخلوي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/9661758729587.png",
+"age": 35,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/973212/Mohamed-Amine-Khaloui",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102105,
+"player": {
+"row_id": 3450365393,
+"title": "أديجو",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17880815048286.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/3450365393/Ojonugwa-Adejoh",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102105,
+"player": {
+"row_id": 1118902,
+"title": "عيفية",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/191692204358.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1118902/Firas-Iffia",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 102105,
+"player": {
+"row_id": 1580412,
+"title": "حمروني",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17816270063360.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1580412/Mohamed-Rayane-Hamrouni",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102105,
+"player": {
+"row_id": 1162565396,
+"title": "قاسمي",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/3111762093816.png",
+"age": null,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1162565396/Abdelkader-Gasmi",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102105,
+"player": {
+"row_id": 528558081,
+"title": "ماني",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17880812484436.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/528558081/Nour-Mani",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 102105,
+"player": {
+"row_id": 1694353,
+"title": "بن شريفية",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17880815752193.png",
+"age": 30,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1694353/Hamza-Ben-Cherifia",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"102106": {
+"sub": [
+{
+"team_id": 102106,
+"player": {
+"row_id": 1121674,
+"title": "الحلاوي",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17816271717210.png",
+"age": 37,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1121674/Abdessalem-Hallaoui",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1054359,
+"title": "المهذبي",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/4811738164361.png",
+"age": 33,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1054359/Mohamed-Salah-Mhadhebi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 62,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1510378,
+"title": "لوليندو",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/1431709214342.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1510378/Josna-Loulendo",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+}
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 8578859909,
+"title": "عقيد",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/7821760880371.png",
+"age": 18,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/8578859909/Abdessalem-Akid",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 5458365340,
+"title": "شعبان",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17660536409891.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/5458365340/Rayen-Chaaben",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 8460754144,
+"title": "العايدي",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17816264648395.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/8460754144/Mohamed-Amine-Aidi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1719273,
+"title": "ترايعي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17810964604431.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1719273/Louay-Trayi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 70,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 2510036761,
+"title": "الطرابلسي",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17816264331813.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/2510036761/Mohamed-Trabelsi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+}
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 888781204,
+"title": "بن نصير",
+"player_number": 35,
+"image": "https://imgs.ysscores.com/player/64/17874099404677.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/888781204/Mohamed-Amine-Ben-Ncir",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 814466449,
+"title": "أوجبولي",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17816264762575.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/814466449/Emmanuel-Ogbole",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 62,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 596172348,
+"title": "ديارا",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17729030424037.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/596172348/Boua-Diarra",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+}
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1328313,
+"title": "موتيابا",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17816265037232.png",
+"age": 21,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1328313/Travis-Mutyaba",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"102105": {
+"sub": [
+{
+"team_id": 102105,
+"player": {
+"row_id": 815087,
+"title": "العمراني",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/4601739550093.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/815087/Ameur-El-Omrani",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102105,
+"player": {
+"row_id": 1242650,
+"title": "خلفة",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/921729435457.png",
+"age": 30,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1242650/Kouni-Khalfa",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 58,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1162565396,
+"title": "قاسمي",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/3111762093816.png",
+"age": null,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1162565396/Abdelkader-Gasmi",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+}
+},
+{
+"team_id": 102105,
+"player": {
+"row_id": 179581663,
+"title": "بن بريك",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17969067663303.png",
+"age": 23,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/179581663/Mohamed-Amine-Ben-Braiek",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102105,
+"player": {
+"row_id": 1097022100,
+"title": "داو",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/6461695394633.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1097022100/Youssouf-Dao",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102105,
+"player": {
+"row_id": 2435836763,
+"title": "الطرايدي",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17660551869981.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/2435836763/Mohamed-Aziz-Traidi",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102105,
+"player": {
+"row_id": 5046136764,
+"title": "عمر",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/2881717251634.png",
+"age": 24,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/5046136764/Amor-Traidi",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 80,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 3450365393,
+"title": "أديجو",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17880815048286.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/3450365393/Ojonugwa-Adejoh",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+}
+},
+{
+"team_id": 102105,
+"player": {
+"row_id": 5123347843,
+"title": "معشي",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17765174051306.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/5123347843/Koussay-Maacha",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 59,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 973212,
+"title": "الخلوي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/9661758729587.png",
+"age": 35,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/973212/Mohamed-Amine-Khaloui",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+}
+},
+{
+"team_id": 102105,
+"player": {
+"row_id": 7679292340,
+"title": "الماجري",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 19,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/7679292340/Oussama-Mejri",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102105,
+"player": {
+"row_id": 8830636686,
+"title": "بن حميدة",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17880815569415.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/8830636686/Amanallah-Ben-Hamida",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1580412,
+"title": "حمروني",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17816270063360.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1580412/Mohamed-Rayane-Hamrouni",
+"team": {
+"row_id": 102105,
+"title": "المرسى",
+"short_title": "المرسى",
+"full_title": "مستقبل بالمرسى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4311753401308.png",
+"link": "https://www.ysscores.com/ar/team/102105/AS-Marsa"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"102106": [
+{
+"team_id": 102106,
+"player": {
+"row_id": 2440636848,
+"title": "محمد العبسي",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17816264433361.png",
+"age": 22,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/2440636848/Mohamed-Absi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1306085,
+"title": "مؤمن رحماني",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17816300481469.png",
+"age": 27,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1306085/Noomen-Rahmani",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كسر في القدم"
+},
+{
+"label": "العودة المتوقعة",
+"value": "شهران"
+}
+]
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1521308,
+"title": "هشام بكار",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/2541692794958.png",
+"age": 25,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1521308/Hichem-Baccar",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "التواء الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "3 أشهر"
+}
+]
+}
+]
+}
+}

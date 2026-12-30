@@ -1,0 +1,2050 @@
+{
+"info": {
+"home_team": 101745,
+"away_team": 101667,
+"home_coach": {
+"id": 1821936,
+"title": "سامي قمصان",
+"image": "https://imgs.ysscores.com/coach/48/6441760718453.png",
+"link": "https://www.ysscores.com/ar/coach/1821936/Samy-Komsan"
+},
+"away_coach": {
+"id": 2464965,
+"title": "فيليبي نزانزا",
+"image": "https://imgs.ysscores.com/coach/48/17959663265615.png",
+"link": "https://www.ysscores.com/ar/coach/2464965/Filipe-Nzanza"
+},
+"home_r_coach": 7.1,
+"away_r_coach": 6.4,
+"home_formation": "4-2-3-1",
+"away_formation": "4-4-2",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"101745": {
+"G": {
+"1": {
+"team_id": 101745,
+"player": {
+"row_id": 1228546,
+"title": "شوبير",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17810393351985.png",
+"age": 26,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1228546/Oufa-Shobeir",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 101745,
+"player": {
+"row_id": 2941251499,
+"title": "توفيق",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17868332955075.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/2941251499/Tawfik-Mohamed",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101745,
+"player": {
+"row_id": 971617,
+"title": "داري",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17953007145851.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/971617/Achraf-Dari",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101745,
+"player": {
+"row_id": 533403,
+"title": "ياسر",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17964292314136.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/533403/Yasser-Ibrahim",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 101745,
+"player": {
+"row_id": 660213,
+"title": "هاني",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/9981758297515.png",
+"age": 30,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/660213/Mohamed-Hany",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.2",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 101745,
+"player": {
+"row_id": 1418549,
+"title": "عطية",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17984230431618.png",
+"age": 28,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1418549/Marwan-Ateya",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101745,
+"player": {
+"row_id": 1428455246,
+"title": "علي",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17834321106591.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1428455246/Ali-Mahmoud",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 101745,
+"player": {
+"row_id": 943666393,
+"title": "صلاح",
+"player_number": 39,
+"image": "https://imgs.ysscores.com/player/64/17946612171804.png",
+"age": 19,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/943666393/Mahmoud-Salah",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101745,
+"player": {
+"row_id": 1589641,
+"title": "الساعي",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17984228373716.png",
+"age": 23,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1589641/Omar-El-Saaiy",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101745,
+"player": {
+"row_id": 532766,
+"title": "زيزو",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17787201527013.png",
+"age": 30,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/532766/Zizo",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 101745,
+"player": {
+"row_id": 614003,
+"title": "بن شرقي",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/9471758297089.png",
+"age": 32,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/614003/Achraf-Bencharki",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "7.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"101667": {
+"G": {
+"1": {
+"team_id": 101667,
+"player": {
+"row_id": 8144291328,
+"title": "مبالا",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17959679445801.png",
+"age": 27,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/8144291328/Anselmo-Mbala",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 101667,
+"player": {
+"row_id": 5116091330,
+"title": "ميلتون",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17959678519639.png",
+"age": 23,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/5116091330/Milton",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101667,
+"player": {
+"row_id": 4346991331,
+"title": "كوكولا",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17959678355095.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/4346991331/Venâncio-Kukula",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101667,
+"player": {
+"row_id": 940162,
+"title": "كايتانو",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/2321722199745.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/940162/Bonifacio-Caetano",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.3",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 101667,
+"player": {
+"row_id": 898363948,
+"title": "مابيلي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17959678465002.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/898363948/Mabele",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 101667,
+"player": {
+"row_id": 433885190,
+"title": "مابيلسون",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17959677047735.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/433885190/Mabilson",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101667,
+"player": {
+"row_id": 2060389393,
+"title": "جاودينسيو",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17959678406568.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/2060389393/Axel-Gaudencio",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101667,
+"player": {
+"row_id": 938725,
+"title": "ماكايا",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/1631692204413.png",
+"age": 32,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/938725/Jose-Macaia",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 101667,
+"player": {
+"row_id": 1789948,
+"title": "فرنانديـنيو",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17903656546855.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1789948/Fernandinho",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 101667,
+"player": {
+"row_id": 6395049077,
+"title": "تشيبامبا",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/2131729609407.png",
+"age": 29,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/6395049077/Dago-Tshibamba",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101667,
+"player": {
+"row_id": 5579191345,
+"title": "باكسي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17964852409737.png",
+"age": 23,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/5579191345/Paxi",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"101745": {
+"sub": [
+{
+"team_id": 101745,
+"player": {
+"row_id": 546550,
+"title": "الشناوي",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17982428432982.png",
+"age": 38,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/546550/Mohamed-El-Shenawy",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 1272431,
+"title": "فؤاد",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17963458118934.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1272431/Karim-Fouad",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 75,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 2941251499,
+"title": "توفيق",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17868332955075.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/2941251499/Tawfik-Mohamed",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+}
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 1689130,
+"title": "مرعي",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17643528662494.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1689130/Yassin-Marei",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 956864,
+"title": "أكرم",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17946626836514.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/956864/Akram-Tawfik",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 72,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 614003,
+"title": "بن شرقي",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/9471758297089.png",
+"age": 32,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/614003/Achraf-Bencharki",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+}
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 979376,
+"title": "عاشور",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17985256773869.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/979376/Emam-Ashour",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 612516,
+"title": "طاهر",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17875122379198.png",
+"age": 29,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/612516/Taher-Mohamed",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "8.4",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 2,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 943666393,
+"title": "صلاح",
+"player_number": 39,
+"image": "https://imgs.ysscores.com/player/64/17946612171804.png",
+"age": 19,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/943666393/Mahmoud-Salah",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+}
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 613097,
+"title": "الشحات",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17798345506336.png",
+"age": 34,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/613097/Hussein-El-Shahat",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 85,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 532766,
+"title": "زيزو",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17787201527013.png",
+"age": 30,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/532766/Zizo",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+}
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 1819231,
+"title": "معوض",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17875139449872.png",
+"age": 20,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1819231/Omar-Moawad",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 482953192,
+"title": "أقطاي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17973825802992.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/482953192/Aqtay-Abdallah",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 72,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1428455246,
+"title": "علي",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17834321106591.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1428455246/Ali-Mahmoud",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+}
+}
+]
+},
+"101667": {
+"sub": [
+{
+"team_id": 101667,
+"player": {
+"row_id": 4459191338,
+"title": "نونو",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17959683601527.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/4459191338/Nuno",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 21,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 8144291328,
+"title": "مبالا",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17959679445801.png",
+"age": 27,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/8144291328/Anselmo-Mbala",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+}
+},
+{
+"team_id": 101667,
+"player": {
+"row_id": 1557049,
+"title": "كوستا",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/1391719898389.png",
+"age": 21,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1557049/Paulo-Costa",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101667,
+"player": {
+"row_id": 7315291341,
+"title": "ياندا",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17959669046120.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/7315291341/Calebi-Yanda",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 898363948,
+"title": "مابيلي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17959678465002.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/898363948/Mabele",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+}
+},
+{
+"team_id": 101667,
+"player": {
+"row_id": 2617491336,
+"title": "روبسون",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17959680413903.png",
+"age": 32,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/2617491336/Robson",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 68,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 938725,
+"title": "ماكايا",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/1631692204413.png",
+"age": 32,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/938725/Jose-Macaia",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+}
+},
+{
+"team_id": 101667,
+"player": {
+"row_id": 1803891342,
+"title": "كليفر",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17959668891774.png",
+"age": 22,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1803891342/Clíver",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101667,
+"player": {
+"row_id": 7652991337,
+"title": "سانتوس",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17959668999545.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/7652991337/Luciano-Santos",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101667,
+"player": {
+"row_id": 2301491339,
+"title": "بولايا",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17959669058443.png",
+"age": 30,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/2301491339/Felix-Bulaya",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 68,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 433885190,
+"title": "مابيلسون",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17959677047735.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/433885190/Mabilson",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+}
+},
+{
+"team_id": 101667,
+"player": {
+"row_id": 5280891346,
+"title": "كابيسا",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 25,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/5280891346/Enoque-José-Kabesa",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101667,
+"player": {
+"row_id": 5464591340,
+"title": "تومبي",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17959668908237.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/5464591340/Tombé",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 79,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 6395049077,
+"title": "تشيبامبا",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/2131729609407.png",
+"age": 29,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/6395049077/Dago-Tshibamba",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+}
+},
+{
+"team_id": 101667,
+"player": {
+"row_id": 8758791343,
+"title": "أسبيرينا",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17972873118552.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/8758791343/Aspirina",
+"team": {
+"row_id": 101667,
+"title": "أغوستو",
+"short_title": "أغوستو",
+"full_title": "بريميرو دي اوجوستو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9711692205843.png",
+"link": "https://www.ysscores.com/ar/team/101667/CD-1º-de-Agosto"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"101745": [
+{
+"team_id": 101745,
+"player": {
+"row_id": 1688836,
+"title": "محمد عبد الله",
+"player_number": 38,
+"image": "https://imgs.ysscores.com/player/64/17945804889533.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1688836/Mohamed-Abdallah",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "19/12/2026"
+}
+]
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 1333271,
+"title": "أحمد نبيل كوكا",
+"player_number": 36,
+"image": "https://imgs.ysscores.com/player/64/17973830867692.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1333271/Ahmed-Kouka",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الظهر"
+},
+{
+"label": "العودة المتوقعة",
+"value": "04/12/2026"
+}
+]
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 909908,
+"title": "يوسف بلعمري",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17947132064690.png",
+"age": 28,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/909908/Youssef-Belammari",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 1689406,
+"title": "عمرو الجزار",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/17876198419590.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1689406/Amr-El-Gazar",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الركبة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "09/07/2027"
+}
+]
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 1691814,
+"title": "أحمد خالد كباكا",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/17942134029233.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1691814/Kabaka",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 629981,
+"title": "محمد مجدي أفشة",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17964284822326.png",
+"age": 30,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/629981/Afsha",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 1689166,
+"title": "أحمد رضا",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17947122401739.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1689166/Ahmed-Reda",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": 5,
+"type_name": "قرار مدرب",
+"injury": []
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 1242166,
+"title": "كريم الدبيس",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17972019934778.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1242166/Karim-El-Debes",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": 5,
+"type_name": "قرار مدرب",
+"injury": []
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 535838,
+"title": "أحمد عيد",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17986218514965.png",
+"age": 25,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/535838/Ahmed-Eid",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": 5,
+"type_name": "قرار مدرب",
+"injury": []
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 1573351493,
+"title": "هادي رياض",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17986223492757.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1573351493/Hady-Reyad",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": 5,
+"type_name": "قرار مدرب",
+"injury": []
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 1334889,
+"title": "سفيان بنجديدة",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17810336625062.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1334889/Soufiane-Benjdida",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": 5,
+"type_name": "قرار مدرب",
+"injury": []
+},
+{
+"team_id": 101745,
+"player": {
+"row_id": 1229109,
+"title": "منصف بقرار",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17852374997606.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1229109/Mounsef-Bakrar",
+"team": {
+"row_id": 101745,
+"title": "الأهلي",
+"short_title": "الأهلي",
+"full_title": "الأهلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9591694714907.png",
+"link": "https://www.ysscores.com/ar/team/101745/Al-Ahly-FC"
+}
+},
+"type": 5,
+"type_name": "قرار مدرب",
+"injury": []
+}
+]
+}
+}

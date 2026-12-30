@@ -1,0 +1,1729 @@
+{
+"info": {
+"home_team": 102032,
+"away_team": 102043,
+"home_coach": {
+"id": 1669708,
+"title": "خورخي باكسياو",
+"image": "https://imgs.ysscores.com/coach/48/9801725011205.png",
+"link": "https://www.ysscores.com/ar/coach/1669708/Jorge-Paixão"
+},
+"away_coach": {
+"id": 1553830,
+"title": "أمين الكرمة",
+"image": "https://imgs.ysscores.com/coach/48/9941704388692.png",
+"link": "https://www.ysscores.com/ar/coach/1553830/Amine-El-Karma"
+},
+"home_r_coach": 6.8,
+"away_r_coach": 6.7,
+"home_formation": "4-1-2-3",
+"away_formation": "3-4-3",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"102032": {
+"G": {
+"1": {
+"team_id": 102032,
+"player": {
+"row_id": 422286,
+"title": "الزنيتي",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17724059764758.png",
+"age": 38,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/422286/Anas-Zniti",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 102032,
+"player": {
+"row_id": 1127819,
+"title": "المرسلي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17716360426280.png",
+"age": 28,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1127819/Saad-El-Morsli",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.4",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102032,
+"player": {
+"row_id": 3074529909,
+"title": "الجبلي",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17810335645055.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/3074529909/Driss-El-Jabali",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102032,
+"player": {
+"row_id": 9169321687,
+"title": "لخليفي",
+"player_number": 97,
+"image": "https://imgs.ysscores.com/player/64/17777500332469.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/9169321687/Ayoub-Lakhlifi",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102032,
+"player": {
+"row_id": 1601649326,
+"title": "لورغاز",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17803441032741.png",
+"age": 25,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1601649326/Ayoub-Lourhraz",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 102032,
+"player": {
+"row_id": 849544,
+"title": "كدرين",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/2201692793931.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/849544/Badr-Gaddarine",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 102032,
+"player": {
+"row_id": 4540481757,
+"title": "أعنان",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17922534319024.png",
+"age": 28,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/4540481757/Mohamed-Aanane",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102032,
+"player": {
+"row_id": 679068,
+"title": "الناجي",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17716396958717.png",
+"age": 36,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/679068/Larbi-Naji",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.9",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 102032,
+"player": {
+"row_id": 1274433,
+"title": "الجناتي",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17717192155838.png",
+"age": 27,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1274433/Hamza-El-Janati",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102032,
+"player": {
+"row_id": 1257567,
+"title": "بحرو",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17935573049927.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1257567/Zakaria-Bahrou",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102032,
+"player": {
+"row_id": 6630449162,
+"title": "زيناف",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17983124335655.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/6630449162/Mohamed-Zinaf",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"102043": {
+"G": {
+"1": {
+"team_id": 102043,
+"player": {
+"row_id": 1684756,
+"title": "شهاب",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/1361704660596.png",
+"age": 33,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1684756/Salaheddine-Chihab",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 102043,
+"player": {
+"row_id": 978400,
+"title": "خفيفي",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17718226338004.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/978400/Abdellah-Khafifi",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102043,
+"player": {
+"row_id": 1129286,
+"title": "الشباني",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/2851692204453.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1129286/Aymane-Chbani",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102043,
+"player": {
+"row_id": 1014983,
+"title": "كاليلا",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/6561719407875.png",
+"age": 28,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1014983/Diogo-Calila",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 102043,
+"player": {
+"row_id": 4206649156,
+"title": "أوهرو",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/7871724874709.png",
+"age": 24,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/4206649156/Marouane-Ouhrou",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102043,
+"player": {
+"row_id": 1405941,
+"title": "هرماش",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17810343337127.png",
+"age": 33,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1405941/Achraf-Harmach",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102043,
+"player": {
+"row_id": 521272,
+"title": "طاهيري",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/9451690996007.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/521272/Anas-Tahiri",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102043,
+"player": {
+"row_id": 6171624054,
+"title": "نور الدين",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17722314987015.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/6171624054/Oussama-Noureddine",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "5.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": 1,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 102043,
+"player": {
+"row_id": 1221159,
+"title": "تيتوس",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/1031717825140.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1221159/Devin-Titus",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102043,
+"player": {
+"row_id": 1685418,
+"title": "المهراوي",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/391729697968.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1685418/Anas-El-Mahraoui",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102043,
+"player": {
+"row_id": 8317059485,
+"title": "الجوج",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17717138237577.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/8317059485/Mounir-El-Gouje",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"102043": {
+"sub": [
+{
+"team_id": 102043,
+"player": {
+"row_id": 9628649260,
+"title": "الرحماني",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17810334573124.png",
+"age": 23,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/9628649260/Oussama-Errahmany",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102043,
+"player": {
+"row_id": 3860624755,
+"title": "آيت علال",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/411724868847.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/3860624755/Hamza-Ait-Allal",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 90,
+"substitute_plus": 4,
+"player_lineup": {
+"row_id": 1014983,
+"title": "كاليلا",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/6561719407875.png",
+"age": 28,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1014983/Diogo-Calila",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+}
+},
+{
+"team_id": 102043,
+"player": {
+"row_id": 7415847469,
+"title": "رحيلي",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/1311723045528.png",
+"age": 35,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/7415847469/Adil-Rhaili",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 88,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 978400,
+"title": "خفيفي",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17718226338004.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/978400/Abdellah-Khafifi",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+}
+},
+{
+"team_id": 102043,
+"player": {
+"row_id": 1379992,
+"title": "أفصال",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17935493222832.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1379992/Hamza-Afsal",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102043,
+"player": {
+"row_id": 1687522,
+"title": "كتيبة",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/1941724871060.png",
+"age": 20,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1687522/Mohamed-Amine-Katiba",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 90,
+"substitute_plus": 4,
+"player_lineup": {
+"row_id": 1221159,
+"title": "تيتوس",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/1031717825140.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1221159/Devin-Titus",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+}
+},
+{
+"team_id": 102043,
+"player": {
+"row_id": 6043763204,
+"title": "علوش",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/5681753891563.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/6043763204/Soulyman-Allouch",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102043,
+"player": {
+"row_id": 9290581756,
+"title": "حافيدي",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17905336398318.png",
+"age": 22,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/9290581756/Youssef-Hafidi",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 90,
+"substitute_plus": 4,
+"player_lineup": {
+"row_id": 1685418,
+"title": "المهراوي",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/391729697968.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1685418/Anas-El-Mahraoui",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+}
+},
+{
+"team_id": 102043,
+"player": {
+"row_id": 285382557,
+"title": "ويدراوغو",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17887295586365.png",
+"age": 19,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/285382557/Abdoul-Kabir-Ouédraogo",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102043,
+"player": {
+"row_id": 612267,
+"title": "إبايي",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/861754132691.png",
+"age": 31,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/612267/Christopher-Ibayi",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 67,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 521272,
+"title": "طاهيري",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/9451690996007.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/521272/Anas-Tahiri",
+"team": {
+"row_id": 102043,
+"title": "المغرب الفاسي",
+"short_title": "المغرب الفاسي",
+"full_title": "المغرب الفاسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17869850204497.png",
+"link": "https://www.ysscores.com/ar/team/102043/MAS-Fès"
+}
+}
+}
+]
+},
+"102032": {
+"sub": [
+{
+"team_id": 102032,
+"player": {
+"row_id": 786755668,
+"title": "سفيان طاهر",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/3701739028000.png",
+"age": 22,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/786755668/Soufiane-Taher",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102032,
+"player": {
+"row_id": 1528080,
+"title": "أونانا",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/4551759673785.png",
+"age": 26,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1528080/Willy-Onana",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102032,
+"player": {
+"row_id": 1606049252,
+"title": "ضاوي",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17716320187792.png",
+"age": 31,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1606049252/Oussama-Daoui",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102032,
+"player": {
+"row_id": 1681982,
+"title": "رازقو",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/6741729701236.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1681982/Taoufik-Razko",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 83,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 849544,
+"title": "كدرين",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/2201692793931.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/849544/Badr-Gaddarine",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+}
+},
+{
+"team_id": 102032,
+"player": {
+"row_id": 1414696,
+"title": "نوادر",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/9491692793934.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1414696/Anass-Nouader",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102032,
+"player": {
+"row_id": 760308,
+"title": "الواسطي",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/9641708622587.png",
+"age": 31,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/760308/Hamza-Elowasti",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 83,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1274433,
+"title": "الجناتي",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17717192155838.png",
+"age": 27,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1274433/Hamza-El-Janati",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+}
+},
+{
+"team_id": 102032,
+"player": {
+"row_id": 1256475,
+"title": "بن قطيب",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17716405979392.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1256475/Ismael-Benktib",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 63,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 4540481757,
+"title": "أعنان",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17922534319024.png",
+"age": 28,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/4540481757/Mohamed-Aanane",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+}
+},
+{
+"team_id": 102032,
+"player": {
+"row_id": 895683829,
+"title": "ميلودي",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17940862834847.png",
+"age": 17,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/895683829/Yassine-Miloudi",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 63,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 6630449162,
+"title": "زيناف",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17983124335655.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/6630449162/Mohamed-Zinaf",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+}
+},
+{
+"team_id": 102032,
+"player": {
+"row_id": 1106875,
+"title": "كنادو",
+"player_number": 45,
+"image": "https://imgs.ysscores.com/player/64/7251692204452.png",
+"age": 32,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1106875/Joseph-Guédé-Gnadou",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 83,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1257567,
+"title": "بحرو",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17935573049927.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1257567/Zakaria-Bahrou",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"102032": [
+{
+"team_id": 102032,
+"player": {
+"row_id": 1131923,
+"title": "محمد زريدة",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/5711692793954.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1131923/Mohamed-Zrida",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "آلام في الركبة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+},
+{
+"team_id": 102032,
+"player": {
+"row_id": 1238132,
+"title": "كريم البوناجات",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17716318569572.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1238132/Karim-El-Bounagate",
+"team": {
+"row_id": 102032,
+"title": "النادي المكناسي",
+"short_title": "النادي المكناسي",
+"full_title": "النادي المكناسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7251723745165.png",
+"link": "https://www.ysscores.com/ar/team/102032/COD-Meknès"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+}
+]
+}
+}

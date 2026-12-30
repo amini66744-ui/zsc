@@ -1,0 +1,1828 @@
+{
+"info": {
+"home_team": 517894,
+"away_team": 289696,
+"home_coach": {
+"id": 1622891,
+"title": "رولاني موكوينا",
+"image": "https://imgs.ysscores.com/coach/48/7471720705760.png",
+"link": "https://www.ysscores.com/ar/coach/1622891/Rulani-Mokwena"
+},
+"away_coach": {
+"id": 2440614,
+"title": "هاني عبد الباقي",
+"image": "https://imgs.ysscores.com/coach/48/17931336847157.png",
+"link": "https://www.ysscores.com/ar/coach/2440614/Hany-Abdelbaki"
+},
+"home_r_coach": 7.1,
+"away_r_coach": 6.5,
+"home_formation": "4-2-3-1",
+"away_formation": "4-3-3",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"517894": {
+"D": {
+"1": {
+"team_id": 517894,
+"player": {
+"row_id": 560416,
+"title": "حافظ",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17877068351818.png",
+"age": 30,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/560416/Karim-Hafez",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 517894,
+"player": {
+"row_id": 899201,
+"title": "مرعي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17971979392289.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/899201/Mahmoud-Marei",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 517894,
+"player": {
+"row_id": 614656,
+"title": "سامي",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17971977132792.png",
+"age": 34,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/614656/Ahmed-Samy",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 517894,
+"player": {
+"row_id": 825009,
+"title": "الشيبي",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17875143965303.png",
+"age": 33,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/825009/Mohamed-Chibi",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 517894,
+"player": {
+"row_id": 1291391,
+"title": "صابر",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17945234711968.png",
+"age": 25,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1291391/Mahmoud-Saber",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 517894,
+"player": {
+"row_id": 906944,
+"title": "لاشين",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17944875355262.png",
+"age": 30,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/906944/Mohanad-Lasheen",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 517894,
+"player": {
+"row_id": 1823348,
+"title": "الفاخوري",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17705730373722.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1823348/Odeh-Fakhoury",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 517894,
+"player": {
+"row_id": 847521,
+"title": "ماهر",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17945224059634.png",
+"age": 29,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/847521/Nasser-Maher",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.8",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 517894,
+"player": {
+"row_id": 544592,
+"title": "فتحي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17876160266924.png",
+"age": 32,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/544592/Mostafa-Fathi",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "8.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 517894,
+"player": {
+"row_id": 543387,
+"title": "أوباما",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17945241504497.png",
+"age": 31,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/543387/Youssef-Obama",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "8.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 517894,
+"player": {
+"row_id": 297554,
+"title": "الشناوي",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17945255023624.png",
+"age": 35,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/297554/Ahmed-El-Shenawy",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"289696": {
+"G": {
+"1": {
+"team_id": 289696,
+"player": {
+"row_id": 1610988285,
+"title": "حسن",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 22,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1610988285/Hossam-Hassan-GK",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "8.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 289696,
+"player": {
+"row_id": 817245,
+"title": "زيزو",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/1591694625241.png",
+"age": 32,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/817245/Zizo",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 289696,
+"player": {
+"row_id": 5304284283,
+"title": "سمير",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17942564986430.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/5304284283/Mohamed-Samir",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 289696,
+"player": {
+"row_id": 954369162,
+"title": "مكي",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/954369162/Mekky",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 289696,
+"player": {
+"row_id": 5636219532,
+"title": "رمضان",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/7551694634873.png",
+"age": 36,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/5636219532/Nader-Ramadan",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 289696,
+"player": {
+"row_id": 139459028,
+"title": "محمود",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/139459028/Metwally-Mahmoud",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 289696,
+"player": {
+"row_id": 4612770301,
+"title": "رزق",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 33,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/4612770301/Mohamed-Rizk",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 289696,
+"player": {
+"row_id": 4422170305,
+"title": "كيامباددي",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17853244617697.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/4422170305/Allan-Kyambadde",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 289696,
+"player": {
+"row_id": 1496970308,
+"title": "كشلط",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 32,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1496970308/Mahmoud-Kashlat",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 289696,
+"player": {
+"row_id": 626051425,
+"title": "العربي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17682267604959.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/626051425/Mohamed-El-Araby",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 289696,
+"player": {
+"row_id": 366265664,
+"title": "محمد أبو الحمد",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/no_player.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/366265664/Mohamed-Abu-Al-Hamad",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"517894": {
+"sub": [
+{
+"team_id": 517894,
+"player": {
+"row_id": 1272430,
+"title": "جاد",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17983186784601.png",
+"age": 28,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1272430/Mahmoud-Gad",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 517894,
+"player": {
+"row_id": 6240619468,
+"title": "عوض",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17961645053872.png",
+"age": 23,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/6240619468/Khaled-Awad",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 77,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 560416,
+"title": "حافظ",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17877068351818.png",
+"age": 30,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/560416/Karim-Hafez",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+}
+},
+{
+"team_id": 517894,
+"player": {
+"row_id": 4007519543,
+"title": "العسقلاني",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/17961177465505.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/4007519543/Eyad-El-Askalany",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 517894,
+"player": {
+"row_id": 1648712,
+"title": "حمدان",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17734093458392.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1648712/Hamed-Hamdan",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 825009,
+"title": "الشيبي",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17875143965303.png",
+"age": 33,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/825009/Mohamed-Chibi",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+}
+},
+{
+"team_id": 517894,
+"player": {
+"row_id": 1227361,
+"title": "عبد القادر",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17945693217920.png",
+"age": 27,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1227361/Ahmed-Abdelkader",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 61,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1823348,
+"title": "الفاخوري",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17705730373722.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1823348/Odeh-Fakhoury",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+}
+},
+{
+"team_id": 517894,
+"player": {
+"row_id": 222757082,
+"title": "حاتم",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/17875150164159.png",
+"age": 19,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/222757082/Khaled-Hatem",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 517894,
+"player": {
+"row_id": 2736819669,
+"title": "فوزي",
+"player_number": 35,
+"image": "https://imgs.ysscores.com/player/64/17874144495594.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/2736819669/Ahmed-Fawzi",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 517894,
+"player": {
+"row_id": 1013014,
+"title": "مجدي",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17945239473697.png",
+"age": 29,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1013014/Abdelrahman-Magdi",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 77,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 544592,
+"title": "فتحي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17876160266924.png",
+"age": 32,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/544592/Mostafa-Fathi",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+}
+},
+{
+"team_id": 517894,
+"player": {
+"row_id": 1510391,
+"title": "قطة",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17974910684852.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1510391/Otta",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 77,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 847521,
+"title": "ماهر",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17945224059634.png",
+"age": 29,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/847521/Nasser-Maher",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+}
+}
+]
+},
+"289696": {
+"sub": [
+{
+"team_id": 289696,
+"player": {
+"row_id": 8172688232,
+"title": "جنش",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/8172688232/Mohamed-Genesh",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 289696,
+"player": {
+"row_id": 3807788233,
+"title": "محمود",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/3807788233/Ali-Mahmoud",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 289696,
+"player": {
+"row_id": 5533788233,
+"title": "إبراهيم",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17940828992028.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/5533788233/Moataz-Ibrahim",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 66,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 5636219532,
+"title": "رمضان",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/7551694634873.png",
+"age": 36,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/5636219532/Nader-Ramadan",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+}
+},
+{
+"team_id": 289696,
+"player": {
+"row_id": 294458381,
+"title": "طه نادي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 30,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/294458381/Taha-Nadi",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 289696,
+"player": {
+"row_id": 3801121660,
+"title": "حسام",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/2131695226349.png",
+"age": 34,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/3801121660/Hossam-Hassan",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 66,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 4612770301,
+"title": "رزق",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 33,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/4612770301/Mohamed-Rizk",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+}
+},
+{
+"team_id": 289696,
+"player": {
+"row_id": 3476548741,
+"title": "الساعي",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 23,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/3476548741/Mohab-El-Saaiy",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 85,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 626051425,
+"title": "العربي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17682267604959.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/626051425/Mohamed-El-Araby",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+}
+},
+{
+"team_id": 289696,
+"player": {
+"row_id": 4235620190,
+"title": "الناصر",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/5751694784836.png",
+"age": 30,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/4235620190/Abdelnaser-Mohamed",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 85,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 817245,
+"title": "زيزو",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/1591694625241.png",
+"age": 32,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/817245/Zizo",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+}
+},
+{
+"team_id": 289696,
+"player": {
+"row_id": 386485121,
+"title": "فتحي محمود",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/386485121/Fathi-Mahmoud",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 289696,
+"player": {
+"row_id": 4842188233,
+"title": "بن زغادة",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 25,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/4842188233/Mohamed-Amine-Ben-Zaghada",
+"team": {
+"row_id": 90414392,
+"title": "بن عروس",
+"short_title": "بن عروس",
+"full_title": "سبورتينغ بن عروس",
+"status": 0,
+"image": "https://imgs.ysscores.com/teams/64/8101746908816.png",
+"link": "javascript:void(0)"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 366265664,
+"title": "محمد أبو الحمد",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/no_player.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/366265664/Mohamed-Abu-Al-Hamad",
+"team": {
+"row_id": 289696,
+"title": "الداخلية",
+"short_title": "الداخلية",
+"full_title": "الداخلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881694082064.png",
+"link": "https://www.ysscores.com/ar/team/289696/El-Dakhlia-SC"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"517894": [
+{
+"team_id": 517894,
+"player": {
+"row_id": 1210929,
+"title": "نذير بن بوعلي",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/2921696041748.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1210929/Nadhir-Benbouali",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 517894,
+"player": {
+"row_id": 535601,
+"title": "أحمد توفيق",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17961639628938.png",
+"age": 35,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/535601/Ahmed-Tawfik",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 517894,
+"player": {
+"row_id": 1227663,
+"title": "أسامة جلال",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17913385756105.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1227663/Osama-Galal",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كسر في القدم"
+},
+{
+"label": "العودة المتوقعة",
+"value": "10/02/2027"
+}
+]
+},
+{
+"team_id": 517894,
+"player": {
+"row_id": 1572066,
+"title": "محمود زلاكة",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17983834943373.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1572066/Zalaka",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 517894,
+"player": {
+"row_id": 1426403,
+"title": "مصطفى زيكو",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17939971833330.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1426403/Mostafa-Ziko",
+"team": {
+"row_id": 517894,
+"title": "بيراميدز",
+"short_title": "بيراميدز",
+"full_title": "بيراميدز",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5771692283569.png",
+"link": "https://www.ysscores.com/ar/team/517894/Pyramids-FC"
+}
+},
+"type": 4,
+"type_name": "موقوف",
+"injury": []
+}
+]
+}
+}

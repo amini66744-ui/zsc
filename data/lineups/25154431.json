@@ -1,0 +1,912 @@
+{
+"info": {
+"home_team": 102050,
+"away_team": 102035,
+"home_coach": {
+"id": 1553836,
+"title": "نصر الدين نابي",
+"image": "https://imgs.ysscores.com/coach/48/9881704400288.png",
+"link": "https://www.ysscores.com/ar/coach/1553836/Nasreddine-Nabi"
+},
+"away_coach": {
+"id": 1089731,
+"title": "بيدرو جونسالفيس",
+"image": "https://imgs.ysscores.com/coach/48/6141705273578.png",
+"link": "https://www.ysscores.com/ar/coach/1089731/Pedro-Soares-Gonçalves"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "4-2-3-1",
+"away_formation": "4-2-3-1",
+"type_formation": 2,
+"match_status": 0
+},
+"lineup": {
+"102050": {
+"D": {
+"1": {
+"team_id": 102050,
+"player": {
+"row_id": 903233,
+"title": "عطية الله",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17955282052953.png",
+"age": 31,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/903233/Yahia-Attiyat-Allah",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102050,
+"player": {
+"row_id": 1497831,
+"title": "مصدق",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17724043018618.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1497831/Sallah-Moussaddaq",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102050,
+"player": {
+"row_id": 505873,
+"title": "دايو",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/4341692793969.png",
+"age": 35,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/505873/Issoufou-Dayo",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102050,
+"player": {
+"row_id": 1687433,
+"title": "مفيد",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17724041341813.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1687433/Mohamed-Moufid",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 102050,
+"player": {
+"row_id": 884182,
+"title": "جبران",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17827532217718.png",
+"age": 35,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/884182/Yahya-Jabrane",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102050,
+"player": {
+"row_id": 7103565320,
+"title": "خلوفي",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17810263688179.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/7103565320/Adil-Khalloufi",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 102050,
+"player": {
+"row_id": 898053,
+"title": "الحسوني",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17695100232820.png",
+"age": 31,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/898053/Aymane-El-Hassouni",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102050,
+"player": {
+"row_id": 1482145,
+"title": "الزمراوي",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17945281857861.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1482145/Oussama-Zemraoui",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102050,
+"player": {
+"row_id": 215483833,
+"title": "حماني",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17904531145332.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/215483833/Haitam-Hamani",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 102050,
+"player": {
+"row_id": 600513,
+"title": "جانفولا",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/6111695076246.png",
+"age": 30,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/600513/Silvere-Ganvoula",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 102050,
+"player": {
+"row_id": 1499520,
+"title": "غنيمي",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/7541720881912.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1499520/Rachid-Ghanimi",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"102035": {
+"D": {
+"1": {
+"team_id": 102035,
+"player": {
+"row_id": 859056,
+"title": "كارنيرو",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/2341692204421.png",
+"age": 31,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/859056/Tó-Carneiro",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102035,
+"player": {
+"row_id": 1352649394,
+"title": "ميندي",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/5221729435594.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1352649394/Fallou-Mendy",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102035,
+"player": {
+"row_id": 1257566,
+"title": "مرموق",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/17822300713390.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1257566/Nabil-Marmouk",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102035,
+"player": {
+"row_id": 1924622892,
+"title": "لقماني",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17717190961502.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1924622892/Nadir-Lougmani",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 102035,
+"player": {
+"row_id": 1007711,
+"title": "باش",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/6161724684769.png",
+"age": 28,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1007711/Anas-Bach",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102035,
+"player": {
+"row_id": 4588322903,
+"title": "دراك",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/511704399243.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/4588322903/Zineddine-Derrag",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 102035,
+"player": {
+"row_id": 809505,
+"title": "حمودان",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/341702760018.png",
+"age": 35,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/809505/Ahmed-Hammoudan",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102035,
+"player": {
+"row_id": 650209,
+"title": "ندوكيت",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/6601753208253.png",
+"age": 28,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/650209/Merveil-Ndockyt",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102035,
+"player": {
+"row_id": 1172403,
+"title": "حدراف",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/8991704400099.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1172403/Abdelfettah-Hadraf",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 102035,
+"player": {
+"row_id": 1794151,
+"title": "كيتامبالا",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/5491732307285.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1794151/Jephte-Kitambala",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 102035,
+"player": {
+"row_id": 885288,
+"title": "التغناوتي",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/6191724871520.png",
+"age": 30,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/885288/Ahmed-Reda-Tagnaouti",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"lineup_injureds": {
+"102050": [
+{
+"team_id": 102050,
+"player": {
+"row_id": 2277288,
+"title": "جونيور أولوغبادي",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/17903656426151.png",
+"age": 20,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/2277288/Junior-Olugbade",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "12/01/2027"
+}
+]
+},
+{
+"team_id": 102050,
+"player": {
+"row_id": 1687457,
+"title": "أحمد غيلوف",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/9021729883995.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1687457/Ahmed-Rhailouf",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الركبة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+]
+}
+}

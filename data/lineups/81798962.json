@@ -1,0 +1,1707 @@
+{
+"info": {
+"home_team": 102049,
+"away_team": 316657,
+"home_coach": {
+"id": 1909043,
+"title": "عبد الكريم جيناني",
+"image": "https://imgs.ysscores.com/coach/48/17733463176745.png",
+"link": "https://www.ysscores.com/ar/coach/1909043/Abdelkrim-Jinani"
+},
+"away_coach": {
+"id": 1553803,
+"title": "عبد الحق بن شيخة",
+"image": "https://imgs.ysscores.com/coach/48/9241695396702.png",
+"link": "https://www.ysscores.com/ar/coach/1553803/Abdelhak-Benchikha"
+},
+"home_r_coach": 7.1,
+"away_r_coach": 6.6,
+"home_formation": "4-2-3-1",
+"away_formation": "4-2-3-1",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"102049": {
+"G": {
+"1": {
+"team_id": 102049,
+"player": {
+"row_id": 1687452,
+"title": "الحرار",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17718224232618.png",
+"age": 26,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1687452/El-Mehdi-Al-Harrar",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "8.1",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 102049,
+"player": {
+"row_id": 1033124,
+"title": "مقدم",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17718223656131.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1033124/Ismail-Mokadem",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 1,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102049,
+"player": {
+"row_id": 1520090,
+"title": "العراسي",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17938305211181.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1520090/Bouchaib-Arrassi",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102049,
+"player": {
+"row_id": 1012194,
+"title": "بولاكسوت",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17718222617159.png",
+"age": 28,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1012194/Mohamed-Boulacsout",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102049,
+"player": {
+"row_id": 898054,
+"title": "العملود",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17810287273891.png",
+"age": 32,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/898054/Ayoub-El-Amloud",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "8.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 102049,
+"player": {
+"row_id": 942074,
+"title": "مكعازي",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/5731704291669.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/942074/Mohamed-Al-Makahasi",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102049,
+"player": {
+"row_id": 1059129,
+"title": "شرارة",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/7501722372726.png",
+"age": 29,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1059129/Mohammad-Abu-Zrayq",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 102049,
+"player": {
+"row_id": 614062,
+"title": "النفاتي",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/7301702758965.png",
+"age": 32,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/614062/Adam-Ennaffati",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102049,
+"player": {
+"row_id": 803027,
+"title": "برقوق",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17810288617041.png",
+"age": 28,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/803027/Aymen-Barkok",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102049,
+"player": {
+"row_id": 1097610,
+"title": "خافي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/1971692204452.png",
+"age": 31,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1097610/Ismail-Khafi",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 102049,
+"player": {
+"row_id": 1194484,
+"title": "أويووسي",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/17718167578985.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1194484/Mathias-Oyewusi",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"316657": {
+"D": {
+"1": {
+"team_id": 316657,
+"player": {
+"row_id": 1425698,
+"title": "لعزيري",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17983945888044.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1425698/Achraf-Laâziri",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 316657,
+"player": {
+"row_id": 1433901,
+"title": "الودغيري",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/9801692793906.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1433901/Bilal-El-Ouadghiri",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 316657,
+"player": {
+"row_id": 5423349174,
+"title": "الوهابي",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17955330825079.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/5423349174/Akram-El-Wahabi",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 316657,
+"player": {
+"row_id": 1126732,
+"title": "كياني",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17723211259559.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1126732/Zakaria-Kiani",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.6",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 316657,
+"player": {
+"row_id": 938391,
+"title": "موهوتسيوا",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17941714215640.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/938391/Gape-Edwin-Mohutsiwa",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 316657,
+"player": {
+"row_id": 1230606,
+"title": "سار",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17815335245414.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1230606/Babacar-Sarr",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 316657,
+"player": {
+"row_id": 8823822042,
+"title": "أحناش",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17983945913187.png",
+"age": 31,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/8823822042/Soufyan-Ahannach",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 316657,
+"player": {
+"row_id": 1505358685,
+"title": "ديانغ",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17909719814027.png",
+"age": 21,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1505358685/Ibrahima-Dieng",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 316657,
+"player": {
+"row_id": 1340502,
+"title": "النجاري",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/2731728771632.png",
+"age": 30,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1340502/Younes-Najari",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 316657,
+"player": {
+"row_id": 5171021691,
+"title": "البلالي",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17941714879555.png",
+"age": 28,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/5171021691/Ennaama-El-Bellali",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 316657,
+"player": {
+"row_id": 5579523604,
+"title": "أبير",
+"player_number": 61,
+"image": "https://imgs.ysscores.com/player/64/391713641410.png",
+"age": 28,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/5579523604/Badreddine-Abyir",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"102049": {
+"sub": [
+{
+"team_id": 102049,
+"player": {
+"row_id": 1523481,
+"title": "زبير",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17959473635878.png",
+"age": 24,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1523481/Yassine-Zoubir",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102049,
+"player": {
+"row_id": 1687477,
+"title": "زيداني",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17955261371200.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1687477/Ishak-Zidani",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102049,
+"player": {
+"row_id": 1714020,
+"title": "يونس",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17958912939253.png",
+"age": 26,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1714020/Youness-Dahmani",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 53,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1059129,
+"title": "شرارة",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/7501722372726.png",
+"age": 29,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1059129/Mohammad-Abu-Zrayq",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+}
+},
+{
+"team_id": 102049,
+"player": {
+"row_id": 9100520012,
+"title": "بانون",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17718166482210.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/9100520012/Badr-Benoun",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102049,
+"player": {
+"row_id": 297473735,
+"title": "إيكويز",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17717981521841.png",
+"age": 18,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/297473735/Yahya-Iguiz",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102049,
+"player": {
+"row_id": 8625763202,
+"title": "الشرايبي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17718165372590.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/8625763202/Othmane-Chraibi",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 85,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 614062,
+"title": "النفاتي",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/7301702758965.png",
+"age": 32,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/614062/Adam-Ennaffati",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+}
+},
+{
+"team_id": 102049,
+"player": {
+"row_id": 6100077946,
+"title": "بالطيب",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17848186816401.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/6100077946/Adel-Bettaieb",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 69,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1097610,
+"title": "خافي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/1971692204452.png",
+"age": 31,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1097610/Ismail-Khafi",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+}
+},
+{
+"team_id": 102049,
+"player": {
+"row_id": 862617,
+"title": "خماس",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17718225132436.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/862617/Amine-Khammas",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 85,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1012194,
+"title": "بولاكسوت",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17718222617159.png",
+"age": 28,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1012194/Mohamed-Boulacsout",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+}
+},
+{
+"team_id": 102049,
+"player": {
+"row_id": 2994981752,
+"title": "أغبيكبورنو",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17958914677911.png",
+"age": 28,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/2994981752/Michael-Agbekpornu",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 53,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 942074,
+"title": "مكعازي",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/5731704291669.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/942074/Mohamed-Al-Makahasi",
+"team": {
+"row_id": 102049,
+"title": "الرجاء الرياضي",
+"short_title": "الرجاء الرياضي",
+"full_title": "الرجاء الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6421692794445.png",
+"link": "https://www.ysscores.com/ar/team/102049/Raja-Club-Athletic"
+}
+}
+}
+]
+},
+"316657": {
+"sub": [
+{
+"team_id": 316657,
+"player": {
+"row_id": 1522548,
+"title": "الملياني",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17774125483834.png",
+"age": 21,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1522548/Reda-El-Meliani",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 316657,
+"player": {
+"row_id": 970146,
+"title": "باركولا",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/1151742658421.png",
+"age": 27,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/970146/Malcolm-Barcola",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 316657,
+"player": {
+"row_id": 1497832,
+"title": "المودن",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17983945896829.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1497832/Hamza-El-Moudene",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 76,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 938391,
+"title": "موهوتسيوا",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17941714215640.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/938391/Gape-Edwin-Mohutsiwa",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+}
+},
+{
+"team_id": 316657,
+"player": {
+"row_id": 604546,
+"title": "لمرابط",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17723211868872.png",
+"age": 33,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/604546/Anass-Lamrabat",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 316657,
+"player": {
+"row_id": 1183467,
+"title": "الصديقي",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17909720304812.png",
+"age": 28,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1183467/Ousama-Siddiki",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 88,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1340502,
+"title": "النجاري",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/2731728771632.png",
+"age": 30,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1340502/Younes-Najari",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+}
+},
+{
+"team_id": 316657,
+"player": {
+"row_id": 1390092,
+"title": "العروش",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/5251692012410.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1390092/Mohamed-El-Arouch",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 5171021691,
+"title": "البلالي",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17941714879555.png",
+"age": 28,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/5171021691/Ennaama-El-Bellali",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+}
+},
+{
+"team_id": 316657,
+"player": {
+"row_id": 4301822440,
+"title": "معالي",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/5861708623051.png",
+"age": 20,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/4301822440/Abdelhamid-Maali",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1505358685,
+"title": "ديانغ",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17909719814027.png",
+"age": 21,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1505358685/Ibrahima-Dieng",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+}
+},
+{
+"team_id": 316657,
+"player": {
+"row_id": 809195,
+"title": "أيت الخرصة",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17810335028812.png",
+"age": 32,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/809195/Saad-Ait-Khorsa",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 316657,
+"player": {
+"row_id": 728776,
+"title": "ياروفيتش",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/741720380345.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/728776/Senad-Jarovic",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 76,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 8823822042,
+"title": "أحناش",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17983945913187.png",
+"age": 31,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/8823822042/Soufyan-Ahannach",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"316657": [
+{
+"team_id": 316657,
+"player": {
+"row_id": 1403643,
+"title": "محمد سعود",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17723136162277.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1403643/Mohamed-Saoud",
+"team": {
+"row_id": 316657,
+"title": "إتحاد طنجة",
+"short_title": "إتحاد طنجة",
+"full_title": "إتحاد طنجة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/691692794531.png",
+"link": "https://www.ysscores.com/ar/team/316657/Ittihad-Tanger"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "التواء الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "3 أسابيع"
+}
+]
+}
+]
+}
+}

@@ -1,0 +1,1754 @@
+{
+"info": {
+"home_team": 102106,
+"away_team": 1518709,
+"home_coach": {
+"id": 1644098,
+"title": "محمد الكوكي",
+"image": "https://imgs.ysscores.com/coach/48/1211750355288.png",
+"link": "https://www.ysscores.com/ar/coach/1644098/Mohamed-Kouki"
+},
+"away_coach": {
+"id": 2464947,
+"title": "خالد المولهي",
+"image": "https://imgs.ysscores.com/coach/48/17954526521849.png",
+"link": "https://www.ysscores.com/ar/coach/2464947/Khaled-Mouelhi"
+},
+"home_r_coach": 6.9,
+"away_r_coach": 6.5,
+"home_formation": "3-4-1-2",
+"away_formation": "4-5-1",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"1518709": {
+"G": {
+"1": {
+"team_id": 1518709,
+"player": {
+"row_id": 300043,
+"title": "بن شريفية",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/2771692204382.png",
+"age": 35,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/300043/Moez-Ben-Cherifia",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 1518709,
+"player": {
+"row_id": 183681715,
+"title": "غرايري",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17979424089502.png",
+"age": null,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/183681715/Habib-Ghrairi",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 1518709,
+"player": {
+"row_id": 101483469,
+"title": "بن فرج",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17951818644864.png",
+"age": null,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/101483469/Chiheb-Ben-Frej",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 1518709,
+"player": {
+"row_id": 363381714,
+"title": "سلامي",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17971626241971.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/363381714/Bahaeddine-Sellami",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 1518709,
+"player": {
+"row_id": 3707549367,
+"title": "بن عمار",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17880809622538.png",
+"age": 28,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/3707549367/Firas-Ben-Ammar",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 1518709,
+"player": {
+"row_id": 831281719,
+"title": "بن طيبة",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17951819078621.png",
+"age": null,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/831281719/Ahmed-Ben-Tiba",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 1518709,
+"player": {
+"row_id": 3517936891,
+"title": "سانغاري",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17704627344748.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/3517936891/Namory-Sangaré",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 1518709,
+"player": {
+"row_id": 1771183,
+"title": "القوضاعي",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/3401750118099.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1771183/Aziz-Koudhai",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "5.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": 1,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 1518709,
+"player": {
+"row_id": 652181733,
+"title": "دريدي",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17951819425405.png",
+"age": null,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/652181733/Iheb-Dridi",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"5": {
+"team_id": 1518709,
+"player": {
+"row_id": 153481716,
+"title": "بوكبة",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17983640102712.png",
+"age": null,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/153481716/Aziz-Boukeba",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 5,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 1518709,
+"player": {
+"row_id": 1352922,
+"title": "جوبي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/5021709396302.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1352922/Pa-Omar-Jobe",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"102106": {
+"D": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 9873554145,
+"title": "حبشية",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17816264058443.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/9873554145/Youssef-Habchia",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102106,
+"player": {
+"row_id": 896871,
+"title": "مونديكو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/8021692204557.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/896871/Kévin-Mondeko",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102106,
+"player": {
+"row_id": 915756211,
+"title": "محمد",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17816264255542.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/915756211/Mohamed-Amine-Ben-Ali",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 525489,
+"title": "معلول",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17915807027298.png",
+"age": 36,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/525489/Ali-Maâloul",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.7",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102106,
+"player": {
+"row_id": 1844080,
+"title": "ويدراوغو",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/811755874403.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1844080/Hasamadou-Ouédraogo",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102106,
+"player": {
+"row_id": 684281203,
+"title": "موتيبي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17874097595415.png",
+"age": 20,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/684281203/Hakim-Mutebi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102106,
+"player": {
+"row_id": 525488,
+"title": "المثلوثي",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/5791711225423.png",
+"age": 34,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/525488/Hamza-Mathlouthi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 2510036761,
+"title": "الطرابلسي",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17816264331813.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/2510036761/Mohamed-Trabelsi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 1510378,
+"title": "لوليندو",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/1431709214342.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1510378/Josna-Loulendo",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "7.9",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102106,
+"player": {
+"row_id": 1642629,
+"title": "بلوافي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17816264894063.png",
+"age": 23,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1642629/Iyed-Belwafi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 982855,
+"title": "دحمان",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/9691725175443.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/982855/Aymen-Dahmen",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"1518709": {
+"sub": [
+{
+"team_id": 1518709,
+"player": {
+"row_id": 468581732,
+"title": "بن منصور",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/468581732/Iheb-Ben-Mansour",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 1518709,
+"player": {
+"row_id": 654281721,
+"title": "العباسي",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17979424126064.png",
+"age": null,
+"position": "مدافع",
+"link": "https://www.ysscores.com/ar/player/654281721/Ayman-Al-Abbasi",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 1518709,
+"player": {
+"row_id": 3957365364,
+"title": "بن سالم",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17898992486645.png",
+"age": 31,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/3957365364/Zied-Ben-Salem",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 56,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 831281719,
+"title": "بن طيبة",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17951819078621.png",
+"age": null,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/831281719/Ahmed-Ben-Tiba",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+}
+},
+{
+"team_id": 1518709,
+"player": {
+"row_id": 462491295,
+"title": "بن علي",
+"player_number": 35,
+"image": "https://imgs.ysscores.com/player/64/17959584932222.png",
+"age": 19,
+"position": "مدافع",
+"link": "https://www.ysscores.com/ar/player/462491295/Mohamed-Haroun-Ben-Ali",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 1518709,
+"player": {
+"row_id": 639281736,
+"title": "بن سلطانة",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/17951820874803.png",
+"age": null,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/639281736/Mohamed-Yassine-Ben-Soltana",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 1518709,
+"player": {
+"row_id": 853181718,
+"title": "المسكيني",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17979424105181.png",
+"age": null,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/853181718/Obaid-Allah-Al-Maskini",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 1518709,
+"player": {
+"row_id": 272382846,
+"title": "أبوبكر",
+"player_number": 38,
+"image": "https://imgs.ysscores.com/player/64/17951819787695.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/272382846/Aboubacar-Sidiki-Bérété",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 55,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 153481716,
+"title": "بوكبة",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17983640102712.png",
+"age": null,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/153481716/Aziz-Boukeba",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+}
+},
+{
+"team_id": 1518709,
+"player": {
+"row_id": 534081735,
+"title": "يعقوبي",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17983640904006.png",
+"age": null,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/534081735/Mohamed-Aziz-Yaakoubi",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 55,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 652181733,
+"title": "دريدي",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17951819425405.png",
+"age": null,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/652181733/Iheb-Dridi",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+}
+},
+{
+"team_id": 1518709,
+"player": {
+"row_id": 596781720,
+"title": "مجري",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17951820167870.png",
+"age": null,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/596781720/Mohamed-Ali-Mejri",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 85,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1352922,
+"title": "جوبي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/5021709396302.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1352922/Pa-Omar-Jobe",
+"team": {
+"row_id": 1518709,
+"title": "حمام الأنف",
+"short_title": "حمام الأنف",
+"full_title": "حمام الأنف",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17873563782879.png",
+"link": "https://www.ysscores.com/ar/team/1518709/CS-Hammam-Lif"
+}
+}
+}
+]
+},
+"102106": {
+"sub": [
+{
+"team_id": 102106,
+"player": {
+"row_id": 1121674,
+"title": "الحلاوي",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17816271717210.png",
+"age": 37,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1121674/Abdessalem-Hallaoui",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 8578859909,
+"title": "عقيد",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/7821760880371.png",
+"age": 18,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/8578859909/Abdessalem-Akid",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1054359,
+"title": "المهذبي",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/4811738164361.png",
+"age": 33,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1054359/Mohamed-Salah-Mhadhebi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 8460754144,
+"title": "العايدي",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17816264648395.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/8460754144/Mohamed-Amine-Aidi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1719273,
+"title": "ترايعي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17810964604431.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1719273/Louay-Trayi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 73,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1642629,
+"title": "بلوافي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17816264894063.png",
+"age": 23,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1642629/Iyed-Belwafi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+}
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 847341,
+"title": "الصغير",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17816259257196.png",
+"age": 31,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/847341/Ghaith-Sghaier",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 2510036761,
+"title": "الطرابلسي",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17816264331813.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/2510036761/Mohamed-Trabelsi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+}
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 888781204,
+"title": "بن نصير",
+"player_number": 35,
+"image": "https://imgs.ysscores.com/player/64/17874099404677.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/888781204/Mohamed-Amine-Ben-Ncir",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 90,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1510378,
+"title": "لوليندو",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/1431709214342.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1510378/Josna-Loulendo",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+}
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1328313,
+"title": "موتيابا",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17816265037232.png",
+"age": 21,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1328313/Travis-Mutyaba",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1844080,
+"title": "ويدراوغو",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/811755874403.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1844080/Hasamadou-Ouédraogo",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+}
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 596172348,
+"title": "ديارا",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17729030424037.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/596172348/Boua-Diarra",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 684281203,
+"title": "موتيبي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17874097595415.png",
+"age": 20,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/684281203/Hakim-Mutebi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"102106": [
+{
+"team_id": 102106,
+"player": {
+"row_id": 2440636848,
+"title": "محمد العبسي",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17816264433361.png",
+"age": 22,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/2440636848/Mohamed-Absi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1306085,
+"title": "مؤمن رحماني",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17816300481469.png",
+"age": 27,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1306085/Noomen-Rahmani",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كسر في القدم"
+},
+{
+"label": "العودة المتوقعة",
+"value": "شهران"
+}
+]
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1521308,
+"title": "هشام بكار",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/2541692794958.png",
+"age": 25,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1521308/Hichem-Baccar",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "التواء الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "3 أشهر"
+}
+]
+}
+]
+}
+}

@@ -1,0 +1,1821 @@
+{
+"info": {
+"home_team": 101762,
+"away_team": 101752,
+"home_coach": {
+"id": 1622909,
+"title": "نبيل الكوكي",
+"image": "https://imgs.ysscores.com/coach/48/17808069728630.png",
+"link": "https://www.ysscores.com/ar/coach/1622909/Nabil-Kouki"
+},
+"away_coach": {
+"id": 1600302,
+"title": "خالد جلال",
+"image": "https://imgs.ysscores.com/coach/48/17807954288594.png",
+"link": "https://www.ysscores.com/ar/coach/1600302/Khaled-Galal"
+},
+"home_r_coach": 6.8,
+"away_r_coach": 6.8,
+"home_formation": "4-2-3-1",
+"away_formation": "4-3-3",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"101762": {
+"G": {
+"1": {
+"team_id": 101762,
+"player": {
+"row_id": 1510380,
+"title": "سيحا",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/17947828519880.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1510380/Mohamed-Seha",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 101762,
+"player": {
+"row_id": 660497,
+"title": "هاشم",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17967139763542.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/660497/Mohamed-Hashem",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101762,
+"player": {
+"row_id": 817249,
+"title": "المحمدي",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17967135519338.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/817249/Baher-El-Mohamady",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101762,
+"player": {
+"row_id": 1223829,
+"title": "صبحي",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17875568637713.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1223829/Khaled-Sobhi",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 101762,
+"player": {
+"row_id": 881834,
+"title": "العراقي",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17947539209043.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/881834/Karim-El-Eraki",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.1",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 101762,
+"player": {
+"row_id": 978383,
+"title": "مخلوف",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17875567861544.png",
+"age": 28,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/978383/Mohamed-Makhlouf",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101762,
+"player": {
+"row_id": 1429686,
+"title": "القرموطي",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17968681688610.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1429686/Ahmed-El-Armouty",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 101762,
+"player": {
+"row_id": 867940108,
+"title": "زياني",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17955748886425.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/867940108/Abdellah-Ziani",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101762,
+"player": {
+"row_id": 1264339,
+"title": "صوافطة",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17968679605804.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1264339/Ameed-Sawafta",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101762,
+"player": {
+"row_id": 1242204,
+"title": "طمين",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/331695358992.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1242204/Mounder-Temine",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 101762,
+"player": {
+"row_id": 1057480,
+"title": "دغموم",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17947538599810.png",
+"age": 28,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1057480/Abderrahim-Deghmoum",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"101752": {
+"D": {
+"1": {
+"team_id": 101752,
+"player": {
+"row_id": 5325762259,
+"title": "أوفا",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17874142083871.png",
+"age": 22,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/5325762259/Mostafa-Oufa",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101752,
+"player": {
+"row_id": 3783020340,
+"title": "شوشة",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17875858096498.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/3783020340/Ahmed-Shousha",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101752,
+"player": {
+"row_id": 7130021658,
+"title": "شتا",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17875858206633.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/7130021658/Abdelfattah-Sheta",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 101752,
+"player": {
+"row_id": 1373170,
+"title": "فارس",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17875857984919.png",
+"age": 25,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1373170/Fares-Nechat",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 101752,
+"player": {
+"row_id": 466191,
+"title": "ياسر",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/17874139712817.png",
+"age": 19,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/466191/Ahmed-Yasser",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101752,
+"player": {
+"row_id": 9907251470,
+"title": "توري",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17875859168101.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/9907251470/Mory-Touré",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101752,
+"player": {
+"row_id": 1187942,
+"title": "شيكا",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17875858329835.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1187942/Abdelrahman-Shika",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 101752,
+"player": {
+"row_id": 5316949342,
+"title": "جمعة",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17975001603465.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/5316949342/Amr-Gomaa",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101752,
+"player": {
+"row_id": 2142148746,
+"title": "العسكري",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/17875857899410.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/2142148746/Hazem-El-Askry",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101752,
+"player": {
+"row_id": 1085985,
+"title": "العرفاوي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17875856113330.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1085985/Rached-Arfaoui",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 101752,
+"player": {
+"row_id": 2174219388,
+"title": "عامر",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17875856272006.png",
+"age": 39,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/2174219388/Amer-Amer",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 1,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"101762": {
+"sub": [
+{
+"team_id": 101762,
+"player": {
+"row_id": 5233348653,
+"title": "الملاح",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17947828088305.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/5233348653/Yassin-El-Mallah",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101762,
+"player": {
+"row_id": 757498,
+"title": "بامبو",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17875568307028.png",
+"age": 33,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/757498/Karim-Bambo",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 80,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 867940108,
+"title": "زياني",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17955748886425.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/867940108/Abdellah-Ziani",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+}
+},
+{
+"team_id": 101762,
+"player": {
+"row_id": 1089899,
+"title": "سليمان",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17977274983000.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1089899/Ali-Sulieman",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 73,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 660497,
+"title": "هاشم",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17967139763542.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/660497/Mohamed-Hashem",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+}
+},
+{
+"team_id": 101762,
+"player": {
+"row_id": 1235642,
+"title": "فيصل",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/601722353135.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1235642/Hussein-Faisal",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101762,
+"player": {
+"row_id": 4273655243,
+"title": "شرف",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/17875571034814.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/4273655243/Ahmed-Sharaf",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 80,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1242204,
+"title": "طمين",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/331695358992.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1242204/Mounder-Temine",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+}
+},
+{
+"team_id": 101762,
+"player": {
+"row_id": 6559119301,
+"title": "حمدي",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17875568709102.png",
+"age": 33,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/6559119301/Mahmoud-Hamdy",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101762,
+"player": {
+"row_id": 1254181,
+"title": "السعداوي",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/961722354483.png",
+"age": 29,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1254181/Amr-El-Saadawy",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "7.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 73,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1429686,
+"title": "القرموطي",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17968681688610.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1429686/Ahmed-El-Armouty",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+}
+},
+{
+"team_id": 101762,
+"player": {
+"row_id": 7788619336,
+"title": "الجوهري",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17875568895753.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/7788619336/Youssef-El-Gohary",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101762,
+"player": {
+"row_id": 1506881,
+"title": "طوال",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17977276443906.png",
+"age": 25,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1506881/Kheir-Eddine-Toual",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "7.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1264339,
+"title": "صوافطة",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17968679605804.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1264339/Ameed-Sawafta",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+}
+}
+]
+},
+"101752": {
+"sub": [
+{
+"team_id": 101752,
+"player": {
+"row_id": 1665450,
+"title": "أشرف",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17874140264615.png",
+"age": 28,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1665450/Mohamed-Ashraf",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 66,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 5316949342,
+"title": "جمعة",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17975001603465.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/5316949342/Amr-Gomaa",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+}
+},
+{
+"team_id": 101752,
+"player": {
+"row_id": 3162419277,
+"title": "كوكو",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17874141957045.png",
+"age": 35,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/3162419277/Mohamed-Koko",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101752,
+"player": {
+"row_id": 7564619485,
+"title": "عماد",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17874142208871.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/7564619485/Abdelrahman-Emad",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 55,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 466191,
+"title": "ياسر",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/17874139712817.png",
+"age": 19,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/466191/Ahmed-Yasser",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+}
+},
+{
+"team_id": 101752,
+"player": {
+"row_id": 583964641,
+"title": "عبد السلام",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17874142422626.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/583964641/Moaz-Abdelsalam",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 66,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1085985,
+"title": "العرفاوي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17875856113330.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1085985/Rached-Arfaoui",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+}
+},
+{
+"team_id": 101752,
+"player": {
+"row_id": 1547519409,
+"title": "العزب",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17874140465503.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1547519409/Youssef-El-Azab",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101752,
+"player": {
+"row_id": 7115162194,
+"title": "أرموشة",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17874142298254.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/7115162194/Mohamed-Armosha",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101752,
+"player": {
+"row_id": 136164645,
+"title": "كيبو",
+"player_number": 41,
+"image": "https://imgs.ysscores.com/player/64/17874140204377.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/136164645/Saïdi-Kibou",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 88,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1187942,
+"title": "شيكا",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17875858329835.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1187942/Abdelrahman-Shika",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+}
+},
+{
+"team_id": 101752,
+"player": {
+"row_id": 693056688,
+"title": "الحكيم",
+"player_number": 36,
+"image": "https://imgs.ysscores.com/player/64/17874140093807.png",
+"age": 21,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/693056688/Atef-El-Hakim",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 101752,
+"player": {
+"row_id": 7209419606,
+"title": "رشدان",
+"player_number": 66,
+"image": "https://imgs.ysscores.com/player/64/1411722361992.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/7209419606/Abdelrahman-Rashdan",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 88,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 5325762259,
+"title": "أوفا",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17874142083871.png",
+"age": 22,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/5325762259/Mostafa-Oufa",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"101762": [
+{
+"team_id": 101762,
+"player": {
+"row_id": 367747907,
+"title": "مصطفى أبو الخير",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17875570794578.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/367747907/Mostafa-Aboul-Kheir",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 101762,
+"player": {
+"row_id": 1121512,
+"title": "حسن علي",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17936955379652.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1121512/Hassan-Ali",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 101762,
+"player": {
+"row_id": 826686,
+"title": "صلاح محسن",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17977280326058.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/826686/Salah-Mohsen",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 101762,
+"player": {
+"row_id": 1459266,
+"title": "مصطفى العش",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17947538893285.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1459266/Mostafa-El-Aash",
+"team": {
+"row_id": 101762,
+"title": "المصري",
+"short_title": "المصري",
+"full_title": "المصري البورسعيدي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1521694644423.png",
+"link": "https://www.ysscores.com/ar/team/101762/El-Masry-SC"
+}
+},
+"type": 2,
+"type_name": "تراكم البطاقات الصفراء",
+"injury": []
+}
+],
+"101752": [
+{
+"team_id": 101752,
+"player": {
+"row_id": 7240819363,
+"title": "أحمد العش",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17875856184283.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/7240819363/Ahmed-El-Aash",
+"team": {
+"row_id": 101752,
+"title": "غزل المحلة",
+"short_title": "غزل المحلة",
+"full_title": "غزل المحلة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9801725831886.png",
+"link": "https://www.ysscores.com/ar/team/101752/Ghazl-El-Mahalla"
+}
+},
+"type": 4,
+"type_name": "موقوف",
+"injury": []
+}
+]
+}
+}

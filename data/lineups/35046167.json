@@ -1,0 +1,1680 @@
+{
+"info": {
+"home_team": 102106,
+"away_team": 405958,
+"home_coach": {
+"id": 1644098,
+"title": "محمد الكوكي",
+"image": "https://imgs.ysscores.com/coach/48/1211750355288.png",
+"link": "https://www.ysscores.com/ar/coach/1644098/Mohamed-Kouki"
+},
+"away_coach": {
+"id": 1909023,
+"title": "أمين قارا",
+"image": "https://imgs.ysscores.com/coach/48/17722782467334.png",
+"link": "https://www.ysscores.com/ar/coach/1909023/Amine-Gara"
+},
+"home_r_coach": 6.7,
+"away_r_coach": 6.7,
+"home_formation": "4-2-3-1",
+"away_formation": "3-5-2",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"102106": {
+"D": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 525489,
+"title": "معلول",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17915807027298.png",
+"age": 36,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/525489/Ali-Maâloul",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.3",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102106,
+"player": {
+"row_id": 896871,
+"title": "مونديكو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/8021692204557.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/896871/Kévin-Mondeko",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102106,
+"player": {
+"row_id": 884874,
+"title": "مبي",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17977193066445.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/884874/Jacques-Mbé",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102106,
+"player": {
+"row_id": 525488,
+"title": "المثلوثي",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/5791711225423.png",
+"age": 34,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/525488/Hamza-Mathlouthi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 2510036761,
+"title": "الطرابلسي",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17816264331813.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/2510036761/Mohamed-Trabelsi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102106,
+"player": {
+"row_id": 684281203,
+"title": "موتيبي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17874097595415.png",
+"age": 20,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/684281203/Hakim-Mutebi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 847341,
+"title": "الصغير",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17816259257196.png",
+"age": 31,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/847341/Ghaith-Sghaier",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102106,
+"player": {
+"row_id": 1719273,
+"title": "ترايعي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17810964604431.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1719273/Louay-Trayi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102106,
+"player": {
+"row_id": 1642629,
+"title": "بلوافي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17816264894063.png",
+"age": 23,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1642629/Iyed-Belwafi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 1510378,
+"title": "لوليندو",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/1431709214342.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1510378/Josna-Loulendo",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 982855,
+"title": "دحمان",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/9691725175443.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/982855/Aymen-Dahmen",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"405958": {
+"G": {
+"1": {
+"team_id": 405958,
+"player": {
+"row_id": 9730265400,
+"title": "بجاوي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17816271032808.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/9730265400/Mohamed-Aziz-Bejaoui",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 405958,
+"player": {
+"row_id": 4261426149,
+"title": "الهشري",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/4351711955937.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/4261426149/Oussama-Hichri",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 405958,
+"player": {
+"row_id": 402381350,
+"title": "تومي",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/17941448777368.png",
+"age": null,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/402381350/Montasser-Toumi",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.3",
+"captain": 1,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 405958,
+"player": {
+"row_id": 6823940849,
+"title": "بلغيث",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17684845189614.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/6823940849/Mohamed-Ameur-Belghith",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 405958,
+"player": {
+"row_id": 3510058626,
+"title": "بوزعبية",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/9561758730607.png",
+"age": 21,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/3510058626/Mohamed-Amine-Bouzaabia",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 405958,
+"player": {
+"row_id": 1640883,
+"title": "بوديان",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/7031725609221.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1640883/Chérif-Bodian",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 405958,
+"player": {
+"row_id": 9311665363,
+"title": "كوفي",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17771287674707.png",
+"age": 27,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/9311665363/Kouassi-Koffi",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 405958,
+"player": {
+"row_id": 471981352,
+"title": "يوسف مراد",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17941446924045.png",
+"age": null,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/471981352/Youssef-Murad",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"5": {
+"team_id": 405958,
+"player": {
+"row_id": 821339137,
+"title": "غريسي",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/2941731155994.png",
+"age": 23,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/821339137/Mohamed-Aziz-Ghrissi",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 5,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 405958,
+"player": {
+"row_id": 7537636673,
+"title": "الجويني",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17816298112305.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/7537636673/Ameur-Jouini",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.5",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 405958,
+"player": {
+"row_id": 8830649380,
+"title": "نفاتي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/7921725198231.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/8830649380/Oussama-Naffati",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"102106": {
+"sub": [
+{
+"team_id": 102106,
+"player": {
+"row_id": 1121674,
+"title": "الحلاوي",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17816271717210.png",
+"age": 37,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1121674/Abdessalem-Hallaoui",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1054359,
+"title": "المهذبي",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/4811738164361.png",
+"age": 33,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1054359/Mohamed-Salah-Mhadhebi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 915756211,
+"title": "محمد",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17816264255542.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/915756211/Mohamed-Amine-Ben-Ali",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1328313,
+"title": "موتيابا",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17816265037232.png",
+"age": 21,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1328313/Travis-Mutyaba",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 684281203,
+"title": "موتيبي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17874097595415.png",
+"age": 20,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/684281203/Hakim-Mutebi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+}
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1844080,
+"title": "ويدراوغو",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/811755874403.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1844080/Hasamadou-Ouédraogo",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 8460754144,
+"title": "العايدي",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17816264648395.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/8460754144/Mohamed-Amine-Aidi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 85,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1719273,
+"title": "ترايعي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17810964604431.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1719273/Louay-Trayi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+}
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1521308,
+"title": "بكار",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/2541692794958.png",
+"age": 25,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1521308/Hichem-Baccar",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 2510036761,
+"title": "الطرابلسي",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17816264331813.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/2510036761/Mohamed-Trabelsi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+}
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 888781204,
+"title": "بن نصير",
+"player_number": 35,
+"image": "https://imgs.ysscores.com/player/64/17874099404677.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/888781204/Mohamed-Amine-Ben-Ncir",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1306085,
+"title": "رحماني",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17816300481469.png",
+"age": 27,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1306085/Noomen-Rahmani",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 66,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1642629,
+"title": "بلوافي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17816264894063.png",
+"age": 23,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1642629/Iyed-Belwafi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+}
+}
+]
+},
+"405958": {
+"sub": [
+{
+"team_id": 405958,
+"player": {
+"row_id": 1356347,
+"title": "يدعس",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17816269483440.png",
+"age": 28,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1356347/Sadok-Yeddes",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 88,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 9730265400,
+"title": "بجاوي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17816271032808.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/9730265400/Mohamed-Aziz-Bejaoui",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+}
+},
+{
+"team_id": 405958,
+"player": {
+"row_id": 2277272,
+"title": "جليلي",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/8971729609306.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/2277272/Irenée-Togbedji-Glele",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 405958,
+"player": {
+"row_id": 5005765360,
+"title": "سلطاني",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17691741321363.png",
+"age": 24,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/5005765360/Yassine-Soltani",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": 45,
+"substitute_plus": 4,
+"player_lineup": {
+"row_id": 7537636673,
+"title": "الجويني",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17816298112305.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/7537636673/Ameur-Jouini",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+}
+},
+{
+"team_id": 405958,
+"player": {
+"row_id": 192766700,
+"title": "بانغورا",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/192766700/Sory",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 405958,
+"player": {
+"row_id": 567058414,
+"title": "الشابي",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17941448547597.png",
+"age": null,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/567058414/Obaid-Chabbi",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 82,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 5005765360,
+"title": "سلطاني",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17691741321363.png",
+"age": 24,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/5005765360/Yassine-Soltani",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+}
+},
+{
+"team_id": 405958,
+"player": {
+"row_id": 1436229,
+"title": "حاجي",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/7641692794967.png",
+"age": 30,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1436229/Bacem-Hajji",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 405958,
+"player": {
+"row_id": 6273136876,
+"title": "هرماسي",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17816269662150.png",
+"age": 23,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/6273136876/Ismail-Hermes",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 405958,
+"player": {
+"row_id": 851759008,
+"title": "صابر",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17976851108072.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/851759008/Yassine-Sabeur",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 405958,
+"player": {
+"row_id": 784872784,
+"title": "أوجبا",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17753973311967.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/784872784/Ifeanyi-Ogba",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"102106": [
+{
+"team_id": 102106,
+"player": {
+"row_id": 2440636848,
+"title": "محمد العبسي",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17816264433361.png",
+"age": 22,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/2440636848/Mohamed-Absi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+],
+"405958": [
+{
+"team_id": 405958,
+"player": {
+"row_id": 648166314,
+"title": "براندون نانا",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17941447253822.png",
+"age": 20,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/648166314/Brandon-Nana",
+"team": {
+"row_id": 405958,
+"title": "نجم المتلوي",
+"short_title": "نجم المتلوي",
+"full_title": "نجم المتلوي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2821692796324.png",
+"link": "https://www.ysscores.com/ar/team/405958/Etoile-Sportive-Metlaoui"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+}
+]
+}
+}

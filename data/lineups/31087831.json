@@ -1,0 +1,1720 @@
+{
+"info": {
+"home_team": 1426272,
+"away_team": 102106,
+"home_coach": {
+"id": 2488931,
+"title": "باي با",
+"image": "https://imgs.ysscores.com/coach/48/17959756087086.png",
+"link": "https://www.ysscores.com/ar/coach/2488931/Baye-Ba"
+},
+"away_coach": {
+"id": 1644098,
+"title": "محمد الكوكي",
+"image": "https://imgs.ysscores.com/coach/48/1211750355288.png",
+"link": "https://www.ysscores.com/ar/coach/1644098/Mohamed-Kouki"
+},
+"home_r_coach": 6.2,
+"away_r_coach": 6.9,
+"home_formation": "4-2-3-1",
+"away_formation": "4-3-3",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"102106": {
+"D": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 525489,
+"title": "معلول",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17915807027298.png",
+"age": 36,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/525489/Ali-Maâloul",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.8",
+"captain": 1,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102106,
+"player": {
+"row_id": 896871,
+"title": "مونديكو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/8021692204557.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/896871/Kévin-Mondeko",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102106,
+"player": {
+"row_id": 525488,
+"title": "المثلوثي",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/5791711225423.png",
+"age": 34,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/525488/Hamza-Mathlouthi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102106,
+"player": {
+"row_id": 1844080,
+"title": "ويدراوغو",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/811755874403.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1844080/Hasamadou-Ouédraogo",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 684281203,
+"title": "موتيبي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17874097595415.png",
+"age": 20,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/684281203/Hakim-Mutebi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102106,
+"player": {
+"row_id": 884874,
+"title": "مبي",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17977193066445.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/884874/Jacques-Mbé",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102106,
+"player": {
+"row_id": 9873554145,
+"title": "حبشية",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17816264058443.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/9873554145/Youssef-Habchia",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 1510378,
+"title": "لوليندو",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/1431709214342.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1510378/Josna-Loulendo",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102106,
+"player": {
+"row_id": 814466449,
+"title": "أوجبولي",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17816264762575.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/814466449/Emmanuel-Ogbole",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102106,
+"player": {
+"row_id": 596172348,
+"title": "ديارا",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17729030424037.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/596172348/Boua-Diarra",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 982855,
+"title": "دحمان",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/9691725175443.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/982855/Aymen-Dahmen",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"1426272": {
+"D": {
+"1": {
+"team_id": 1426272,
+"player": {
+"row_id": 86237,
+"title": "مايغا",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17959792881991.png",
+"age": 24,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/86237/Oumar-Maiga",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 1426272,
+"player": {
+"row_id": 4464291365,
+"title": "كوني",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17959758639866.png",
+"age": 37,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/4464291365/Émile-Koné",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "4.8",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": 1,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 1426272,
+"player": {
+"row_id": 518208,
+"title": "كوليبالي",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17959758021205.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/518208/Moussa-Coulibaly",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 1426272,
+"player": {
+"row_id": 947691380,
+"title": "كيتا",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17959793221732.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/947691380/Ali-Keïta",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 1426272,
+"player": {
+"row_id": 399670442,
+"title": "بوراما",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17959793562845.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/399670442/Bourama-Diallo",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "5.8",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 1426272,
+"player": {
+"row_id": 7776091367,
+"title": "ديالو",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17959758072280.png",
+"age": null,
+"position": "مدافع",
+"link": "https://www.ysscores.com/ar/player/7776091367/Labasse-Diallo",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 1426272,
+"player": {
+"row_id": 5269691375,
+"title": "تراوري",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17959758742818.png",
+"age": 31,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/5269691375/Boubacar-Junior-Traoré",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 1426272,
+"player": {
+"row_id": 6697991366,
+"title": "سيسوكو",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17959758112250.png",
+"age": null,
+"position": "مدافع",
+"link": "https://www.ysscores.com/ar/player/6697991366/Abdoulaye-Sissoko",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 1426272,
+"player": {
+"row_id": 513184794,
+"title": "تانجارا",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17980336373143.png",
+"age": null,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/513184794/Fousseiny-Tangara",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 1426272,
+"player": {
+"row_id": 1053991370,
+"title": "كامارا",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17959757932487.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/1053991370/Souraka-Camara",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 1426272,
+"player": {
+"row_id": 1054121,
+"title": "كويتا",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17959792525021.png",
+"age": 26,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1054121/Youssouf-Koita",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "5.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"102106": {
+"sub": [
+{
+"team_id": 102106,
+"player": {
+"row_id": 8578859909,
+"title": "عقيد",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/7821760880371.png",
+"age": 18,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/8578859909/Abdessalem-Akid",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 847341,
+"title": "الصغير",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17816259257196.png",
+"age": 31,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/847341/Ghaith-Sghaier",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 89,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1844080,
+"title": "ويدراوغو",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/811755874403.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1844080/Hasamadou-Ouédraogo",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+}
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 5458365340,
+"title": "شعبان",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17660536409891.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/5458365340/Rayen-Chaaben",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 2510036761,
+"title": "الطرابلسي",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17816264331813.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/2510036761/Mohamed-Trabelsi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 88,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 684281203,
+"title": "موتيبي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17874097595415.png",
+"age": 20,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/684281203/Hakim-Mutebi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+}
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1328313,
+"title": "موتيابا",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17816265037232.png",
+"age": 21,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1328313/Travis-Mutyaba",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 71,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 814466449,
+"title": "أوجبولي",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17816264762575.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/814466449/Emmanuel-Ogbole",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+}
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 888781204,
+"title": "بن نصير",
+"player_number": 36,
+"image": "https://imgs.ysscores.com/player/64/17874099404677.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/888781204/Mohamed-Amine-Ben-Ncir",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1054359,
+"title": "المهذبي",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/4811738164361.png",
+"age": 33,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1054359/Mohamed-Salah-Mhadhebi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 80,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 596172348,
+"title": "ديارا",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17729030424037.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/596172348/Boua-Diarra",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+}
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1121674,
+"title": "الحلاوي",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17816271717210.png",
+"age": 37,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1121674/Abdessalem-Hallaoui",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 915756211,
+"title": "محمد",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17816264255542.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/915756211/Mohamed-Amine-Ben-Ali",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"1426272": {
+"sub": [
+{
+"team_id": 1426272,
+"player": {
+"row_id": 2176591376,
+"title": "ديالو",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17959758587563.png",
+"age": null,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/2176591376/Sory-Ibourahim-Diallo",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 1426272,
+"player": {
+"row_id": 1101391372,
+"title": "دياوارا",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17959794619009.png",
+"age": null,
+"position": "مدافع",
+"link": "https://www.ysscores.com/ar/player/1101391372/Yoro-Diawara",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 1426272,
+"player": {
+"row_id": 8582991377,
+"title": "كابا",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17959758767148.png",
+"age": null,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/8582991377/Souleymane-Kaba",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 61,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 518208,
+"title": "كوليبالي",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17959758021205.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/518208/Moussa-Coulibaly",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+}
+},
+{
+"team_id": 1426272,
+"player": {
+"row_id": 6717991374,
+"title": "جاي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17965721966823.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/6717991374/Abdoulaye-Gueye",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 1426272,
+"player": {
+"row_id": 6044991373,
+"title": "كومباسا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17965721253337.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/6044991373/Mohamed-Coumbassa",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 1426272,
+"player": {
+"row_id": 2061292286,
+"title": "دياكيتي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17965719496607.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/2061292286/Mody-Diakité",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 1426272,
+"player": {
+"row_id": 5619391371,
+"title": "ديارا",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17959758596893.png",
+"age": 23,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/5619391371/Sidy-Diarra",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 61,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 513184794,
+"title": "تانجارا",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17980336373143.png",
+"age": null,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/513184794/Fousseiny-Tangara",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+}
+},
+{
+"team_id": 1426272,
+"player": {
+"row_id": 699284796,
+"title": "كاماتي",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17959794276505.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/699284796/André-Kamaté",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 37,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 399670442,
+"title": "بوراما",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17959793562845.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/399670442/Bourama-Diallo",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+}
+},
+{
+"team_id": 1426272,
+"player": {
+"row_id": 829292289,
+"title": "تراوري",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "مدافع",
+"link": "https://www.ysscores.com/ar/player/829292289/Amadou-Traoré",
+"team": {
+"row_id": 1426272,
+"title": "ريال باماكو",
+"short_title": "ريال باماكو",
+"full_title": "ريال باماكو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8391692405709.png",
+"link": "https://www.ysscores.com/ar/team/1426272/AS-Real-Bamako"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"102106": [
+{
+"team_id": 102106,
+"player": {
+"row_id": 2440636848,
+"title": "محمد العبسي",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17816264433361.png",
+"age": 22,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/2440636848/Mohamed-Absi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1306085,
+"title": "مؤمن رحماني",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17816300481469.png",
+"age": 27,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1306085/Noomen-Rahmani",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كسر في القدم"
+},
+{
+"label": "العودة المتوقعة",
+"value": "شهران"
+}
+]
+},
+{
+"team_id": 102106,
+"player": {
+"row_id": 1521308,
+"title": "هشام بكار",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/2541692794958.png",
+"age": 25,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1521308/Hichem-Baccar",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "التواء الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "3 أشهر"
+}
+]
+}
+]
+}
+}

@@ -1,0 +1,429 @@
+{
+"info": {
+"home_team": 101746,
+"away_team": null,
+"home_coach": {
+"id": 1655785,
+"title": "أحمد عبد المنعم كشري",
+"image": "https://imgs.ysscores.com/coach/48/6741719665146.png",
+"link": "https://www.ysscores.com/ar/coach/1655785/Koshari"
+},
+"away_coach": null,
+"home_r_coach": 6.6,
+"away_r_coach": 0,
+"home_formation": "4-3-2-1",
+"away_formation": null,
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"101746": {
+"G": {
+"1": {
+"team_id": 101746,
+"player": {
+"row_id": 385784645,
+"title": "عزيز",
+"player_number": 41,
+"image": "https://imgs.ysscores.com/player/64/17927594044957.png",
+"age": null,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/385784645/Abdullah-Aziz",
+"team": {
+"row_id": 101746,
+"title": "الإسماعيلي",
+"short_title": "الإسماعيلي",
+"full_title": "الإسماعيلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6781694082759.png",
+"link": "https://www.ysscores.com/ar/team/101746/Ismaily-SC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 101746,
+"player": {
+"row_id": 803141159,
+"title": "القط",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17887850846260.png",
+"age": 21,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/803141159/Omar-El-Kot",
+"team": {
+"row_id": 101746,
+"title": "الإسماعيلي",
+"short_title": "الإسماعيلي",
+"full_title": "الإسماعيلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6781694082759.png",
+"link": "https://www.ysscores.com/ar/team/101746/Ismaily-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101746,
+"player": {
+"row_id": 995873347,
+"title": "أيمن",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17873199432840.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/995873347/Ahmed-Ayman",
+"team": {
+"row_id": 101746,
+"title": "الإسماعيلي",
+"short_title": "الإسماعيلي",
+"full_title": "الإسماعيلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6781694082759.png",
+"link": "https://www.ysscores.com/ar/team/101746/Ismaily-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101746,
+"player": {
+"row_id": 582148586,
+"title": "عبدالله",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17887852556545.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/582148586/Abdallah-Hassan",
+"team": {
+"row_id": 101746,
+"title": "الإسماعيلي",
+"short_title": "الإسماعيلي",
+"full_title": "الإسماعيلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6781694082759.png",
+"link": "https://www.ysscores.com/ar/team/101746/Ismaily-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 101746,
+"player": {
+"row_id": 901384647,
+"title": "ربيع",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/17927593873720.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/901384647/Sayed-Rabie",
+"team": {
+"row_id": 101746,
+"title": "الإسماعيلي",
+"short_title": "الإسماعيلي",
+"full_title": "الإسماعيلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6781694082759.png",
+"link": "https://www.ysscores.com/ar/team/101746/Ismaily-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 101746,
+"player": {
+"row_id": 214348606,
+"title": "علاء",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/17903437174194.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/214348606/Nader-Alaa",
+"team": {
+"row_id": 101746,
+"title": "الإسماعيلي",
+"short_title": "الإسماعيلي",
+"full_title": "الإسماعيلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6781694082759.png",
+"link": "https://www.ysscores.com/ar/team/101746/Ismaily-SC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101746,
+"player": {
+"row_id": 613064583,
+"title": "كونتا",
+"player_number": 88,
+"image": "https://imgs.ysscores.com/player/64/17887851378900.png",
+"age": 19,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/613064583/Konta",
+"team": {
+"row_id": 101746,
+"title": "الإسماعيلي",
+"short_title": "الإسماعيلي",
+"full_title": "الإسماعيلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6781694082759.png",
+"link": "https://www.ysscores.com/ar/team/101746/Ismaily-SC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 101746,
+"player": {
+"row_id": 107183961,
+"title": "يوسف",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17909431484529.png",
+"age": null,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/107183961/Yusuf-Muhammad",
+"team": {
+"row_id": 101746,
+"title": "الإسماعيلي",
+"short_title": "الإسماعيلي",
+"full_title": "الإسماعيلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6781694082759.png",
+"link": "https://www.ysscores.com/ar/team/101746/Ismaily-SC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 101746,
+"player": {
+"row_id": 195041160,
+"title": "خطاري",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17887850916422.png",
+"age": 22,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/195041160/Mohamed-Khatary",
+"team": {
+"row_id": 101746,
+"title": "الإسماعيلي",
+"short_title": "الإسماعيلي",
+"full_title": "الإسماعيلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6781694082759.png",
+"link": "https://www.ysscores.com/ar/team/101746/Ismaily-SC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 101746,
+"player": {
+"row_id": 1045825,
+"title": "الدح",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17887851095847.png",
+"age": 27,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1045825/Abdelrahman-El-Dah",
+"team": {
+"row_id": 101746,
+"title": "الإسماعيلي",
+"short_title": "الإسماعيلي",
+"full_title": "الإسماعيلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6781694082759.png",
+"link": "https://www.ysscores.com/ar/team/101746/Ismaily-SC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 101746,
+"player": {
+"row_id": 3685023927,
+"title": "صابر",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/9271695917026.png",
+"age": 21,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/3685023927/Hassan-Saber",
+"team": {
+"row_id": 101746,
+"title": "الإسماعيلي",
+"short_title": "الإسماعيلي",
+"full_title": "الإسماعيلي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6781694082759.png",
+"link": "https://www.ysscores.com/ar/team/101746/Ismaily-SC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+}
+}

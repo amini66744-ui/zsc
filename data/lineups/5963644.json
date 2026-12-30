@@ -1,0 +1,651 @@
+{
+"info": {
+"home_team": 316468,
+"away_team": null,
+"home_coach": {
+"id": 2507902,
+"title": "محمد خلف",
+"image": "https://imgs.ysscores.com/coach/48/17975954035433.png",
+"link": "https://www.ysscores.com/ar/coach/2507902/Mohamed-Khalaf"
+},
+"away_coach": null,
+"home_r_coach": 6.7,
+"away_r_coach": 0,
+"home_formation": "3-4-1-2",
+"away_formation": null,
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"316468": {
+"G": {
+"1": {
+"team_id": 316468,
+"player": {
+"row_id": 8186992756,
+"title": "نصر",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17975986028535.png",
+"age": null,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/8186992756/Omar-Nasr",
+"team": {
+"row_id": 316468,
+"title": "النصر",
+"short_title": "النصر",
+"full_title": "النصر المصري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8291715096887.png",
+"link": "https://www.ysscores.com/ar/team/316468/El-Nasr"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 316468,
+"player": {
+"row_id": 4445384101,
+"title": "جمعة",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17975986034253.png",
+"age": 35,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/4445384101/Mahmoud-Gomaa",
+"team": {
+"row_id": 316468,
+"title": "النصر",
+"short_title": "النصر",
+"full_title": "النصر المصري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8291715096887.png",
+"link": "https://www.ysscores.com/ar/team/316468/El-Nasr"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 316468,
+"player": {
+"row_id": 9646393896,
+"title": "توتا",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17982010885342.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/9646393896/Mohamed-Tota",
+"team": {
+"row_id": 316468,
+"title": "النصر",
+"short_title": "النصر",
+"full_title": "النصر المصري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8291715096887.png",
+"link": "https://www.ysscores.com/ar/team/316468/El-Nasr"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 316468,
+"player": {
+"row_id": 3055192761,
+"title": "عاطف",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "مدافع",
+"link": "https://www.ysscores.com/ar/player/3055192761/Ibrahim-Atef",
+"team": {
+"row_id": 316468,
+"title": "النصر",
+"short_title": "النصر",
+"full_title": "النصر المصري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8291715096887.png",
+"link": "https://www.ysscores.com/ar/team/316468/El-Nasr"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 316468,
+"player": {
+"row_id": 7626184106,
+"title": "كوتة",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17975987006902.png",
+"age": 31,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/7626184106/Mohamed-Kota",
+"team": {
+"row_id": 316468,
+"title": "النصر",
+"short_title": "النصر",
+"full_title": "النصر المصري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8291715096887.png",
+"link": "https://www.ysscores.com/ar/team/316468/El-Nasr"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 316468,
+"player": {
+"row_id": 908292075,
+"title": "علاء",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17975987669056.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/908292075/Ahmed-Alaa",
+"team": {
+"row_id": 316468,
+"title": "النصر",
+"short_title": "النصر",
+"full_title": "النصر المصري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8291715096887.png",
+"link": "https://www.ysscores.com/ar/team/316468/El-Nasr"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 316468,
+"player": {
+"row_id": 6074192759,
+"title": "محمود",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/default.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/6074192759/Ateya-Mahmoud",
+"team": {
+"row_id": 316468,
+"title": "النصر",
+"short_title": "النصر",
+"full_title": "النصر المصري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8291715096887.png",
+"link": "https://www.ysscores.com/ar/team/316468/El-Nasr"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 316468,
+"player": {
+"row_id": 524983936,
+"title": "التتش",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17975987054608.png",
+"age": null,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/524983936/Islam-Al-Tatsh",
+"team": {
+"row_id": 316468,
+"title": "النصر",
+"short_title": "النصر",
+"full_title": "النصر المصري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8291715096887.png",
+"link": "https://www.ysscores.com/ar/team/316468/El-Nasr"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 316468,
+"player": {
+"row_id": 167285094,
+"title": "صاصا",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17982011311804.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/167285094/Mostafa-Sasa",
+"team": {
+"row_id": 316468,
+"title": "النصر",
+"short_title": "النصر",
+"full_title": "النصر المصري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8291715096887.png",
+"link": "https://www.ysscores.com/ar/team/316468/El-Nasr"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 316468,
+"player": {
+"row_id": 3640792762,
+"title": "يحيى",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17975988862635.png",
+"age": null,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/3640792762/Shady-Yehia",
+"team": {
+"row_id": 316468,
+"title": "النصر",
+"short_title": "النصر",
+"full_title": "النصر المصري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8291715096887.png",
+"link": "https://www.ysscores.com/ar/team/316468/El-Nasr"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 316468,
+"player": {
+"row_id": 9313884108,
+"title": "عبد القادر",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17982011389868.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/9313884108/Mostafa-Abdelkader",
+"team": {
+"row_id": 316468,
+"title": "النصر",
+"short_title": "النصر",
+"full_title": "النصر المصري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8291715096887.png",
+"link": "https://www.ysscores.com/ar/team/316468/El-Nasr"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"316468": {
+"sub": [
+{
+"team_id": 316468,
+"player": {
+"row_id": 6061692760,
+"title": "حلمي",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17975988451531.png",
+"age": null,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/6061692760/Omar-Helmy",
+"team": {
+"row_id": 316468,
+"title": "النصر",
+"short_title": "النصر",
+"full_title": "النصر المصري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8291715096887.png",
+"link": "https://www.ysscores.com/ar/team/316468/El-Nasr"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 316468,
+"player": {
+"row_id": 528956609,
+"title": "أحمد حسين",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17678728166909.png",
+"age": 30,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/528956609/Ahmed-Hussein",
+"team": {
+"row_id": 316468,
+"title": "النصر",
+"short_title": "النصر",
+"full_title": "النصر المصري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8291715096887.png",
+"link": "https://www.ysscores.com/ar/team/316468/El-Nasr"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 316468,
+"player": {
+"row_id": 3929119487,
+"title": "قاسم",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/7941694695617.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/3929119487/Ahmed-Kasem",
+"team": {
+"row_id": 316468,
+"title": "النصر",
+"short_title": "النصر",
+"full_title": "النصر المصري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8291715096887.png",
+"link": "https://www.ysscores.com/ar/team/316468/El-Nasr"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 316468,
+"player": {
+"row_id": 6611192761,
+"title": "عبيد",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17982011555442.png",
+"age": null,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/6611192761/Abdullah-Obeid",
+"team": {
+"row_id": 316468,
+"title": "النصر",
+"short_title": "النصر",
+"full_title": "النصر المصري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8291715096887.png",
+"link": "https://www.ysscores.com/ar/team/316468/El-Nasr"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 316468,
+"player": {
+"row_id": 6993792761,
+"title": "شكوكو",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17975988839454.png",
+"age": null,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/6993792761/Mohamed-Shokoko",
+"team": {
+"row_id": 316468,
+"title": "النصر",
+"short_title": "النصر",
+"full_title": "النصر المصري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8291715096887.png",
+"link": "https://www.ysscores.com/ar/team/316468/El-Nasr"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 316468,
+"player": {
+"row_id": 7920592756,
+"title": "علي",
+"player_number": 74,
+"image": "https://imgs.ysscores.com/player/64/17975986063384.png",
+"age": null,
+"position": "مدافع",
+"link": "https://www.ysscores.com/ar/player/7920592756/Amin-Ali",
+"team": {
+"row_id": 316468,
+"title": "النصر",
+"short_title": "النصر",
+"full_title": "النصر المصري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8291715096887.png",
+"link": "https://www.ysscores.com/ar/team/316468/El-Nasr"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+}
+}
