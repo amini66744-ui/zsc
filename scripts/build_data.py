@@ -147,7 +147,9 @@ def league_table():
         team = cell('name')
         if not team:
             continue
-        rows.append({'rank': cell('number'), 'team': team, 'p': cell('played'), 'w': cell('win'),
+        crest = re.search(r'<img src="([^"]+)"', blk)
+        rows.append({'rank': cell('number'), 'team': team, 'img': crest.group(1) if crest else '',
+                     'p': cell('played'), 'w': cell('win'),
                      'd': cell('equal'), 'l': cell('lose'), 'gd': cell('diff'), 'pts': cell('points')})
     seen = set(); out = []
     for r in rows:
@@ -171,7 +173,9 @@ def group_tables(key):
             team = cell('name')
             if not team or not re.match(r'^\d+$', cell('number')):
                 continue
-            rows.append({'rank': cell('number'), 'team': team, 'p': cell('played'), 'w': cell('win'),
+            crest = re.search(r'<img src="([^"]+)"', blk)
+            rows.append({'rank': cell('number'), 'team': team, 'img': crest.group(1) if crest else '',
+                         'p': cell('played'), 'w': cell('win'),
                          'd': cell('equal'), 'l': cell('lose'), 'gd': cell('diff'), 'pts': cell('points')})
         seen = set(); uniq = []
         for r in rows:
