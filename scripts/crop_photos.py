@@ -63,11 +63,13 @@ def main():
         faces = face.detectMultiScale(gray, 1.1, 5, minSize=(48, 48))
         if len(faces) == 0:
             rej[key] = 'no face'
+            ph.pop(key, None)      # a photo we cannot crop to a face is not used at all
             dropped += 1
             continue
         x, y, fw, fh = max(faces, key=lambda f: f[2] * f[3])
-        if fw < w * 0.07 or fw < 55:
+        if fw < w * 0.12 or fw < 70:
             rej[key] = 'face too small'
+            ph.pop(key, None)
             dropped += 1
             continue
         cx, cy = x + fw / 2.0, y + fh / 2.0

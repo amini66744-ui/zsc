@@ -672,8 +672,8 @@ function applyLastXI(){
     var h=lastXI(H),a=lastXI(A);
     if(!h&&!a){S.lastXI=null;render();return false}
     S.lastXI={h:h||null,a:a||null};
-    DATA={home:h?{team:{lines:mkLines(h.l),title:H},fm:h.fm}:null,
-          away:a?{team:{lines:mkLines(a.l),title:A},fm:a.fm}:null};
+    DATA={home:h?{team:{lines:mkLines(h.l),title:H},fm:h.fm,expected:true}:null,
+          away:a?{team:{lines:mkLines(a.l),title:A},fm:a.fm,expected:true}:null};
     S.lu={info:{home_team:'h',away_team:'a'},subs:{h:h?h.b:[],a:a?a.b:[]},inj:{h:h?h.a:[],a:a?a.a:[]}};
     if(!DATA.home&&DATA.away)S.side='away';
     render();
@@ -829,6 +829,7 @@ function pitchHTML(side){
   for(var q=0;q<rows.length;q++){counts.push(rows[q].length);total+=rows[q].length}
   var label=counts.slice().reverse().slice(1).join('-');   /* keeper first in the drawing, so read it back to front and drop him */
   if(total===11)h+='<div class="fmline"><span class="fm">'+esc(label)+'</span></div>';
+  else if(t.expected)h+='<div class="fmline"><span class="fm" style="background:none;border:0;color:var(--muted);font-weight:400">التشكيلة المتوقعة ناقصة، المصدر نزّل '+total+' لاعبين</span></div>';
   h+='<div class="pitch"><div class="box"></div><div class="box2"></div>';
   for(var i=0;i<rows.length;i++){
     h+='<div class="line">';
@@ -863,6 +864,8 @@ function benchHTML(side){
 }
 function absentHTML(side){
   var arr=(S.lu&&S.lu.inj[tidOf(side)])||[];
+  if(!arr.length)return '';
+  arr=arr.filter(function(x){return x&&x.name});
   if(!arr.length)return '';
   var h='<div class="card"><h2>الغيابات</h2>';
   for(var i=0;i<arr.length;i++){
