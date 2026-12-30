@@ -310,7 +310,7 @@ function clockText(){
   if(window.ZSC_CLOCK&&ZSC_CLOCK.read){
     /* no entry passed: the shared reader prefers what the phone read from livescore and falls
        back to the file, so the header and the list tick from the same poll */
-    var r=ZSC_CLOCK.read(S.mid);
+    var r=ZSC_CLOCK.read(S.mid)||ZSC_CLOCK.read(S.mid,S.liveRec);
     if(r){
       if(r.finished)return 'انتهت';
       if(r.half==='ht')return 'استراحة';
@@ -669,7 +669,7 @@ function headHTML(){
     mid='<div class="scline"><span class="snum">'+esc(hs)+'</span>'+clockInner+'<span class="snum">'+esc(as_)+'</span></div>';
     if(S.phase==='live'){
       var ph2='';
-      if(window.ZSC_CLOCK&&ZSC_CLOCK.read){var rr=ZSC_CLOCK.read(S.mid);if(rr)ph2=rr.phase||''}
+      if(window.ZSC_CLOCK&&ZSC_CLOCK.read){var rr=ZSC_CLOCK.read(S.mid)||ZSC_CLOCK.read(S.mid,S.liveRec);if(rr)ph2=rr.phase||''}
       mid+='<div class="phase">'+esc(ph2||S.livePhase||'الشوط الأول')+'</div>';
     }
     else if(S.phase==='ht')mid+='<div class="phase">استراحة</div>';
@@ -952,7 +952,7 @@ function liveStatic(quiet){
    are left alone. Livescore wins any disagreement about the score. */
 function applyLivescore(){
   if(!window.ZSC_CLOCK||!ZSC_CLOCK.read)return false;
-  var r=ZSC_CLOCK.read(S.mid);
+  var r=ZSC_CLOCK.read(S.mid)||ZSC_CLOCK.read(S.mid,S.liveRec);
   if(!r)return false;
   if(r.hs!==''&&r.as!=='')S.score=r.hs+' - '+r.as;
   if(r.finished)S.phase='ft';
