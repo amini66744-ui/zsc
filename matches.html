@@ -285,7 +285,7 @@ function fixRow(x,g){
   return '<a class="m'+(isZ(x)?' z':'')+'" href="'+href+'" onclick="return nav(event,this)"><div class="r2">'+side(x.home,x.hi,'r')+'<div class="mid">'+mid+'</div>'+side(x.away,x.ai,'l')+'</div></a>';
 }
 var IDXCACHE='zsc_idx_v1';
-function nameOf(k){for(var i=0;i<CHS.length;i++){if(CHS[i][0]===k)return CHS[i][1]}return ''}
+function nameOf(k){for(var i=0;i<CHS.length;i++){if(CHS[i][0]===k)return CHS[i][1]}var b=(window.ZCOMPS||{})[k];return (b&&b.n)||''}
 function idxCacheSet(rows){
   try{
     var out=rows.map(function(e){return {c:e.comp,i:e.x.id,h:e.x.home,a:e.x.away,hi:e.x.hi,ai:e.x.ai,hl:e.x.hlink,al:e.x.alink,dt:e.date,rd:e.round,t:e.x.time||''}});
@@ -433,7 +433,12 @@ function liveNow(){
   return out;
 }
 function renderLiveBar(){
-  var bar=document.getElementById('livebar');if(!bar)return;
+  /* the live-now strip is gone from this screen: it sat on top of the tabs and the date row,
+     and the المباشرة tab already lists what is in play */
+  var bar=document.getElementById('livebar');
+  if(bar){bar.innerHTML='';bar.style.display='none';}
+  return;
+  var L=liveNow();
   var L=liveNow();
   if(!L.length){bar.innerHTML='';bar.style.display='none';return}
   var h='',now=Date.now();
