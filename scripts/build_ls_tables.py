@@ -20,7 +20,7 @@ DATA = os.path.join(ROOT, 'data')
 CAIRO = datetime.timezone(datetime.timedelta(hours=2))
 TABLE_API = 'https://prod-cdn-public-api.lsmedia1.com/v1/api/app/competition/%s/leagueTable?locale=ar'
 STATS_PAGE = 'https://www.livescore.com/ar/kurat-alqadam/%s/stats/'
-CREST = 'https://storage.lsmedia1.com/images/team/medium/'
+CREST = 'https://storage.lsmedia1.com/images/team/high/'
 
 # the competitions we carry that livescore also carries, by its own ids
 COMPS = {

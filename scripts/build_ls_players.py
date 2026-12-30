@@ -21,7 +21,7 @@ DATA = os.path.join(ROOT, 'data')
 PLAYERS = os.path.join(DATA, 'players')
 CAIRO = datetime.timezone(datetime.timedelta(hours=2))
 PAGE = 'https://www.livescore.com/ar/season-stats/%s/%s/'
-CREST = 'https://storage.lsmedia1.com/images/team/medium/'
+CREST = 'https://storage.lsmedia1.com/images/team/high/'
 FLAG = 'https://storage.lsmedia1.com/images/flag/'
 
 # the leagueStat group livescore publishes, mapped onto the keys player.html draws as tiles

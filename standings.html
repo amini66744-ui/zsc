@@ -181,7 +181,7 @@ function loadLs(){
 }
 function lsHTML(){
   var en=((LS&&LS.comps)||{}).epl||{};
-  var rows=(en.table||[]).map(function(r){return {rank:r.rank,team:r.name,p:r.played,w:r.won,d:r.drawn,l:r.lost,gf:r.gf,ga:r.ga,gd:r.gd,pts:r.points}});
+  var rows=(en.table||[]).map(function(r){return {rank:r.rank,team:r.name,img:r.img||'',p:r.played,w:r.won,d:r.drawn,l:r.lost,gf:r.gf,ga:r.ga,gd:r.gd,pts:r.points}});
   rows.sort(function(a,b){return (b.pts-a.pts)||(b.gd-a.gd)||(b.gf-a.gf)||String(a.team).localeCompare(String(b.team),'ar')});
   rows.forEach(function(r,i){r.rank=i+1});
   var h=rows.length?tableHTML(rows,''):'<div class="load">بجيب جدول الدوري الإنجليزي…</div>';

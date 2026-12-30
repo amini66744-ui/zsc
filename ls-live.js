@@ -10,7 +10,7 @@ window.ZSC_LS = (function () {
   var JINA = 'https://r.jina.ai/';
   var TABLE = 'https://prod-cdn-public-api.lsmedia1.com/v1/api/app/competition/65/leagueTable?locale=ar';
   var STATS = 'https://www.livescore.com/ar/kurat-alqadam/anjltra/premier-league/stats/';
-  var CREST = 'https://storage.lsmedia1.com/images/team/medium/';
+  var CREST = 'https://storage.lsmedia1.com/images/team/high/';
 
   function get(url, fmt) {
     return fetch(JINA + url, {headers: {'X-Return-Format': fmt || 'text'}, cache: 'no-store'})
