@@ -919,7 +919,13 @@ function liveStatic(){
     S.liveAt=Date.now();
     render();
     return true;
-  }).catch(function(){S.liveFail=(S.liveFail||0)+1;return false});
+  }).catch(function(){
+    S.liveFail=(S.liveFail||0)+1;
+    /* a failed read keeps what is already on screen and tries again straight away, instead
+       of falling back to the pre-match view for a match that is in play */
+    if(S.liveFail<=3)setTimeout(function(){liveStatic()},1500);
+    return false;
+  });
 }
 function tickLive(){
   return liveStatic().then(function(ok){
@@ -1021,7 +1027,10 @@ function boot2(){
   }
   resolve.then(function(found){
     if(found){
-      S.mid=found.id;
+      /* never overwrite the match id the link carried: the team page can resolve to a
+         different match, and that is what made the same URL render live one minute and
+         pre-match the next */
+      if(!S.mid)S.mid=found.id;
       if(!CH&&found.hi)CH=found.hi;
       if(!CA&&found.ai)CA=found.ai;
       var hid=(found.hid||'').split('/')[0],aid=(found.aid||'').split('/')[0];
