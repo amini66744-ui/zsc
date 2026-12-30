@@ -459,7 +459,14 @@ function fillDayTimes(){
   window.ZSCFixtures.fillTimes([{items:items}],function(){if(cur==='u')render()});
 }
 setInterval(function(){if(cur==='u')loadIndex()},300000);
-if(window.ZSC_CLOCK)ZSC_CLOCK.start(function(){if(typeof renderDay==='function'&&cur==='u')try{renderDay()}catch(e){}});
+if(window.ZSC_CLOCK)ZSC_CLOCK.start(function(){if(cur==='u')try{renderDay()}catch(e){}});
+/* the list keeps moving while he watches: the live file is re-read and the day is redrawn
+   every twenty seconds, so a goal lands and the minute advances without a reload */
+setInterval(function(){
+  if(document.hidden||cur!=='u')return;
+  if(window.ZSC_CLOCK)ZSC_CLOCK.refresh();
+  try{renderDay()}catch(e){}
+},20000);
 
 /* ---- live strip: any match starting within 5 minutes, or already under way ---- */
 function kickAt(e){
