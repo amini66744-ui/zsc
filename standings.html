@@ -23,10 +23,10 @@
   .wrap{margin:12px 14px 20px;background:#fff;border:1px solid var(--stroke);border-radius:18px;overflow:hidden}
   .head{margin:12px 14px 0;border-radius:16px;background:linear-gradient(90deg,var(--maroon),var(--red));color:#fff;padding:12px 14px;font-size:12.5px;font-weight:700;text-align:center}
   table{width:100%;border-collapse:collapse;font-size:12px}
-  thead th{background:var(--red);color:#fff;font-weight:700;padding:9px 4px;font-size:11px}
-  tbody td{padding:8px 4px;text-align:center;border-bottom:1px solid var(--stroke)}
+  thead th{background:var(--red);color:#fff;font-weight:700;padding:9px 2px;font-size:10px;white-space:nowrap}
+  tbody td{padding:8px 2px;text-align:center;border-bottom:1px solid var(--stroke);font-size:11.5px}
   tbody tr:last-child td{border-bottom:0}
-  td.team{text-align:right;font-weight:700;padding-right:8px}
+  td.team{text-align:right;font-weight:700;padding-right:8px;font-size:12px}
   .rank{display:inline-block;min-width:22px;height:22px;line-height:22px;border-radius:50%;background:#f3e6e8;color:var(--red);font-weight:700;font-size:11px}
   .rank.r1{background:var(--red);color:#fff}
   .rank.r2{background:#e8b4bd;color:#6d0c1c}
@@ -48,6 +48,11 @@
   .sc .av img{width:100%;height:100%;object-fit:cover;display:block}
   .note{margin:0 14px 22px;font-size:11px;color:var(--muted);line-height:1.7}
   .load{padding:18px;text-align:center;color:var(--muted);font-size:12px}
+  .sect{margin:0 0 26px}
+  .sect:last-child{margin-bottom:6px}
+  .sh{font-size:13px;font-weight:700;color:var(--red);margin:0 2px 9px;padding-right:2px}
+  .sect .wrap{margin:0}
+  html.theme-dark .sh{color:var(--red)}
 </style>
 <style>
 html.theme-dark{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;--bg:#0f0f10;--text:#f2f2f3;--ink:#f2f2f3;--muted:#a9a9b0;--mut:#a9a9b0;--stroke:#2c2c30;--card:#1b1b1d;--gold:#e8c463;color-scheme:dark}html.theme-dark{background:var(--bg);min-height:100%}html.theme-dark body{background:var(--bg);color:var(--text);min-height:100vh}html.theme-dark .card,html.theme-dark .m,html.theme-dark .wrap,html.theme-dark .lu,html.theme-dark .kvs,html.theme-dark .vote div,html.theme-dark .stblank,html.theme-dark .switch,html.theme-dark .fm,html.theme-dark .noimg{background:var(--card);border-color:var(--stroke)}html.theme-dark .tab,html.theme-dark .sw{background:var(--card);color:var(--red);border-color:var(--stroke)}html.theme-dark .tab.on,html.theme-dark .sw.on,html.theme-dark .btn,html.theme-dark .livebtn{background:var(--red-bg);border-color:var(--red-bg);color:#fff}html.theme-dark .live,html.theme-dark .vote div.on,html.theme-dark .logo,html.theme-dark .rank.r1,html.theme-dark .sc .item.hdr{background:var(--red-bg);border-color:var(--red-bg);color:#fff}html.theme-dark thead th{background:var(--red-bg);color:#fff}html.theme-dark tbody td{border-color:var(--stroke);color:var(--text)}html.theme-dark .note,html.theme-dark .empty,html.theme-dark .msg,html.theme-dark .load,html.theme-dark .loading,html.theme-dark .lu .fmt,html.theme-dark .sub,html.theme-dark .kv .k,html.theme-dark .m .r1,html.theme-dark .mid .d,html.theme-dark .stblank{color:var(--muted)}html.theme-dark .det,html.theme-dark .kv,html.theme-dark .pos,html.theme-dark .wk,html.theme-dark .h2h li,html.theme-dark .sc .item,html.theme-dark .tabs,html.theme-dark .top,html.theme-dark .tab,html.theme-dark .sw,html.theme-dark .card,html.theme-dark .m,html.theme-dark .wrap,html.theme-dark .kvs{border-color:var(--stroke)}html.theme-dark .back{background:var(--card);border-color:var(--stroke);color:var(--red)}html.theme-dark .kvs{background:#232326}html.theme-dark .mid .tm,html.theme-dark .side .mono,html.theme-dark .rank,html.theme-dark .sc .pos,html.theme-dark .mid .when{background:#3a1f24;color:#ffc2cb}html.theme-dark tr.zsc td,html.theme-dark .sc .item.zsc{background:#3a1f24;color:#ffc2cb}html.theme-dark .err{background:#3a1f24;border-color:#5a2b34;color:#ffc2cb}html.theme-dark .head{background:linear-gradient(90deg,#6d0c1c,#a3122a)}html.theme-dark .otherbtn{background:var(--card);color:var(--red);border-color:var(--red)}html.theme-dark .top,html.theme-dark .tabs,html.theme-dark .wrap{background:var(--card)}html.theme-dark .sc .av,html.theme-dark td.team .mono2{background:#2a2a2e;color:#ff9aa8}
@@ -58,8 +63,8 @@ html.theme-dark{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;
 <div class="tabs">
   <div class="tab on" id="tabS" onclick="show('s')">الترتيب</div>
   <div class="tab" id="tabG" onclick="show('g')">هدافي الدوري</div>
-  <div class="tab" id="tabA" onclick="show('a')">أفريقيا</div>
-  <div class="tab" id="tabC" onclick="show('c')">هدافي الأبطال</div>
+  <div class="tab" id="tabA" onclick="show('a')">أبطال أفريقيا</div>
+  <div class="tab" id="tabK" onclick="show('k')">الكونفدرالية</div>
 </div>
 <div id="out"><div class="load">جاري التحميل…</div></div>
 <div class="note" id="note"></div>
@@ -71,8 +76,9 @@ function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}hi
 var CLUB={'Al Ahly':'الأهلي','Zamalek':'الزمالك','Pyramids':'بيراميدز','Al Masry':'المصري','Ceramica Cleopatra':'سيراميكا كليوباترا','Modern Sport':'مودرن سبورت','Al Ittihad Alexandria':'الاتحاد السكندري','Al Mokawloon Al Arab':'المقاولون العرب','El Qanah':'القناة','Petrojet':'بتروجت','Enppi':'إنبي','Smouha':'سموحة','Tala\'ea El Gaish':'طلائع الجيش','Wadi Degla':'وادي دجلة','National Bank of Egypt':'البنك الأهلي','ZED':'زد','El Gouna':'الجونة','Ghazl El Mahalla':'غزل المحلة','Abou Qir Fertilizers':'أبو قير للأسمدة','Batrool Asyout':'بترول أسيوط','Ismaily':'الإسماعيلي','Pharco':'فاركو','MC Alger':'مولودية الجزائر','Club Africain':'النادي الإفريقي','Young Africans':'يانغ أفريكانز','Espérance de Tunis':'الترجي التونسي','RS Berkane':'نهضة بركان','Maghreb Fez':'المغرب الفاسي','Mamelodi Sundowns':'صن داونز','Al Hilal':'الهلال السوداني','Simba':'سيمبا','AS FAR':'الجيش الملكي','Djoliba':'جوليبا','US Monastir':'الاتحاد المنستيري','FC Nouadhibou':'نواذيبو','Red Arrows':'ريد أروز','Al Ahly Tripoli':'الأهلي طرابلس','Stade d\'Abidjan':'ستاد أبيدجان','Al Merrikh':'المريخ','APR':'أبريل','Vipers':'فايبرز'};
 var PL={'Mahmoud Mamdouh':'محمود ممدوح','Salah Mohsen':'صلاح محسن','Hossam Hassan':'حسام حسن','Idrissa Thiam':'إدريسا ثيام','Mawuli Wayo':'ماوولي وايو','Zizo':'زيزو','Mohamed Reda':'محمد رضا','Mostafa El Badry':'مصطفى البدري','Ahmed Sherif':'أحمد شريف','Mostafa Ziko':'مصطفى زيكو','Oussama Lamlioui':'أسامة لملوي','Anas El Mahraoui':'أنس المحراوي','Youcef Belaïli':'يوسف بلايلي'};
 var D={standings:[],scorers:[],africa:null,cafscorers:[],updated:''},cur='s';
+var C={},LOADING={};
 function tr(t){return CLUB[t]||t}
-function show(w){cur=w;['s','g','a','c'].forEach(function(k){document.getElementById('tab'+k.toUpperCase()).className='tab'+(k===w?' on':'');});render();}
+function show(w){cur=w;['s','g','a','k'].forEach(function(k){var e=document.getElementById('tab'+k.toUpperCase());if(e)e.className='tab'+(k===w?' on':'');});if(w==='a')loadComp('acl');if(w==='k')loadComp('conf');render();}
 function nrm(s){return String(s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[\s\-_.·()]/g,'').replace(/^نادي/,'').replace(/^ال/,'')}
 var CI={},PI={};
 function buildIdx(){var k;for(k in (window.ZCREST||{})){CI[nrm(k)]=window.ZCREST[k]}for(k in (window.ZPHOTO||{})){PI[nrm(k)]=window.ZPHOTO[k]}}
@@ -106,12 +112,37 @@ function scHTML(list){
   });
   return h+'</div>';
 }
+function compHTML(key){
+  var d=C[key];
+  if(!d) return '<div class="load">'+(LOADING[key]?'بجيب جداول المجموعات…':'جاري التحميل…')+'</div>';
+  if(d.err) return '<div class="load">مش قادر أجيب جداول البطولة دي دلوقتي. جرّب تحديث الصفحة.</div>';
+  var h='';
+  if(!d.groups.length&&!d.scorers.length) return '<div class="load">مفيش جداول مجموعات للبطولة دي دلوقتي.</div>';
+  d.groups.forEach(function(g){
+    h+='<div class="sect"><div class="sh">المجموعة '+esc(g.group)+'</div>'+tableHTML(g.rows,'')+'</div>';
+  });
+  h+='<div class="sect"><div class="sh">هدافو '+(d.name||'البطولة')+'</div>'+(d.scorers.length?scHTML(d.scorers):'<div class="load">مفيش قائمة هدافين للبطولة دي دلوقتي.</div>')+'</div>';
+  return h;
+}
+function loadComp(key){
+  if(C[key]||LOADING[key]||!window.ZSCLeague||!window.ZSCLeague.fetchComp)return;
+  LOADING[key]=1;
+  window.ZSCLeague.fetchComp(key).then(function(d){
+    C[key]=d||{groups:[],scorers:[]};
+  }).catch(function(){
+    C[key]={err:1,groups:[],scorers:[]};
+  }).then(function(){
+    LOADING[key]=0;
+    if(cur===(key==='acl'?'a':'k'))render();
+  });
+}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function render(){
   var o=document.getElementById('out');
   if(cur==='s') o.innerHTML=D.standings.length?tableHTML(D.standings,''):'<div class="load">مفيش بيانات ترتيب دلوقتي.</div>';
   else if(cur==='g') o.innerHTML=scHTML(D.scorers);
-  else if(cur==='a') o.innerHTML=(D.africa&&D.africa.table.length)?tableHTML(D.africa.table,'دوري أبطال أفريقيا · مجموعة '+D.africa.group):'<div class="load">مفيش بيانات المجموعة دلوقتي.</div>';
-  else o.innerHTML=scHTML(D.cafscorers);
+  else if(cur==='a') o.innerHTML=compHTML('acl');
+  else o.innerHTML=compHTML('conf');
 }
 function api(lang,page){
   return fetch('https://'+lang+'.wikipedia.org/w/api.php?action=parse&page='+encodeURIComponent(page)+'&prop=text&format=json&formatversion=2&origin=*')
@@ -197,7 +228,7 @@ function pullLive(){
     if(d.standings&&d.standings.length){D.standings=d.standings;got=true}
     if(d.scorers&&d.scorers.length){D.scorers=d.scorers;got=true}
     if(!got)return;
-    document.getElementById('note').textContent='بيانات محدّثة من يلا شووت.';
+    document.getElementById('note').textContent='بيانات محدّثة من يلا شووت. جداول مجموعات أبطال أفريقيا والكونفدرالية والهدافين بتتحدث كل ما تفتح الشاشة.';
     render();
   }).catch(function(){});
 }
