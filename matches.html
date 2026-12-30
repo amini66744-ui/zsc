@@ -102,7 +102,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
 .mc .sd .mono{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;background:#f7ebee;color:#8c0d22}
 .mc .sd .nm{font-size:11.5px;font-weight:700;text-align:center;line-height:1.25;max-height:2.5em;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .mc .cc{flex:0 0 auto;width:96px;display:flex;flex-direction:column;align-items:center;gap:4px}
-.mc .cc .evm{height:14px;display:flex;align-items:center;justify-content:center;font-size:11px;line-height:1}
+.mc .cc .evm{display:flex;align-items:center;justify-content:center;font-size:11px;line-height:1}
 .mc .cc .row2{display:flex;align-items:center;justify-content:center;gap:10px;width:100%}
 .mc .cc .num{font-size:22px;font-weight:800;color:var(--text);font-variant-numeric:tabular-nums;min-width:18px;text-align:center}
 .mc .cc .dot{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;
@@ -299,7 +299,7 @@ function dayRow(e){
   var st=(window.ZSC_CLOCK&&ZSC_CLOCK.state)?ZSC_CLOCK.state(x.id):null;
   var mid;
   if(st&&st.live){
-    var ev=st.marker?('<div class="evm">'+st.marker+'</div>'):'<div class="evm"></div>';
+    var ev=st.marker?('<div class="evm">'+st.marker+'</div>'):'';
     var phase=st.phase||'';
     mid='<div class="cc">'+ev
       +'<div class="row2"><div class="num">'+esc2(st.hs)+'</div>'
@@ -307,11 +307,11 @@ function dayRow(e){
       +'<div class="num">'+esc2(st.as)+'</div></div>'
       +(phase?'<div class="ph">'+esc2(phase)+'</div>':'')+'</div>';
   }else if(st&&st.finished){
-    mid='<div class="cc"><div class="evm"></div><div class="row2"><div class="num">'+esc2(st.hs)+'</div>'
+    mid='<div class="cc"><div class="row2"><div class="num">'+esc2(st.hs)+'</div>'
       +'<div class="dot">-</div><div class="num">'+esc2(st.as)+'</div></div><div class="ph">انتهت</div></div>';
   }else{
     var kt=x.time?('<div class="kt">'+esc2(tf(x.time))+'</div>'):(x.win?('<div class="kt">'+esc2(x.win)+'</div>'):'<div class="ph">الوقت مش معلن</div>');
-    mid='<div class="cc"><div class="evm"></div>'+kt+'</div>';
+    mid='<div class="cc">'+kt+'</div>';
   }
   return '<a class="m'+(st&&st.live?' lv':'')+(isZ(x)?' z':'')+'" href="'+pitchHref(x,e)+'" onclick="return nav(event,this)">'
     +'<div class="mc">'+teamBox(x.home,x.hi)+mid+teamBox(x.away,x.ai)+'</div></a>';
