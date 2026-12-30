@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>معاينة المصدر الجديد</title>
+<style>
+  :root{--red:#c2183a;--bg:#f6f6f7;--card:#fff;--text:#151517;--muted:#6b6b73;--stroke:#e6e6e9;--ok:#0f8a4a;--bad:#c2183a}
+  html.theme-dark{--bg:#0f0f10;--card:#1b1b1d;--text:#f2f2f3;--muted:#a9a9b0;--stroke:#2c2c30}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;padding:12px 10px 40px}
+  h1{font-size:16px;margin:4px 2px 10px}
+  .note{font-size:11.5px;color:var(--muted);margin:0 2px 12px;line-height:1.5}
+  .m{background:var(--card);border:1px solid var(--stroke);border-radius:14px;padding:10px 12px;margin-bottom:10px}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .teams{font-weight:800;font-size:13.5px}
+  .eps{background:var(--red);color:#fff;border-radius:9px;padding:2px 8px;font-size:11.5px;font-weight:800;font-variant-numeric:tabular-nums}
+  .row{display:flex;gap:10px;margin-top:8px;font-size:12px}
+  .cell{flex:1;background:rgba(0,0,0,.03);border-radius:10px;padding:7px 9px}
+  html.theme-dark .cell{background:rgba(255,255,255,.05)}
+  .k{font-size:10.5px;color:var(--muted);margin-bottom:3px}
+  .v{font-weight:800;font-variant-numeric:tabular-nums}
+  .flag{font-size:11px;font-weight:800;margin-top:8px;display:inline-block;padding:2px 8px;border-radius:8px}
+  .flag.ok{color:var(--ok);background:rgba(15,138,74,.1)}
+  .flag.bad{color:var(--bad);background:rgba(194,24,58,.1)}
+  .more{margin-top:8px;font-size:11.5px;color:var(--red);font-weight:800;cursor:pointer}
+  .ev{font-size:11.5px;padding:4px 0;border-bottom:1px solid var(--stroke);display:flex;gap:8px}
+  .ev b{min-width:34px;color:var(--red);font-variant-numeric:tabular-nums}
+  .st{display:flex;font-size:11.5px;padding:4px 0;border-bottom:1px solid var(--stroke);gap:8px}
+  .st span:first-child,.st span:last-child{min-width:34px;font-weight:800;font-variant-numeric:tabular-nums}
+  .st span:nth-child(2){flex:1;text-align:center;color:var(--muted)}
+  .hide{display:none}
+</style>
+</head>
+<body>
+<h1>معاينة المصدر الجديد — livescore</h1>
+<p class="note" id="note">بنقرأ قائمة الماتشات الحية من livescore كل ١٢ ثانية، ونحط جنبها اللي عندنا في data/live.json. اضغط أي ماتش تشوف الأحداث والإحصائيات من المصدر الجديد.</p>
+<div id="out"><div class="note">بجيب البيانات…</div></div>
+
+<script>
+var PROXY='https://r.jina.ai/';
+var API='https://prod-public-api.livescore.com/v1/api/app/';
+var SIDS={'25545':1,'26043':1};
+var MAP={}, FILE={}, LS={}, OPEN={};
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function get(url){
+  return fetch(PROXY+url,{cache:'no-store',headers:{'X-Return-Format':'text'}})
+    .then(function(r){if(!r.ok)throw new Error('http '+r.status);return r.text()})
+    .then(function(t){return JSON.parse(t)});
+}
+function teams(e){
+  var a=((e.T1||[])[0]||{}).Nm||'', b=((e.T2||[])[0]||{}).Nm||'';
+  return {a:a,b:b};
+}
+function phaseOf(eps){
+  var s=String(eps||'');
+  if(/^HT$/i.test(s))return 'استراحة';
+  if(/^FT$/i.test(s))return 'انتهت';
+  return 'مباشر';
+}
+function minuteOf(eps){
+  var m=String(eps||'').match(/^(\d+)(?:\+(\d+))?/);
+  if(!m)return '';
+  return m[2]?(m[1]+'+'+m[2]):m[1];
+}
+function loadMap(){
+  return fetch('data/lsmap.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){MAP=(d&&d.pairs)||{}}).catch(function(){MAP={}});
+}
+function loadFile(){
+  return fetch('data/live.json?t='+Math.floor(Date.now()/10000),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){FILE=(d&&d.matches)||{}}).catch(function(){FILE={}});
+}
+function loadLive(){
+  return get(API+'live/soccer/0?locale=ar&MD=1').then(function(d){
+    LS={};
+    var st=d.Stages||[];
+    for(var i=0;i<st.length;i++){
+      if(!SIDS[String(st[i].Sid)])continue;
+      var ev=st[i].Events||[];
+      for(var j=0;j<ev.length;j++){LS[String(ev[j].Eid)]=ev[j]}
+    }
+    return LS;
+  }).catch(function(){return LS});
+}
+function render(){
+  var out=[], ids=Object.keys(MAP);
+  if(!ids.length){document.getElementById('out').innerHTML='<div class="note">مافيش خريطة لسه (data/lsmap.json).</div>';return}
+  for(var i=0;i<ids.length;i++){
+    var mid=ids[i], p=MAP[mid], e=LS[String(p.eid)], f=FILE[mid]||{};
+    if(!e)continue;
+    var t=teams(e);
+    var lsScore=(e.Tr1!=null?e.Tr1:'-')+' - '+(e.Tr2!=null?e.Tr2:'-');
+    var ourScore=f.score||'-';
+    var lsMin=minuteOf(e.Eps), ourMin=f.minute||'-';
+    var same=(String(lsScore).replace(/\s/g,'')===String(ourScore).replace(/\s/g,''));
+    var h='<div class="m" data-eid="'+esc(p.eid)+'" data-mid="'+esc(mid)+'">'
+      +'<div class="top"><div class="teams">'+esc(t.a)+' × '+esc(t.b)+'</div>'
+      +'<div class="eps">'+esc(e.Eps||'')+'</div></div>'
+      +'<div class="row">'
+      +'<div class="cell"><div class="k">livescore</div><div class="v">'+esc(lsScore)+' · '+esc(lsMin)+"' · "+esc(phaseOf(e.Eps))+'</div></div>'
+      +'<div class="cell"><div class="k">عندنا (data/live.json)</div><div class="v">'+esc(ourScore)+' · '+esc(ourMin)+' · '+esc(f.state==='ht'?'استراحة':(f.phase||f.state||'-'))+'</div></div>'
+      +'</div>'
+      +'<div class="flag '+(same?'ok':'bad')+'">'+(same?'النتيجة مطابقة':'النتيجة مختلفة')+' · النص الأول '+(e.Trh1!=null?e.Trh1:'-')+' - '+(e.Trh2!=null?e.Trh2:'-')+'</div>'
+      +'<div class="more" data-more="'+esc(p.eid)+'">الأحداث والإحصائيات ›</div>'
+      +'<div class="detail hide" id="d-'+esc(p.eid)+'"></div>'
+      +'</div>';
+    out.push(h);
+  }
+  document.getElementById('out').innerHTML=out.join('')||'<div class="note">مافيش ماتشات حية في القائمة دلوقتي.</div>';
+  document.getElementById('note').textContent='آخر قراءة من livescore: '+new Date().toLocaleTimeString('ar-EG',{timeZone:'Africa/Cairo'})+' — بنقرأ كل ١٢ ثانية.';
+}
+function detail(eid){
+  var box=document.getElementById('d-'+eid);
+  if(!box)return;
+  if(!box.classList.contains('hide')){box.classList.add('hide');return}
+  box.classList.remove('hide');
+  box.innerHTML='<div class="note">بجيب الأحداث…</div>';
+  Promise.all([
+    get(API+'incidents/soccer/'+eid+'?locale=ar').catch(function(){return null}),
+    get(API+'statistics/soccer/'+eid+'?locale=ar').catch(function(){return null})
+  ]).then(function(res){
+    var inc=res[0], st=res[1], h='';
+    var evs=[];
+    if(inc&&inc.Incs){
+      for(var k in inc.Incs){
+        var arr=inc.Incs[k]||[];
+        for(var i=0;i<arr.length;i++){
+          var it=arr[i];
+          if(it.Incs&&it.Incs.length){
+            for(var j=0;j<it.Incs.length;j++){
+              var q=it.Incs[j];
+              evs.push({min:q.Min!=null?q.Min:it.Min,name:(q.Fn?q.Fn+' ':'')+(q.Ln||q.Pn||''),side:it.Nm,type:q.IT});
+            }
+          }else{
+            evs.push({min:it.Min,name:(it.Fn?it.Fn+' ':'')+(it.Ln||it.Pn||''),side:it.Nm,type:it.IT});
+          }
+        }
+      }
+      evs.sort(function(a,b){return (a.min||0)-(b.min||0)});
+      h+='<div class="k" style="margin:8px 0 2px">الأحداث ('+evs.length+')</div>';
+      for(var z=0;z<evs.length;z++){
+        h+='<div class="ev"><b>'+esc(evs[z].min)+"'</b><span>"+esc(evs[z].name)+'</span><span style="color:var(--muted);margin-inline-start:auto">'+esc(evs[z].type)+'</span></div>';
+      }
+    }
+    if(st&&st.Stat&&st.Stat.length>1){
+      var a=st.Stat[0], b=st.Stat[1];
+      var rows=[['الاستحواذ',a.Pss,b.Pss],['تسديدات',a.Ths,b.Ths],['على المرمى',a.Shon,b.Shon],['خارج',a.Shof,b.Shof],['ركنيات',a.Crs,b.Crs],['أخطاء',a.Fls,b.Fls],['تسلل',a.Ofs,b.Ofs],['أصفر',a.Ycs,b.Ycs],['أحمر',a.Rcs,b.Rcs],['xG',a.Xg,b.Xg]];
+      h+='<div class="k" style="margin:10px 0 2px">الإحصائيات</div>';
+      for(var r=0;r<rows.length;r++){
+        h+='<div class="st"><span>'+esc(rows[r][1])+'</span><span>'+esc(rows[r][0])+'</span><span>'+esc(rows[r][2])+'</span></div>';
+      }
+    }
+    box.innerHTML=h||'<div class="note">المصدر ما رجّعش أحداث للماتش ده.</div>';
+  });
+}
+document.addEventListener('click',function(ev){
+  var t=ev.target.closest?ev.target.closest('[data-more]'):null;
+  if(t){detail(t.getAttribute('data-more'));}
+});
+function boot(){
+  loadMap().then(loadFile).then(function(){return loadLive()}).then(function(){render();
+    setInterval(function(){
+      if(document.hidden)return;
+      loadFile().then(loadLive).then(render);
+    },12000);
+  });
+}
+boot();
+</script>
+</body>
+</html>
