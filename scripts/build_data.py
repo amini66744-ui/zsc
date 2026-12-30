@@ -130,7 +130,13 @@ def details(mid):
             return mm.group(1) if mm else ''
         evs.append({'min': at('min'), 'name': at('player_a'), 'sub': at('player_s'),
                     'en': at('event_name'), 'side': ('a' if 'for-team-a' in cls else 'b')})
-    o['events'] = evs
+    seen_ev = set(); uniq_ev = []
+    for e in evs:
+        k = (e['min'], e['name'], e['en'], e['sub'], e['side'])
+        if k in seen_ev:
+            continue
+        seen_ev.add(k); uniq_ev.append(e)
+    o['events'] = uniq_ev
     bs = re.findall(r'class="main-result[^"]*">\s*<b>([^<]*)</b>', h)
     if len(bs) > 1:
         o['score'] = '%s - %s' % (bs[0].strip(), bs[1].strip())
