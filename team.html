@@ -88,10 +88,19 @@ var T=q('t'),CR=q('cr'),D=null,CUR='m',SUB='next';
 var TABS=[['m','المباريات'],['n','الأخبار'],['t','الترتيب'],['p','اللاعبين'],['s','الإحصائيات']];
 var WD=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
 var MO=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
-function when(d,withTime){
+function when(d){
   var p=String(d||'').split('-');if(p.length!==3)return '';
   var dt=new Date(+p[0],+p[1]-1,+p[2]);if(isNaN(dt.getTime()))return '';
-  return WD[dt.getDay()]+' '+dt.getDate()+' '+MO[dt.getMonth()];
+  var dd=('0'+dt.getDate()).slice(-2),mm=('0'+(dt.getMonth()+1)).slice(-2);
+  return WD[dt.getDay()]+'، '+dd+'/'+mm+'/'+dt.getFullYear();
+}
+/* the same kickoff format the matches screen uses: 12-hour with ص/م */
+function tf(t){
+  if(!t)return '—';
+  var p=String(t).split(':'),h=+p[0];
+  if(isNaN(h))return String(t);
+  var ap=h<12?'ص':'م',hh=h%12;if(hh===0)hh=12;
+  return hh+':'+(p[1]||'00')+' '+ap;
 }
 function crestImg(u,cls,alt){
   if(!u)return '<span class="'+(cls==='big'?'tcrest none':'noimg')+'">'+esc((alt||'').replace(/^(ال|نادي )/,'').slice(0,2))+'</span>';
@@ -113,7 +122,7 @@ function matchRow(m,finished){
     var r=m.result?'<span class="res '+m.result+'">'+(m.result==='w'?'فوز':m.result==='d'?'تعادل':'خسارة')+'</span>':'';
     mid='<b dir="ltr">'+esc(m.score)+'</b><span>'+esc(when(m.date))+'</span>'+r;
   }else{
-    mid='<b dir="ltr">'+esc(m.time||'—')+'</b><span>'+esc(when(m.date))+'</span>';
+    mid='<b dir="ltr">'+esc(tf(m.time))+'</b><span>'+esc(when(m.date))+'</span>';
   }
   var href='pitch.html?h='+encodeURIComponent(home)+'&a='+encodeURIComponent(away)
     +(m.id?('&m='+encodeURIComponent(m.id)):'')

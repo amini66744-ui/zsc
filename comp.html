@@ -86,6 +86,13 @@ function dayLabel(d){
   var dt=new Date(+p[0],+p[1]-1,+p[2]);if(isNaN(dt.getTime()))return String(d||'');
   return WD[dt.getDay()]+' '+p[2]+'-'+p[1]+'-'+p[0];
 }
+function tf(t){
+  if(!t)return '—';
+  var p=String(t).split(':'),h=+p[0];
+  if(isNaN(h))return String(t);
+  var ap=h<12?'ص':'م',hh=h%12;if(hh===0)hh=12;
+  return hh+':'+(p[1]||'00')+' '+ap;
+}
 function crestImg(u,alt){return u?'<img src="'+esc(u)+'" alt="" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="mono">'+esc((alt||'').replace(/^(ال|نادي )/,'').slice(0,3))+'</span>'}
 function head(){
   var c=(D&&D.crest)||((window.ZCOMPS||{})[K]||{}).c||'';
@@ -101,7 +108,7 @@ function empty(m){return '<div class="card"><div class="note">'+m+'</div></div>'
 function matchRow(m,finished){
   var mid;
   if(finished&&m.score)mid='<b dir="ltr">'+esc(m.score)+'</b>';
-  else mid='<b dir="ltr">'+esc(m.time||'—')+'</b>';
+  else mid='<b dir="ltr">'+esc(tf(m.time))+'</b>';
   var href='pitch.html?h='+encodeURIComponent(m.home||'')+'&a='+encodeURIComponent(m.away||'')
     +(m.id?('&m='+encodeURIComponent(m.id)):'')
     +'&ch='+encodeURIComponent(m.hi||'')+'&ca='+encodeURIComponent(m.ai||'')
