@@ -301,8 +301,7 @@ function derived(kick,now){
   return {phase:'live',base:90,extra:Math.min(m-90,12)};
 }
 function clockText(){
-  if(S.phase==='ht')return 'بين الشوطين';
-  if(S.livePhase&&/بين الشوطين/.test(S.livePhase))return 'بين الشوطين';
+  if(S.phase==='ht'||/شوطين/.test(S.livePhase||''))return 'استراحة';
   if(S.phase==='ft')return 'انتهت';
   if(S.phase!=='live')return '';
   /* The clock is measured from kick-off, never accumulated from the last anchor: an anchor
@@ -661,11 +660,11 @@ function headHTML(){
   var mid='';
   if(startedNow&&hs&&as_){
     var clockInner=(S.phase==='live')?('<div class="cclock" id="clock">'+esc(clockText())+'</div>')
-      :(S.phase==='ht'?'<div class="cclock">بين الشوطين</div>'
+      :(S.phase==='ht'?'<div class="cclock">استراحة</div>'
       :'<div class="cclock ft">انتهت</div>');
     mid='<div class="scline"><span class="snum">'+esc(hs)+'</span>'+clockInner+'<span class="snum">'+esc(as_)+'</span></div>';
     if(S.phase==='live')mid+='<div class="phase">'+esc(S.livePhase||'الشوط الأول')+'</div>';
-    else if(S.phase==='ht')mid+='<div class="phase">بين الشوطين</div>';
+    else if(S.phase==='ht')mid+='<div class="phase">استراحة</div>';
     else if(S.phase==='ft')mid+='<div class="phase">انتهت المباراة</div>';
   }else{
     var when0=S.kickText||WHEN;
@@ -905,6 +904,11 @@ function liveStatic(){
     if(!e){S.liveFail=0;return false}
     S.liveFail=0;
     if(e.score)S.score=e.score;
+    /* data/live.json is the truth for state, score, minute and phase: it is same-origin and
+       always available, while the source page can be slow or refused */
+    if(e.state==='live')S.phase='live';
+    else if(e.state==='ht')S.phase='ht';
+    else if(e.state==='finished')S.phase='ft';
     if(e.stats&&Object.keys(e.stats).length)S.stats=e.stats;
     if(S.phase!=='ft'){
       if(e.state==='finished')S.phase='ft';
