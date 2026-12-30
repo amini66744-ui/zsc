@@ -36,20 +36,21 @@
     return 'مباشر';
   }
   function mins(id, e){
-    /* the minute the card shows: the source's own minute counted from the moment that record
-       was written, or the time since kick-off when the source has no minute yet */
+    /* Two different scales: the source's own minute is the match minute (56 means the second
+       half), while the time since kick-off is elapsed and has to be mapped to 45+ / 46..90.
+       Mixing them is what printed HT on a second-half match. */
     if(e.minute&&String(e.minute)!=='0'){
       var base=parseInt(e.minute,10);
       var written=Date.parse(e.updated||'')||at;
-      var m=base+Math.floor((Date.now()-written)/60000);
-      return m;
+      return {m:base+Math.floor((Date.now()-written)/60000), src:true};
     }
     var k=Date.parse(e.ts||'');
-    if(!k)return -1;
-    return Math.floor((Date.now()-k)/60000);
+    if(!k)return {m:-1, src:false};
+    return {m:Math.floor((Date.now()-k)/60000), src:false};
   }
-  function label(m){
+  function label(m, src){
     if(m<0)return '';
+    if(src)return m+"'";
     if(m<45)return 'د '+(m+1);
     if(m<60)return 'HT';
     if(m<105)return 'د '+(m-14);
@@ -73,10 +74,10 @@
       else if(/أصفر|yellow/i.test(n))mark='🟨';
       else if(/أحمر|red/i.test(n))mark='🟥';
     }
-    var m=started?mins(id,e):-1;
-    var half=(e.state==='ht')||/شوطين/.test(ph);
+    var mm=started?mins(id,e):{m:-1,src:false};
+    var half=(e.state==='ht')||/بين الشوطين|استراحة/.test(ph);
     return {live:!!started&&!fin,finished:fin,hs:hs||'0',as:as_||'0',
-            clock:fin?'':(half?'HT':(started?label(m):'')),
+            clock:fin?'':(half?'HT':(started?label(mm.m,mm.src):'')),
             phase:(started&&!fin)?(half?'استراحة':(ph||'')):'',marker:mark};
   }
   window.ZSC_CLOCK={state:state,
