@@ -626,7 +626,7 @@ function statsHTML(){
       +'<span style="flex:1;text-align:center;font-size:12px;color:var(--muted)">'+esc(keys[i])+'</span>'
       +'<span style="width:44px;text-align:left;font-weight:800;font-variant-numeric:tabular-nums">'+esc(v[1]||'')+'</span></div>';
   }
-  h+='<div class="note" style="margin:8px 0 0">اليمين '+esc(A)+' · الشمال '+esc(H)+'</div></div>';
+  h+='<div class="note" style="margin:8px 0 0">اليمين '+esc(H)+' · الشمال '+esc(A)+'</div></div>';
   return h;
 }
 function detailsHTML(){
@@ -647,7 +647,7 @@ function detailsHTML(){
     h+='<div class="note">القناة الناقلة والمعلق والحكم لسه المصدر ما نشرهمش للمباراة دي.</div>';
   else if(!seen.ch||!seen.cm)
     h+='<div class="note">'+(seen.ch?'':'القناة الناقلة ')+(seen.ch||seen.cm?'و':'')+(seen.cm?'':'المعلق ')+'لسه المصدر ما نشرهاش.</div>';
-  return h+'</div>'+statsHTML();
+  return h+'</div>';
 }
 function playerCell(p){
   var img=p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.display=\'none\';this.nextElementSibling&&(this.nextElementSibling.style.display=\'flex\')">'
@@ -725,14 +725,16 @@ function eventsPane(){
   if(S.events)h+=S.events;
   else if(live)h+='<div class="phase">الماتش شغال، بنستنى أول حدث.</div>';
   else h+='<div class="phase">لسه مفيش أحداث.</div>';
+  h+='</div>'+statsHTML();
+  var liveNote='';
   if(live){
     var when='';
     if(S.liveAt){try{when=new Date(S.liveAt).toLocaleTimeString('ar-EG',{hour:'2-digit',minute:'2-digit'})}catch(e){}}
-    h+='<div class="note">'+(S.liveFail
+    liveNote='<div class="note">'+(S.liveFail
       ? 'المصدر مش رادّ دلوقتي، بنعرض آخر حالة معروفة'+(when?' من '+when:'')+' وبنجرب تاني لوحده.'
       : 'الصفحة بتتحدّث لوحدها كل نص دقيقة'+(when?' · آخر تحديث '+when:'')+'.')+'</div>';
   }
-  return h+'</div>';
+  return h+liveNote;
 }
 function render(){
   document.getElementById('head').innerHTML=headHTML();
