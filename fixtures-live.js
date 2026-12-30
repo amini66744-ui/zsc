@@ -95,17 +95,22 @@
       });
     });
     if (onOne) onOne();
-    var i = 0;
-    function next() {
-      if (i >= todo.length) return;
-      var x = todo[i++];
-      fetchTime(x.id).then(function (t) {
-        if (t) { x.time = t; cacheSet(x.id, t); }
-        if (onOne) onOne();
-      }).catch(function () { if (onOne) onOne(); })
-        .then(function () { setTimeout(next, 150); });
+    /* three at a time: a day's kickoffs are ready in a couple of seconds */
+    var i = 0, active = 0, MAX = 3;
+    function pump() {
+      while (active < MAX && i < todo.length) {
+        var x = todo[i++];
+        active++;
+        fetchTime(x.id).then(function (t) {
+          if (t) { x.time = t; cacheSet(x.id, t); }
+        }).catch(function () {}).then(function () {
+          active--;
+          if (onOne) onOne();
+          pump();
+        });
+      }
     }
-    next();
+    pump();
   }
 
   global.ZSCFixtures = { CHAMPS: CHAMPS, fetchLive: fetchLive, parse: parse, rows: rows, group: group, fillTimes: fillTimes, fetchTime: fetchTime };
