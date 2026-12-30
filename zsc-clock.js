@@ -24,7 +24,27 @@
     }catch(x){}
     return 'مباشر';
   }
-  window.ZSC_CLOCK={
+  function state(id){
+    var e=M[String(id||'')];
+    if(!e)return null;
+    var sc=String(e.score||'').split('-');
+    var hs=(sc[0]||'').trim(), as_=(sc[1]||'').trim();
+    var live=(e.state==='live'||e.state==='ht');
+    var fin=(e.state==='finished');
+    var ph=e.phase||'';
+    if(live&&/شوطين/.test(ph))ph='بين الشوطين';
+    else if(live&&ph)ph=ph;
+    var mark='';
+    var ev=(e.events||[])[0];
+    if(ev){
+      var n=String(ev.type||ev.kind||ev.name||'');
+      if(/هدف|goal/i.test(n))mark='⚽';
+      else if(/أصفر|yellow/i.test(n))mark='🟨';
+      else if(/أحمر|red/i.test(n))mark='🟥';
+    }
+    return {live:live,finished:fin,hs:hs||'0',as:as_||'0',clock:text(id),phase:live?ph:'',marker:mark};
+  }
+  window.ZSC_CLOCK={state:state,
     text:text,
     refresh:load,
     start:function(fn){
