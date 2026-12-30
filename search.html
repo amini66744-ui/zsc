@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>(function(){var d=document.documentElement;try{var m=(location.search.match(/[?&]theme=(dark|light)/)||[])[1];if(m){try{localStorage.setItem("zsc-theme",m)}catch(e){}}else{try{m=localStorage.getItem("zsc-theme")}catch(e){}}if(!m){m=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}if(m==="dark")d.className=(d.className?d.className+" ":"")+"theme-dark";}catch(e){}})();</script>
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>بحث</title>
+<style>
+@font-face{font-family:'ZSC';src:url('fonts/cairo400.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'ZSC';src:url('fonts/cairo700.ttf') format('truetype');font-weight:700;font-display:swap}
+:root{--red:#c8102e;--bg:#f8f8f8;--text:#1a1a1a;--muted:#666;--stroke:#f4e6e9;--card:#fff}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'ZSC',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;padding-bottom:30px}
+.top{display:flex;align-items:center;gap:10px;background:#fff;padding:10px 14px;position:sticky;top:0;z-index:6;border-bottom:1px solid var(--stroke)}
+.back{width:42px;height:42px;border-radius:50%;border:0;background:#fff;color:#1a1a1a;font-size:21px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.18);cursor:pointer;flex:0 0 auto}
+.box{flex:1;display:flex;align-items:center;gap:8px;background:#f4f4f6;border:1px solid var(--stroke);border-radius:14px;padding:0 12px;height:42px}
+.box svg{flex:0 0 auto;color:var(--muted)}
+#q{flex:1;border:0;background:transparent;font-family:inherit;font-size:14px;color:inherit;outline:none;min-width:0}
+#q::placeholder{color:var(--muted)}
+.sec{padding:12px 14px 0}
+.h{font-size:11px;font-weight:700;color:var(--muted);margin:10px 2px 7px;display:flex;justify-content:space-between}
+.r{display:flex;align-items:center;gap:11px;background:var(--card);border:1px solid var(--stroke);border-radius:14px;padding:9px 11px;margin-bottom:8px;text-decoration:none;color:inherit}
+.r:active{transform:scale(.995)}
+.r img,.r .no{width:38px;height:38px;border-radius:50%;object-fit:contain;flex:0 0 auto;background:#f7ebee}
+.r .no{display:flex;align-items:center;justify-content:center;color:var(--red);font-weight:800;font-size:14px}
+.r .nm{font-size:13.5px;font-weight:700;line-height:1.3}
+.r .ty{font-size:10.5px;color:var(--muted);margin-top:2px}
+.r .ar{margin-inline-start:auto;color:var(--muted);font-size:16px}
+.empty{margin:26px 14px;background:var(--card);border:1px solid var(--stroke);border-radius:16px;padding:22px;text-align:center;color:var(--muted);font-size:13px;line-height:1.8}
+.empty b{color:var(--text)}
+.lead{margin:14px 14px 0;background:var(--card);border:1px solid var(--stroke);border-radius:16px;padding:16px;font-size:12.5px;color:var(--muted);line-height:1.9}
+html.theme-dark{--red:#ff5c72;--bg:#0f0f10;--text:#f2f2f3;--muted:#a9a9b0;--stroke:#2c2c30;--card:#1b1b1d;color-scheme:dark}
+html.theme-dark body{background:var(--bg);color:var(--text)}
+html.theme-dark .top{background:var(--card);border-color:var(--stroke)}
+html.theme-dark .box{background:#232326;border-color:var(--stroke)}
+html.theme-dark .r,html.theme-dark .empty,html.theme-dark .lead{background:var(--card);border-color:var(--stroke)}
+html.theme-dark .r img,html.theme-dark .r .no{background:#3a1f24}
+</style>
+<script src="theme.js"></script>
+<script src="data/teams.js"></script>
+<script src="data/comps.js"></script>
+<script src="data/player_index.js"></script>
+<script src="squad_photos.js"></script>
+</head>
+<body>
+<div class="top">
+  <button class="back" onclick="goBack()" aria-label="رجوع">&#8250;</button>
+  <div class="box">
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M10.5 3.5a7 7 0 0 1 5.5 11.3l4.1 4.1-1.4 1.4-4.1-4.1A7 7 0 1 1 10.5 3.5zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10z" fill="currentColor"/></svg>
+    <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="ابحث عن نادي، لاعب، أو بطولة" autofocus>
+  </div>
+</div>
+<div id="out"></div>
+<script>
+/* Arabic is typed several ways for the same name: bare alef or hamza, ة or ه, ى or ي,
+   and the definite article comes and goes. Everything is folded to one key so «الاهلي»
+   and «الأهلي» land on the same club. */
+function fold(s){
+  s=String(s==null?'':s).toLowerCase();
+  s=s.replace(/[\u064B-\u0652\u0670\u0640]/g,'');           /* harakat and tatweel */
+  s=s.replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي');
+  s=s.replace(/\s+/g,' ').trim();
+  return s;
+}
+function key(s){var k=fold(s);return k.replace(/^ال/,'');}
+function rank(name,term){
+  var n=fold(name),k=key(name),t=fold(term),tk=key(term);
+  if(!tk)return -1;
+  if(k===tk||n===t)return 0;
+  if(k.indexOf(tk)===0||n.indexOf(t)===0)return 1;
+  if(k.indexOf(tk)>0||n.indexOf(t)>0)return 2;
+  if(tk.length>2&&(k.indexOf(tk.slice(0,3))===0))return 3;
+  return -1;
+}
+var PHO=(function(){
+  var S=window.ZSQUAD||{},P=window.ZPHOTO||{},m={};
+  function put(o){Object.keys(o).forEach(function(k){var v=o[k];m[fold(k)]=(v&&v.i)?v.i:v;});}
+  put(P);put(S);return m;
+})();
+function photo(name){
+  var f=fold(name);
+  return PHO[f]||PHO[key(name)]||'';
+}
+var TEAMS=window.ZTEAMS||{},COMPS=window.ZCOMPS||{},PIDX=window.PIDX||{};
+var TEAM_KEYS=Object.keys(TEAMS).sort(function(a,b){return a.localeCompare(b,'ar')});
+var PIDX_KEYS=Object.keys(PIDX);
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function out(html){document.getElementById('out').innerHTML=html}
+
+function render(term){
+  term=(term||'').trim();
+  if(term.length<2){
+    out('<div class="lead">اكتب حرفين على الأقل. البحث بيغطي كل الأندية واللاعبين والبطولات المحفوظة في التطبيق.</div>');
+    return;
+  }
+  var clubs=[],players=[],comps=[];
+  TEAM_KEYS.forEach(function(n){var r=rank(n,term);if(r>=0)clubs.push({n:n,r:r,c:(TEAMS[n]||{}).c||''})});
+  Object.keys(COMPS).forEach(function(k){var c=COMPS[k]||{},r=rank(c.n||k,term);if(r>=0)comps.push({n:c.n||k,r:r,c:c.c||'',k:k})});
+  var seen={};
+  PIDX_KEYS.forEach(function(n){
+    var r=rank(n,term);if(r<0)return;
+    var id=PIDX[n];var dk=id+'|'+fold(n);
+    if(seen[dk])return;seen[dk]=1;
+    players.push({n:n,r:r,id:id,img:photo(n)});
+  });
+  clubs.sort(function(a,b){return a.r-b.r||a.n.localeCompare(b.n,'ar')});
+  comps.sort(function(a,b){return a.r-b.r});
+  players.sort(function(a,b){return a.r-b.r||a.n.localeCompare(b.n,'ar')});
+  players=players.slice(0,40);
+  var h='';
+  function sec(title,items,kind){
+    if(!items.length)return '';
+    var s='<div class="sec"><div class="h"><span>'+title+'</span><span>'+items.length+'</span></div>';
+    items.forEach(function(x){
+      var href,img='',initial='',sub='';
+      if(kind==='club'){href='team.html?t='+encodeURIComponent(x.n)+(x.c?'&cr='+encodeURIComponent(x.c):'');img=x.c?('<img src="'+esc(x.c)+'" alt="" loading="lazy">'):('<div class="no">'+esc(x.n.slice(0,1))+'</div>');sub='نادي'}
+      if(kind==='player'){href='player.html?id='+encodeURIComponent(x.id)+'&n='+encodeURIComponent(x.n)+(x.img?'&img='+encodeURIComponent(x.img):'');img=x.img?('<img src="'+esc(x.img)+'" alt="" loading="lazy">'):('<div class="no">'+esc(x.n.slice(0,1))+'</div>');sub='لاعب'}
+      if(kind==='comp'){href='comp.html?k='+encodeURIComponent(x.k);img=x.c?('<img src="'+esc(x.c)+'" alt="" loading="lazy">'):('<div class="no">'+esc(x.n.slice(0,1))+'</div>');sub='بطولة'}
+      s+='<a class="r" href="'+href+'">'+img+'<div><div class="nm">'+esc(x.n)+'</div><div class="ty">'+sub+'</div></div><div class="ar">&#8249;</div></a>';
+    });
+    return s+'</div>';
+  }
+  h+=sec('بطولات',comps,'comp');
+  h+=sec('أندية',clubs,'club');
+  h+=sec('لاعبون',players,'player');
+  if(!h)h='<div class="empty">مفيش نتائج لـ <b>'+esc(term)+'</b>.<br>جرّب اسم النادي أو اللاعب من غير «ال».</div>';
+  out(h);
+}
+var t=null;
+document.getElementById('q').addEventListener('input',function(e){
+  var v=e.target.value;clearTimeout(t);t=setTimeout(function(){render(v)},90);
+});
+function goBack(){
+  try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}
+  if(history.length>1){history.back();return}
+  location.replace('matches.html');
+}
+window.ZSC_BACK=goBack;
+render('');
+</script>
+</body>
+</html>
