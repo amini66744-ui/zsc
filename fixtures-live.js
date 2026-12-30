@@ -83,15 +83,25 @@
     return out;
   }
 
-  function fetchResults(champ) {
-    return fetch(JINA + champUrl(champ), { headers: { 'X-Return-Format': 'html', 'X-No-Cache': 'true' }, cache: 'no-store' })
+  /* the reader in front of the source drops a request now and then; one quiet retry
+     keeps a whole competition from coming back empty */
+  function getHtml(url, tries) {
+    tries = tries || 2;
+    return fetch(url, { headers: { 'X-Return-Format': 'html', 'X-No-Cache': 'true' }, cache: 'no-store' })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .catch(function (e) {
+        if (tries <= 1) throw e;
+        return new Promise(function (res) { setTimeout(res, 1200); }).then(function () { return getHtml(url, tries - 1); });
+      });
+  }
+
+  function fetchResults(champ) {
+    return getHtml(JINA + champUrl(champ))
       .then(function (t) { return group(results(parse(t))); });
   }
 
   function fetchLive(champ) {
-    return fetch(JINA + champUrl(champ), { headers: { 'X-Return-Format': 'html', 'X-No-Cache': 'true' }, cache: 'no-store' })
-      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+    return getHtml(JINA + champUrl(champ))
       .then(function (t) { return group(rows(parse(t))); });
   }
 
@@ -103,9 +113,7 @@
   function cacheSet(id, t) { try { localStorage.setItem('zsc_mt3_' + id, JSON.stringify({ t: t, at: Date.now() })); } catch (e) {} }
 
   function fetchTime(id) {
-    return fetch(JINA + 'https://www.ysscores.com/ar/match/' + id + '/x',
-      { headers: { 'X-Return-Format': 'html', 'X-No-Cache': 'true' }, cache: 'no-store' })
-      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+    return getHtml(JINA + 'https://www.ysscores.com/ar/match/' + id + '/x')
       .then(function (t) {
         var doc = parse(t), el = doc.querySelector('[id^="match_datetime"]');
         var out = { t: '', v: '', c: '', r: '', m: '' };
