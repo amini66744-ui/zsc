@@ -243,6 +243,19 @@ function applyMatch(doc){
     if(mn)CK.anchor={at:Date.now(),base:mn.base,extra:mn.extra};
     else if(!CK.anchor&&S.kickMs){var d=derived(S.kickMs,Date.now());if(d&&d.phase==='live')CK.anchor={at:Date.now(),base:d.base,extra:d.extra||0}}
   }
+  /* one source of truth: whatever the match page learns about this fixture is handed
+     back to the matches list, so the row never shows less than this page does */
+  try{
+    var hm=S.kickMs?new Date(S.kickMs).toLocaleTimeString('en-GB',{timeZone:'Africa/Cairo',hour:'2-digit',minute:'2-digit',hour12:false}):'';
+    var rec={t:String(hm).replace(/^24:/,'00:'),v:S.venue||'',c:'',m:'',r:'',at:Date.now()};
+    for(var q=0;q<S.info.length;q++){
+      var it=S.info[q];
+      if(/قناة/.test(it.k))rec.c=it.v;
+      else if(/معلق/.test(it.k))rec.m=it.v;
+      else if(/حكم/.test(it.k))rec.r=it.v;
+    }
+    if(rec.t||rec.v||rec.c)localStorage.setItem('zsc_mt3_'+S.mid,JSON.stringify(rec));
+  }catch(e){}
   S.items=ZSCEV.parse(doc);
   S.events=ZSCEV.listHTML(S.items);
 }

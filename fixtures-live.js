@@ -171,6 +171,8 @@
     list.forEach(function (g) {
       g.items.forEach(function (x) {
         if (x.time) return;
+        var st = (global.ZSC_TIMES || {})[x.id];
+        if (st && st.t) { applyInfo(x, st); return; }
         var c = cacheGet(x.id);
         if (c) {
           if (typeof c === 'string') { x.time = c; return; }
