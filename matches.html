@@ -235,7 +235,13 @@ function renderDay(){
   if(!items.length){o.innerHTML='<div class="empty">'+(IDXERR?'مش قادر أجيب المباريات دلوقتي. جرّب تحديث الصفحة.':'مفيش مباريات في اليوم ده.')+'</div>';return}
   var by={},h='';
   items.forEach(function(e){(by[e.comp]=by[e.comp]||[]).push(e)});
-  CHS.forEach(function(c){
+  var ORDER=CHS.slice();
+  Object.keys(by).forEach(function(k){
+    for(var i=0;i<ORDER.length;i++){if(ORDER[i][0]===k)return}
+    var nm=((window.ZCOMPS||{})[k]||{}).n||nameOf(k)||k;
+    ORDER.push([k,nm]);
+  });
+  ORDER.forEach(function(c){
     var list=by[c[0]];if(!list)return;
     var rd='';
     for(var i=0;i<list.length;i++){if(list[i].round){rd=list[i].round;break}}
