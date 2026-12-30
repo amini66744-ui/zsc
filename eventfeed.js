@@ -82,7 +82,19 @@
   /* One row per event, three fixed columns: the names on the reading side, the icon centred in
      its own column, the minute always in the same place. A goal is a ball in a soft circle, a
      substitution is a green arrow over a red one, a card is the card itself. */
+  /* The list always reads oldest first, the way the reference does. A phase row ("نهاية الشوط")
+     keeps its place: the events on each side of it are sorted between themselves, so a source
+     that hands the events newest-first (the Egyptian pages do) still reads top to bottom. */
+  function mnum(v){var m=String(v==null?'':v).match(/^(\d+)(?:\+(\d+))?/);return m?((+m[1])*100+(+(m[2]||0))):0}
+  function inOrder(items){
+    var out=[],seg=[];
+    function flush(){seg.sort(function(a,b){return mnum(a.min)-mnum(b.min)});out=out.concat(seg);seg=[]}
+    for(var i=0;i<items.length;i++){if(items[i].phase){flush();out.push(items[i])}else seg.push(items[i])}
+    flush();
+    return out;
+  }
   function listHTML(items){
+    items = inOrder(items||[]);
     var h = '<div class="evlist">';
     for (var i=0; i<items.length; i++){
       var it = items[i];
