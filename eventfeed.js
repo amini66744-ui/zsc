@@ -201,5 +201,27 @@
     for (var k=news.length-1;k>=0;k--) announce(news[k], ctx);
     return news;
   }
-  g.ZSCEV = {parse:parse, listHTML:listHTML, sync:sync, init:init, toggle:toggle, isMuted:function(){return st.muted}, _st:st};
+  /* items straight from the app's data file, same shape as parse() produces */
+  function fromData(list){
+    var items = [];
+    for (var i = 0; i < (list || []).length; i++){
+      var r = list[i];
+      items.push({key: r.min + '|' + r.name + '|' + r.en, min: r.min, name: r.name, sub: r.sub,
+                  en: r.en, side: r.side, kk: kind(r.en)});
+    }
+    var sa = 0, sb = 0, running = [];
+    for (var j = items.length - 1; j >= 0; j--){
+      var it = items[j];
+      if (isGoal(it)){
+        var own = /هدف عكسي/.test(it.en);
+        var side = own ? (it.side === 'a' ? 'b' : 'a') : it.side;
+        if (side === 'a') sa++; else sb++;
+      }
+      running[j] = sa + '-' + sb;
+    }
+    for (var q = 0; q < items.length; q++) items[q].score = running[q];
+    return items;
+  }
+
+  g.ZSCEV = {parse:parse, listHTML:listHTML, fromData:fromData, sync:sync, init:init, toggle:toggle, isMuted:function(){return st.muted}, _st:st};
 })(typeof window !== 'undefined' ? window : globalThis);

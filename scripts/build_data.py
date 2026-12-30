@@ -118,6 +118,19 @@ def details(mid):
         o['state'] = 'finished'
     elif 'live-match' in cls:
         o['state'] = 'live'
+    evs = []
+    for m in re.finditer(r'<div class="match-event-item([^"]*)">(.*?)</div>\s*</div>', h, re.S):
+        cls, body = m.group(1), m.group(2)
+        a = re.search(r'<a[^>]*event_name="([^"]*)"[^>]*>', body)
+        if not a:
+            continue
+        tag = a.group(0)
+        def at(name):
+            mm = re.search(name + r'="([^"]*)"', tag)
+            return mm.group(1) if mm else ''
+        evs.append({'min': at('min'), 'name': at('player_a'), 'sub': at('player_s'),
+                    'en': at('event_name'), 'side': ('a' if 'for-team-a' in cls else 'b')})
+    o['events'] = evs
     bs = re.findall(r'class="main-result[^"]*">\s*<b>([^<]*)</b>', h)
     if len(bs) > 1:
         o['score'] = '%s - %s' % (bs[0].strip(), bs[1].strip())
@@ -242,6 +255,8 @@ def main():
             d0 = today
         near = abs((d0 - today).days) <= 3
         gaps = not (old.get('t') and old.get('v'))
+        if not old.get('events') and f['status'] == '4':
+            gaps = True
         if near or gaps or not old:
             ids.append(f['id'])
     print('match pages to read', len(ids))
