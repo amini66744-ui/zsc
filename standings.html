@@ -76,6 +76,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
   <div class="tab" id="tabA" onclick="show('a')">أبطال أفريقيا</div>
   <div class="tab" id="tabK" onclick="show('k')">الكونفدرالية</div>
   <div class="tab" id="tabE" onclick="show('e')">الإنجليزي</div>
+  <div class="tab" id="tabL" onclick="show('l')">أبطال أوروبا</div>
 </div>
 <div id="out"><div class="load">جاري التحميل…</div></div>
 <div class="note" id="note"></div>
@@ -96,7 +97,7 @@ var PL={'Mahmoud Mamdouh':'محمود ممدوح','Salah Mohsen':'صلاح مح�
 var D={standings:[],scorers:[],africa:null,cafscorers:[],updated:''},cur='s';
 var C={},LOADING={};
 function tr(t){return CLUB[t]||t}
-function show(w){cur=w;['s','g','a','k','e'].forEach(function(k){var e=document.getElementById('tab'+k.toUpperCase());if(e)e.className='tab'+(k===w?' on':'');});if(w==='a')loadComp('acl');if(w==='k')loadComp('conf');if(w==='e')loadLs();render();}
+function show(w){cur=w;['s','g','a','k','e','l'].forEach(function(k){var e=document.getElementById('tab'+k.toUpperCase());if(e)e.className='tab'+(k===w?' on':'');});if(w==='a')loadComp('acl');if(w==='k')loadComp('conf');if(w==='e'||w==='l')loadLs();render();}
 function nrm(s){return String(s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[\s\-_.·()]/g,'').replace(/^نادي/,'').replace(/^ال/,'')}
 var CI={},PI={};
 function buildIdx(){var k;for(k in (window.ZCREST||{})){CI[nrm(k)]=window.ZCREST[k]}for(k in (window.ZPHOTO||{})){PI[nrm(k)]=window.ZPHOTO[k]}}
@@ -167,7 +168,7 @@ var LS=null,LSBUSY=false;
    the tab and on the refresh interval; the stored file is only the fallback for a failed read */
 function lsFile(){
   return fetch('data/ls_tables.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
-    .then(function(r){return r.json()}).then(function(d){LS=d;try{document.body.setAttribute('data-ls','file')}catch(e){}if(cur==='e')render()})
+    .then(function(r){return r.json()}).then(function(d){LS=d;try{document.body.setAttribute('data-ls','file')}catch(e){}if(cur==='e'||cur==='l')render()})
     .catch(function(){LS=LS||{}});
 }
 function loadLs(){
@@ -175,18 +176,21 @@ function loadLs(){
   LSBUSY=true;
   var done=function(){LSBUSY=false};
   if(window.ZSC_LS&&window.ZSC_LS.load){
-    window.ZSC_LS.load().then(function(d){LS=d;done();if(cur==='e')render()})
+    window.ZSC_LS.load().then(function(d){LS=d;done();if(cur==='e'||cur==='l')render()})
       .catch(function(){done();lsFile()});
   }else{lsFile().then(done,done)}
 }
-function lsHTML(){
-  var en=((LS&&LS.comps)||{}).epl||{};
+function lsHTML(key){
+  key=key||'e';
+  var ck=(key==='l')?'cl':'epl';
+  var en=((LS&&LS.comps)||{})[ck]||{};
+  var title=(key==='l')?'دوري أبطال أوروبا':'الدوري الإنجليزي';
   var rows=(en.table||[]).map(function(r){return {rank:r.rank,team:r.name,img:r.img||'',p:r.played,w:r.won,d:r.drawn,l:r.lost,gf:r.gf,ga:r.ga,gd:r.gd,pts:r.points}});
   rows.sort(function(a,b){return (b.pts-a.pts)||(b.gd-a.gd)||(b.gf-a.gf)||String(a.team).localeCompare(String(b.team),'ar')});
   rows.forEach(function(r,i){r.rank=i+1});
-  var h=rows.length?tableHTML(rows,''):'<div class="load">بجيب جدول الدوري الإنجليزي…</div>';
+  var h=rows.length?tableHTML(rows,''):'<div class="load">بجيب جدول '+title+'…</div>';
   if((en.scorers||[]).length){
-    h+='<div class="sect"><div class="sh">هدافي الدوري الإنجليزي</div><div class="wrap"><table><thead><tr><th>#</th><th style="text-align:right">اللاعب</th><th>الفريق</th><th>أهداف</th></tr></thead><tbody>';
+    h+='<div class="sect"><div class="sh">هدافي '+title+'</div><div class="wrap"><table><thead><tr><th>#</th><th style="text-align:right">اللاعب</th><th>الفريق</th><th>أهداف</th></tr></thead><tbody>';
     en.scorers.forEach(function(g,i){
       var gl='player.html?'+(g.id?('id='+encodeURIComponent(g.id)+'&'):'')+'n='+encodeURIComponent(g.name||'')+'&t='+encodeURIComponent(g.team||'');
       h+='<tr onclick="location.href=\''+gl+'\'" style="cursor:pointer"><td>'+(g.rank||i+1)+'</td><td style="text-align:right;font-weight:700">'+esc(g.name||'')+'</td><td style="font-size:11px">'+esc(g.team||'')+'</td><td><b>'+esc((g.stats||{}).g||'')+'</b></td></tr>';
@@ -197,7 +201,8 @@ function lsHTML(){
 }
 function render(){
   var o=document.getElementById('out');
-  if(cur==='e') o.innerHTML=LS?lsHTML():'<div class="load">بجيب جدول الدوري الإنجليزي…</div>';
+  if(cur==='e') o.innerHTML=LS?lsHTML('e'):'<div class="load">بجيب جدول الدوري الإنجليزي…</div>';
+  else if(cur==='l') o.innerHTML=LS?lsHTML('l'):'<div class="load">بجيب جدول دوري أبطال أوروبا…</div>';
   else if(cur==='s') o.innerHTML=D.standings.length?tableHTML(D.standings,''):'<div class="load">مفيش بيانات ترتيب دلوقتي.</div>';
   else if(cur==='g') o.innerHTML=scHTML(D.scorers);
   else if(cur==='a') o.innerHTML=compHTML('acl');
@@ -293,7 +298,7 @@ function pullLive(){
   }).catch(function(){});
 }
 setInterval(pullLive,300000);
-setInterval(function(){if(cur==='e')loadLs()},300000);
+setInterval(function(){if(cur==='e'||cur==='l')loadLs()},300000);
 /* everything on this screen comes from the repo's own data files */
 function loadStatic(){
   var t=Math.floor(Date.now()/300000);
@@ -318,7 +323,7 @@ function loadStatic(){
 buildIdx();
 loadStatic().then(function(ok){ if(!ok)boot();
   var m=/[?&]tab=([a-z])/.exec(location.search);
-  if(m&&'sgake'.indexOf(m[1])>=0)show(m[1]);
+  if(m&&'sgakel'.indexOf(m[1])>=0)show(m[1]);
 });
 </script>
 <script src="team-link.js"></script>

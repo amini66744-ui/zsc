@@ -8,8 +8,12 @@
  */
 window.ZSC_LS = (function () {
   var JINA = 'https://r.jina.ai/';
-  var TABLE = 'https://prod-cdn-public-api.lsmedia1.com/v1/api/app/competition/65/leagueTable?locale=ar';
-  var STATS = 'https://www.livescore.com/ar/kurat-alqadam/anjltra/premier-league/stats/';
+  var COMPS = {
+    epl: {cid: '65', path: 'anjltra/premier-league', name: 'الدوري الإنجليزي الممتاز'},
+    cl: {cid: '60', path: 'awrwba/champions-league', name: 'دوري أبطال أوروبا'}
+  };
+  var TABLE = 'https://prod-cdn-public-api.lsmedia1.com/v1/api/app/competition/%s/leagueTable?locale=ar';
+  var STATS = 'https://www.livescore.com/ar/kurat-alqadam/%s/stats/';
   var CREST = 'https://storage.lsmedia1.com/images/team/high/';
 
   function get(url, fmt) {
@@ -74,21 +78,32 @@ window.ZSC_LS = (function () {
     return out;
   }
 
-  function load() {
-    return Promise.all([get(TABLE, 'text'), get(STATS, 'html')]).then(function (res) {
+  function one(key) {
+    var c = COMPS[key];
+    return Promise.all([get(TABLE.replace('%s', c.cid), 'text'),
+                        get(STATS.replace('%s', c.path), 'html')]).then(function (res) {
       var tb = table(res[0]), pl = groups(res[1]);
-      if (!tb.rows.length) throw new Error('empty table');
+      if (!tb.rows.length) throw new Error('empty table ' + key);
+      return {key: key, name: tb.name || c.name, cid: c.cid, table: tb.rows,
+              scorers: pl.goals || [], assists: pl.assist || []};
+    });
+  }
+
+  function load() {
+    var keys = Object.keys(COMPS);
+    return Promise.all(keys.map(function (k) {
+      return one(k).catch(function () { return null; });
+    })).then(function (res) {
+      var comps = {}, any = false;
+      res.forEach(function (r) {
+        if (!r) return;
+        any = true;
+        comps[r.key] = {name: r.name, cid: r.cid, table: r.table,
+                        scorers: r.scorers, assists: r.assists};
+      });
+      if (!any) throw new Error('no table');
       try { document.body.setAttribute('data-ls', 'live'); } catch (e) {}
-      return {
-        updated: new Date().toISOString(),
-        live: true,
-        comps: {
-          epl: {
-            name: tb.name || 'الدوري الإنجليزي الممتاز', cid: '65',
-            table: tb.rows, scorers: pl.goals || [], assists: pl.assist || []
-          }
-        }
-      };
+      return {updated: new Date().toISOString(), live: true, comps: comps};
     });
   }
 

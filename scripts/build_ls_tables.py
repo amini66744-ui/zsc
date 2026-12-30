@@ -25,6 +25,7 @@ CREST = 'https://storage.lsmedia1.com/images/team/high/'
 # the competitions we carry that livescore also carries, by its own ids
 COMPS = {
     'epl': {'cid': '65', 'path': 'anjltra/premier-league', 'name': 'الدوري الإنجليزي الممتاز'},
+    'cl': {'cid': '60', 'path': 'awrwba/champions-league', 'name': 'دوري أبطال أوروبا'},
 }
 
 
