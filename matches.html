@@ -195,6 +195,63 @@ function render(){
   if(cur==='u'){renderDay()}else{renderFin()}
   renderLiveBar();
 }
+/* ---- finished matches straight from livescore ----
+   The results file and the fixture list only ever covered the Egyptian and African competitions,
+   so an English or a Champions League match could finish and never appear under المنتهية. This
+   reads the source's own date feed for the day being looked at, keeps every FT match in a small
+   local store so it survives the feed dropping it, and renders those rows like any other. */
+var LSAPI='https://prod-public-api.livescore.com/v1/api/app/';
+var LSPROXY='https://r.jina.ai/';
+var LSCREST='https://storage.lsmedia1.com/images/team/high/';
+var LSFINKEY='zsc_lsfin_v1';
+function lsStore(){try{return JSON.parse(localStorage.getItem(LSFINKEY)||'{}')||{}}catch(e){return {}}}
+function lsStoreSave(o){try{
+  var ks=Object.keys(o).sort();if(ks.length>400){ks.slice(0,ks.length-400).forEach(function(k){delete o[k]})}
+  localStorage.setItem(LSFINKEY,JSON.stringify(o));
+}catch(e){}}
+function lsCompKey(name){
+  if(/إنجليزي|Premier League/i.test(name||''))return 'epl';
+  if(/أبطال أوروبا|Champions League/i.test(name||''))return 'cl';
+  return '';
+}
+function lsCompName(key,name){
+  if(key&&name&&(!window.ZCOMPS||!window.ZCOMPS[key])){window.ZCOMPS=window.ZCOMPS||{};window.ZCOMPS[key]={n:name,c:''}}
+  return key;
+}
+function lsDayFetch(key){
+  var p=String(key||'').split('-');
+  if(p.length!==3)return Promise.resolve([]);
+  var url=LSAPI+'date/soccer/'+p[0]+p[1]+p[2]+'/0?locale=ar';
+  return fetch(LSPROXY+url,{headers:{'X-Return-Format':'text'},cache:'no-store'}).then(function(r){
+    if(!r.ok)throw new Error('http '+r.status);return r.text();
+  }).then(function(t){
+    var d=JSON.parse(t),out=[];
+    (d.Stages||[]).forEach(function(st){
+      (st.Events||[]).forEach(function(e){
+        if(String(e.Eps||'').toUpperCase()!=='FT')return;
+        var t1=(e.T1||[])[0]||{},t2=(e.T2||[])[0]||{};
+        var sd=String(e.Esd||''),dt=null;
+        if(sd.length>=8){dt=new Date(+sd.slice(0,4),+sd.slice(4,6)-1,+sd.slice(6,8))}
+        if(!dt||isNaN(dt.getTime()))return;
+        var nm=st.Snm||'';
+        out.push({id:String(e.Eid),home:t1.Nm||'',away:t2.Nm||'',
+          hi:t1.Img?(LSCREST+t1.Img):'',ai:t2.Img?(LSCREST+t2.Img):'',
+          hs:String(e.Tr1==null?'':e.Tr1),as:String(e.Tr2==null?'':e.Tr2),
+          comp:lsCompKey(nm)||('ls'+(st.Sid||'')),cname:nm,key:ymd(dt),date:ymd(dt)});
+      });
+    });
+    return out;
+  }).catch(function(){return []});
+}
+function lsFinRows(store){
+  var rows=[];
+  Object.keys(store).forEach(function(id){
+    var r=store[id];
+    rows.push({x:{id:id,home:r.home,away:r.away,hi:r.hi||'',ai:r.ai||'',hs:r.hs,as:r.as},
+               comp:r.comp,name:r.cname||nameOf(r.comp),d:new Date(r.key+'T12:00:00'),key:r.key,date:r.key,round:''});
+  });
+  return rows;
+}
 function loadFin(){
   /* The finished tab used to read results.json alone, and that file carries only the Egyptian
      and African competitions - so a day of English matches showed an empty tab. It now merges
@@ -203,7 +260,8 @@ function loadFin(){
   Promise.all([
     fetch('data/live.json?t='+Math.floor(Date.now()/60000),{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return {}}),
     fetch('data/results.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).catch(function(){return {}}),
-    fetch('data/matches.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).catch(function(){return {}})
+    fetch('data/matches.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).catch(function(){return {}}),
+    lsDayFetch(fdayKey||ymd(new Date())).then(function(a){return a||[]})
   ]).then(function(res){
     var rows=[], seen={};
     function add(f,hs,as_){
@@ -229,6 +287,16 @@ function loadFin(){
     ((res[1]||{}).matches||[]).forEach(function(f){
       var sc=String(f.score||'').split('-');
       add(f,(sc[0]||'').trim(),(sc[1]||'').trim());
+    });
+    /* the source's own finished matches: store them, then list them */
+    var store=lsStore(),fresh=res[3]||[];
+    fresh.forEach(function(r){
+      store[r.id]={home:r.home,away:r.away,hi:r.hi,ai:r.ai,hs:r.hs,as:r.as,comp:r.comp,cname:r.cname,key:r.key};
+    });
+    if(fresh.length)lsStoreSave(store);
+    lsFinRows(store).forEach(function(e){
+      if(seen[e.x.id])return;
+      seen[e.x.id]=1;rows.push(e);
     });
     afterFin(rows);
   }).catch(function(){afterFin([])});
