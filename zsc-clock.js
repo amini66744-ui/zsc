@@ -51,7 +51,7 @@
   function label(m){
     if(m<0)return '';
     if(m<45)return 'د '+(m+1);
-    if(m<60)return 'بين الشوطين';
+    if(m<60)return 'HT';
     if(m<105)return 'د '+(m-14);
     return '90+'+Math.min(m-104,12);
   }

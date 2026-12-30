@@ -80,14 +80,31 @@ def main():
         print('no match in its live window')
     kept = 0
     for mid in ids:
-        d = B.details(mid)
+        d = B.details(mid, fresh=True)
         if not d:
             kept += 1
             print(mid, 'fetch empty, keeping previous state')
             continue
+        prev = old.get(mid) or {}
+        new_score = (d.get('score') or '').strip()
+        # a stale or empty read must never wipe a score we already know: the page is read
+        # fresh, but the source itself lags for a few seconds after a goal
+        if not new_score or (new_score in ('0 - 0', '0-0') and (prev.get('score') or '') not in ('', '0 - 0', '0-0')):
+            new_score = prev.get('score') or ''
+        st = (d.get('state') or '').strip()
+        ph = (d.get('status_text') or '')
+        if not st and ph:
+            st = 'ht' if 'شوطين' in ph else 'live'
+        if not st:
+            mn = str(d.get('minute') or '')
+            if mn == '45':
+                st = 'ht'
+            elif mn and mn != '0':
+                st = 'live'
         rec = {
-            'state': d.get('state') or '',
-            'score': d.get('score') or '',
+            'state': st,
+            'score': new_score,
+            'clock': d.get('clock') or '',
             'minute': d.get('minute') or '',
             'phase': d.get('status_text') or '',
             'events': d.get('events') or [],
