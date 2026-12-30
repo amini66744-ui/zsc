@@ -827,6 +827,9 @@ function eventsPane(){
 }
 var _lastHead='',_lastTabs='',_lastBody='';
 function render(){
+  /* the live record wins over anything the source document said: a paint that happens after
+     it arrived is always the live one, so the pre-match view can never win the race */
+  if(S.liveState&&S.phase!=='ft'&&S.phase!==S.liveState)S.phase=S.liveState;
   /* Only what changed is touched. The first paint fills the page; every later poll updates the
      clock, the events and the stats in place, so the screen never blanks and comes back. */
   var headHTMLv=headHTML();
@@ -906,9 +909,10 @@ function liveStatic(){
     if(e.score)S.score=e.score;
     /* data/live.json is the truth for state, score, minute and phase: it is same-origin and
        always available, while the source page can be slow or refused */
-    if(e.state==='live')S.phase='live';
-    else if(e.state==='ht')S.phase='ht';
-    else if(e.state==='finished')S.phase='ft';
+    if(e.state==='live'){S.phase='live';S.liveState='live';}
+    else if(e.state==='ht'){S.phase='ht';S.liveState='ht';}
+    else if(e.state==='finished'){S.phase='ft';S.liveState='ft';}
+    S.liveReady=true;
     if(e.stats&&Object.keys(e.stats).length)S.stats=e.stats;
     if(S.phase!=='ft'){
       if(e.state==='finished')S.phase='ft';
