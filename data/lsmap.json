@@ -1,6 +1,7 @@
 {
-"updated": "2026-12-30T23:19:01+02:00",
+"updated": "2026-12-30T23:25:34+02:00",
 "source": "https://prod-public-api.livescore.com/v1/api/app/live/soccer/0?locale=ar&MD=1",
+"date_source": "https://prod-public-api.livescore.com/v1/api/app/date/soccer/YYYYMMDD/0?locale=ar&MD=1",
 "sids": [
 "25545",
 "26043"
@@ -14,7 +15,7 @@
 "swap": false,
 "confidence": 0.96,
 "ls_score": "1 - 3",
-"ls_eps": "89'"
+"ls_eps": "90+5'"
 },
 "5795587": {
 "eid": "1793692",
@@ -24,7 +25,7 @@
 "swap": false,
 "confidence": 1.0,
 "ls_score": "0 - 1",
-"ls_eps": "86'"
+"ls_eps": "90+2'"
 },
 "5795589": {
 "eid": "1793698",
@@ -34,7 +35,7 @@
 "swap": false,
 "confidence": 1.0,
 "ls_score": "1 - 2",
-"ls_eps": "90+1'"
+"ls_eps": "FT"
 },
 "5795592": {
 "eid": "1793709",
@@ -44,7 +45,7 @@
 "swap": false,
 "confidence": 0.9,
 "ls_score": "2 - 0",
-"ls_eps": "90'"
+"ls_eps": "FT"
 },
 "5795593": {
 "eid": "1793706",
@@ -54,7 +55,7 @@
 "swap": false,
 "confidence": 0.76,
 "ls_score": "2 - 2",
-"ls_eps": "90'"
+"ls_eps": "90+7'"
 },
 "5795585": {
 "eid": "1793688",
@@ -73,8 +74,108 @@
 "away": "تشيلسي",
 "swap": false,
 "confidence": 0.96,
-"ls_score": "0 - 1",
-"ls_eps": "47'"
+"ls_score": "0 - 2",
+"ls_eps": "53'"
+},
+"5795600": {
+"eid": "1793699",
+"sid": "25545",
+"home": "ليدز يونايتد",
+"away": "إيفرتون",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795598": {
+"eid": "1793691",
+"sid": "25545",
+"home": "برايتون أند هوف ألبيون",
+"away": "مانشستر يونايتيد",
+"swap": false,
+"confidence": 0.86,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795596": {
+"eid": "1793697",
+"sid": "25545",
+"home": "أرسنال",
+"away": "ايبسويتش تاون",
+"swap": false,
+"confidence": 0.96,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795601": {
+"eid": "1793702",
+"sid": "25545",
+"home": "ليفربول",
+"away": "كوفنتري ستي",
+"swap": false,
+"confidence": 0.96,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795597": {
+"eid": "1793694",
+"sid": "25545",
+"home": "برينتفورد",
+"away": "كريستال بالاس",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795603": {
+"eid": "1793695",
+"sid": "25545",
+"home": "نوتنجهام فوريست",
+"away": "فولهام",
+"swap": false,
+"confidence": 0.8,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795604": {
+"eid": "1793710",
+"sid": "25545",
+"home": "سندرلاند",
+"away": "هل سيتي",
+"swap": false,
+"confidence": 0.96,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795595": {
+"eid": "1793687",
+"sid": "25545",
+"home": "بورنموث",
+"away": "أستون فيلا",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795599": {
+"eid": "1793701",
+"sid": "25545",
+"home": "تشيلسي",
+"away": "نيوكاسل يونايتد",
+"swap": false,
+"confidence": 0.96,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795602": {
+"eid": "1793704",
+"sid": "25545",
+"home": "مانشستر سيتي",
+"away": "توتنهام هوتسبير",
+"swap": false,
+"confidence": 0.85,
+"ls_score": "None - None",
+"ls_eps": "NS"
 }
 },
 "unmatched": [
@@ -97,76 +198,6 @@
 "home": "الأهلي",
 "away": "السويس بتروجيت",
 "time": "17:00",
-"best": 0.0
-},
-{
-"id": "5795600",
-"home": "ليدز يونايتد",
-"away": "إيفرتون",
-"time": "22:00",
-"best": 0.0
-},
-{
-"id": "5795598",
-"home": "برايتون",
-"away": "مان يونايتد",
-"time": "14:30",
-"best": 0.0
-},
-{
-"id": "5795596",
-"home": "أرسنال",
-"away": "إيبسويتش",
-"time": "17:00",
-"best": 0.0
-},
-{
-"id": "5795601",
-"home": "ليفربول",
-"away": "كوفنتري",
-"time": "17:00",
-"best": 0.0
-},
-{
-"id": "5795597",
-"home": "برينتفورد",
-"away": "كريستال بالاس",
-"time": "17:00",
-"best": 0.0
-},
-{
-"id": "5795603",
-"home": "نوتينغهام",
-"away": "فولهام",
-"time": "17:00",
-"best": 0.0
-},
-{
-"id": "5795604",
-"home": "سندرلاند",
-"away": "هال سيتي",
-"time": "17:00",
-"best": 0.0
-},
-{
-"id": "5795595",
-"home": "بورنموث",
-"away": "أستون فيلا",
-"time": "19:30",
-"best": 0.0
-},
-{
-"id": "5795599",
-"home": "تشيلسي",
-"away": "نيوكاسل",
-"time": "16:00",
-"best": 0.0
-},
-{
-"id": "5795602",
-"home": "مان سيتي",
-"away": "توتنهام",
-"time": "18:30",
 "best": 0.0
 },
 {

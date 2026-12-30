@@ -18,7 +18,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data')
 CAIRO = datetime.timezone(datetime.timedelta(hours=2))
 SIDS = ('25545', '26043')          # England, Egypt
-API = 'https://prod-public-api.livescore.com/v1/api/app/live/soccer/0?locale=ar&MD=1'
+LIVE_API = 'https://prod-public-api.livescore.com/v1/api/app/live/soccer/0?locale=ar&MD=1'
+DATE_API = 'https://prod-public-api.livescore.com/v1/api/app/date/soccer/%s/0?locale=ar&MD=1'
 
 
 def fetch(url):
@@ -70,31 +71,35 @@ def kick(m):
 
 
 def main():
-    live = fetch(API) or {}
-    theirs = []
-    for st in live.get('Stages', []):
-        if str(st.get('Sid')) not in SIDS:
-            continue
-        for e in st.get('Events', []):
-            t1 = (e.get('T1') or [{}])[0].get('Nm') or ''
-            t2 = (e.get('T2') or [{}])[0].get('Nm') or ''
-            esd = str(e.get('Esd') or '')
-            when = None
-            if len(esd) >= 14:
-                try:
-                    when = datetime.datetime.strptime(esd[:14], '%Y%m%d%H%M%S').replace(
-                        tzinfo=datetime.timezone.utc)
-                except Exception:
-                    when = None
-            theirs.append({'eid': str(e.get('Eid')), 'home': t1, 'away': t2, 'utc': when,
-                           'sid': str(st.get('Sid')), 'score': '%s - %s' % (e.get('Tr1'), e.get('Tr2')),
-                           'eps': e.get('Eps'), 'stage': st.get('Snm')})
-
     ours = []
     try:
         ours = json.load(open(os.path.join(DATA, 'matches.json'), encoding='utf-8')).get('matches') or []
     except Exception:
         pass
+    # every date our fixtures sit on, read from the source's own by-date list, plus the live set
+    days = sorted({(m.get('date') or '').replace('-', '') for m in ours if m.get('date')})
+    payloads = [fetch(LIVE_API) or {}]
+    for d in days[:5]:
+        payloads.append(fetch(DATE_API % d) or {})
+    theirs = []
+    for live in payloads:
+        for st in live.get('Stages', []):
+            if str(st.get('Sid')) not in SIDS:
+                continue
+            for e in st.get('Events', []):
+                t1 = (e.get('T1') or [{}])[0].get('Nm') or ''
+                t2 = (e.get('T2') or [{}])[0].get('Nm') or ''
+                esd = str(e.get('Esd') or '')
+                when = None
+                if len(esd) >= 14:
+                    try:
+                        when = datetime.datetime.strptime(esd[:14], '%Y%m%d%H%M%S').replace(
+                            tzinfo=datetime.timezone.utc)
+                    except Exception:
+                        when = None
+                theirs.append({'eid': str(e.get('Eid')), 'home': t1, 'away': t2, 'utc': when,
+                               'sid': str(st.get('Sid')), 'score': '%s - %s' % (e.get('Tr1'), e.get('Tr2')),
+                               'eps': e.get('Eps'), 'stage': st.get('Snm')})
 
     path = os.path.join(DATA, 'lsmap.json')
     try:
@@ -131,7 +136,8 @@ def main():
                               'time': m.get('time'), 'best': bestscore})
 
     out = {'updated': datetime.datetime.now(CAIRO).strftime('%Y-%m-%dT%H:%M:%S+02:00'),
-           'source': API, 'sids': list(SIDS), 'pairs': pairs, 'unmatched': unmatched}
+           'source': LIVE_API, 'date_source': DATE_API % 'YYYYMMDD',
+           'sids': list(SIDS), 'pairs': pairs, 'unmatched': unmatched}
     json.dump(out, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     print('mapped', len(pairs), 'of', len(ours), 'fixtures; unmatched this run:', len(unmatched))
     for mid, p in list(pairs.items())[:12]:
