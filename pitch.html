@@ -826,10 +826,12 @@ function boot2(){
         if(S.stadUrl)loadStadium();
       }).catch(function(){});
     });
-    var q=(S.phase==='ft')?Promise.resolve():loadLineup();
+    var q=(S.phase==='ft')
+      ? staticLineup(S.mid).then(function(st){if(st)applyLineup(parseLineup(JSON.stringify(st)))}).catch(function(){})
+      : loadLineup();
     return Promise.all([p,q]).then(function(){
       S.built=true;
-      if(S.phase==='ft'){DATA={home:null,away:null};render();return}
+      if(S.phase==='ft'){render();return}
       if(!S.lu)return fallbackAll();
       if(!DATA.home&&!DATA.away)return fallbackAll();
       render();
