@@ -826,8 +826,12 @@ function eventsPane(){
   }
   return h+liveNote;
 }
+var _lastHead='',_lastTabs='',_lastBody='';
 function render(){
-  document.getElementById('head').innerHTML=headHTML();
+  /* Only what changed is touched. The first paint fills the page; every later poll updates the
+     clock, the events and the stats in place, so the screen never blanks and comes back. */
+  var headHTMLv=headHTML();
+  if(headHTMLv!==_lastHead){document.getElementById('head').innerHTML=headHTMLv;_lastHead=headHTMLv}
   var t=tabsList(),tb='';
   if(t.length>1){
     tb='<div class="tabs">';
@@ -835,7 +839,7 @@ function render(){
     tb+='</div>';
   }
   var tel=document.getElementById('tabs');
-  tel.innerHTML=tb;tel.style.display=tb?'block':'none';
+  if(tb!==_lastTabs){tel.innerHTML=tb;tel.style.display=tb?'block':'none';_lastTabs=tb}
   var o=document.getElementById('out'),body='';
   if(S.err){body='<div class="err">'+esc(S.err)+'</div>'+detailsHTML()}
   else if(!S.built){body='<div class="loading">بجيب بيانات الماتش…</div>'}
@@ -846,8 +850,8 @@ function render(){
     else if(k==='s')body=standingsPane();
     else body=detailsHTML();
   }
-  o.innerHTML=body;
-  if(S.phase==='live')paintClock();
+  if(body!==_lastBody){o.innerHTML=body;_lastBody=body}
+  if(S.phase==='live'||S.phase==='ht')paintClock();
   if(S.built&&started())ZSCEV.sync(S.items||[],{home:arOf(H),away:arOf(A)});
 }
 
