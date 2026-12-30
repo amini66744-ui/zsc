@@ -40,9 +40,17 @@ function load(){
     lines.forEach(function(l){
       var m=l.match(/^###\s*\[(.+?)\]\((.+?)\)\s*$/);
       if(m){ if(cur)items.push(cur); cur={t:m[1],u:m[2],d:''}; return; }
-      if(cur&&!cur.d){ var d=l.match(/(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4})/); if(d){var pp=d[1].split(/\s+/);cur.d=pp[0]+' '+(MON[pp[1]]||pp[1])+' '+pp[2];} }
+      if(cur&&!cur.d){ var d=l.match(/(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4})/); if(d){var pp=d[1].split(/\s+/);cur.d=pp[0]+' '+(MON[pp[1]]||pp[1])+' '+pp[2];cur.ts=Date.parse(pp[0]+' '+pp[1]+' '+pp[2])||0;} }
     });
     if(cur)items.push(cur);
+    /* newest first; anything without a usable date goes to the end, keeping feed order */
+    items.sort(function(a,b){
+      var at=a.ts||0,bt=b.ts||0;
+      if(at&&bt)return bt-at;
+      if(at)return -1;
+      if(bt)return 1;
+      return 0;
+    });
     items=items.slice(0,40);
     if(!items.length){fail();return;}
     document.getElementById('sub').textContent=items.length+' خبر · بيتحدث تلقائي';
