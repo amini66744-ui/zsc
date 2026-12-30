@@ -20,6 +20,7 @@ DATA = os.path.join(ROOT, 'data')
 CAIRO = datetime.timezone(datetime.timedelta(hours=2))
 TABLE_API = 'https://prod-cdn-public-api.lsmedia1.com/v1/api/app/competition/%s/leagueTable?locale=ar'
 STATS_PAGE = 'https://www.livescore.com/ar/kurat-alqadam/%s/stats/'
+CREST = 'https://storage.lsmedia1.com/images/team/medium/'
 
 # the competitions we carry that livescore also carries, by its own ids
 COMPS = {
@@ -64,7 +65,7 @@ def table_for(cid):
                         'ga': row.get('ga'),
                         'gd': row.get('gd'),
                         'points': row.get('pts'),
-                        'img': row.get('Img') or '',
+                        'img': (CREST + row['Img']) if row.get('Img') else '',
                     })
                 break
     out.sort(key=lambda r: (r.get('rank') or 99))
@@ -86,7 +87,10 @@ def scorers_for(path):
         rows = []
         for p in (g.get('players') or [])[:15]:
             rows.append({'rank': p.get('rank'), 'name': p.get('name'),
-                         'team': p.get('teamName') or '', 'img': p.get('teamBadgeSlug') or '',
+                         'id': ('ls-' + str(p.get('id'))) if p.get('id') else '',
+                         'slug': p.get('slug') or '',
+                         'team': p.get('teamName') or '',
+                         'img': (CREST + p['teamBadgeSlug']) if p.get('teamBadgeSlug') else '',
                          'stats': p.get('stats') or {}})
         groups[g.get('id')] = rows
     return groups.get('goals') or [], groups

@@ -78,6 +78,12 @@ def main():
     if tables.returncode != 0:
         print('livescore tables failed (exit %d); keeping the previous ones' % tables.returncode)
 
+    # player cards for the livescore players the scorers list links to
+    cards = subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'build_ls_players.py')],
+                           cwd=ROOT)
+    if cards.returncode != 0:
+        print('livescore player cards failed (exit %d); keeping the previous ones' % cards.returncode)
+
     changed = subprocess.run(['git', 'status', '--porcelain', '--', 'data'],
                              cwd=ROOT, capture_output=True, text=True).stdout.strip()
     if not changed:
