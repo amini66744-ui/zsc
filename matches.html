@@ -73,10 +73,21 @@ html.theme-dark{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;
 html.theme-dark .m.z{background:var(--red-bg);border-color:var(--red-bg)}
 html.theme-dark .m.z .mid .tm{background:#fff;color:var(--red-bg)}
 </style>
+<style>
+.livebar{display:none;padding:8px 12px 2px}
+.lvcard{display:flex;align-items:center;gap:8px;text-decoration:none;background:#fff;border:1px solid #f0c9d1;border-radius:14px;padding:10px 12px;margin-bottom:8px}
+.lvpill{background:#c2183a;color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:20px;flex:0 0 auto}
+.lvt{color:#1c1c1e;font-size:14px;font-weight:700;flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lvs{color:#8a8a8f;font-size:11px;flex:0 0 auto}
+html.theme-dark .lvcard{background:#1b1b1d;border-color:#5a2b34}
+html.theme-dark .lvt{color:#f2f2f3}html.theme-dark .lvs{color:#a9a9b0}
+html.theme-dark .lvpill{background:#a3122a}
+</style>
 </head>
 <body>
 <div class="top"><div class="back" onclick="goBack()">&#8594;</div></div>
 <div class="tabs"><div class="tab on" id="tabU" onclick="show('u')">المباريات القادمة</div><div class="tab" id="tabF" onclick="show('f')">المنتهية</div><a class="live" href="live.html" onclick="return nav(event,this)">المباريات المباشرة</a></div>
+<div id="livebar" class="livebar" style="display:none"></div>
 <div class="daybar" id="daybar"><div class="daynav"><span class="ic" onclick="dayStep(-1)">&#8249;</span><span class="ic cal" onclick="pickDay()"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M4 7.2h16v12.3H4zM4 10.6h16M8 4.4v3.6M16 4.4v3.6"/></svg></span><span class="ic" onclick="dayStep(1)">&#8250;</span><input type="date" id="dpick" onchange="jumpDay(this.value)"></div><div class="daylbl" id="daylbl">&#8212;</div></div>
 <div class="list" id="out"></div>
 <div class="note" id="note">البيانات من يلا كورة وويكيبيديا. الشعارات والقنوات بتتحدث كل مرة تفتح الشاشة.</div>
@@ -125,8 +136,8 @@ function renderStatic(list){
   o.innerHTML=h;
 }
 function render(){
-  if(cur==='u'){renderDay();return}
-  renderFin();
+  if(cur==='u'){renderDay()}else{renderFin()}
+  renderLiveBar();
 }
 function loadFin(){
   if(!window.ZSCFixtures||!window.ZSCFixtures.fetchResults){FIDX=[];render();return}
@@ -295,6 +306,44 @@ function fillDayTimes(){
   window.ZSCFixtures.fillTimes([{items:items}],function(){if(cur==='u')render()});
 }
 setInterval(function(){if(cur==='u')loadIndex()},300000);
+
+/* ---- live strip: any match starting within 5 minutes, or already under way ---- */
+function kickAt(e){
+  var t=String((e.x&&e.x.time)||'').match(/^(\d{1,2}):(\d{2})/);
+  if(!t||!e.d)return 0;
+  var k=new Date(e.d.getFullYear(),e.d.getMonth(),e.d.getDate(),+t[1],+t[2],0,0).getTime();
+  return isNaN(k)?0:k;
+}
+function liveNow(){
+  var now=Date.now(),out=[];
+  if(!IDX)return out;
+  for(var i=0;i<IDX.length;i++){
+    var e=IDX[i];
+    if(played(e.x))continue;
+    var k=kickAt(e);if(!k)continue;
+    if(now>=k-5*60000&&now<k+150*60000)out.push({e:e,k:k});
+  }
+  out.sort(function(a,b){return a.k-b.k});
+  return out;
+}
+function renderLiveBar(){
+  var bar=document.getElementById('livebar');if(!bar)return;
+  var L=liveNow();
+  if(!L.length){bar.innerHTML='';bar.style.display='none';return}
+  var h='',now=Date.now();
+  L.forEach(function(it){
+    var x=it.e.x;
+    var href='live.html?m='+encodeURIComponent(x.id)+'&h='+encodeURIComponent(x.home)+'&a='+encodeURIComponent(x.away);
+    var pill=now>=it.k?'مباشر الآن':'بعد قليل';
+    h+='<a class="lvcard" href="'+href+'" onclick="return nav(event,this)">'
+      +'<span class="lvpill">'+pill+'</span>'
+      +'<span class="lvt">'+esc2(x.home)+' × '+esc2(x.away)+'</span>'
+      +'<span class="lvs">'+esc2(it.e.name||it.e.comp||'')+'</span></a>';
+  });
+  bar.innerHTML=h;bar.style.display='block';
+}
+setInterval(renderLiveBar,60000);
+
 function openX(x){if(!x)return;location.href='pitch.html?h='+encodeURIComponent(x.home)+'&a='+encodeURIComponent(x.away)+'&th=80591&ch='+encodeURIComponent(x.hl||'')+'&ca='+encodeURIComponent(x.al||'')+'&d='+encodeURIComponent(fmt(x)+(x.time?' · '+tf(x.time):''))+(played(x)?'&fin=1':'');}
 function openMatch(i){openX(curList()[i]);}
 function tog(i){var m=document.getElementById('m'+i);m.classList.toggle('open');if(m.classList.contains('open'))fill(i);}
