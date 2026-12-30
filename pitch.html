@@ -159,7 +159,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
 .scline .cclock{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;
   background:var(--red);color:#fff;font-size:12px;font-weight:800;font-variant-numeric:tabular-nums;padding:0 2px;text-align:center;line-height:1.1}
 .scline .cclock.ft{font-size:10px;background:#3a1f24;color:#ffc2cb}
-.scline .kick{font-size:20px;font-weight:800;color:#8c0d22;background:#f7ebee;border-radius:10px;padding:5px 14px}
+.scline .kick{font-size:13px;font-weight:700;color:#8c0d22;background:#f7ebee;border-radius:10px;padding:3px 10px;line-height:1.4}
 html.theme-dark .scline .kick{background:#3a1f24;color:#ffc2cb}
 .head .phase{font-size:11px;color:var(--muted);margin-top:5px}
 .teams .t b{order:0}
@@ -188,6 +188,8 @@ try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://
 function goBack(){
   /* back to the list he came from: same day, same tab, not the default list */
   var d=qs('day'),tb=qs('tab'),q='';
+  /* a link that names a tab opens that tab, even for a match in play */
+  if(tb){S.tab=tb;S._tabPicked=true;}
   if(d)q+='&day='+encodeURIComponent(d);
   if(tb)q+='&tab='+encodeURIComponent(tb);
   var toList=function(){location.replace('matches.html'+(q?'?'+q.slice(1):''))};
@@ -799,7 +801,10 @@ function plinkFor(p,side){
     +(tn?('&t='+encodeURIComponent(tn)):'')+(cr?('&cr='+encodeURIComponent(cr)):'');
 }
 function playerCell(p,side){
-  var img=p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.display=\'none\';this.nextElementSibling&&(this.nextElementSibling.style.display=\'flex\')">'
+  /* the photo comes from the confirmed Wikipedia lookup when we have one; the source's own
+     player picture when it has one; otherwise the neutral mark, never a broken image */
+  var pu=photoOf(p.name)||p.img||'';
+  var img=pu?'<img src="'+esc(pu)+'" loading="lazy" onerror="this.style.display=\'none\';this.nextElementSibling&&(this.nextElementSibling.style.display=\'flex\')">'
                 +'<span class="noimg" style="display:none">'+esc(p.n||initials(p.name))+'</span>'
               :'<span class="noimg">'+esc(p.n||initials(p.name))+'</span>';
   var _u=plinkFor(p,side);
@@ -838,7 +843,8 @@ function benchHTML(side){
     var p=arr[i];
     var _ugb=plinkFor(p,side);
     var gb=(' data-ph="'+_ugb.replace(/"/g,'&quot;')+'" onclick="location.href=\''+_ugb+'\'"');
-    h+='<div class="abs"'+gb+'>'+(p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="noimg">'+esc(initials(p.name))+'</span>')
+    var bu=photoOf(p.name)||p.img||'';
+    h+='<div class="abs"'+gb+'>'+(bu?'<img src="'+esc(bu)+'" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="noimg">'+esc(initials(p.name))+'</span>')
       +'<span><b>'+esc(p.name)+'</b><em>'+esc((p.n?p.n+' · ':'')+(p.pos||''))+'</em></span>'
       +(p.on?'<span class="ty">دخل</span>':'')+'</div>';
   }
@@ -862,7 +868,7 @@ function lineupPane(){
   var side=S.side==='away'?'away':'home';
   var lx=(!S.luConf&&S.lastXI)?S.lastXI[side==='home'?'h':'a']:null;
   var pill=S.luConf?'<span class="st ok">التشكيلة المؤكدة</span>'
-    :(lx?'<span class="st">آخر تشكيلة معروفة</span>':'<span class="st">التشكيلة لسه ما نزلتش</span>');
+    :(lx?'<span class="st">تشكيلة متوقعة</span>':'<span class="st">التشكيلة لسه ما نزلتش</span>');
   var h='<div class="lubar">'+pill+'</div>';
   h+='<div class="switch">'
     +'<div class="sw'+(side==='home'?' on':'')+'" onclick="pick(\'home\')">'+crestImg(CH,H)+esc(H)+'</div>'
@@ -1075,6 +1081,9 @@ function applyLsStats(){
    Substitutions are not in that endpoint at all; they come from the lineups call, where IT 5
    is the player coming on and IT 4 the one going off, linked by IDo. */
 var LSEV={eid:'',at:0,raw:null};
+var PH={};
+function phKey(x){return String(x||'').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^\w\u0600-\u06FF ]/g,' ').replace(/\s+/g,' ').trim()}
+function photoOf(n){return PH[phKey(n)]||''}
 function lsLabel(t){
   if(t===36)return 'هدف';
   if(t===37)return 'ضربة جزاء';
@@ -1281,7 +1290,12 @@ function boot(){
     loadStaticAux().then(boot2);
   });
 }
+function loadPhotos(){
+  return fetch('data/player_photos.json?t='+Math.floor(Date.now()/3600000))
+    .then(function(r){return r.json()}).then(function(d){PH=d||{};try{render()}catch(e){}}).catch(function(){});
+}
 function boot2(){
+  loadPhotos();
   buildArEn();
   try{ZSCEV.init()}catch(e){}
   document.getElementById('head').innerHTML=headHTML();
@@ -1316,6 +1330,13 @@ function boot2(){
   /* the poll runs on its own timer, not after the fetch chain: a chain that stalls waiting on
      the source used to mean the page never polled again and kept its first paint forever */
   if(!S.pollTimer)S.pollTimer=setInterval(function(){try{tickLive()}catch(e){}},20000);
+  /* an unplayed match has no lineup in the source: fall back to the club's last known XI so the
+     tab is never a dead end, and label it as expected */
+  setTimeout(function(){
+    var hasLU=S.lu||(DATA&&DATA.home&&DATA.home.team&&DATA.home.team.lines&&DATA.home.team.lines.length);
+    if(hasLU)return;
+    try{applyLastXI().then(function(){render()})}catch(e){}
+  },4000);
   setTimeout(function(){
     if(S.built)return;
     if(S.score||S.phase){S.built=true;render();return}

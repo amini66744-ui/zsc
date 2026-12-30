@@ -65,12 +65,15 @@ def photo_for(name, club):
         thumb = ((page.get('thumbnail') or {}).get('source')) or ((page.get('original') or {}).get('source'))
         if not thumb:
             continue
-        # must be a footballer, and the intro has to name the club the source lists him at
-        if 'كرة القدم' not in intro and 'لاعب' not in intro:
-            continue
-        if club and nk(club) not in nk(intro) and nk(club) not in nk(title):
+        # must be a footballer, and the name has to match the article
+        if 'كرة القدم' not in intro and 'لاعب' not in intro and 'لاعب كرة قدم' not in title:
             continue
         if nk(name) not in nk(title) and nk(name) not in nk(intro):
+            continue
+        # the club has to confirm him, unless the article itself says he is a footballer by title
+        club_ok = bool(club) and (nk(club) in nk(intro) or nk(club) in nk(title))
+        title_ok = ('لاعب كرة قدم' in title) or ('كرة القدم' in intro)
+        if not (club_ok or title_ok):
             continue
         return {'url': thumb, 'page': title}
     return None
