@@ -178,7 +178,7 @@ function initials(n){var w=String(n||'').trim().split(/\s+/)[0]||'';w=w.replace(
 function inArr(a,x){for(var i=0;i<a.length;i++)if(a[i]===x)return true;return false}
 
 var POSL={G:'حراسة المرمى',D:'دفاع',M:'وسط',F:'هجوم',S:'رأس حربة'};
-var ORDER=['G','D','M','F','S'];
+var ORDER=['G','D','M','F'];
 var H=qs('h'),A=qs('a'),CH=qs('ch'),CA=qs('ca'),MID=qs('m'),TH=qs('th'),TA=qs('ta'),WHEN=qs('d');
 var VEN={'ستاد القاهرة الدولي':'cairo-international.jpg','ستاد الجيش ببرج العرب':'borg-el-arab.jpg','ستاد برج العرب':'borg-el-arab.jpg','ستاد هيئة قناة السويس':'suez-canal-authority.jpg','استاد هيئة قناة السويس':'suez-canal-authority.jpg','ستاد السلام':'al-salam.jpg','ستاد الإسكندرية':'alexandria.jpg','ستاد الكلية الحربية':'military-academy.jpg','ستاد 30 يونيو':'30-june.jpg','ستاد بتروسبورت':'petrosport.jpg','ستاد عثمان أحمد عثمان':'osman-ahmed-osman.jpg','استاد الإسماعيلية':'ismailia.jpg','استاد أمان':'aman.jpg','ستاد الدفاع الجوي':'30-june.jpg','استاد الدفاع الجوي':'30-june.jpg','ملعب الدفاع الجوي':'30-june.jpg','ملعب 30 يونيو':'30-june.jpg','استاد 30 يونيو':'30-june.jpg','ستاد الدفاع الجوي الرياضي':'30-june.jpg','ستاد خالد بشارة':'khaled-bishara.jpg','استاد خالد بشارة':'khaled-bishara.jpg','ملعب خالد بشارة':'khaled-bishara.jpg','ستاد الجونة':'khaled-bishara.jpg','ملعب الجونة':'khaled-bishara.jpg','استاد الجونة':'khaled-bishara.jpg','الملعب الأولمبي حمادي العقربي':'rades.jpg','ملعب حمادي العقربي':'rades.jpg','ملعب رادس':'rades.jpg','ملعب 5 يوليو 1962':'5-juillet.jpg','ملعب 5 يوليو':'5-juillet.jpg','استاد 5 يوليو 1962':'5-juillet.jpg','ستاد 5 يوليو':'5-juillet.jpg','الملعب الأولمبي 5 يوليو':'5-juillet.jpg','ملعب أماهورو':'amahoro.jpg','استاد أماهورو':'amahoro.jpg','ستاد أماهورو':'amahoro.jpg','ملعب كيغالي بيلي':'amahoro.jpg','Amahoro Stadium':'amahoro.jpg','ملعب مقديشو':'mogadishu.jpg','استاد مقديشو':'mogadishu.jpg','الملعب الوطني الصومالي':'mogadishu.jpg','Mogadishu Stadium':'mogadishu.jpg','ملعب سوكر سيتي':'soccer-city.jpg','استاد سوكر سيتي':'soccer-city.jpg','ستاد سوكر سيتي':'soccer-city.jpg','ملعب البنك الوطني الأول':'soccer-city.jpg','FNB Stadium':'soccer-city.jpg','Soccer City':'soccer-city.jpg','ملعب عمر حمادي':'omar-hamadi.jpg','ملعب الأمير مولاي عبد الله':'moulay-abdellah.jpg','استاد الأمير مولاي عبد الله':'moulay-abdellah.jpg','مركب الأمير مولاي عبد الله':'moulay-abdellah.jpg','ملعب كيغي':'kegue.jpg','ملعب كيغيه':'kegue.jpg','استاد كيغي':'kegue.jpg','ملعب دي كيغي':'kegue.jpg','ملعب موزيس مابيدا':'mabhida.jpg','استاد موزيس مابيدا':'mabhida.jpg','ملعب موزيس مابيدا (ديربان)':'mabhida.jpg','ستاد السويس الجديد':'suez-new.jpg','استاد السويس الجديد':'suez-new.jpg','ملعب السويس الجديد':'suez-new.jpg','ستاد السويس':'suez-new.jpg','استاد السويس':'suez-new.jpg','استاد عمر حمادي':'omar-hamadi.jpg','ستاد عمر حمادي':'omar-hamadi.jpg','Stade Omar Hamadi':'omar-hamadi.jpg'};
 var AR2EN={'الزمالك':'zamalek','مولودية الجزائر':'mc alger','الإفريقي':'club africain','يانغ أفريكانز':'young africans','الأهلي':'al ahly','بيراميدز':'pyramids'};
@@ -367,6 +367,20 @@ function parseLineup(txt){
       var p=(x&&x.player)||{};
       return {id:p.row_id||'',name:p.title||'',img:p.image||'',n:p.player_number||'',pos:p.position||'',on:!!(x&&x.substitute_time)};
     });
+  }
+  /* the source also lists the bench as an S group inside each team's lineup. It was being
+     drawn as an extra line on the pitch and never reached the bench card. */
+  for(var tid4 in d.lineup){
+    var arrS=vals((d.lineup[tid4]||{}).S);
+    if(!arrS.length)continue;
+    var cur=out.subs[tid4]||[];
+    arrS.forEach(function(x){
+      var p=(x&&x.player)||x||{}, nm=p.title||p.name||'';
+      if(!nm)return;
+      for(var i2=0;i2<cur.length;i2++)if(cur[i2].name===nm)return;
+      cur.push({id:p.row_id||'',name:nm,img:p.image||'',n:p.player_number||p.number||'',pos:p.position||'',on:false});
+    });
+    out.subs[tid4]=cur;
   }
   return out;
 }
