@@ -27,8 +27,10 @@
       var team = text(r.querySelector('.rank-col.name .info'));
       if (!team) continue;
       var g = goalPair(text(r.querySelector('.rank-col.goals')));
+      var im = r.querySelector('.rank-col.name img');
       out.push({
         rank: int(text(r.querySelector('.rank-col.number'))),
+        img: im ? (im.getAttribute('src') || '') : '',
         team: team,
         p: int(text(r.querySelector('.rank-col.played'))),
         w: int(text(r.querySelector('.rank-col.win'))),
@@ -76,8 +78,10 @@
       var r = rows[i];
       var nameEl = r.querySelector('.rank-col.name .text span');
       if (!nameEl) continue;
+      var pim = r.querySelector('.rank-col.name img');
       out.push({
         rank: int(text(r.querySelector('.rank-col.number'))),
+        img: pim ? (pim.getAttribute('src') || '') : '',
         player: text(nameEl),
         club: text(r.querySelector('.rank-col.name .text p')),
         goals: int(text(r.querySelector('.rank-col.white')))

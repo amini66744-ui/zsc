@@ -85,9 +85,9 @@ function buildIdx(){var k;for(k in (window.ZCREST||{})){CI[nrm(k)]=window.ZCREST
 function look(idx,name){var n=nrm(name);if(!n)return '';if(idx[n])return idx[n];var best='',bl=0,k;for(k in idx){if(n.indexOf(k)>=0&&k.length>bl){bl=k.length;best=idx[k]}}
  if(best)return best;for(k in idx){if(n.length>=4&&k.indexOf(n)>=0&&k.length>bl){bl=k.length;best=idx[k]}}return best||''}
 function initials(nm){var w=String(nm||'').replace(/^(ال|نادي )/,'').split(/\s+/).filter(Boolean);return (w[0]||'').slice(0,1)+(w[1]||'').slice(0,1)}
-function crestHTML(nm){var u=look(CI,nm);if(u)return '<img class="cr" src="'+u+'" alt="" loading="lazy" onerror="this.style.display=\'none\'">';return '<span class="mono2">'+nm.replace(/^(ال|نادي )/,'').slice(0,2)+'</span>'}
+function crestHTML(nm,src){var u=src||look(CI,nm);if(u)return '<img class="cr" src="'+u+'" alt="" loading="lazy" onerror="this.style.display=\'none\'">';return '<span class="mono2">'+nm.replace(/^(ال|نادي )/,'').slice(0,2)+'</span>'}
 function photoURL(nm){var u=look(PI,nm);if(u)return u;var en=(window.ZEN||{})[nm];return en?look(PI,en):''}
-function avHTML(nm){var u=photoURL(nm),ini=initials(nm);if(!u)return '<span class="av">'+ini+'</span>';return '<span class="av"><img src="'+u+'" alt="" loading="lazy" onerror="this.parentNode.textContent=\''+ini+'\'"></span>'}
+function avHTML(nm,src){var u=src||photoURL(nm),ini=initials(nm);if(!u)return '<span class="av">'+ini+'</span>';return '<span class="av"><img src="'+u+'" alt="" loading="lazy" onerror="this.parentNode.textContent=\''+ini+'\'"></span>'}
 function tableHTML(rows,note){
   var h='';
   if(note) h+='<div class="head">'+note+'</div>';
@@ -96,7 +96,7 @@ function tableHTML(rows,note){
     var nm=tr(r.team);
     var isZ=/زمالك/.test(nm);
     var cls='rank'+(r.rank===1?' r1':r.rank===2?' r2':r.rank===3?' r3':'');
-    h+='<tr class="'+(isZ?'zsc':'')+'"><td><span class="'+cls+'">'+r.rank+'</span></td><td class="team">'+crestHTML(nm)+nm+'</td><td>'+r.p+'</td><td>'+r.w+'</td><td>'+r.d+'</td><td>'+r.l+'</td><td dir="ltr" style="unicode-bidi:isolate">'+r.gd+'</td><td><b>'+r.pts+'</b></td></tr>';
+    h+='<tr class="'+(isZ?'zsc':'')+'"><td><span class="'+cls+'">'+r.rank+'</span></td><td class="team">'+crestHTML(nm,r.img)+nm+'</td><td>'+r.p+'</td><td>'+r.w+'</td><td>'+r.d+'</td><td>'+r.l+'</td><td dir="ltr" style="unicode-bidi:isolate">'+r.gd+'</td><td><b>'+r.pts+'</b></td></tr>';
   });
   return h+'</tbody></table></div>';
 }
@@ -108,7 +108,7 @@ function scHTML(list){
     var club=tr(s.club);
     var pn=PL[s.player]||s.player;
     var isZ=/زمالك/.test(club);
-    h+='<div class="item'+(isZ?' zsc':'')+'"><div class="pos">'+(i+1)+'</div>'+avHTML(pn)+'<div class="nm">'+pn+'<small>'+club+'</small></div><div class="g">'+s.goals+'</div></div>';
+    h+='<div class="item'+(isZ?' zsc':'')+'"><div class="pos">'+(i+1)+'</div>'+avHTML(pn,s.img)+'<div class="nm">'+pn+'<small>'+club+'</small></div><div class="g">'+s.goals+'</div></div>';
   });
   return h+'</div>';
 }
