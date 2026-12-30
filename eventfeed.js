@@ -211,8 +211,18 @@
       st.seen[items[j].key]=1;
       news.push(items[j]);
     }
-    /* announce oldest first */
-    for (var k=news.length-1;k>=0;k--) announce(news[k], ctx);
+    /* one notification per refresh: if two goals land together he gets one message naming
+       both, not a queue of banners */
+    if (news.length === 1) announce(news[0], ctx);
+    else if (news.length > 1) {
+      var newest = news[0];
+      var names = [];
+      for (var z = 0; z < news.length && z < 3; z++) if (news[z].name) names.push(news[z].name);
+      var combo = {key: 'batch|' + newest.key, min: newest.min, name: names.join('، ') || newest.name,
+                   sub: newest.sub, en: newest.en, side: newest.side, kk: newest.kk, score: newest.score,
+                   batch: news.length};
+      announce(combo, ctx);
+    }
     return news;
   }
   /* items straight from the app's data file, same shape as parse() produces */
@@ -220,7 +230,8 @@
     var items = [];
     for (var i = 0; i < (list || []).length; i++){
       var r = list[i];
-      items.push({key: r.min + '|' + r.name + '|' + r.en, min: r.min, name: r.name, sub: r.sub,
+      var k0 = r.id ? ('id|' + r.id) : ('e|' + r.name + '|' + r.en + '|' + (r.side || ''));
+      items.push({key: k0, min: r.min, name: r.name, sub: r.sub,
                   en: r.en, side: r.side, kk: kind(r.en)});
     }
     var sa = 0, sb = 0, running = [];
