@@ -42,6 +42,12 @@ def live_window(now):
             continue
         ts = (det.get(mid) or {}).get('ts') or ''
         if not ts:
+            # a competition scraped by its own script (the English league) has no entry in
+            # details.json, so its kick-off comes from the fixture itself, already in Cairo
+            d, t = (m.get('date') or ''), (m.get('time') or '')
+            if d and len(t) == 5:
+                ts = '%sT%s:00+02:00' % (d, t)
+        if not ts:
             continue
         try:
             kick = datetime.datetime.fromisoformat(ts)
