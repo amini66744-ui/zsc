@@ -630,6 +630,15 @@ def player_profile(pid):
     m = re.search(r'class="player-subline">([^<]*)<', h)
     if m:
         o['sub'] = clean(m.group(1))
+    # the club crest and the national flag the page prints beside his shirt number
+    for mm in re.finditer(r'class="player-number-item">\s*<a[^>]*>\s*<img title="([^"]*)"[^>]*src="([^"]+)"', h, re.S):
+        title, src = clean(mm.group(1)), mm.group(2)
+        if '/teams/' in src and not o.get('crest'):
+            o['crest'] = src
+        elif '/flags/' in src and not o.get('flag'):
+            o['flag'] = src
+            if title:
+                o['nat'] = title
     for mm in re.finditer(r'class="player-info-item[^"]*">\s*<span>(.*?)</span>\s*<p>([^<]*)</p>', h, re.S):
         val, key = clean(mm.group(1)), clean(mm.group(2))
         if 'المركز' in key:

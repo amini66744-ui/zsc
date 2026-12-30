@@ -170,11 +170,18 @@ function statsCard(p){
   if(PCUR>=comps.length)PCUR=0;
   var h='<div class="scard"><div class="shdr">إحصائيات</div><div class="stabs">';
   comps.forEach(function(c,i){
-    h+='<div class="stab'+(i===PCUR?' on':'')+'" onclick="PCUR='+i+';document.getElementById(\'stbody\').innerHTML=bodyFor('+i+')">'
+    h+='<div class="stab'+(i===PCUR?' on':'')+'" onclick="pickTab('+i+')">'
       +(c.crest?'<img src="'+esc0(c.crest)+'" alt="">':'')+'<span>'+esc0(c.name)+'</span></div>';
   });
   h+='</div><div id="stbody">'+bodyFor(PCUR)+'</div></div>';
   return h;
+}
+function pickTab(i){
+  PCUR=i;
+  var ts=document.querySelectorAll('.stab');
+  for(var j=0;j<ts.length;j++){ts[j].className='stab'+(j===i?' on':'');}
+  var b=document.getElementById('stbody');
+  if(b)b.innerHTML=bodyFor(i);
 }
 function bodyFor(i){
   var p=window.__ZP||{}, comps=p.comps||[], c=comps[i];
