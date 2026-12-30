@@ -26,34 +26,13 @@
   .card .d{font-size:10px;color:var(--muted);margin-top:8px}
   .msg{padding:30px 20px;text-align:center;color:var(--muted);font-size:12px;line-height:1.8}
   .btn{display:inline-block;margin-top:14px;background:var(--red);color:#fff;border-radius:12px;padding:9px 18px;font-size:12px;font-weight:700}
-  .top{position:relative}
-  .hd-t{flex:1;min-width:0}
-  .acts{display:flex;align-items:center;gap:6px;flex:none}
-  .login{background:var(--red);color:#fff;text-decoration:none;font-size:11.5px;font-weight:700;padding:8px 12px;border-radius:99px;white-space:nowrap;line-height:1}
-  .more{width:32px;height:32px;border-radius:50%;border:1px solid var(--stroke);background:#fff;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}
-  .menu{position:absolute;top:calc(100% - 4px);left:14px;background:#fff;border:1px solid var(--stroke);border-radius:12px;box-shadow:0 10px 26px rgba(0,0,0,.14);padding:6px;display:none;z-index:30;min-width:158px}
-  .menu.on{display:block}
-  .menu button{display:block;width:100%;text-align:right;background:none;border:0;font-family:inherit;font-size:12.5px;font-weight:700;color:var(--text);padding:9px 10px;border-radius:8px;cursor:pointer}
-  .menu button:active{background:#f5f5f7}
 </style>
 <style>
 html.theme-dark{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;--bg:#0f0f10;--text:#f2f2f3;--ink:#f2f2f3;--muted:#a9a9b0;--mut:#a9a9b0;--stroke:#2c2c30;--card:#1b1b1d;--gold:#e8c463;color-scheme:dark}html.theme-dark{background:var(--bg);min-height:100%}html.theme-dark body{background:var(--bg);color:var(--text);min-height:100vh}html.theme-dark .card,html.theme-dark .m,html.theme-dark .wrap,html.theme-dark .lu,html.theme-dark .kvs,html.theme-dark .vote div,html.theme-dark .stblank,html.theme-dark .switch,html.theme-dark .fm,html.theme-dark .noimg{background:var(--card);border-color:var(--stroke)}html.theme-dark .tab,html.theme-dark .sw{background:var(--card);color:var(--red);border-color:var(--stroke)}html.theme-dark .tab.on,html.theme-dark .sw.on,html.theme-dark .btn,html.theme-dark .livebtn{background:var(--red-bg);border-color:var(--red-bg);color:#fff}html.theme-dark .live,html.theme-dark .vote div.on,html.theme-dark .logo,html.theme-dark .rank.r1,html.theme-dark .sc .item.hdr{background:var(--red-bg);border-color:var(--red-bg);color:#fff}html.theme-dark thead th{background:var(--red-bg);color:#fff}html.theme-dark tbody td{border-color:var(--stroke);color:var(--text)}html.theme-dark .note,html.theme-dark .empty,html.theme-dark .msg,html.theme-dark .load,html.theme-dark .loading,html.theme-dark .lu .fmt,html.theme-dark .sub,html.theme-dark .kv .k,html.theme-dark .m .r1,html.theme-dark .mid .d,html.theme-dark .stblank{color:var(--muted)}html.theme-dark .det,html.theme-dark .kv,html.theme-dark .pos,html.theme-dark .wk,html.theme-dark .h2h li,html.theme-dark .sc .item,html.theme-dark .tabs,html.theme-dark .top,html.theme-dark .tab,html.theme-dark .sw,html.theme-dark .card,html.theme-dark .m,html.theme-dark .wrap,html.theme-dark .kvs{border-color:var(--stroke)}html.theme-dark .back{background:var(--card);border-color:var(--stroke);color:var(--red)}html.theme-dark .kvs{background:#232326}html.theme-dark .mid .tm,html.theme-dark .side .mono,html.theme-dark .rank,html.theme-dark .sc .pos,html.theme-dark .mid .when{background:#3a1f24;color:#ffc2cb}html.theme-dark tr.zsc td,html.theme-dark .sc .item.zsc{background:#3a1f24;color:#ffc2cb}html.theme-dark .err{background:#3a1f24;border-color:#5a2b34;color:#ffc2cb}html.theme-dark .head{background:linear-gradient(90deg,#6d0c1c,#a3122a)}html.theme-dark .otherbtn{background:var(--card);color:var(--red);border-color:var(--red)}html.theme-dark .top{background:var(--card)}
-html.theme-dark .more{background:var(--card);border-color:var(--stroke);color:var(--red)}
-html.theme-dark .login{background:var(--red-bg);color:#fff}
-html.theme-dark .menu{background:var(--card);border-color:var(--stroke);box-shadow:0 10px 26px rgba(0,0,0,.5)}
-html.theme-dark .menu button{color:var(--text)}
-html.theme-dark .menu button:active{background:#232326}
 </style>
 </head>
 <body>
-<div class="top"><div class="logo">ZSC</div>
-<div class="hd-t"><div class="ttl">أخبار الزمالك</div><div class="sub" id="sub">بيتحدث لوحده من النت</div></div>
-<div class="acts">
-  <a class="login" href="login.html">تسجيل دخول</a>
-  <button class="more" id="moreBtn" aria-label="المزيد" onclick="toggleMenu(event)"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="12" cy="19" r="1.9"/></svg></button>
-</div>
-<div class="menu" id="menu"><button onclick="doRefresh()">تحديث الأخبار</button></div>
-</div>
+<div class="top"><div class="logo">ZSC</div><div><div class="ttl">أخبار الزمالك</div><div class="sub" id="sub">بيتحدث لوحده من النت</div></div></div>
 <div class="list" id="out"><div class="msg">جاري التحميل…</div></div>
 <script>
 try{if(location.protocol==='file:'&&navigator.onLine){location.replace('https://amini66744-ui.github.io/zsc/news.html');}}catch(e){}
@@ -91,10 +70,6 @@ function load(){
     window.ITEMS=items;
   }).catch(fail);
 }
-function toggleMenu(e){e.stopPropagation();document.getElementById('menu').classList.toggle('on');}
-function closeMenu(){document.getElementById('menu').classList.remove('on');}
-function doRefresh(){closeMenu();var out=document.getElementById('out');if(out)out.innerHTML='<div class="msg">جاري التحديث…</div>';load();}
-document.addEventListener('click',closeMenu);
 function open_(i){var x=(window.ITEMS||[])[i];if(x)location.href=x.u;}
 function fail(){
   document.getElementById('out').innerHTML='<div class="msg">مش قادر أجيب الأخبار دلوقتي. اتأكد من النت وجرب تاني.<div><span class="btn" onclick="load()">جرب تاني</span></div></div>';
