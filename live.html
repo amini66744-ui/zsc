@@ -104,6 +104,7 @@ var TEAM='https://r.jina.ai/https://www.ysscores.com/ar/team/80591/Zamalek-SC';
 function MURL(id){return 'https://r.jina.ai/https://www.ysscores.com/ar/match/'+id+'/x'}
 function LURL(id){return 'https://r.jina.ai/https://www.ysscores.com/ar/match_lineup?match_code='+id}
 function get(u,html){return fetch(u,html?{headers:{'X-Return-Format':'html'}}:{}).then(function(r){if(!r.ok)throw new Error(r.status);return r.text()})}
+function withTimeout(p,ms){return Promise.race([p,new Promise(function(res){setTimeout(function(){res('')},ms)})])}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function parse(h){return new DOMParser().parseFromString(h,'text/html')}
 function kickoff(doc){var md=doc?doc.querySelector('[id^="match_datetime"]'):null;if(!md||!md.value)return null;var v=String(md.value).trim(),d=new Date(v);if(isNaN(d.getTime()))d=new Date(v.replace(' GMT','Z'));return isNaN(d.getTime())?null:d.getTime()}
@@ -341,7 +342,8 @@ function patch(doc){
 }
 function refresh(){
   if(!S.match)return Promise.resolve();
-  return get(TEST?'match.html':MURL(S.match.id),true).then(function(h){
+  return withTimeout(get(TEST?'match.html':MURL(S.match.id),true).catch(function(){return ''}),12000).then(function(h){
+    if(!h){return}
     var doc=parse(h);
     setState(doc);
     if(!S.built)render(S.match,doc,null);else patch(doc);
@@ -358,8 +360,8 @@ function load(){
     var m=pickMatch(parse(th));
     if(!m){render(null,null,null);return}
     S.match=m;
-    var p1=get(TEST?'match.html':MURL(m.id),true).catch(function(){return ''});
-    var p2=(m.st>0&&m.st<4)?Promise.resolve(''):get(TEST?'lineup.txt':LURL(m.id),false).catch(function(){return ''});
+    var p1=withTimeout(get(TEST?'match.html':MURL(m.id),true).catch(function(){return ''}),12000);
+    var p2=withTimeout(get(TEST?'lineup.txt':LURL(m.id),false).catch(function(){return ''}),9000);
     Promise.all([p1,p2]).then(function(res){
       var lu=null;
       try{var t=res[1]||'';var i=t.indexOf('{');if(i>=0)lu=JSON.parse(t.slice(i))}catch(e){}
