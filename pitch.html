@@ -188,8 +188,6 @@ try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://
 function goBack(){
   /* back to the list he came from: same day, same tab, not the default list */
   var d=qs('day'),tb=qs('tab'),q='';
-  /* a link that names a tab opens that tab, even for a match in play */
-  if(tb){S.tab=tb;S._tabPicked=true;}
   if(d)q+='&day='+encodeURIComponent(d);
   if(tb)q+='&tab='+encodeURIComponent(tb);
   var toList=function(){location.replace('matches.html'+(q?'?'+q.slice(1):''))};
@@ -1280,11 +1278,23 @@ function fillFromFixture(){
   }).catch(function(){return false});
 }
 function boot(){
+  /* a link that names a tab opens that tab, even for a match in play */
+  var _tb=qs('tab');
+  if(_tb){S.tab=_tb;S._tabPicked=true;}
   /* the poll the list uses runs before the first paint, so the header never starts from an
      older record and then jumps forward when the poll lands */
   if(window.ZSC_SRC&&ZSC_SRC.loadMap){
     ZSC_SRC.loadMap().then(function(){return ZSC_SRC.poll()}).then(function(){try{applyLivescore();render()}catch(e){}}).catch(function(){});
   }
+  /* the expected XI does not wait on the source reads: an unplayed match gets its club's last
+     known lineup on its own timer, so the tab is never a dead end */
+  setTimeout(function(){
+    try{
+      var _hl=DATA&&DATA.home&&DATA.home.team&&DATA.home.team.lines;
+      if(_hl&&_hl.length)return;
+      applyLastXI().then(function(ok){ if(ok)render(); });
+    }catch(e){}
+  },2500);
   fillFromFixture().then(function(changed){
     if(changed)try{render()}catch(e){}
     loadStaticAux().then(boot2);

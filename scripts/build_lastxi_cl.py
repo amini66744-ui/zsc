@@ -75,7 +75,7 @@ def main():
             nm = (p.get('Ln') or p.get('Snm') or '').strip()
             if not nm:
                 continue
-            players.append([p.get('Snu') or 0, nm, '', p.get('Pon') or '', 0])
+            players.append([p.get('Snu') or 0, nm, '', p.get('Pon') or '', 0, p.get('PosA') or p.get('Pos') or 0])
         bench = []
         for k in ('1', '2', 1, 2):
             for p in (subs.get(k) or []) if isinstance(subs, dict) else []:
@@ -93,8 +93,42 @@ def main():
             break
         if not players:
             continue
+        # group the XI into lines the way a pitch reads: keeper, defence, midfield, attack
+        def line_of(pl):
+            code = pl[5] if len(pl) > 5 else 0
+            try:
+                code = int(code)
+            except Exception:
+                code = 0
+            if code in (1, 2, 3, 4):
+                return code - 1
+            pos = str(pl[3] or '')
+            if 'حارس' in pos:
+                return 0
+            if 'مدافع' in pos or 'دفاع' in pos:
+                return 1
+            if 'وسط' in pos:
+                return 2
+            return 3
+        # the source's block is the match squad, not the XI: keep the first eleven by position
+        # order (keeper, defence, midfield, attack), which is how it lists them
+        players.sort(key=lambda pl: line_of(pl))
+        xi, keepers = [], 0
+        for pl in players:
+            if line_of(pl) == 0:
+                if keepers:
+                    continue
+                keepers += 1
+            xi.append(pl)
+            if len(xi) == 11:
+                break
+        players = xi
+        lines = [[], [], [], []]
+        for pl in players:
+            lines[line_of(pl)].append(pl)
+        lines = [l for l in lines if l]
         teams[club] = {'m': str(eid), 'd': date, 'o': opponent, 'fm': '', 'src': 'ls',
-                       'l': [players], 'subs': bench}
+                       'l': lines, 'subs': bench}
         done += 1
         print('ok', club, len(players), 'XI', len(bench), 'bench')
 
