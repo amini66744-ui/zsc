@@ -34,6 +34,23 @@ def main():
         print('another refresh is still running; skipped this run')
         return 1
 
+    # start from the remote tip: the generator must run the code the site is built from
+    fetched = subprocess.run(['git', 'fetch', 'origin', 'main'], cwd=ROOT,
+                             capture_output=True, text=True)
+    if fetched.returncode == 0:
+        head = subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=ROOT,
+                              capture_output=True, text=True).stdout.strip()
+        tip = subprocess.run(['git', 'rev-parse', 'FETCH_HEAD'], cwd=ROOT,
+                             capture_output=True, text=True).stdout.strip()
+        if tip and tip != head:
+            merged = subprocess.run(['git', 'merge', '--ff-only', 'FETCH_HEAD'], cwd=ROOT,
+                                    capture_output=True, text=True)
+            if merged.returncode == 0:
+                print('fast-forwarded to the remote tip before generating')
+            else:
+                print('could not fast-forward: %s'
+                      % (merged.stderr or merged.stdout).strip()[-200:])
+
     gen = subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'build_data.py')],
                          cwd=ROOT)
     if gen.returncode != 0:
