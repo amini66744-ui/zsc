@@ -11,7 +11,7 @@
 <style>
 @font-face{font-family:'ZSC';src:url('fonts/cairo400.ttf') format('truetype');font-weight:400;font-display:swap}
 @font-face{font-family:'ZSC';src:url('fonts/cairo700.ttf') format('truetype');font-weight:700;font-display:swap}
-:root{--red:#c8102e;--red-d:#9b0a22;--bg:#f8f8f8;--card:#fff;--stroke:#f4e6e9;--ink:#1a1a1a;--mut:#666}
+:root{--red:#c8102e;--red-d:#9b0a22;--bg:#f8f8f8;--card:#fff;--stroke:#f4e6e9;--ink:#1a1a1a;--mut:#666;color-scheme:light dark}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:'ZSC',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;padding-bottom:26px}
 .top{position:sticky;top:0;z-index:6;background:var(--red);color:#fff;display:flex;align-items:center;gap:10px;padding:11px 14px}
@@ -88,7 +88,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'ZSC',system-ui,
 </style>
 <style>
 @media (prefers-color-scheme: dark){:root{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;--bg:#0f0f10;--text:#f2f2f3;--ink:#f2f2f3;--muted:#a9a9b0;--mut:#a9a9b0;--stroke:#2c2c30;--card:#1b1b1d;--gold:#e8c463;color-scheme:dark}
-html,body{background:var(--bg);color:var(--text)}
+html{background:var(--bg);min-height:100%}body{background:var(--bg);color:var(--text);min-height:100vh}
 .card,.m,.wrap,.lu,.kvs,.vote div,.stblank,.switch,.fm,.noimg{background:var(--card);border-color:var(--stroke)}
 .tab,.sw{background:var(--card);color:var(--red);border-color:var(--stroke)}
 .tab.on,.sw.on,.btn,.livebtn{background:var(--red-bg);border-color:var(--red-bg);color:#fff}
@@ -103,7 +103,7 @@ tbody td{border-color:var(--stroke);color:var(--text)}
 tr.zsc td,.sc .item.zsc{background:#3a1f24;color:#ffc2cb}
 .err{background:#3a1f24;border-color:#5a2b34;color:#ffc2cb}
 .head{background:linear-gradient(90deg,#6d0c1c,#a3122a)}
-.otherbtn{background:var(--card);color:var(--red);border-color:var(--red)}.top{background:var(--red-bg)}.switch{background:var(--card)}.fm{background:var(--card);color:var(--red)}}
+.otherbtn{background:var(--card);color:var(--red);border-color:var(--red)}.top{background:var(--red-bg)}.switch,.tabs{background:var(--card)}.fm{background:var(--card);color:var(--red)}}
 </style>
 </head>
 <body>
