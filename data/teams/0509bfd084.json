@@ -1,0 +1,736 @@
+{
+"name": "راسينج كلوب دي لنس",
+"crest": "https://storage.lsmedia1.com/images/team/high/enet/8588.png",
+"country": "",
+"upcoming": [
+{
+"id": "1882870",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "7",
+"date": "2027-01-20",
+"time": "22:00",
+"home": "راسينج كلوب دي لنس",
+"away": "مانشستر سيتي",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/8588.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8456.png"
+},
+{
+"id": "1882751",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "8",
+"date": "2027-01-27",
+"time": "22:00",
+"home": "ليفربول",
+"away": "راسينج كلوب دي لنس",
+"hi": "https://storage.lsmedia1.com/images/team/high/teambadge/liverpool-2024.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8588.png"
+}
+],
+"finished": [
+{
+"id": "1882869",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "1",
+"date": "2026-09-10",
+"time": "21:00",
+"home": "سلافيا براغ",
+"away": "راسينج كلوب دي لنس",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/7787.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8588.png"
+},
+{
+"id": "1882863",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "2",
+"date": "2026-10-13",
+"time": "18:45",
+"home": "راسينج كلوب دي لنس",
+"away": "سبورتنج لشبونة",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/8588.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/9768.png"
+},
+{
+"id": "1882799",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "3",
+"date": "2026-10-21",
+"time": "21:00",
+"home": "برووج",
+"away": "راسينج كلوب دي لنس",
+"hi": "https://storage.lsmedia1.com/images/team/high/teambadge/club-brugge.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8588.png"
+},
+{
+"id": "1882873",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "4",
+"date": "2026-11-04",
+"time": "22:00",
+"home": "راسينج كلوب دي لنس",
+"away": "كومو 1907",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/8588.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/10171.png"
+},
+{
+"id": "1882828",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "5",
+"date": "2026-11-24",
+"time": "22:00",
+"home": "آر بي لايبزيغ",
+"away": "راسينج كلوب دي لنس",
+"hi": "https://storage.lsmedia1.com/images/team/high/teambadge/rb-leipzig-2024.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8588.png"
+},
+{
+"id": "1882872",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "6",
+"date": "2026-12-09",
+"time": "22:00",
+"home": "راسينج كلوب دي لنس",
+"away": "بودو/غليمت",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/8588.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8402.png"
+}
+],
+"squad": [
+{
+"id": "",
+"name": "ريسر ، روبن",
+"num": "40",
+"pos": "حارس مرمى",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "توديبو",
+"num": "20",
+"pos": "مدافع",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "بايدو، سامسون",
+"num": "6",
+"pos": "مدافع",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "جانيو ، بيير",
+"num": "25",
+"pos": "مدافع",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "ماتيو أودول",
+"num": "14",
+"pos": "لاعب خط وسط",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "Titraoui",
+"num": "8",
+"pos": "لاعب خط وسط",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "بولاتوفيتش، أندريا",
+"num": "5",
+"pos": "لاعب خط وسط",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "سعود عبدالحميد",
+"num": "23",
+"pos": "لاعب خط وسط",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "إيفانوفيتش، فرانجو",
+"num": "29",
+"pos": "إلى الأمام",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "فلوريان سوتوكا",
+"num": "7",
+"pos": "إلى الأمام",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "فلوريان توڢين",
+"num": "10",
+"pos": "إلى الأمام",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "روبن أغيلار",
+"num": "2",
+"pos": "مدافع",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "Kyllian Antonio",
+"num": "32",
+"pos": "مدافع",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "مايكل كوسينس",
+"num": "27",
+"pos": "لاعب خط وسط",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "سامويل جورجولان",
+"num": "16",
+"pos": "حارس مرمى",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "جوناثان غراديت",
+"num": "24",
+"pos": "مدافع",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "ريجيس غورتنر",
+"num": "1",
+"pos": "حارس مرمى",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "هايدارا",
+"num": "21",
+"pos": "لاعب خط وسط",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "ثورغان هازارد",
+"num": "9",
+"pos": "لاعب خط وسط",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "Kadile",
+"num": "28",
+"pos": "إلى الأمام",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "Mesloub Soares",
+"num": "38",
+"pos": "لاعب خط وسط",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "سيما ، عبد الله",
+"num": "19",
+"pos": "إلى الأمام",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "ميكال سكوراس",
+"num": "22",
+"pos": "إلى الأمام",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "",
+"name": "ديدييه Digard",
+"num": "",
+"pos": "COACH",
+"img": "",
+"nat": "",
+"value": ""
+}
+],
+"stats": {
+"p": 6,
+"w": 2,
+"d": 0,
+"l": 4,
+"gf": 9,
+"ga": 19,
+"pts": 6
+},
+"table": {
+"name": "دوري أبطال أوروبا",
+"rows": [
+{
+"rank": "1",
+"team": "ريال مدريد",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/8633.png",
+"p": 6,
+"w": 6,
+"d": 0,
+"l": 0,
+"gd": 12,
+"pts": 18
+},
+{
+"rank": "2",
+"team": "برشلونة",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/8634.png",
+"p": 6,
+"w": 5,
+"d": 0,
+"l": 1,
+"gd": 12,
+"pts": 15
+},
+{
+"rank": "3",
+"team": "باريس سان جيرمان",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/9847.png",
+"p": 6,
+"w": 4,
+"d": 2,
+"l": 0,
+"gd": 15,
+"pts": 14
+},
+{
+"rank": "4",
+"team": "كومو 1907",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/10171.png",
+"p": 6,
+"w": 4,
+"d": 1,
+"l": 1,
+"gd": 14,
+"pts": 13
+},
+{
+"rank": "5",
+"team": "ريال بيتيس بالومبي",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/8603.png",
+"p": 6,
+"w": 4,
+"d": 1,
+"l": 1,
+"gd": 4,
+"pts": 13
+},
+{
+"rank": "6",
+"team": "بوروسيا دورتموند",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/9789.png",
+"p": 6,
+"w": 4,
+"d": 1,
+"l": 1,
+"gd": 3,
+"pts": 13
+},
+{
+"rank": "7",
+"team": "ليفربول",
+"img": "https://storage.lsmedia1.com/images/team/high/teambadge/liverpool-2024.png",
+"p": 6,
+"w": 4,
+"d": 0,
+"l": 2,
+"gd": 6,
+"pts": 12
+},
+{
+"rank": "8",
+"team": "سبورتنج لشبونة",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/9768.png",
+"p": 6,
+"w": 3,
+"d": 2,
+"l": 1,
+"gd": 4,
+"pts": 11
+},
+{
+"rank": "9",
+"team": "أرسنال",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/9825.png",
+"p": 6,
+"w": 3,
+"d": 2,
+"l": 1,
+"gd": 3,
+"pts": 11
+},
+{
+"rank": "10",
+"team": "أستون فيلا",
+"img": "https://storage.lsmedia1.com/images/team/high/teambadge/aston-villa-2024.png",
+"p": 6,
+"w": 3,
+"d": 1,
+"l": 2,
+"gd": 5,
+"pts": 10
+},
+{
+"rank": "11",
+"team": "مانشستر سيتي",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/8456.png",
+"p": 6,
+"w": 3,
+"d": 1,
+"l": 2,
+"gd": 4,
+"pts": 10
+},
+{
+"rank": "12",
+"team": "غلطة سراي",
+"img": "https://storage.lsmedia1.com/images/team/high/teambadge/galatasaray.png",
+"p": 6,
+"w": 3,
+"d": 1,
+"l": 2,
+"gd": 0,
+"pts": 10
+},
+{
+"rank": "13",
+"team": "إنتر ميلان",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/8636.png",
+"p": 6,
+"w": 3,
+"d": 0,
+"l": 3,
+"gd": 3,
+"pts": 9
+},
+{
+"rank": "14",
+"team": "اف سي بورتو",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/9773.png",
+"p": 6,
+"w": 3,
+"d": 0,
+"l": 3,
+"gd": 1,
+"pts": 9
+},
+{
+"rank": "15",
+"team": "برووج",
+"img": "https://storage.lsmedia1.com/images/team/high/teambadge/club-brugge.png",
+"p": 6,
+"w": 3,
+"d": 0,
+"l": 3,
+"gd": 0,
+"pts": 9
+},
+{
+"rank": "16",
+"team": "فياريال",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/10205.png",
+"p": 6,
+"w": 3,
+"d": 0,
+"l": 3,
+"gd": -3,
+"pts": 9
+},
+{
+"rank": "17",
+"team": "فينيرباخه",
+"img": "https://storage.lsmedia1.com/images/team/high/teambadge/fenerbahce-120-years.png",
+"p": 6,
+"w": 2,
+"d": 3,
+"l": 1,
+"gd": -4,
+"pts": 9
+},
+{
+"rank": "18",
+"team": "نادي بايرن ميونيخ",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/9823.png",
+"p": 6,
+"w": 2,
+"d": 2,
+"l": 2,
+"gd": 4,
+"pts": 8
+},
+{
+"rank": "19",
+"team": "اتلتيكو مدريد",
+"img": "https://storage.lsmedia1.com/images/team/high/teambadge/atletico-madrid-2024.png",
+"p": 6,
+"w": 2,
+"d": 2,
+"l": 2,
+"gd": 1,
+"pts": 8
+},
+{
+"rank": "20",
+"team": "مانشستر يونايتيد",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/10260.png",
+"p": 6,
+"w": 2,
+"d": 2,
+"l": 2,
+"gd": 0,
+"pts": 8
+},
+{
+"rank": "21",
+"team": "شاختار دونيتسك",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/9728.png",
+"p": 6,
+"w": 2,
+"d": 1,
+"l": 3,
+"gd": 2,
+"pts": 7
+},
+{
+"rank": "22",
+"team": "طلقة",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/9977.png",
+"p": 6,
+"w": 2,
+"d": 1,
+"l": 3,
+"gd": 0,
+"pts": 7
+},
+{
+"rank": "23",
+"team": "شتوتجارت",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/10269.png",
+"p": 6,
+"w": 2,
+"d": 1,
+"l": 3,
+"gd": 0,
+"pts": 7
+},
+{
+"rank": "24",
+"team": "الفايكنج FK",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/8478.png",
+"p": 6,
+"w": 2,
+"d": 1,
+"l": 3,
+"gd": -2,
+"pts": 7
+},
+{
+"rank": "25",
+"team": "نادي نابولي",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/9875.png",
+"p": 6,
+"w": 2,
+"d": 1,
+"l": 3,
+"gd": -4,
+"pts": 7
+},
+{
+"rank": "26",
+"team": "آر بي لايبزيغ",
+"img": "https://storage.lsmedia1.com/images/team/high/teambadge/rb-leipzig-2024.png",
+"p": 6,
+"w": 2,
+"d": 1,
+"l": 3,
+"gd": -4,
+"pts": 7
+},
+{
+"rank": "27",
+"team": "نادي ليل",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/8639.png",
+"p": 6,
+"w": 2,
+"d": 1,
+"l": 3,
+"gd": -4,
+"pts": 7
+},
+{
+"rank": "28",
+"team": "بودو/غليمت",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/8402.png",
+"p": 6,
+"w": 2,
+"d": 1,
+"l": 3,
+"gd": -8,
+"pts": 7
+},
+{
+"rank": "29",
+"team": "إيه إس روما",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/8686.png",
+"p": 6,
+"w": 1,
+"d": 3,
+"l": 2,
+"gd": 2,
+"pts": 6
+},
+{
+"rank": "30",
+"team": "راسينج كلوب دي لنس",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/8588.png",
+"p": 6,
+"w": 2,
+"d": 0,
+"l": 4,
+"gd": -10,
+"pts": 6
+},
+{
+"rank": "31",
+"team": "بي اس في ايندهوفن",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/8640.png",
+"p": 6,
+"w": 1,
+"d": 2,
+"l": 3,
+"gd": -5,
+"pts": 5
+},
+{
+"rank": "32",
+"team": "سلافيا براغ",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/7787.png",
+"p": 6,
+"w": 1,
+"d": 1,
+"l": 4,
+"gd": -3,
+"pts": 4
+},
+{
+"rank": "33",
+"team": "إيك أثينا",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/8563.png",
+"p": 6,
+"w": 1,
+"d": 1,
+"l": 4,
+"gd": -7,
+"pts": 4
+},
+{
+"rank": "34",
+"team": "فيينورد روتيردام",
+"img": "https://storage.lsmedia1.com/images/team/high/teambadge/feyenoord-2024.png",
+"p": 6,
+"w": 1,
+"d": 0,
+"l": 5,
+"gd": -9,
+"pts": 3
+},
+{
+"rank": "35",
+"team": "Sabah Masazir",
+"img": "https://storage.lsmedia1.com/images/team/high/teambadge/sabah-fk-2024-updated.png",
+"p": 6,
+"w": 1,
+"d": 0,
+"l": 5,
+"gd": -11,
+"pts": 3
+},
+{
+"rank": "36",
+"team": "نادي سلوفان براتيسلافا",
+"img": "https://storage.lsmedia1.com/images/team/high/enet/6019.png",
+"p": 6,
+"w": 0,
+"d": 0,
+"l": 6,
+"gd": -21,
+"pts": 0
+}
+]
+},
+"news": [],
+"src": "ls",
+"fetched": "2026-12-31T01:32:33+02:00"
+}
