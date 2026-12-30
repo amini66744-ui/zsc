@@ -116,7 +116,7 @@ var VEN={'استاد السويس الجديد':'suez-new.jpg','ستاد الس�
 var M=[],cur='u';
 var CHS=[['lge','الدوري المصري'],['acl','دوري أبطال أفريقيا'],['conf','كأس الكونفدرالية'],['cup','كأس مصر'],['lc','كأس الرابطة']];
 var IDX=null,DAYS=[],dayKey='',IDXERR=0;
-var FIDX=null,FDAYS=[],fdayKey='';
+var FIDX=null,FDAYS=[],fdayKey='',FIDXERR=0;
 function pdate(s){var y=(s.match(/\d{4}/)||['2026'])[0];var m=s.toLowerCase().match(/[a-z]+/g)||[];var mo=1;for(var i=0;i<m.length;i++){if(MON[m[i]]){mo=MON[m[i]];break;}}var d=(s.match(/\d{1,2}/)||['1'])[0];return new Date(+y,mo-1,+d);}
 function tf(t){if(!t)return '';var p=t.split(':');var h=+p[0];var ap=h<12?'ص':'م';var hh=h%12;if(hh===0)hh=12;return hh+':'+p[1]+' '+ap;}
 function fmt(x){var d=x._d;return WD[d.getDay()]+' '+d.getDate()+' '+AR[d.getMonth()]+' '+d.getFullYear();}
@@ -150,7 +150,7 @@ function render(){
   renderLiveBar();
 }
 function loadFin(){
-  if(!window.ZSCFixtures||!window.ZSCFixtures.fetchResults){FIDX=[];render();return}
+  if(!window.ZSCFixtures||!window.ZSCFixtures.fetchResults){FIDX=[];FIDXERR=1;render();return}
   var rows=[];
   (function next(i){
     if(i>=CHS.length){afterFin(rows);return}
@@ -164,6 +164,7 @@ function loadFin(){
   })(0);
 }
 function afterFin(rows){
+  FIDXERR=(!rows||!rows.length)?1:0;
   FIDX=rows||[];
   var seen={};FDAYS=[];
   FIDX.forEach(function(e){if(!seen[e.key]){seen[e.key]=1;FDAYS.push(e.key)}});
@@ -182,6 +183,7 @@ function finRow(e){
 function renderFin(){
   var o=document.getElementById('out');
   if(FIDX===null){o.innerHTML='<div class="load">بجيب النتائج…</div>';return}
+  if(FIDXERR&&!FIDX.length){o.innerHTML='<div class="empty">مش قادر أجيب النتائج دلوقتي. جرّب تحديث الصفحة.</div>';return}
   var items=FIDX.filter(function(e){return e.key===fdayKey});
   if(!items.length){o.innerHTML='<div class="empty">مفيش نتائج في اليوم ده.</div>';return}
   var by={},h='';
@@ -477,14 +479,12 @@ function boot(){
   var dm=/[?&]day=(\d{4}-\d{2}-\d{2})/.exec(location.search);
   if(dm)dayKey=dm[1];
   var tm=/[?&]tab=([a-z]+)/.exec(location.search);
-  if(tm){
-    var tv=tm[1];
-    cur=(tv==='f'||tv==='finished'||tv==='fin')?'f':'u';
-    if(cur==='f')fdayKey=dayKey;
-  }
+  var wantF=tm&&(tm[1]==='f'||tm[1]==='finished'||tm[1]==='fin');
+  if(wantF){fdayKey=dayKey;}
   var snap=window.SNAPSHOT||{matches:[]};
   M=snap.matches.map(function(x){x._d=pdate(x.date);return x;});
   render();loadIndex();setTimeout(refresh,600);
+  if(wantF)setTimeout(function(){show('f')},0);
 }
 boot();
 </script>
