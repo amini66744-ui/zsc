@@ -290,11 +290,13 @@ function derived(kick,now){
 }
 function clockText(){
   if(S.phase==='ht')return 'بين الشوطين';
+  if(S.livePhase&&/بين الشوطين/.test(S.livePhase))return 'بين الشوطين';
   if(S.phase==='ft')return 'انتهت';
   if(S.phase!=='live')return '';
   /* The clock is measured from kick-off, never accumulated from the last anchor: an anchor
      taken from a stale minute field is what produced 90+147 two minutes into a match.
      Kick-off is stored in Cairo time, so the difference is real elapsed time. */
+  if(S.liveMinute&&String(S.liveMinute)!=='0')return S.liveMinute+"'";
   var k=S.kickMs||0;
   if(!k){var a=CK.anchor;if(!a)return '';k=a.at-(a.base||0)*60000;}
   var el=Math.floor((Date.now()-k)/60000);
@@ -839,6 +841,8 @@ function staticDetails(){
     else if(e.state==='live')S.phase='live';
     else if(S.phase!=='ft')S.phase='pre';
     if(e.score)S.score=e.score;
+    if(e.minute)S.liveMinute=e.minute;
+    if(e.phase)S.livePhase=e.phase;
     if(e.stats&&typeof e.stats==='object')S.stats=e.stats;
     if(e.events&&e.events.length&&window.ZSCEV){
       try{S.items=ZSCEV.fromData(e.events);S.events=ZSCEV.listHTML(S.items);}catch(x){}

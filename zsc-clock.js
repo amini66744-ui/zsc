@@ -14,6 +14,8 @@
     if(!e)return '';
     if(e.state==='ht')return 'بين الشوطين';
     if(e.state!=='live')return '';
+    if(e.phase&&/شوطين|بين/.test(e.phase))return 'بين الشوطين';
+    if(e.minute&&String(e.minute)!=='0')return 'د '+e.minute;
     var last=(e.events||[])[0];
     if(last&&last.min)return 'د '+last.min;
     try{

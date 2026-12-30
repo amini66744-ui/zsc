@@ -222,6 +222,28 @@ def details(mid):
             o['ts'] = dt.strftime('%Y-%m-%dT%H:%M:%S+02:00')
         except Exception:
             pass
+    # the server-rendered live state: the score sits in the score elements, the minute in
+    # data-minutes and the phase in the status span. Reading them beats waiting for the
+    # script-rendered widget, which our fetch never sees.
+    mid = ''
+    mm = re.search(r'id="match_datetime"[^>]*value="([^"]+)"', h)
+    sc = re.search(r'<b id="home-score-(\d+)"[^>]*>([^<]*)</b>', h)
+    if sc:
+        mid = sc.group(1)
+    if mid:
+        hs = re.search(r'<b id="home-score-' + mid + r'"[^>]*>([^<]*)</b>', h)
+        as_ = re.search(r'<b id="away-score-' + mid + r'"[^>]*>([^<]*)</b>', h)
+        if hs and as_:
+            a, b = clean(hs.group(1)), clean(as_.group(1))
+            if re.match(r'^\d+$', a) and re.match(r'^\d+$', b):
+                o['score'] = '%s - %s' % (a, b)
+        mn = re.search(r'data-minutes="(\d+)"', h)
+        if mn:
+            o['minute'] = mn.group(1)
+        st = re.search(r'id="result-detail-status-' + mid + r'"[^>]*>([^<]*)<', h)
+        if st:
+            o['status_text'] = clean(st.group(1))
+
     for blk in re.split(r'<div class="match-info-item">', h)[1:]:
         k = re.search(r'class="title">([^<]*)', blk)
         v = re.search(r'class="content">(.*?)</div>', blk, re.S)
