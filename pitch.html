@@ -185,6 +185,7 @@ function arName(n){var k=norm(n).toLowerCase();return LAT2AR[k]||n}
 function nmKey(s){return norm(arName(s)).replace(/[أإآ]/g,'ا').replace(/[ىي]/g,'ي').replace(/ة/g,'ه').replace(/[كق]/g,'ك').replace(/[^\u0621-\u064A]/g,'')}
 function sameNm(a,b){return nmKey(a)===nmKey(b)&&nmKey(a)!==''}
 
+(function(){for(var k in AR2EN){AR2EN_N[nmKey(k)]=AR2EN[k]}})();
 var S={mid:MID||'',kickMs:0,kickText:'',phase:(qs('fin')==='1'?'ft':'pre'),score:'',info:[],venue:'',
   events:'',lu:null,luConf:false,luNote:'',fallback:false,side:'home',tab:'',err:'',
   stadImg:'',stadUrl:'',poll:null,lpoll:null,tick:null,built:false,league:null,leagueTried:false};
@@ -391,13 +392,15 @@ function setDataFrom(lu){
 /* ---------- standings ---------- */
 function compName(){var c='';for(var i=0;i<S.info.length;i++){if(/بطولة|مسابقة/.test(S.info[i].k)){c=S.info[i].v;break}}return c}
 function compKind(){var c=compName();if(/أبطال أفريقيا|الكونفدرالية|CAF|أفريقيا/i.test(c))return 'africa';if(/الدوري|Premier/i.test(c))return 'league';return 'cup'}
+var AR2EN_N={};
+function arEn(n){var k=nmKey(n);return AR2EN_N[k]||AR2EN[n]||''}
 function sameTeam(a,b){
   var x=norm(a).replace(/^ال/,''),y=norm(b).replace(/^ال/,'');
   if(x===y)return true;
   if(nmKey(a)&&nmKey(a)===nmKey(b))return true;
-  var ax=AR2EN[a]||AR2EN[x]||'',by=String(b||'').toLowerCase();
+  var ax=arEn(a),by=String(b||'').toLowerCase();
   if(ax&&(by===ax||by.indexOf(ax)>-1))return true;
-  var ay=AR2EN[b]||AR2EN[y]||'',bx=String(a||'').toLowerCase();
+  var ay=arEn(b),bx=String(a||'').toLowerCase();
   if(ay&&(bx===ay||bx.indexOf(ay)>-1))return true;
   return false;
 }
