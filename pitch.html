@@ -1011,6 +1011,92 @@ function applyLsStats(){
       return true;
     }).catch(function(){return false});
 }
+/* The events list from livescore. The incident codes are the ones the research agent decoded
+   across 424 matches: 36 goal, 63 assist (a child of its goal), 43 yellow, 44 second yellow,
+   45 straight red, 37 penalty scored, 38 penalty not scored, 39 own goal, 62 goal disallowed.
+   Substitutions are not in that endpoint at all; they come from the lineups call, where IT 5
+   is the player coming on and IT 4 the one going off, linked by IDo. */
+var LSEV={eid:'',at:0,raw:null};
+function lsLabel(t){
+  if(t===36)return 'هدف';
+  if(t===37)return 'ضربة جزاء';
+  if(t===39)return 'هدف عكسي';
+  if(t===62)return 'هدف ملغي';
+  if(t===38)return 'ضربة جزاء ضائعة';
+  if(t===43)return 'بطاقة صفراء';
+  if(t===44||t===45)return 'بطاقة حمراء';
+  return '';
+}
+function buildLsEvents(inc,lu){
+  var raw=[];
+  var INC=(inc&&inc.Incs)||{};
+  for(var k in INC){
+    var arr=INC[k]||[];
+    for(var i=0;i<arr.length;i++){
+      var it=arr[i];
+      var rows=(it.Incs&&it.Incs.length)?it.Incs:[it];
+      var assist='',goalRow=null;
+      for(var j=0;j<rows.length;j++){
+        var q=rows[j];
+        if(q.IT===63){assist=((q.Fn||'')+' '+(q.Ln||q.Pn||'')).trim();continue}
+        var lab=lsLabel(q.IT);
+        if(!lab)continue;
+        var nm=((q.Fn||'')+' '+(q.Ln||q.Pn||'')).trim();
+        var side=(String(it.Nm)==='1'?'a':'b');
+        var min=(q.Min!=null?q.Min:it.Min);
+        raw.push({min:String(min),name:nm,sub:'',en:lab,side:side});
+        if(q.IT===36||q.IT===37)goalRow=raw.length-1;
+      }
+      if(assist&&goalRow!=null)raw[goalRow].sub=assist;
+    }
+  }
+  var subs=(lu&&lu.Subs)||{};
+  for(var half in subs){
+    var rows2=subs[half]||[];
+    for(var z=0;z<rows2.length;z++){
+      var on=rows2[z];
+      if(on.IT!==5)continue;
+      /* the two rows of one substitution are linked by IDo: the player going off carries the
+         id of the player coming on. Pairing by minute alone picked the wrong man when a side
+         made two changes in the same minute. */
+      var offName='';
+      for(var y=0;y<rows2.length;y++){
+        var off=rows2[y];
+        if(off.IT!==4)continue;
+        var linked=(String(off.ID)===String(on.IDo)||String(off.Aid)===String(on.AIDo));
+        if(linked&&String(off.Nm)===String(on.Nm)){
+          offName=((off.Fn||'')+' '+(off.Ln||off.Pn||'')).trim();
+          break;
+        }
+      }
+      raw.push({min:String(on.Min),name:((on.Fn||'')+' '+(on.Ln||on.Pn||'')).trim(),sub:offName,en:'تبديل لاعب',side:(String(on.Nm)==='1'?'a':'b')});
+    }
+  }
+  raw.sort(function(a,b){return (parseInt(a.min,10)||0)-(parseInt(b.min,10)||0)});
+  return raw;
+}
+function applyLsEvents(){
+  var m=(window.ZSC_SRC&&ZSC_SRC.map)?ZSC_SRC.map():null;
+  var pair=m&&m[String(S.mid)];
+  if(!pair||!pair.eid)return Promise.resolve(false);
+  if(LSEV.eid===pair.eid&&Date.now()-LSEV.at<45000){
+    if(LSEV.raw&&window.ZSCEV){try{S.items=ZSCEV.fromData(LSEV.raw);S.events=ZSCEV.listHTML(S.items)}catch(e){}}
+    return Promise.resolve(true);
+  }
+  var base='https://r.jina.ai/https://prod-public-api.livescore.com/v1/api/app/';
+  var o={cache:'no-store',headers:{'X-Return-Format':'text'}};
+  function j(u){return fetch(u,o).then(function(r){if(!r.ok)throw new Error('http '+r.status);return r.text()}).then(function(t){return JSON.parse(t)}).catch(function(){return null})}
+  return Promise.all([
+    j(base+'incidents/soccer/'+pair.eid+'?locale=ar'),
+    j(base+'lineups/soccer/'+pair.eid+'?locale=ar')
+  ]).then(function(res){
+    var raw=buildLsEvents(res[0],res[1]);
+    if(!raw.length)return false;
+    LSEV={eid:pair.eid,at:Date.now(),raw:raw};
+    if(window.ZSCEV){try{S.items=ZSCEV.fromData(raw);S.events=ZSCEV.listHTML(S.items)}catch(e){}}
+    return true;
+  }).catch(function(){return false});
+}
 function tickLive(){
   /* One rhythm for the whole page: the file and the source page are read together, both are
      applied, and the page is painted once with one timestamp. Nothing on this screen has a
@@ -1021,7 +1107,7 @@ function tickLive(){
   var c=(window.ZSC_SRC&&ZSC_SRC.poll)?ZSC_SRC.poll().catch(function(){return false}):Promise.resolve(false);
   return Promise.all([a,b,c]).then(function(){
     applyLivescore();
-    return applyLsStats();
+    return Promise.all([applyLsStats(),applyLsEvents()]);
   }).then(function(){
     S.stamp=stamp;
     try{render()}catch(e){}
