@@ -125,7 +125,7 @@ function loadMeta(){
 }
 
 function loadLive(){
-  return fetch('data/live.json?t='+Math.floor(Date.now()/15000)).then(function(r){return r.json()}).then(function(d){
+  return fetch('data/live.json?t='+Math.floor(Date.now()/15000),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
     S.live=(d&&d.matches)||{};
     S.fail=0;S.at=Date.now();S.built=true;
     return true;
@@ -227,5 +227,3 @@ document.addEventListener('visibilitychange',function(){
 </script>
 <script src="data/player_index.js"></script>
 <script src="theme.js"></script>
-</body>
-</html>
