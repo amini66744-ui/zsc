@@ -919,8 +919,21 @@ def main():
     except Exception as e:
         epl = {}
         print('epl file skipped:', e)
+    # The English file also carries English clubs' Champions League nights; those are the
+    # Champions League, not the Premier League, so they get their own competition key.
+    en_clubs = set()
+    try:
+        _t = json.load(open(os.path.join(DATA, 'ls_tables.json'), encoding='utf-8'))
+        for _r in ((_t.get('comps') or {}).get('epl') or {}).get('table') or []:
+            en_clubs.add(_r.get('name') or '')
+    except Exception:
+        pass
+    def _is_en(nm):
+        n = (nm or '').replace('أ', 'ا').replace('إ', 'ا').replace('آ', 'ا').replace('ى', 'ي').replace('ة', 'ه')
+        return any(n == (c or '').replace('أ', 'ا').replace('إ', 'ا').replace('آ', 'ا').replace('ى', 'ي').replace('ة', 'ه') for c in en_clubs)
     for m in (epl.get('upcoming') or []):
-        fixtures.append({'id': m.get('id'), 'comp': 'epl', 'round': m.get('round') or '',
+        _comp = 'epl' if (_is_en(m.get('home')) and _is_en(m.get('away'))) else 'cl'
+        fixtures.append({'id': m.get('id'), 'comp': _comp, 'round': m.get('round') or '',
                          'date': m.get('date') or '', 'time': m.get('time') or '',
                          'home': m.get('home') or '', 'away': m.get('away') or '',
                          'hi': m.get('hi') or '', 'ai': m.get('ai') or '',

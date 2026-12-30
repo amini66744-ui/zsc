@@ -440,6 +440,7 @@ function fixRow(x,g){
   var mid=x.time?'<div class="tm">'+tf(x.time)+'</div>':'<div class="more">التفاصيل ›</div>';
   return '<a class="m'+(isZ(x)?' z':'')+'" href="'+href+'" onclick="return nav(event,this)"><div class="r2">'+side(x.home,x.hi,'r')+'<div class="mid">'+mid+'</div>'+side(x.away,x.ai,'l')+'</div></a>';
 }
+try{window.ZCOMPS=window.ZCOMPS||{};if(!ZCOMPS.cl)ZCOMPS.cl={n:'دوري أبطال أوروبا',c:'https://storage.lsmedia1.com/images/comp/high/2023-champions-league.png'};}catch(e){}
 var IDXCACHE='zsc_idx_v1';
 function nameOf(k){for(var i=0;i<CHS.length;i++){if(CHS[i][0]===k)return CHS[i][1]}var b=(window.ZCOMPS||{})[k];return (b&&b.n)||''}
 function idxCacheSet(rows){
@@ -515,6 +516,38 @@ function rowFromData(f){
   return {x:{id:f.id,home:f.home,away:f.away,hi:f.hi||'',ai:f.ai||'',time:f.time||'',venue:f.venue||'',
              channel:f.channel||'',commentator:f.commentator||'',referee:f.referee||'',fixed:true},
           comp:f.comp,name:nameOf(f.comp),d:d,key:ymd(d),date:f.date,round:f.round||''};
+}
+/* ---- Champions League fixtures ----
+   The competition the app just gained. Its fixtures come from the source's own date feed, built
+   into data/cl_fixtures.json, and each one carries the source's match id, so its page opens with
+   the events and the statistics like any other match. */
+function clRows(d){
+  var out=[];
+  ((d&&d.matches)||[]).forEach(function(f){
+    /* the file carries the day as YYYY-MM-DD; gd() reads the other two shapes, so build it here */
+    var dt=null,dp=String(f.date||'').split('-');
+    if(dp.length===3)dt=new Date(+dp[0],+dp[1]-1,+dp[2]);
+    if(!dt||isNaN(dt.getTime()))dt=gd(f.date);
+    if(!dt)return;
+    out.push({x:{id:String(f.id),home:f.home,away:f.away,hi:f.hi||'',ai:f.ai||'',hlink:'',alink:'',
+                  time:f.time||'',fixed:true},
+              comp:'cl',name:(window.ZCOMPS&&ZCOMPS.cl&&ZCOMPS.cl.n)||'دوري أبطال أوروبا',
+              d:dt,key:ymd(dt),date:f.date,round:f.round||''});
+  });
+  return out;
+}
+function loadCl(){
+  return fetch('data/cl_fixtures.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
+    .then(function(r){return r.json()}).then(function(d){return clRows(d)})
+    .catch(function(){return []});
+}
+function mergeCl(rows){
+  return loadCl().then(function(cl){
+    if(!cl.length)return rows;
+    var seen={};rows.forEach(function(e){seen[String(e.x.id)]=1});
+    cl.forEach(function(e){if(!seen[String(e.x.id)]){rows.push(e);seen[String(e.x.id)]=1}});
+    return rows;
+  });
 }
 /* the list is read from the repo's own data files: no request ever leaves the phone */
 function loadIndex(){
