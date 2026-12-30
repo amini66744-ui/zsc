@@ -167,6 +167,7 @@ html.theme-dark .scline .kick{background:#3a1f24;color:#ffc2cb}
 </style>
 <script src="zsc-back.js?v=1"></script>
 <script src="zsc-clock.js?v=9"></script>
+<script src="ls-live.js?v=1"></script>
 <script src="zsc-src.js?v=6"></script>
 </head>
 <body>
@@ -482,9 +483,18 @@ function compName(){var c='';for(var i=0;i<S.info.length;i++){if(/بطولة|م�
 function isEnglishComp(){return /إنجليزي|انجليزي|Premier/i.test(compName()||'')}
 function loadLsTables(){
   var t=Math.floor(Date.now()/300000);
-  return fetch('data/ls_tables.json?t='+t,{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
-    S.lsTables=d||{};try{render()}catch(e){}return d;
-  }).catch(function(){return null});
+  var file=function(){
+    return fetch('data/ls_tables.json?t='+t,{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
+      S.lsTables=d||{};try{render()}catch(e){}return d;
+    }).catch(function(){return null});
+  };
+  /* read the table from livescore in the page, like the scores; the file is only the fallback */
+  if(window.ZSC_LS&&window.ZSC_LS.load){
+    return window.ZSC_LS.load().then(function(d){
+      S.lsTables=d||{};try{render()}catch(e){}return d;
+    }).catch(file);
+  }
+  return file();
 }
 function compKind(){var c=compName();if(/أبطال أفريقيا|الكونفدرالية|CAF|أفريقيا/i.test(c))return 'africa';if(/الدوري|Premier/i.test(c))return 'league';return 'cup'}
 var AR2EN_N={};
@@ -570,6 +580,8 @@ function standingsPane(){
     var en=(S.lsTables.comps||{}).epl||{};
     if(!(en.table||[]).length)return '<div class="card"><h2>الترتيب</h2><div class="note" style="margin:0">المصدر ما نشرش جدول الدوري الإنجليزي دلوقتي.</div></div>';
     var erows=(en.table||[]).map(function(r){return {rank:r.rank,team:r.name,p:r.played,w:r.won,d:r.drawn,l:r.lost,gf:r.gf,ga:r.ga,gd:r.gd,pts:r.points}});
+    erows.sort(function(a,b){return (b.pts-a.pts)||(b.gd-a.gd)||(b.gf-a.gf)||String(a.team).localeCompare(String(b.team),'ar')});
+    erows.forEach(function(r,i){r.rank=i+1});
     var h='<div class="card"><h2>ترتيب الدوري الإنجليزي</h2>'+tableHTML(erows,'')+'</div>';
     if((en.scorers||[]).length){
       h+='<div class="card"><h2>هدافي الدوري الإنجليزي</h2>';

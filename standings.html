@@ -81,6 +81,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
 <div class="note" id="note"></div>
 <script>document.write('<scr'+'ipt src="standings_data.js?t='+Math.floor(Date.now()/60000)+'"><\/scr'+'ipt>')</script>
 <script>document.write('<scr'+'ipt src="standings-live.js?t='+Math.floor(Date.now()/900000)+'"><\/scr'+'ipt>')</script>
+<script>document.write('<scr'+'ipt src="ls-live.js?v=1"><\/scr'+'ipt>')</script>
 <script src="data/player_index.js"></script>
 <script src="media-map.js?v=1"></script>
 <script>try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/standings.html"+location.search);}}catch(e){}
@@ -161,20 +162,34 @@ function loadComp(key){
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 /* the English league, from livescore: the same source the scores come from, read on open with a
    short cache key so it is never a day old */
-var LS=null;
+var LS=null,LSBUSY=false;
+/* the table and the scorers come from livescore in the page itself, re-read on every open of
+   the tab and on the refresh interval; the stored file is only the fallback for a failed read */
+function lsFile(){
+  return fetch('data/ls_tables.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
+    .then(function(r){return r.json()}).then(function(d){LS=d;try{document.body.setAttribute('data-ls','file')}catch(e){}if(cur==='e')render()})
+    .catch(function(){LS=LS||{}});
+}
 function loadLs(){
-  if(LS)return;
-  fetch('data/ls_tables.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
-    .then(function(r){return r.json()}).then(function(d){LS=d;if(cur==='e')render()}).catch(function(){LS={}});
+  if(LSBUSY)return;
+  LSBUSY=true;
+  var done=function(){LSBUSY=false};
+  if(window.ZSC_LS&&window.ZSC_LS.load){
+    window.ZSC_LS.load().then(function(d){LS=d;done();if(cur==='e')render()})
+      .catch(function(){done();lsFile()});
+  }else{lsFile().then(done,done)}
 }
 function lsHTML(){
   var en=((LS&&LS.comps)||{}).epl||{};
   var rows=(en.table||[]).map(function(r){return {rank:r.rank,team:r.name,p:r.played,w:r.won,d:r.drawn,l:r.lost,gf:r.gf,ga:r.ga,gd:r.gd,pts:r.points}});
+  rows.sort(function(a,b){return (b.pts-a.pts)||(b.gd-a.gd)||(b.gf-a.gf)||String(a.team).localeCompare(String(b.team),'ar')});
+  rows.forEach(function(r,i){r.rank=i+1});
   var h=rows.length?tableHTML(rows,''):'<div class="load">بجيب جدول الدوري الإنجليزي…</div>';
   if((en.scorers||[]).length){
     h+='<div class="sect"><div class="sh">هدافي الدوري الإنجليزي</div><div class="wrap"><table><thead><tr><th>#</th><th style="text-align:right">اللاعب</th><th>الفريق</th><th>أهداف</th></tr></thead><tbody>';
     en.scorers.forEach(function(g,i){
-      h+='<tr><td>'+(g.rank||i+1)+'</td><td style="text-align:right;font-weight:700">'+esc(g.name||'')+'</td><td style="font-size:11px">'+esc(g.team||'')+'</td><td><b>'+esc((g.stats||{}).g||'')+'</b></td></tr>';
+      var gl='player.html?'+(g.id?('id='+encodeURIComponent(g.id)+'&'):'')+'n='+encodeURIComponent(g.name||'')+'&t='+encodeURIComponent(g.team||'');
+      h+='<tr onclick="location.href=\''+gl+'\'" style="cursor:pointer"><td>'+(g.rank||i+1)+'</td><td style="text-align:right;font-weight:700">'+esc(g.name||'')+'</td><td style="font-size:11px">'+esc(g.team||'')+'</td><td><b>'+esc((g.stats||{}).g||'')+'</b></td></tr>';
     });
     h+='</tbody></table></div></div>';
   }
@@ -278,6 +293,7 @@ function pullLive(){
   }).catch(function(){});
 }
 setInterval(pullLive,300000);
+setInterval(function(){if(cur==='e')loadLs()},300000);
 /* everything on this screen comes from the repo's own data files */
 function loadStatic(){
   var t=Math.floor(Date.now()/300000);
