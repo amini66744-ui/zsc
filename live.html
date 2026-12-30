@@ -262,7 +262,7 @@ function kickText(doc){
 }
 function render(m,doc,lu){
   var out=document.getElementById('out');
-  if(!m){out.innerHTML='<div class="card"><div class="err">مفيش مباراة قريبة للزمالك دلوقتي.</div></div>';return}
+  if(!m){out.innerHTML='<div class="card"><div class="err">مفيش مباريات دلوقتي</div></div>';return}
   var h=scoreCard(m,doc);
   var inf=matchInfo(doc);
   if(inf.length){
