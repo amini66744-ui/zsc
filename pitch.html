@@ -193,8 +193,8 @@ function headHTML(){
 function ctlHTML(){
   if(FIN||!DATA||(!DATA.home&&!DATA.away))return '';
   var h='<div class="switch">'
-    +'<div class="sw'+(SIDE==='home'?' on':'')+'" onclick="pick(\'home\')">'+crest(CH,H)+esc(H)+'</div>'
-    +'<div class="sw'+(SIDE==='away'?' on':'')+'" onclick="pick(\'away\')">'+crest(CA,A)+esc(A)+'</div>'
+    +'<div class="sw'+(SIDE==='home'?' on':'')+'" onclick="pick(\'home\')">'+(CH?'<img src="'+esc(CH)+'" onerror="this.style.display=\'none\'">':'')+esc(H)+'</div>'
+    +'<div class="sw'+(SIDE==='away'?' on':'')+'" onclick="pick(\'away\')">'+(CA?'<img src="'+esc(CA)+'" onerror="this.style.display=\'none\'">':'')+esc(A)+'</div>'
     +'</div>'
     +'<div class="tabs"><div class="tab'+(CUR==='p'?' on':'')+'" onclick="view(\'p\')">على الملعب</div>'
     +'<div class="tab'+(CUR==='l'?' on':'')+'" onclick="view(\'l\')">قائمة</div></div>';
