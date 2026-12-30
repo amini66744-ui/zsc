@@ -921,16 +921,28 @@ def main():
         print('epl file skipped:', e)
     # The English file also carries English clubs' Champions League nights; those are the
     # Champions League, not the Premier League, so they get their own competition key.
-    en_clubs = set()
-    try:
-        _t = json.load(open(os.path.join(DATA, 'ls_tables.json'), encoding='utf-8'))
-        for _r in ((_t.get('comps') or {}).get('epl') or {}).get('table') or []:
-            en_clubs.add(_r.get('name') or '')
-    except Exception:
-        pass
+    EN_CLUB_NAMES = ['مانشستر يونايتد', 'مانشستر سيتي', 'ليفربول', 'أرسنال', 'تشيلسي', 'توتنهام',
+                     'نيوكاسل يونايتد', 'نوتينغهام فورست', 'نوتينغهام فوريست', 'أستون فيلا', 'برايتون',
+                     'بورنموث', 'إيبسويتش', 'ليستر سيتي', 'ليدز يونايتد', 'سندرلاند', 'كوفنتري',
+                     'برينتفورد', 'فولهام', 'إيفرتون', 'كريستال بالاس', 'وولفرهامبتون', 'وست هام',
+                     'بيرنلي', 'شيفيلد يونايتد', 'هال سيتي', 'ميدلزبره', 'بريستول', 'برادفورد سيتي',
+                     'مانسفيلد تاون', 'فليتوود تاون', 'إكستر سيتي', 'بارو', 'بلاكبيرن روفرز',
+                     'نوريتش', 'سوانزي', 'كارديف', 'ستوك', 'ساوثهامبتون', 'ويست بروميتش']
+
+    def _nk(x):
+        x = (x or '')
+        for a, b in (('أ', 'ا'), ('إ', 'ا'), ('آ', 'ا'), ('ى', 'ي'), ('ة', 'ه')):
+            x = x.replace(a, b)
+        return set(t for t in x.split() if len(t) > 1)
+
+    _EN = [_nk(n) for n in EN_CLUB_NAMES]
+
     def _is_en(nm):
-        n = (nm or '').replace('أ', 'ا').replace('إ', 'ا').replace('آ', 'ا').replace('ى', 'ي').replace('ة', 'ه')
-        return any(n == (c or '').replace('أ', 'ا').replace('إ', 'ا').replace('آ', 'ا').replace('ى', 'ي').replace('ة', 'ه') for c in en_clubs)
+        t = _nk(nm)
+        if not t:
+            return False
+        return any(t & e for e in _EN)
+
     for m in (epl.get('upcoming') or []):
         _comp = 'epl' if (_is_en(m.get('home')) and _is_en(m.get('away'))) else 'cl'
         fixtures.append({'id': m.get('id'), 'comp': _comp, 'round': m.get('round') or '',

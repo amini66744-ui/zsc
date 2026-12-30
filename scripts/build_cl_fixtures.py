@@ -23,6 +23,7 @@ CREST = 'https://storage.lsmedia1.com/images/team/high/'
 CL_SID = '26261'
 CL_NAME = 'دوري أبطال أوروبا'
 DAYS_AHEAD = 75
+DAYS_BACK = 130   # the season so far, so past matches get their source id too
 
 
 def get(url, timeout=25):
@@ -34,7 +35,7 @@ def get(url, timeout=25):
 def main():
     today = datetime.datetime.now(CAIRO).date()
     out, sids = [], set()
-    for i in range(0, DAYS_AHEAD + 1):
+    for i in range(-DAYS_BACK, DAYS_AHEAD + 1):
         d = today + datetime.timedelta(days=i)
         try:
             feed = get(DATE_API % d.strftime('%Y%m%d'))

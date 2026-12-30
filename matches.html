@@ -66,6 +66,8 @@
   .m.z .side .mono{background:rgba(255,255,255,.22);color:#fff}
   .m.z .mid .tm{background:#fff;color:var(--red)}
   .m.z .mid .more{color:#fff}
+html:not(.theme-dark) .mk.w{filter:invert(1)}
+html.theme-dark .mk.w{filter:none}
 </style>
 <style>.live .lvd{width:6px;height:6px;border-radius:50%;background:var(--red);display:inline-block;margin-left:5px;flex:none}
 .live{flex:1.05;display:flex;align-items:center;justify-content:center;padding:9px 3px;border-radius:18px;background:#fff;border:1px solid var(--red);color:var(--red);font-size:10.5px;font-weight:700;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}html.theme-dark .live{background:var(--card);border-color:var(--red);color:var(--red)}.daybar{position:relative;padding:0 14px 8px;background:#fff}.daynav{display:flex;align-items:center;gap:16px;color:var(--red)}.daynav .ic{display:flex;align-items:center;justify-content:center;font-size:27px;line-height:1;padding:2px 3px;min-width:26px;cursor:pointer;color:var(--red)}.daynav .ic.cal svg{display:block}.daylbl{text-align:right;font-size:14px;font-weight:800;color:var(--ink);padding-top:6px}#dpick{position:absolute;bottom:0;right:14px;width:1px;height:1px;opacity:0;border:0;padding:0;pointer-events:none}.cmp{display:flex;align-items:center;gap:7px;text-decoration:none;color:inherit;margin:9px 2px 6px;padding:0 2px 5px;border-bottom:1px solid var(--stroke)}.cmp .mk{width:16px;height:16px;fill:var(--red);flex:0 0 auto;object-fit:contain;border-radius:3px}.cmp .cn{font-size:12.5px;font-weight:800;color:var(--ink)}.cmp .cr{font-size:10.5px;color:var(--muted);margin-inline-start:auto}.mid .tm.nw{color:var(--muted);background:transparent;padding:3px 2px;font-weight:600}
@@ -331,7 +333,7 @@ function finRow(e){
 }
 function compHead(c,rd){
   var b=(window.ZCOMPS||{})[c[0]]||{};
-  var mark=b.c?('<img class="mk" src="'+b.c+'" alt="" loading="lazy">')
+  var mark=b.c?('<img class="mk'+(b.w?' w':'')+'" src="'+b.c+'" alt="" loading="lazy">')
     :'<svg class="mk" viewBox="0 0 24 24"><path d="M8 3h8v1h3v3a4 4 0 0 1-4 4h-.4A4.6 4.6 0 0 1 13 13.6V17h3v2H8v-2h3v-3.4A4.6 4.6 0 0 1 9.4 11H9a4 4 0 0 1-4-4V4h3V3zm-1 3v1a2 2 0 0 0 1 1.7V6H7zm10 0h-1v2.7A2 2 0 0 0 17 7V6z"/></svg>';
   return '<a class="cmp" href="comp.html?k='+encodeURIComponent(c[0])+'" onclick="return nav(event,this)">'+mark
     +'<span class="cn">'+esc2(c[1])+'</span>'+(rd?'<span class="cr">'+esc2(rd)+'</span>':'')+'</a>';
@@ -440,7 +442,7 @@ function fixRow(x,g){
   var mid=x.time?'<div class="tm">'+tf(x.time)+'</div>':'<div class="more">التفاصيل ›</div>';
   return '<a class="m'+(isZ(x)?' z':'')+'" href="'+href+'" onclick="return nav(event,this)"><div class="r2">'+side(x.home,x.hi,'r')+'<div class="mid">'+mid+'</div>'+side(x.away,x.ai,'l')+'</div></a>';
 }
-try{window.ZCOMPS=window.ZCOMPS||{};if(!ZCOMPS.cl)ZCOMPS.cl={n:'دوري أبطال أوروبا',c:'https://storage.lsmedia1.com/images/competition/high/2023-champions-league.png'};}catch(e){}
+try{window.ZCOMPS=window.ZCOMPS||{};if(!ZCOMPS.cl)ZCOMPS.cl={n:'دوري أبطال أوروبا',c:'https://storage.lsmedia1.com/images/competition/high/2023-champions-league.png',w:1};}catch(e){}
 var IDXCACHE='zsc_idx_v1';
 function nameOf(k){for(var i=0;i<CHS.length;i++){if(CHS[i][0]===k)return CHS[i][1]}var b=(window.ZCOMPS||{})[k];return (b&&b.n)||''}
 function idxCacheSet(rows){

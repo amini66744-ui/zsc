@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<script src="ls-live.js?v=2"></script>
 <script>(function(){var d=document.documentElement;try{var m=(location.search.match(/[?&]theme=(dark|light)/)||[])[1];if(m){try{localStorage.setItem("zsc-theme",m)}catch(e){}}else{try{m=localStorage.getItem("zsc-theme")}catch(e){}}if(!m){m=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}if(m==="dark")d.className=(d.className?d.className+" ":"")+"theme-dark";}catch(e){}})();</script>
 <meta name="color-scheme" content="light dark">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -87,6 +88,9 @@ body{padding-top:env(safe-area-inset-top,0px)}
 
 /* the table header has to be readable at phone width: real words, tight but never clipped */
 thead th{font-size:9.5px;font-weight:700;letter-spacing:-.2px;white-space:nowrap;padding:6px 2px;line-height:1.5}
+/* a single-colour white mark disappears on the light theme: flip it there, keep it white on dark */
+html:not(.theme-dark) .clogo.w,html:not(.theme-dark) .mk.w{filter:invert(1)}
+html.theme-dark .clogo.w,html.theme-dark .mk.w{filter:none}
 </style>
 <script src="zsc-back.js?v=1"></script>
 <script src="zsc-clock.js?v=9"></script>
@@ -112,7 +116,17 @@ function goBack(){
 try{if(window.ZSC_BACK){window.ZSC_BACK();return}}catch(e){}try{if(history.length>1){history.back();return}}catch(e){}location.href='matches.html'}
 function shareC(){var u=location.href;if(navigator.share){try{navigator.share({title:K||'',text:K||'',url:u});return}catch(e){}}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u)}}
 var K=q('k')||q('c')||'lge',D=null,CUR='m',SUB='next';
-var TABS=[['m','المباريات'],['n','الأخبار'],['t','الترتيب'],['s','الهدافون'],['x','الانتقالات']];
+/* the competitions the app carries, with the name and the badge the list header uses */
+var REG={'lge':{'n':'الدوري المصري','c':'https://imgs.ysscores.com/championship/128/17882925978755.png','f':'lge.json'},
+         'cup':{'n':'كأس مصر','c':'https://imgs.ysscores.com/championship/128/17965660112550.png','f':'cup.json'},
+         'lc':{'n':'كأس الرابطة','c':'https://imgs.ysscores.com/championship/128/2751704301232.png','f':'lc.json'},
+         'acl':{'n':'دوري أبطال أفريقيا','c':'https://imgs.ysscores.com/championship/128/17638081961987.png','f':'acl.json'},
+         'conf':{'n':'كأس الكونفدرالية','c':'https://imgs.ysscores.com/championship/128/17638085806160.png','f':'conf.json'},
+         'super':{'n':'السوبر المصري','c':'','f':'super.json'},
+         'epl':{'n':'الدوري الإنجليزي الممتاز','c':'https://imgs.ysscores.com/championship/150/3411694791422.png','f':'epl.json'},
+         'cl':{'n':'دوري أبطال أوروبا','c':'https://storage.lsmedia1.com/images/competition/high/2023-champions-league.png','f':'','w':1}};
+var LIVEK={'epl':'epl','cl':'cl'};
+var LS=null,MT=[],LOADING=false;
 var WD=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
 function dayLabel(d){
   var p=String(d||'').split('-');if(p.length!==3)return String(d||'');
@@ -127,13 +141,40 @@ function tf(t){
   return hh+':'+(p[1]||'00')+' '+ap;
 }
 function crestImg(u,alt){return u?'<img src="'+esc(u)+'" alt="" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="mono">'+esc((alt||'').replace(/^(ال|نادي )/,'').slice(0,3))+'</span>'}
+function reg(){return REG[K]||{n:'',c:'',f:''}}
+function liveComp(){return LS&&LS.comps&&LS.comps[LIVEK[K]]?LS.comps[LIVEK[K]]:null}
+function fixtures(){
+  var now=new Date(),out={up:[],fin:[]};
+  MT.forEach(function(m){
+    var p=String(m.date||'').split('-');if(p.length!==3)return;
+    var d=new Date(+p[0],+p[1]-1,+p[2]);if(isNaN(d.getTime()))return;
+    var fin=!!(m.hs||m.as)||d<new Date(now.getFullYear(),now.getMonth(),now.getDate());
+    (fin?out.fin:out.up).push(m);
+  });
+  out.up.sort(function(a,b){return String(a.date+a.time).localeCompare(String(b.date+b.time))});
+  out.fin.sort(function(a,b){return String(b.date+b.time).localeCompare(String(a.date+a.time))});
+  return out;
+}
+function tabs(){
+  var t=[],fx=fixtures(),lc=liveComp();
+  if(fx.up.length||fx.fin.length)t.push(['m','المباريات']);
+  if((lc&&(lc.table||[]).length)||(D&&D.table))t.push(['t','الترتيب']);
+  if((lc&&(lc.scorers||[]).length)||(D&&(D.scorers||[]).length))t.push(['s','الهدافون']);
+  if(D&&(D.news||[]).length)t.push(['n','الأخبار']);
+  return t;
+}
 function head(){
-  var c=(D&&D.crest)||((window.ZCOMPS||{})[K]||{}).c||'';
-  var n=(D&&D.name)||((window.ZCOMPS||{})[K]||{}).n||'';
-  document.getElementById('logoBox').innerHTML=c?'<img class="clogo" src="'+esc(c)+'" alt="">':'<div class="clogo none"><svg viewBox="0 0 24 24" width="52" height="52" fill="currentColor"><path d="M8 3h8v1h3v3a4 4 0 0 1-4 4h-.4A4.6 4.6 0 0 1 13 13.6V17h3v2H8v-2h3v-3.4A4.6 4.6 0 0 1 9.4 11H9a4 4 0 0 1-4-4V4h3V3zm-1 3v1a2 2 0 0 0 1 1.7V6H7zm10 0h-1v2.7A2 2 0 0 0 17 7V6z"/></svg></div>';
+  var c=(D&&D.crest)||reg().c||((window.ZCOMPS||{})[K]||{}).c||'';
+  var n=(D&&D.name)||reg().n||((window.ZCOMPS||{})[K]||{}).n||'';
+  var white=!!(reg().w||((window.ZCOMPS||{})[K]||{}).w);
+  document.getElementById('logoBox').innerHTML=c?'<img class="clogo'+(white?' w':'')+'" src="'+esc(c)+'" alt="">':'<div class="clogo none"><svg viewBox="0 0 24 24" width="52" height="52" fill="currentColor"><path d="M8 3h8v1h3v3a4 4 0 0 1-4 4h-.4A4.6 4.6 0 0 1 13 13.6V17h3v2H8v-2h3v-3.4A4.6 4.6 0 0 1 9.4 11H9a4 4 0 0 1-4-4V4h3V3zm-1 3v1a2 2 0 0 0 1 1.7V6H7zm10 0h-1v2.7A2 2 0 0 0 17 7V6z"/></svg></div>';
   document.getElementById('cname').textContent=n||'البطولة';
   document.title=n||'البطولة';
-  var h='';TABS.forEach(function(t){h+='<div class="ttab'+(CUR===t[0]?' on':'')+'" onclick="pick(\''+t[0]+'\')">'+t[1]+'</div>'});
+  var list=tabs();
+  if(!list.length)list=[['m','المباريات']];
+  var ok=false;for(var i=0;i<list.length;i++){if(list[i][0]===CUR)ok=true}
+  if(!ok)CUR=list[0][0];
+  var h='';list.forEach(function(t){h+='<div class="ttab'+(CUR===t[0]?' on':'')+'" onclick="pick(\''+t[0]+'\')">'+t[1]+'</div>'});
   document.getElementById('tabs').innerHTML=h;
 }
 function pick(k){CUR=k;head();render()}
@@ -183,18 +224,31 @@ function tableHTML(t){
 }
 function render(){
   var b=document.getElementById('body');
-  if(!D){b.innerHTML=empty('مفيش بيانات محفوظة للبطولة دي دلوقتي.');return}
+  var fx0=fixtures(),lc0=liveComp();
+  if(!D&&!fx0.up.length&&!fx0.fin.length&&!lc0){
+    b.innerHTML=empty('مفيش بيانات للبطولة دي دلوقتي.');return;
+  }
   if(CUR==='m'){
-    var up=D.upcoming||[],fin=D.finished||[];
+    var fx=fixtures();
+    var up=fx.up.length?fx.up:((D&&D.upcoming)||[]),fin=fx.fin.length?fx.fin:((D&&D.finished)||[]);
     var h='<div class="toggle"><div class="'+(SUB==='next'?'on':'')+'" onclick="SUB=\'next\';render()">القادمة</div>'
       +'<div class="'+(SUB==='done'?'on':'')+'" onclick="SUB=\'done\';render()">انتهت</div></div>';
     h+=SUB==='next'?(up.length?grouped(up,false):empty('مفيش مباريات قادمة محفوظة في البطولة دي دلوقتي.'))
       :(fin.length?grouped(fin,true):empty('مفيش نتائج محفوظة في البطولة دي دلوقتي.'));
     b.innerHTML=h;return;
   }
-  if(CUR==='t'){b.innerHTML=tableHTML(D.table);return}
+  if(CUR==='t'){
+    var lc=liveComp();
+    if(lc&&(lc.table||[]).length){
+      var rows=lc.table.map(function(r){return {rank:r.rank,team:r.name,img:r.img,p:r.played,w:r.won,d:r.drawn,l:r.lost,gf:r.gf,ga:r.ga,gd:r.gd,pts:r.points}});
+      rows.sort(function(a,b){return (b.pts-a.pts)||(b.gd-a.gd)||(b.gf-a.gf)||String(a.team).localeCompare(String(b.team),'ar')});
+      rows.forEach(function(r,i){r.rank=i+1});
+      b.innerHTML=tableHTML({rows:rows});return;
+    }
+    b.innerHTML=tableHTML(D&&D.table);return;
+  }
   if(CUR==='s'){
-    var sc=D.scorers||[];
+    var lc2=liveComp(),sc=(lc2&&(lc2.scorers||[]).length)?lc2.scorers.map(function(p){return {id:p.id,player:p.name,club:p.team,img:p.img,goals:(p.stats||{}).g}}):((D&&D.scorers)||[]);
     if(!sc.length){b.innerHTML=empty('المصدر مش ناشر قائمة هدافين للبطولة دي.');return}
     var h='<div class="card"><h3>الهدافون</h3>';
     sc.forEach(function(s){
@@ -211,13 +265,20 @@ function render(){
     n.forEach(function(it){h+='<a href="'+esc(it.u)+'" target="_blank" rel="noopener">'+esc(it.t)+'</a>'});
     b.innerHTML=h+'</div>';return;
   }
-  if(CUR==='x'){b.innerHTML=empty('الانتقالات مش متخزنة عندنا لسه — المصدر اللي بنقرأ منه مش بينشرها في الصفحات اللي بنجيبها.');return}
+  if(CUR==='x'){b.innerHTML=empty('مفيش بيانات انتقالات عندنا.');return}
 }
 function boot(){
   head();render();
-  var idx=window.ZCOMPS||{},f=(idx[K]||{}).f||'';
-  if(!f){render();return}
-  fetch('data/comps/'+f).then(function(r){return r.json()}).then(function(d){D=d;head();render()}).catch(function(){render()});
+  var f=reg().f||((window.ZCOMPS||{})[K]||{}).f||'';
+  var jobs=[];
+  if(f)jobs.push(fetch('data/comps/'+f).then(function(r){return r.json()}).then(function(d){D=d}).catch(function(){}));
+  jobs.push(fetch('data/matches.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
+    .then(function(r){return r.json()}).then(function(d){MT=(d.matches||[]).filter(function(m){return m.comp===K})})
+    .catch(function(){}));
+  if(LIVEK[K]&&window.ZSC_LS){
+    jobs.push(window.ZSC_LS.load().then(function(d){LS=d}).catch(function(){}));
+  }
+  Promise.all(jobs).then(function(){head();render()});
 }
 boot();
 </script>
