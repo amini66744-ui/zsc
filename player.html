@@ -228,29 +228,17 @@ function fullHTML(p){
   if(p.sub)h+='<div class="card"><div class="note" style="text-align:right">'+esc0(p.sub)+'</div></div>';
   return h;
 }
-if(!PID && (PN||PNUM)){
-  /* a player we have no stored id for: still open his page from what the lineup carried */
-  var appEl0=document.getElementById('app');
-  appEl0.innerHTML=heroHTML({name:PN,num:PNUM,position:PPOS,team:PTEAM,img:PIMG})
-    +'<div class="scard"><div class="shdr">إحصائيات</div><div class="sempty">أرقام اللاعب لسه ما نزلتش من المصدر. بياناته الأساسية فوق، وهتتضاف أول ما تتنزل.</div></div>';
-}
-function emptyStats(){
-  return '<div class="scard"><div class="shdr">إحصائيات</div><div class="sempty">أرقام الموسم لسه ما نزلتش من المصدر للاعب ده. بياناته الأساسية فوق، والأرقام بتظهر لوحدها أول ما تنزل.</div></div>';
-}
 if(PID){
   var appEl=document.getElementById('app');
-  /* paint immediately from the link, no waiting — header and the stats card both,
-     so a slow or missing data file can never leave the page without its card */
-  appEl.innerHTML=heroHTML({name:PN,num:PNUM,position:PPOS,team:PTEAM,img:PIMG})+emptyStats();
+  /* paint immediately from the link, no waiting */
+  appEl.innerHTML=heroHTML({name:PN,num:PNUM,position:PPOS,team:PTEAM,img:PIMG});
   fetch('data/players/'+encodeURIComponent(PID)+'.json?t='+(q('v')||Math.floor(Date.now()/600000))).then(function(r){
     if(!r.ok)throw new Error('missing');return r.json();
   }).then(function(p){
     if(!p.img)p.img=PIMG; if(!p.name)p.name=PN; if(!p.num)p.num=PNUM;
     if(!p.position)p.position=PPOS; if(!p.team)p.team=PTEAM;
     appEl.innerHTML=fullHTML(p);
-  }).catch(function(){
-    appEl.innerHTML=heroHTML({name:PN,num:PNUM,position:PPOS,team:PTEAM,img:PIMG})+emptyStats();
-  });
+  }).catch(function(){});
 }
 function fmt(v){if(!v)return '-';if(v>=1000000)return (Math.round(v/100000)/10)+' مليون يورو';if(v>=1000)return Math.round(v/1000)+' ألف يورو';return v+' يورو';}
 </script>
