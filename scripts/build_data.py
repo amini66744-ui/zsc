@@ -814,6 +814,8 @@ def main():
             need = 3
         elif not (old.get('t') and old.get('v')) and days <= 45:
             need = 2
+        elif not old.get('stats') and days <= 45:
+            need = 2
         elif not old.get('t') and days <= 45:
             need = 1
         if need:
