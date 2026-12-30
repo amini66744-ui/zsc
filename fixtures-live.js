@@ -23,9 +23,8 @@
       if (el.tagName !== 'A' || !el.getAttribute('match_id')) continue;
       var st = el.hasAttribute('data-status') ? parseInt(el.getAttribute('data-status'), 10) : 0;
       if (st !== 0) continue;
-      var md = el.querySelector('.match-date'), mer = el.querySelector('.mb-meridiem');
-      var merTxt = txt(mer), time = txt(md);
-      if (merTxt) time = time.replace(merTxt, '').trim();
+      /* the row's .match-date time does not match the real kickoff (checked against the
+         match page's #match_datetime: 10:00 ص listed vs 17:00 Cairo actual), so it is not published. */
       out.push({
         id: el.getAttribute('match_id'),
         home: el.getAttribute('home_name') || '',
@@ -34,7 +33,7 @@
         ai: el.getAttribute('away_image') || '',
         hlink: el.getAttribute('home_link') || '',
         alink: el.getAttribute('away_link') || '',
-        time: time, mer: merTxt, date: date, round: round
+        date: date, round: round
       });
     }
     return out;
