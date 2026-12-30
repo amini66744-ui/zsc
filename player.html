@@ -229,10 +229,19 @@ function fullHTML(p){
   return h;
 }
 if(!PID && (PN||PNUM)){
-  /* a player we have no stored id for: still open his page from what the lineup carried */
-  var appEl0=document.getElementById('app');
-  appEl0.innerHTML=heroHTML({name:PN,num:PNUM,position:PPOS,team:PTEAM,img:PIMG})
-    +'<div class="scard"><div class="shdr">إحصائيات</div><div class="sempty">أرقام اللاعب لسه ما نزلتش من المصدر. بياناته الأساسية فوق، وهتتضاف أول ما تتنزل.</div></div>';
+  /* the tap carried a name but no id: find him in the data so he still gets the full page.
+     only accept an unambiguous match, otherwise keep the honest card. */
+  var _cand=[];
+  if(typeof PLAYERS!=='undefined'&&PN){
+    for(var _k in PLAYERS){ var _r=PLAYERS[_k]; if(_r&&_r.name&&_r.name===PN)_cand.push(_r); }
+    if(_cand.length>1&&PNUM){ var _n2=_cand.filter(function(r){return String(r.num||'')===String(PNUM);}); if(_n2.length)_cand=_n2; }
+    if(_cand.length===1&&_cand[0].id){ PID=String(_cand[0].id); }
+  }
+  if(!PID){
+    var appEl0=document.getElementById('app');
+    appEl0.innerHTML=heroHTML({name:PN,num:PNUM,position:PPOS,team:PTEAM,img:PIMG})
+      +'<div class="scard"><div class="shdr">إحصائيات</div><div class="sempty">أرقام اللاعب لسه ما نزلتش من المصدر. بياناته الأساسية فوق، وهتتضاف أول ما تتنزل.</div></div>';
+  }
 }
 if(PID){
   var appEl=document.getElementById('app');
