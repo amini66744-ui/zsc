@@ -68,6 +68,8 @@ tr.zsc td,.sc .item.zsc{background:#3a1f24;color:#ffc2cb}
 function goBack(){try{if(history.length>1){history.back();return}}catch(e){}try{ZSC.close()}catch(e){}}
 var AR=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
 var WD=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+var ARM={'يناير':1,'فبراير':2,'مارس':3,'أبريل':4,'مايو':5,'يونيو':6,'يوليو':7,'أغسطس':8,'سبتمبر':9,'أكتوبر':10,'نوفمبر':11,'ديسمبر':12};
+function anydate(v){var m=String(v||'').match(/(\d{1,2})\s+([A-Za-z\u0600-\u06FF]+)\s+(\d{4})/);if(!m)return null;var mo=MON[m[2].toLowerCase()]||ARM[m[2]];if(!mo)return null;var d=new Date(+m[3],mo-1,+m[1]);return isNaN(d)?null:d;}
 var MON={january:1,february:2,march:3,april:4,may:5,june:6,july:7,august:8,september:9,october:10,november:11,december:12};
 var COMP={'Egyptian Premier League':'الدوري المصري','Egypt Cup':'كأس مصر','Egyptian League Cup':'كأس الرابطة','Egyptian Super Cup':'السوبر المصري','CAF Champions League':'دوري أبطال أفريقيا','CAF Confederation Cup':'كأس الكونفدرالية','Friendly':'ودية','كأس عاصمة مصر':'كأس عاصمة مصر'};
 var VEN={'ستاد القاهرة الدولي':'cairo-international.jpg','ستاد الجيش ببرج العرب':'borg-el-arab.jpg','ستاد برج العرب':'borg-el-arab.jpg','ستاد هيئة قناة السويس':'suez-canal-authority.jpg','ستاد السلام':'al-salam.jpg','ستاد الإسكندرية':'alexandria.jpg','ستاد الكلية الحربية':'military-academy.jpg','ستاد 30 يونيو':'30-june.jpg','ستاد بتروسبورت':'petrosport.jpg','ستاد عثمان أحمد عثمان':'osman-ahmed-osman.jpg','استاد الإسماعيلية':'ismailia.jpg','استاد أمان':'aman.jpg'};
@@ -83,7 +85,8 @@ function qs(k){var m=location.search.match(new RegExp('[?&]'+k+'=([^&]*)'));retu
 function boot(){
   var snap=window.SNAPSHOT||{matches:[]};
   var d=qs('d'), h=qs('h'), x=null;
-  snap.matches.forEach(function(m){if(!x&&m.date===d&&m.home===h)x=m;});
+  var dd=anydate(d);
+  snap.matches.forEach(function(m){if(x||m.home!==h)return;if(m.date===d)x=m;else if(dd&&anydate(m.date)&&anydate(m.date).getTime()===dd.getTime())x=m;});
   if(!x){document.getElementById('out').innerHTML='<div class="empty">مفيش بيانات للماتش ده.</div>';return;}
   var dt=pdate(x.date), f=VEN[x.venue]||'';
   var s='<div class="head"><div class="comp">'+cmp(x.comp)+(x.round?(' · '+x.round):'')+'</div>';
