@@ -1184,6 +1184,14 @@ function refreshMatch(quiet){
     /* a source read that comes back empty must never wipe what is already on screen */
     if(!S.score&&keep.score)S.score=keep.score;
     if(!S.events&&keep.events){S.events=keep.events;S.items=keep.items}
+    /* When this match is mapped to the source we take its events, the old source's page must
+       never replace them: that page lists newest first and repeats a goal, so whichever read
+       landed last decided the order. The mapped events win, always, in every paint. */
+    var _m=(window.ZSC_SRC&&ZSC_SRC.map)?ZSC_SRC.map():null;
+    var _p=_m&&_m[String(S.mid)];
+    if(_p&&_p.eid&&LSEV.eid===_p.eid&&LSEV.raw&&window.ZSCEV){
+      try{S.items=ZSCEV.fromData(LSEV.raw);S.events=ZSCEV.listHTML(S.items)}catch(e){}
+    }
     S.built=true;
     if(S.stadUrl&&!S.stadImg)loadStadium();
     if(!quiet)render();
