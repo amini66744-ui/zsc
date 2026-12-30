@@ -41,10 +41,21 @@ h2{font-size:13px;margin:0 0 10px;color:var(--red);font-weight:700}
 .lu{flex:1;min-width:0}
 .lu h3{font-size:12px;margin:0 0 4px;font-weight:700}
 .lu .fm{font-size:11px;color:var(--mut);margin-bottom:6px}
-.pl{display:flex;gap:6px;font-size:12px;padding:3px 0}
-.pl b{color:var(--red);min-width:18px;font-weight:700}
+.lu .pos{font-size:10.5px;color:var(--red);font-weight:700;margin:9px 0 2px;padding-top:6px;border-top:1px solid #f2f2f2}
+.pl{display:flex;gap:7px;font-size:12px;padding:4px 0;align-items:center}
+.pl img{width:28px;height:28px;border-radius:50%;object-fit:cover;background:#f2f2f2;flex:none;border:1px solid #f0f0f0}
+.pl .noimg{width:28px;height:28px;border-radius:50%;background:#f2f2f2;flex:none}
+.pl b{color:var(--red);min-width:18px;font-weight:700;text-align:center}
+.pl .nm{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.pl .nm em{font-style:normal;font-size:10px;color:var(--mut);margin-top:1px}
+.kv{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid #f2f2f2;font-size:12.5px}
+.kv:last-child{border-bottom:0}
+.kv .k{color:var(--mut)}
+.kv .v{font-weight:700;text-align:left}
+.stphoto{width:100%;height:120px;object-fit:cover;border-radius:12px;margin-bottom:9px;border:1px solid #f0f0f0}
 .note{text-align:center;font-size:11px;color:var(--mut);margin-top:10px}
 .err{background:#fff3f4;border:1px solid #f6d3d8;color:var(--red-d);border-radius:12px;padding:12px;font-size:13px;text-align:center}
+.otherbtn{position:fixed;left:14px;bottom:16px;z-index:20;background:#fff;color:var(--red);border:1px solid var(--red);text-decoration:none;padding:9px 15px;border-radius:99px;font-family:inherit;font-size:12.5px;font-weight:700;box-shadow:0 3px 10px rgba(0,0,0,.08)}
 </style>
 </head>
 <body>
@@ -54,6 +65,7 @@ h2{font-size:13px;margin:0 0 10px;color:var(--red);font-weight:700}
 </div>
 <div class="wrap" id="out"><div class="card"><div class="note">بجيب بيانات المباراة…</div></div></div>
 <div class="note" id="stamp"></div>
+<a class="otherbtn" href="matches.html?tab=other">مباريات أخرى</a>
 <script>
 try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/live.html"+location.search);}}catch(e){}
 function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
@@ -64,6 +76,7 @@ function LURL(id){return 'https://r.jina.ai/https://www.ysscores.com/ar/match_li
 function get(u,html){return fetch(u,html?{headers:{'X-Return-Format':'html'}}:{}).then(function(r){if(!r.ok)throw new Error(r.status);return r.text()})}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function parse(h){return new DOMParser().parseFromString(h,'text/html')}
+function kickoff(doc){var md=doc?doc.querySelector('[id^="match_datetime"]'):null;if(!md||!md.value)return null;var v=String(md.value).trim(),d=new Date(v);if(isNaN(d.getTime()))d=new Date(v.replace(' GMT','Z'));return isNaN(d.getTime())?null:d.getTime()}
 
 function pickMatch(doc){
   var as=doc.querySelectorAll('a[match_id]'),live=null,next=null,lastFin=null;
@@ -79,13 +92,25 @@ function pickMatch(doc){
   return live||next||lastFin;
 }
 
+function matchInfo(doc){
+  var out=[],items=doc?doc.querySelectorAll('.match-info-item'):[];
+  for(var i=0;i<items.length;i++){
+    var t=items[i].querySelector('.title'),c=items[i].querySelector('.content');
+    var k=t?t.textContent.replace(/\s+/g,' ').trim():'',v=c?c.textContent.replace(/\s+/g,' ').trim():'';
+    if(k&&v)out.push({k:k,v:v});
+  }
+  return out;
+}
 function render(m,doc,lu){
   var out=document.getElementById('out');
   if(!m){out.innerHTML='<div class="card"><div class="err">مفيش مباراة قريبة للزمالك دلوقتي.</div></div>';return}
   var det=doc.querySelector('[id^="detail"]');
   var cls=det?det.className:'';
-  var live=/live-match/.test(cls)&&!/full-match/.test(cls);
-  var ht=/stopped-match/.test(cls);
+  var kick=kickoff(doc), now=Date.now();
+  var srcLive=/live-match/.test(cls)&&!/full-match/.test(cls);
+  var kicked=kick===null?null:(now>=kick);
+  var live=srcLive&&kicked!==false;
+  var ht=/stopped-match/.test(cls)&&kicked!==false;
   var fin=/full-match/.test(cls);
   var bs=det?det.querySelectorAll('.main-result b'):[];
   var hs=bs.length>0?bs[0].textContent.trim():'0';
@@ -108,6 +133,17 @@ function render(m,doc,lu){
   h+='</div>';
   if(ht){h+='<div class="st" style="text-align:center;margin-top:8px">بين الشوطين</div>'}
   h+='</div>';
+
+  var inf=matchInfo(doc);
+  if(inf.length){
+    var stn='',q;
+    for(q=0;q<inf.length;q++){if(/ملعب/.test(inf[q].k))stn=inf[q].v}
+    var sf=VEN[stn]||'';
+    h+='<div class="card"><h2>معلومات اللقاء</h2>';
+    if(sf)h+='<img class="stphoto" src="stadiums/'+sf+'" onerror="this.style.display=\'none\'">';
+    for(q=0;q<inf.length;q++){h+='<div class="kv"><span class="k">'+esc(inf[q].k)+'</span><span class="v">'+esc(inf[q].v)+'</span></div>'}
+    h+='</div>';
+  }
 
   if(poss.length>=3){
     var a=parseFloat(poss[0].textContent)||50,b=parseFloat(poss[2].textContent)||50;
@@ -148,20 +184,26 @@ function render(m,doc,lu){
       h+='</div></div>';
     }
   }
+  liveNow=live;
   out.innerHTML=h;
   document.getElementById('stamp').textContent='آخر تحديث '+new Date().toLocaleTimeString('ar-EG',{hour:'2-digit',minute:'2-digit'});
 }
 function vals(x){if(!x)return [];if(Array.isArray(x))return x;return Object.keys(x).map(function(k){return x[k]})}
+var POSL={G:'حراسة المرمى',D:'دفاع',M:'وسط',F:'هجوم',S:'رأس حربة'};
+var VEN={'ستاد القاهرة الدولي':'cairo-international.jpg','ستاد الجيش ببرج العرب':'borg-el-arab.jpg','ستاد برج العرب':'borg-el-arab.jpg','ستاد هيئة قناة السويس':'suez-canal-authority.jpg','استاد هيئة قناة السويس':'suez-canal-authority.jpg','ستاد السلام':'al-salam.jpg','ستاد الإسكندرية':'alexandria.jpg','ستاد الكلية الحربية':'military-academy.jpg','ستاد 30 يونيو':'30-june.jpg','ستاد بتروسبورت':'petrosport.jpg','ستاد عثمان أحمد عثمان':'osman-ahmed-osman.jpg','استاد الإسماعيلية':'ismailia.jpg','استاد أمان':'aman.jpg'};
 function luCol(name,team,fm){
   if(!team)return '';
   var h='<div class="lu"><h3>'+esc(name)+'</h3><div class="fm">'+esc(fm||'')+'</div>';
   var order=['G','D','M','F','S'];
   for(var k=0;k<order.length;k++){
     var arr=vals(team[order[k]]);
+    if(!arr||!arr.length)continue;
     arr.sort(function(a,b){return (a.formation_position||0)-(b.formation_position||0)});
+    h+='<div class="pos">'+esc(POSL[order[k]]||'')+'</div>';
     for(var i=0;i<arr.length;i++){
       var p=arr[i]||{},pl=p.player||p;
-      h+='<div class="pl"><b>'+esc(pl.player_number||pl.number||'')+'</b><span>'+esc(pl.title||pl.name||'')+'</span></div>';
+      var ph=pl.image?'<img src="'+esc(pl.image)+'" loading="lazy" onerror="this.style.visibility=\'hidden\'">':'<i class="noimg"></i>';
+      h+='<div class="pl">'+ph+'<b>'+esc(pl.player_number||pl.number||'')+'</b><span class="nm">'+esc(pl.title||pl.name||'')+(pl.position?'<em>'+esc(pl.position)+'</em>':'')+'</span></div>';
     }
   }
   return h+'</div>';
@@ -184,7 +226,7 @@ function load(){
   });
 }
 load();
-setInterval(function(){load()},liveNow?60000:300000);
+(function again(){setTimeout(function(){load();again()},liveNow?60000:300000)})();
 </script>
 </body>
 </html>

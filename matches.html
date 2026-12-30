@@ -13,7 +13,7 @@
   .top{display:flex;align-items:center;gap:10px;background:#fff;padding:10px 14px}
   .back{width:38px;height:38px;border-radius:50%;border:1px solid var(--stroke);display:flex;align-items:center;justify-content:center;background:#fff;font-size:18px;color:var(--red)}
   .tabs{display:flex;gap:7px;padding:6px 14px 10px;background:#fff}
-  .tab{flex:1;text-align:center;padding:10px;border-radius:18px;background:#fff;border:1px solid var(--stroke);color:var(--red);font-size:12.5px;font-weight:700}
+  .tab{flex:1;text-align:center;padding:9px 4px;border-radius:18px;background:#fff;border:1px solid var(--stroke);color:var(--red);font-size:11.5px;font-weight:700;white-space:nowrap}
   .tab.on{background:var(--red);color:#fff;border-color:var(--red)}
   .list{padding:12px 14px 24px}
   .m{background:#fff;border:1px solid var(--stroke);border-radius:16px;padding:11px 12px;margin-bottom:9px}
@@ -52,15 +52,17 @@
   .vote div.on{background:var(--red);color:#fff;border-color:var(--red)}
   .note{padding:0 14px 20px;font-size:10.5px;color:var(--muted);line-height:1.7}
   .empty{padding:20px;text-align:center;color:var(--muted);font-size:12px}
+  .wk{font-size:11px;font-weight:700;color:var(--muted);margin:4px 2px 8px}
 </style>
 <style>.livebtn{position:fixed;left:14px;bottom:16px;z-index:20;background:#c8102e;color:#fff;text-decoration:none;padding:10px 16px;border-radius:99px;font-family:inherit;font-size:13px;font-weight:700;box-shadow:0 3px 10px rgba(200,16,46,.35)}</style>
 </head>
 <body>
 <div class="top"><div class="back" onclick="goBack()">&#8594;</div></div>
-<div class="tabs"><div class="tab on" id="tabU" onclick="show('u')">القادمة</div><div class="tab" id="tabF" onclick="show('f')">المنتهية</div></div>
+<div class="tabs"><div class="tab on" id="tabU" onclick="show('u')">القادمة</div><div class="tab" id="tabF" onclick="show('f')">المنتهية</div><div class="tab" id="tabO" onclick="show('o')">مباريات أخرى</div></div>
 <div class="list" id="out"></div>
 <div class="note" id="note">البيانات من يلا كورة وويكيبيديا. الشعارات والقنوات بتتحدث كل مرة تفتح الشاشة.</div>
 <script>document.write('<scr'+'ipt src="matches_data.js?t='+Math.floor(Date.now()/60000)+'"><\/scr'+'ipt>')</script>
+<script>document.write('<scr'+'ipt src="fixtures-live.js?t='+Math.floor(Date.now()/86400000)+'"><\/scr'+'ipt>')</script>
 <script>try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/matches.html"+location.search);}}catch(e){}
 function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
 var AR=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
@@ -77,10 +79,12 @@ function played(x){return x.hs!==null&&x.hs!==undefined;}
 function upcoming(x){var t=new Date();t.setHours(0,0,0,0);return !played(x)&&x._d>=t;}
 function crestFallback(el,n){var s=document.createElement('span');s.className='mono';s.textContent=n.replace(/^(ال|نادي )/,'').slice(0,3);el.parentNode.replaceChild(s,el);}
 function side(n,l,cls){var src=LOCAL[n]||l;var m=n.replace(/^(ال|نادي )/,'').slice(0,3);var img=src?'<img src="'+src+'" onerror="crestFallback(this,this.alt)" alt="'+n+'">':'<span class="mono">'+m+'</span>';return '<div class="side '+cls+'">'+img+'<span class="nm">'+n+'</span></div>';}
-function show(w){cur=w;document.getElementById('tabU').className='tab'+(w==='u'?' on':'');document.getElementById('tabF').className='tab'+(w==='f'?' on':'');render();}
+function show(w){cur=w;document.getElementById('tabU').className='tab'+(w==='u'?' on':'');document.getElementById('tabF').className='tab'+(w==='f'?' on':'');var t3=document.getElementById('tabO');if(t3)t3.className='tab'+(w==='o'?' on':'');render();if(w==='o')loadFixtures();}
 function curList(){var l=M.filter(function(x){return cur==='u'?upcoming(x):!upcoming(x)});l.sort(function(a,b){return cur==='u'?a._d-b._d:b._d-a._d});return l;}
 function render(){
-  var o=document.getElementById('out'),list=curList();
+  var o=document.getElementById('out');
+  if(cur==='o'){renderOther();return}
+  var list=curList();
   if(!list.length){o.innerHTML='<div class="empty">مفيش ماتشات هنا دلوقتي.</div>';return;}
   var h='';
   list.forEach(function(x,i){
@@ -91,6 +95,28 @@ function render(){
   });
   o.innerHTML=h;
 }
+var FIX=null;
+function esc2(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function renderOther(){
+  var o=document.getElementById('out');
+  if(!FIX){o.innerHTML='<div class="empty">بجيب مباريات الدوري…</div>';return}
+  if(!FIX.length){o.innerHTML='<div class="empty">مفيش مباريات قادمة في الدوري دلوقتي.</div>';return}
+  var h='';
+  FIX.forEach(function(g){
+    h+='<div class="wk">'+esc2(g.date)+(g.round?' · '+esc2(g.round):'')+'</div>';
+    g.items.forEach(function(x){
+      var t=x.time?(x.time+(x.mer?' '+x.mer:'')):'لسه';
+      h+='<div class="m"><div class="r2">'+side(x.home,x.hi,'r')+'<div class="mid"><div class="tm">'+esc2(t)+'</div></div>'+side(x.away,x.ai,'l')+'</div></div>';
+    });
+  });
+  o.innerHTML=h;
+}
+function loadFixtures(){
+  if(!window.ZSCFixtures){if(cur==='o')document.getElementById('out').innerHTML='<div class="empty">مش قادر أجيب مباريات الدوري دلوقتي.</div>';return}
+  window.ZSCFixtures.fetchLive().then(function(d){FIX=d||[];if(cur==='o')renderOther()})
+    .catch(function(){if(cur==='o'&&!FIX)document.getElementById('out').innerHTML='<div class="empty">مش قادر أجيب مباريات الدوري دلوقتي.</div>'});
+}
+setInterval(function(){if(cur==='o')loadFixtures()},300000);
 function openMatch(i){var x=curList()[i];location.href='match.html?d='+encodeURIComponent(x.date)+'&h='+encodeURIComponent(x.home);}
 function tog(i){var m=document.getElementById('m'+i);m.classList.toggle('open');if(m.classList.contains('open'))fill(i);}
 function row(l,v){return v?'<div class="kv"><span class="k">'+l+'</span><span class="v">'+v+'</span></div>':'';}
@@ -158,6 +184,7 @@ function refresh(){
 function boot(){
   var snap=window.SNAPSHOT||{matches:[]};
   M=snap.matches.map(function(x){x._d=pdate(x.date);return x;});
+  if(/[?&]tab=other/.test(location.search)){show('o');return}
   render();setTimeout(refresh,600);
 }
 boot();
