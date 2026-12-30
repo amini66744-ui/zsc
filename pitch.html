@@ -184,7 +184,7 @@ function sameNm(a,b){return nmKey(a)===nmKey(b)&&nmKey(a)!==''}
 function buildArEn(){for(var k in AR2EN){AR2EN_N[nmKey(k)]=AR2EN[k]}}
 var S={mid:MID||'',kickMs:0,kickText:'',phase:(qs('fin')==='1'?'ft':'pre'),score:'',info:[],venue:'',
   events:'',lu:null,luConf:false,luNote:'',fallback:false,side:'home',tab:'',err:'',
-  stadImg:'',stadUrl:'',poll:null,lpoll:null,tick:null,built:false,league:null,leagueTried:false};
+  stadImg:'',stadUrl:'',poll:null,lpoll:null,tick:null,built:false,league:null,leagueTried:false,groups:null,groupsKey:'',groupsTried:''};
 var DATA={home:null,away:null};
 var CK={anchor:null};
 var PST=qs('st'),PRF=qs('rf'),PKT=qs('kt');
@@ -433,15 +433,51 @@ function tableHTML(rows,title){
   }
   return h+'</tbody></table></div>';
 }
+/* CAF competitions: the group a fixture belongs to is the one that holds both teams */
+function africaKey(){
+  var c=compName();
+  if(/كونفدرالية|Confederation/i.test(c))return 'conf';
+  if(/أبطال|Champions/i.test(c))return 'acl';
+  return '';
+}
+function groupOf(groups){
+  if(!groups||!groups.length)return null;
+  var best=null,score=0;
+  for(var i=0;i<groups.length;i++){
+    var r=groups[i].rows||[],h=0;
+    for(var j=0;j<r.length;j++){
+      if(sameTeam(r[j].team,H))h++;
+      if(sameTeam(r[j].team,A))h++;
+    }
+    if(h>score){score=h;best=groups[i]}
+  }
+  return best;
+}
+function loadGroups(key){
+  if(S.groupsTried===key||!window.ZSCLeague||!window.ZSCLeague.fetchComp)return;
+  S.groupsTried=key;
+  window.ZSCLeague.fetchComp(key).then(function(d){
+    S.groups=(d&&d.groups)||[];
+    S.groupsKey=key;
+    if(curTab()==='s')render();
+  }).catch(function(){ S.groupsKey=key; S.groups=[]; if(curTab()==='s')render(); });
+}
 function standingsPane(){
   var k=compKind();
   if(k==='cup'){
     return '<div class="card"><h2>الترتيب</h2><div class="note" style="margin:0">'+esc(compName()||'البطولة دي')+' بطولة خروج مغلوب، مفيش فيها جدول ترتيب.</div></div>';
   }
   if(k==='africa'){
-    var a=(window.SNAPSHOT&&window.SNAPSHOT.africa)||null;
-    if(!a||!a.table||!a.table.length)return '<div class="card"><h2>الترتيب</h2><div class="note" style="margin:0">مفيش جدول مجموعة متاح دلوقتي.</div></div>';
-    return sumHTML(a.table)+tableHTML(a.table,'دوري أبطال أفريقيا · مجموعة '+(a.group||''));
+    var key=africaKey();
+    if(!key)return '<div class="card"><h2>الترتيب</h2><div class="note" style="margin:0">مش عارف أحدد البطولة من صفحة الماتش دي.</div></div>';
+    if(S.groupsKey!==key){
+      loadGroups(key);
+      return '<div class="card"><h2>الترتيب</h2><div class="note" style="margin:0">بجيب جدول المجموعة…</div></div>';
+    }
+    var g=groupOf(S.groups);
+    if(!g)return '<div class="card"><h2>الترتيب</h2><div class="note" style="margin:0">مفيش جدول مجموعة للفريقين دول دلوقتي.</div></div>';
+    return sumHTML(g.rows)+tableHTML(g.rows,(window.ZSCLeague&&window.ZSCLeague.COMPS[key]?window.ZSCLeague.COMPS[key].name:compName())+' · مجموعة '+g.group)
+      +'<div class="note">الجدول كامل في صفحة الترتيب.</div>';
   }
   var rows=(S.league&&S.league.length)?S.league:((window.SNAPSHOT&&window.SNAPSHOT.standings)||[]);
   if(!rows.length)return '<div class="card"><h2>الترتيب</h2><div class="note" style="margin:0">بجيب جدول الدوري…</div></div>';

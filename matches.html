@@ -95,6 +95,7 @@ html.theme-dark .lvpill{background:#a3122a}
 <script>document.write('<scr'+'ipt src="fixtures-live.js?t='+Math.floor(Date.now()/86400000)+'"><\/scr'+'ipt>')</script>
 <script>document.write('<scr'+'ipt src="conf_schedule.js?t='+Math.floor(Date.now()/86400000)+'"><\/scr'+'ipt>')</script>
 <script>document.write('<scr'+'ipt src="times_data.js?t='+Math.floor(Date.now()/86400000)+'"><\/scr'+'ipt>')</script>
+<script>document.write('<scr'+'ipt src="fixtures_data.js?t='+Math.floor(Date.now()/86400000)+'"><\/scr'+'ipt>')</script>
 <script>try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/matches.html"+location.search);}}catch(e){}
 function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
 function nav(e,a){try{e.preventDefault();e.stopPropagation()}catch(x){}location.href=a.getAttribute('href');return false}
@@ -291,6 +292,19 @@ function mergeConf(rows){
   return rows;
 }
 function nmKey(s){return String(s||'').replace(/[أإآ]/g,'ا').replace(/[ىي]/g,'ي').replace(/ة/g,'ه').replace(/[كق]/g,'ك').replace(/[^\u0621-\u064A]/g,'')}
+/* the list as last read from the source, used when the reader refuses every request
+   so the screen still opens with the fixtures and the times we already know */
+function staticIndex(){
+  var S=window.ZSC_FIXTURES||[],T=window.ZSC_TIMES||{},out=[];
+  for(var i=0;i<S.length;i++){
+    var f=S[i],p=String(f.d||'').split('-'),d=(p.length===3)?new Date(+p[0],+p[1]-1,+p[2]):null;
+    if(!d||isNaN(d.getTime()))continue;
+    var t=T[f.id]||{};
+    out.push({x:{id:f.id,home:f.h,away:f.a,hi:'',ai:'',time:t.t||'',venue:t.v||'',channel:t.c||'',commentator:t.m||'',ref:t.r||'',fixed:true},
+      comp:f.c,name:nameOf(f.c),d:d,key:ymd(d),date:f.d,round:f.r||''});
+  }
+  return out;
+}
 function loadIndex(){
   var cached=idxCacheGet();
   if(cached&&!IDX){IDX=mergeConf(cached);IDXERR=0;buildDays();if(cur==='u'){render();fillDayTimes();prefetchTimes();}}
@@ -315,6 +329,8 @@ function afterIndex(rows,ok){
   }
   if(!rows.length){
     if(IDX&&IDX.length){IDXERR=0;buildDays();if(cur==='u')render();return}
+    var fb=staticIndex();
+    if(fb.length){IDX=mergeConf(fb);IDXERR=0;buildDays();if(cur==='u')render();return}
     IDX=[];IDXERR=1;buildDays();if(cur==='u')render();return;
   }
   IDX=mergeConf(rows);IDXERR=0;
