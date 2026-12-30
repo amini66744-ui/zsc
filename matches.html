@@ -112,6 +112,9 @@ body{padding-top:env(safe-area-inset-top,0px)}
 /* Back means one step back, never 'jump to the app's first screen'. The shell used to
    take over here through ZSC.close(), which is why the arrow landed on the news list. */
 function goBack(){
+  /* the matches tab: hand control back to the app so he lands on the main tab home
+     with the bottom bar, not on a filtered news feed. */
+  try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}
   if(window.ZSC_GO_BACK){window.ZSC_GO_BACK();return}
 
   var r=document.referrer||'',h=location.host;
