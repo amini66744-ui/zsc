@@ -1,0 +1,842 @@
+{
+"info": {
+"home_team": 8463,
+"away_team": 8668,
+"home_coach": {
+"id": 849545,
+"title": "دانييل فاركي",
+"image": "https://imgs.ysscores.com/coach/48/17805354298387.png",
+"link": "https://www.ysscores.com/ar/coach/849545/Daniel-Farke"
+},
+"away_coach": {
+"id": 78626,
+"title": "ديفيد مويس",
+"image": "https://imgs.ysscores.com/coach/48/17797321273655.png",
+"link": "https://www.ysscores.com/ar/coach/78626/David-Moyes"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "3-4-2-1",
+"away_formation": "4-2-3-1",
+"type_formation": 2,
+"match_status": 0
+},
+"lineup": {
+"8463": {
+"G": {
+"1": {
+"team_id": 8463,
+"player": {
+"row_id": 1187213,
+"title": "ترافورد",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17810455783570.png",
+"age": 24,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1187213/James-Trafford",
+"team": {
+"row_id": 8463,
+"title": "ليدز يونايتد",
+"short_title": "ليدز يونايتد",
+"full_title": "ليدز يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4691690458244.png",
+"link": "https://www.ysscores.com/ar/team/8463/Leeds-United"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"3": {
+"team_id": 8463,
+"player": {
+"row_id": 710158,
+"title": "جاستن",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/1551695167282.png",
+"age": 28,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/710158/James-Justin",
+"team": {
+"row_id": 8463,
+"title": "ليدز يونايتد",
+"short_title": "ليدز يونايتد",
+"full_title": "ليدز يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4691690458244.png",
+"link": "https://www.ysscores.com/ar/team/8463/Leeds-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8463,
+"player": {
+"row_id": 517346,
+"title": "إلفيدي",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/3601690289038.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/517346/Nico-Elvedi",
+"team": {
+"row_id": 8463,
+"title": "ليدز يونايتد",
+"short_title": "ليدز يونايتد",
+"full_title": "ليدز يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4691690458244.png",
+"link": "https://www.ysscores.com/ar/team/8463/Leeds-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8463,
+"player": {
+"row_id": 1250485,
+"title": "محارموفيتش",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17811013968727.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1250485/Tarik-Muharemović",
+"team": {
+"row_id": 8463,
+"title": "ليدز يونايتد",
+"short_title": "ليدز يونايتد",
+"full_title": "ليدز يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4691690458244.png",
+"link": "https://www.ysscores.com/ar/team/8463/Leeds-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"3": {
+"team_id": 8463,
+"player": {
+"row_id": 1080983,
+"title": "غروف",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/4641690289008.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1080983/Ilia-Gruev",
+"team": {
+"row_id": 8463,
+"title": "ليدز يونايتد",
+"short_title": "ليدز يونايتد",
+"full_title": "ليدز يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4691690458244.png",
+"link": "https://www.ysscores.com/ar/team/8463/Leeds-United"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8463,
+"player": {
+"row_id": 935728,
+"title": "تاناكا",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17818726141175.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/935728/Ao-Tanaka",
+"team": {
+"row_id": 8463,
+"title": "ليدز يونايتد",
+"short_title": "ليدز يونايتد",
+"full_title": "ليدز يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4691690458244.png",
+"link": "https://www.ysscores.com/ar/team/8463/Leeds-United"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8463,
+"player": {
+"row_id": 1092403,
+"title": "بارد",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/3551690285620.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1092403/Melvin-Bard",
+"team": {
+"row_id": 8463,
+"title": "ليدز يونايتد",
+"short_title": "ليدز يونايتد",
+"full_title": "ليدز يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4691690458244.png",
+"link": "https://www.ysscores.com/ar/team/8463/Leeds-United"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8463,
+"player": {
+"row_id": 789646,
+"title": "بوغل",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/5521690117425.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/789646/Jayden-Bogle",
+"team": {
+"row_id": 8463,
+"title": "ليدز يونايتد",
+"short_title": "ليدز يونايتد",
+"full_title": "ليدز يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4691690458244.png",
+"link": "https://www.ysscores.com/ar/team/8463/Leeds-United"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"2": {
+"team_id": 8463,
+"player": {
+"row_id": 820024,
+"title": "لونجستاف",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/6261690117566.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/820024/Sean-Longstaff",
+"team": {
+"row_id": 8463,
+"title": "ليدز يونايتد",
+"short_title": "ليدز يونايتد",
+"full_title": "ليدز يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4691690458244.png",
+"link": "https://www.ysscores.com/ar/team/8463/Leeds-United"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8463,
+"player": {
+"row_id": 494417,
+"title": "ويلسون",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17787198402781.png",
+"age": 29,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/494417/Harry-Wilson",
+"team": {
+"row_id": 8463,
+"title": "ليدز يونايتد",
+"short_title": "ليدز يونايتد",
+"full_title": "ليدز يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4691690458244.png",
+"link": "https://www.ysscores.com/ar/team/8463/Leeds-United"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8463,
+"player": {
+"row_id": 612150,
+"title": "كالفيرت ليوين",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/3981690117434.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/612150/Dominic-Calvert-Lewin",
+"team": {
+"row_id": 8463,
+"title": "ليدز يونايتد",
+"short_title": "ليدز يونايتد",
+"full_title": "ليدز يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4691690458244.png",
+"link": "https://www.ysscores.com/ar/team/8463/Leeds-United"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"8668": {
+"G": {
+"1": {
+"team_id": 8668,
+"player": {
+"row_id": 303919,
+"title": "بيكفورد",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17836961162421.png",
+"age": 32,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/303919/Jordan-Pickford",
+"team": {
+"row_id": 8668,
+"title": "إيفرتون",
+"short_title": "إيفرتون",
+"full_title": "إيفرتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8461690118694.png",
+"link": "https://www.ysscores.com/ar/team/8668/Everton-FC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"2": {
+"team_id": 8668,
+"player": {
+"row_id": 1030829,
+"title": "برانثوايت",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/9371690117436.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1030829/Jarrad-Branthwaite",
+"team": {
+"row_id": 8668,
+"title": "إيفرتون",
+"short_title": "إيفرتون",
+"full_title": "إيفرتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8461690118694.png",
+"link": "https://www.ysscores.com/ar/team/8668/Everton-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8668,
+"player": {
+"row_id": 243138,
+"title": "تاركوفسكي",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/5941690117432.png",
+"age": 34,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/243138/James-Tarkowski",
+"team": {
+"row_id": 8668,
+"title": "إيفرتون",
+"short_title": "إيفرتون",
+"full_title": "إيفرتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8461690118694.png",
+"link": "https://www.ysscores.com/ar/team/8668/Everton-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8668,
+"player": {
+"row_id": 874025,
+"title": "ميكولينكو",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/8401690220748.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/874025/Vitaliy-Mykolenko",
+"team": {
+"row_id": 8668,
+"title": "إيفرتون",
+"short_title": "إيفرتون",
+"full_title": "إيفرتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8461690118694.png",
+"link": "https://www.ysscores.com/ar/team/8668/Everton-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8668,
+"player": {
+"row_id": 1210384,
+"title": "روهل",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/5731690546046.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1210384/Merlin-Röhl",
+"team": {
+"row_id": 8668,
+"title": "إيفرتون",
+"short_title": "إيفرتون",
+"full_title": "إيفرتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8461690118694.png",
+"link": "https://www.ysscores.com/ar/team/8668/Everton-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"2": {
+"team_id": 8668,
+"player": {
+"row_id": 886016,
+"title": "هال",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/6311695166838.png",
+"age": 28,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/886016/Kiernan-Dewsbury-Hall",
+"team": {
+"row_id": 8668,
+"title": "إيفرتون",
+"short_title": "إيفرتون",
+"full_title": "إيفرتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8461690118694.png",
+"link": "https://www.ysscores.com/ar/team/8668/Everton-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8668,
+"player": {
+"row_id": 1292833,
+"title": "ديبلينغ",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/9211707161256.png",
+"age": 20,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1292833/Tyler-Dibling",
+"team": {
+"row_id": 8668,
+"title": "إيفرتون",
+"short_title": "إيفرتون",
+"full_title": "إيفرتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8461690118694.png",
+"link": "https://www.ysscores.com/ar/team/8668/Everton-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8668,
+"player": {
+"row_id": 1424875,
+"title": "جورج",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/3461713209441.png",
+"age": 20,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1424875/Tyrique-George",
+"team": {
+"row_id": 8668,
+"title": "إيفرتون",
+"short_title": "إيفرتون",
+"full_title": "إيفرتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8461690118694.png",
+"link": "https://www.ysscores.com/ar/team/8668/Everton-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8668,
+"player": {
+"row_id": 1398392,
+"title": "باري",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/6421719330260.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1398392/Thierno-Barry",
+"team": {
+"row_id": 8668,
+"title": "إيفرتون",
+"short_title": "إيفرتون",
+"full_title": "إيفرتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8461690118694.png",
+"link": "https://www.ysscores.com/ar/team/8668/Everton-FC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8668,
+"player": {
+"row_id": 982394,
+"title": "هاكني",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/9431695411845.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/982394/Hayden-Hackney",
+"team": {
+"row_id": 8668,
+"title": "إيفرتون",
+"short_title": "إيفرتون",
+"full_title": "إيفرتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8461690118694.png",
+"link": "https://www.ysscores.com/ar/team/8668/Everton-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8668,
+"player": {
+"row_id": 1559637,
+"title": "أرمسترونغ",
+"player_number": 45,
+"image": "https://imgs.ysscores.com/player/64/8261723302745.png",
+"age": 19,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1559637/Harrison-Armstrong",
+"team": {
+"row_id": 8668,
+"title": "إيفرتون",
+"short_title": "إيفرتون",
+"full_title": "إيفرتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8461690118694.png",
+"link": "https://www.ysscores.com/ar/team/8668/Everton-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+}
+}

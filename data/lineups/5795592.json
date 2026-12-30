@@ -1,0 +1,2016 @@
+{
+"info": {
+"home_team": 10260,
+"away_team": 8472,
+"home_coach": {
+"id": 37915,
+"title": "ماوريسيو بوتشيتينو",
+"image": "https://imgs.ysscores.com/coach/48/17795774595655.png",
+"link": "https://www.ysscores.com/ar/coach/37915/Mauricio-Pochettino"
+},
+"away_coach": {
+"id": 1381583,
+"title": "ريجيس لي بري",
+"image": "https://imgs.ysscores.com/coach/48/17807151812251.png",
+"link": "https://www.ysscores.com/ar/coach/1381583/Regis-Le-Bris"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "4-2-3-1",
+"away_formation": "3-4-2-1",
+"type_formation": 0,
+"match_status": 1
+},
+"lineup": {
+"10260": {
+"G": {
+"1": {
+"team_id": 10260,
+"player": {
+"row_id": 1178602,
+"title": "لامنس",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/5321695085297.png",
+"age": 24,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1178602/Senne-Lammens",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 10260,
+"player": {
+"row_id": 1526560,
+"title": "دورغو",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/4261692634128.png",
+"age": 22,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1526560/Patrick-Dorgu",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10260,
+"player": {
+"row_id": 362694,
+"title": "شاو",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17790183629535.png",
+"age": 31,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/362694/Luke-Shaw",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10260,
+"player": {
+"row_id": 255610,
+"title": "ماغواير",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/1501690117548.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/255610/Harry-Maguire",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10260,
+"player": {
+"row_id": 775539,
+"title": "مزراوي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17937009555300.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/775539/Noussair-Mazraoui",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 10260,
+"player": {
+"row_id": 1292810,
+"title": "ماينو",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/1291724504830.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1292810/Kobbie-Mainoo",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10260,
+"player": {
+"row_id": 1372921,
+"title": "سانتوس",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/9421690117347.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1372921/Andrey-Santos",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 10260,
+"player": {
+"row_id": 422685,
+"title": "فيرنانديز",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/951693975656.png",
+"age": 32,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/422685/Bruno-Fernandes",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.0",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10260,
+"player": {
+"row_id": 465960,
+"title": "تيليمانس",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/9801690117535.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/465960/Youri-Tielemans",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10260,
+"player": {
+"row_id": 923312,
+"title": "مبويمو",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17934036894521.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/923312/Bryan-Mbeumo",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 10260,
+"player": {
+"row_id": 696365,
+"title": "راشفورد",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/551690117550.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/696365/Marcus-Rashford",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "7.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"8472": {
+"G": {
+"1": {
+"team_id": 8472,
+"player": {
+"row_id": 1125720,
+"title": "روفس",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17818732322219.png",
+"age": 23,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1125720/Robin-Roefs",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 8472,
+"player": {
+"row_id": 480253,
+"title": "أونين",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/7251695510339.png",
+"age": 32,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/480253/Luke-ONien",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8472,
+"player": {
+"row_id": 754126,
+"title": "دانسو",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/8821690285520.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/754126/Kevin-Danso",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8472,
+"player": {
+"row_id": 602304,
+"title": "موكيلي",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/9431726755523.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/602304/Nordi-Mukiele",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8472,
+"player": {
+"row_id": 600524,
+"title": "ماندافا",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/1761690252624.png",
+"age": 32,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/600524/Reinildo-Mandava",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8472,
+"player": {
+"row_id": 1811265,
+"title": "أهوجا",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17863005046903.png",
+"age": 20,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1811265/Jules-Ahoka",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8472,
+"player": {
+"row_id": 1359649,
+"title": "صادقي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/4171695293853.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1359649/Noah-Sadiki",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8472,
+"player": {
+"row_id": 1067763,
+"title": "هيوم",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/791697241207.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1067763/Trai-Hume",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 8472,
+"player": {
+"row_id": 1421003,
+"title": "توتيروف",
+"player_number": 57,
+"image": "https://imgs.ysscores.com/player/64/2941725110869.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1421003/Timur-Tuterov",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8472,
+"player": {
+"row_id": 1690655,
+"title": "تا بي",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/17698077382254.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1690655/Jocelin-Ta-Bi",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "5.9",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8472,
+"player": {
+"row_id": 887703,
+"title": "إيسيدور",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/3821725110900.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/887703/Wilson-Isidor",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"10260": {
+"sub": [
+{
+"team_id": 10260,
+"player": {
+"row_id": 163604,
+"title": "دارلو",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/1141695350406.png",
+"age": 36,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/163604/Karl-Darlow",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 751550,
+"title": "دالوت",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/381690117551.png",
+"age": 27,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/751550/Diogo-Dalot",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1559639,
+"title": "هيفن",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/8321708550484.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1559639/Ayden-Heaven",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1726964,
+"title": "أرمر",
+"player_number": 57,
+"image": "https://imgs.ysscores.com/player/64/2771748714966.png",
+"age": 19,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1726964/Daniel-Armer",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1430832,
+"title": "أماس",
+"player_number": 41,
+"image": "https://imgs.ysscores.com/player/64/5371712500027.png",
+"age": 19,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1430832/Harry-Amass",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1676985,
+"title": "فليتشر",
+"player_number": 39,
+"image": "https://imgs.ysscores.com/player/64/2171748436723.png",
+"age": 19,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1676985/Tyler-Fletcher",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1070052,
+"title": "ديالو",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17707580649014.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1070052/Amad-Diallo",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1436260,
+"title": "لاسي",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17934038131852.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1436260/Shea-Lacey",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 950830,
+"title": "زيركزي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/7721690761745.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/950830/Joshua-Zirkzee",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"8472": {
+"sub": [
+{
+"team_id": 8472,
+"player": {
+"row_id": 1186615,
+"title": "إلبورج",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/6001721666626.png",
+"age": 23,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1186615/Melker-Ellborg",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8472,
+"player": {
+"row_id": 974268,
+"title": "بالارد",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/8051695510405.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/974268/Dan-Ballard",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8472,
+"player": {
+"row_id": 1341017,
+"title": "جونز",
+"player_number": 48,
+"image": "https://imgs.ysscores.com/player/64/4991737814611.png",
+"age": 20,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1341017/Jenson-Jones",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8472,
+"player": {
+"row_id": 1683623,
+"title": "كيندون",
+"player_number": 58,
+"image": "https://imgs.ysscores.com/player/64/17850147835483.png",
+"age": 19,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1683623/Ben-Kindon",
+"team": {
+"row_id": 174644,
+"title": "سندرلاند U21",
+"short_title": "سندرلاند U21",
+"full_title": "سندرلاند U21",
+"status": 0,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "javascript:void(0)"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8472,
+"player": {
+"row_id": 1364069,
+"title": "فوفانا",
+"player_number": 39,
+"image": "https://imgs.ysscores.com/player/64/6251696124700.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1364069/Malick-Fofana",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8472,
+"player": {
+"row_id": 1049999,
+"title": "لو في",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/4661690606201.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1049999/Enzo-Le-Fée",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8472,
+"player": {
+"row_id": 1720859,
+"title": "بروكتور",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17843834492475.png",
+"age": 17,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1720859/Tom-Proctor",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8472,
+"player": {
+"row_id": 1630719,
+"title": "ويتاكر",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/211756233467.png",
+"age": 20,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1630719/Jack-Whittaker",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8472,
+"player": {
+"row_id": 1683918,
+"title": "سكوت",
+"player_number": 49,
+"image": "https://imgs.ysscores.com/player/64/17843832495625.png",
+"age": 19,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1683918/Felix-Scott",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"10260": [
+{
+"team_id": 10260,
+"player": {
+"row_id": 1358581,
+"title": "ليني يورو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/1181721376375.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1358581/Leny-Yoro",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 847983,
+"title": "ليساندرو مارتينيز",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/5121693752117.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/847983/Lisandro-Martínez",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كدمة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 769895,
+"title": "ماتياس دي ليخت",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/1331690289075.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/769895/Matthijs-de-Ligt",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كدمة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1073977,
+"title": "بينجامين سيسكو",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/9781724316912.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1073977/Benjamin-Šeško",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الساق"
+},
+{
+"label": "العودة المتوقعة",
+"value": "05/01/2027"
+}
+]
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1352713,
+"title": "كارلوس باليبا",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/8681690611607.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1352713/Carlos-Baleba",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1035614,
+"title": "مانويل أوجارتي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/7821690285646.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1035614/Manuel-Ugarte",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "05/04/2027"
+}
+]
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 863098,
+"title": "ماتيوس كونيا",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/3861690253078.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/863098/Matheus-Cunha",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "مرض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "30/12/2026"
+}
+]
+}
+],
+"8472": [
+{
+"team_id": 8472,
+"player": {
+"row_id": 751998,
+"title": "عمر ألديريتي",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/2801697050800.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/751998/Omar-Alderete",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "02/01/2027"
+}
+]
+},
+{
+"team_id": 8472,
+"player": {
+"row_id": 940446,
+"title": "بريان بروبي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17818735993490.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/940446/Brian-Brobbey",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8472,
+"player": {
+"row_id": 434498,
+"title": "آلان براون",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/661695435991.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/434498/Alan-Browne",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "15/01/2027"
+}
+]
+},
+{
+"team_id": 8472,
+"player": {
+"row_id": 1368654,
+"title": "شمس الدين طالبي",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17787188647048.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1368654/Chemsdine-Talbi",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8472,
+"player": {
+"row_id": 207236,
+"title": "جرانيت شاكا",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/2181690288841.png",
+"age": 34,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/207236/Granit-Xhaka",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "05/01/2027"
+}
+]
+},
+{
+"team_id": 8472,
+"player": {
+"row_id": 1123947,
+"title": "رومين موندل",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/4221696038726.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1123947/Romaine-Mundle",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الركبة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "01/02/2027"
+}
+]
+},
+{
+"team_id": 8472,
+"player": {
+"row_id": 277771,
+"title": "توماس مونييه",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17836956454610.png",
+"age": 35,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/277771/Thomas-Meunier",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "05/01/2027"
+}
+]
+},
+{
+"team_id": 8472,
+"player": {
+"row_id": 1327319,
+"title": "كريس ريغ",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/5831716618342.png",
+"age": 19,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1327319/Chris-Rigg",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 8472,
+"player": {
+"row_id": 1287010,
+"title": "نيلسون أنغولو",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/9991696036121.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1287010/Nilson-Angulo",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": 2,
+"type_name": "تراكم البطاقات الصفراء",
+"injury": []
+}
+]
+}
+}

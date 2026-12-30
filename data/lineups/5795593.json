@@ -1,0 +1,1622 @@
+{
+"info": {
+"home_team": 10261,
+"away_team": 10203,
+"home_coach": {
+"id": 59582,
+"title": "ماتياس يايسله",
+"image": "https://imgs.ysscores.com/coach/48/7471694378129.png",
+"link": "https://www.ysscores.com/ar/coach/59582/Matthias-Jaissle"
+},
+"away_coach": {
+"id": 43009,
+"title": "أوليفر جلاسنر",
+"image": "https://imgs.ysscores.com/coach/48/17796749754528.png",
+"link": "https://www.ysscores.com/ar/coach/43009/Oliver-Glasner"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "4-2-3-1",
+"away_formation": "3-4-2-1",
+"type_formation": 0,
+"match_status": 1
+},
+"lineup": {
+"10261": {
+"G": {
+"1": {
+"team_id": 10261,
+"player": {
+"row_id": 1186978,
+"title": "هورنيتشيك",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/9071691578579.png",
+"age": 24,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1186978/Lukas-Hornicek",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 10261,
+"player": {
+"row_id": 1197655,
+"title": "هول",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/8501690117346.png",
+"age": 22,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1197655/Lewis-Hall",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10261,
+"player": {
+"row_id": 188058,
+"title": "بيرن",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/7561690213885.png",
+"age": 34,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/188058/Dan-Burn",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.3",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10261,
+"player": {
+"row_id": 1137407,
+"title": "ثياو",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/4541690283179.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1137407/Malick-Thiaw",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10261,
+"player": {
+"row_id": 1296763,
+"title": "مايلي",
+"player_number": 67,
+"image": "https://imgs.ysscores.com/player/64/2171724606607.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1296763/Lewis-Miley",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 10261,
+"player": {
+"row_id": 1021929,
+"title": "رامزي",
+"player_number": 41,
+"image": "https://imgs.ysscores.com/player/64/17731721522285.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1021929/Jacob-Ramsey",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10261,
+"player": {
+"row_id": 1280132,
+"title": "غونزاليس",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/861690196899.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1280132/Nico-González",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 10261,
+"player": {
+"row_id": 760359,
+"title": "بارنز",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/6801692624289.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/760359/Harvey-Barnes",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "8.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 2,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10261,
+"player": {
+"row_id": 860975,
+"title": "ويلوك",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17707545378908.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/860975/Joe-Willock",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10261,
+"player": {
+"row_id": 521148,
+"title": "ميرفي",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/4171690117565.png",
+"age": 31,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/521148/Jacob-Murphy",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 10261,
+"player": {
+"row_id": 1444231,
+"title": "باردو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/2311696124739.png",
+"age": 21,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1444231/Matias-Fernandez-Pardo",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"10203": {
+"G": {
+"1": {
+"team_id": 10203,
+"player": {
+"row_id": 181069,
+"title": "سيلس",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/4561690285653.png",
+"age": 34,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/181069/Matz-Sels",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 10203,
+"player": {
+"row_id": 1458711,
+"title": "موريلو",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/5491692892161.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1458711/Murillo",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10203,
+"player": {
+"row_id": 766611,
+"title": "ميلينكوفيتش",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/9881690714179.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/766611/Nikola-Milenković",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10203,
+"player": {
+"row_id": 1391209,
+"title": "كونها",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/9781693835805.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1391209/Jair-Cunha",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 10203,
+"player": {
+"row_id": 1155130,
+"title": "نيتز",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/8461690289041.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1155130/Luca-Netz",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10203,
+"player": {
+"row_id": 795371,
+"title": "سنغاري",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/9171691422477.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/795371/Ibrahim-Sangaré",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10203,
+"player": {
+"row_id": 1107648,
+"title": "مكآتي",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/1941691777791.png",
+"age": 24,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1107648/James-McAtee",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10203,
+"player": {
+"row_id": 1078788,
+"title": "ويليامز",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/6921738419598.png",
+"age": 25,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1078788/Neco-Williams",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 10203,
+"player": {
+"row_id": 789502,
+"title": "جيبس وايت",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/2451724698157.png",
+"age": 26,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/789502/Morgan-Gibbs-White",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10203,
+"player": {
+"row_id": 1022649,
+"title": "ندوي",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/5481692640904.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1022649/Dan-Ndoye",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 10203,
+"player": {
+"row_id": 1113903,
+"title": "ديلاب",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/4931695564530.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1113903/Liam-Delap",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"10261": {
+"sub": [
+{
+"team_id": 10261,
+"player": {
+"row_id": 280484,
+"title": "بوب",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/5261690117563.png",
+"age": 34,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/280484/Nick-Pope",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10261,
+"player": {
+"row_id": 956682,
+"title": "بوتمان",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/6281690117567.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/956682/Sven-Botman",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10261,
+"player": {
+"row_id": 189982,
+"title": "شار",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/941690213938.png",
+"age": 35,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/189982/Fabian-Schär",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10261,
+"player": {
+"row_id": 958010,
+"title": "ديديتش",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/6311695096619.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/958010/Amar-Dedic",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10261,
+"player": {
+"row_id": 535936,
+"title": "جويلاينتون",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/7391724607004.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/535936/Joelinton",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10261,
+"player": {
+"row_id": 1695681,
+"title": "بامبا",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/2491732296905.png",
+"age": 20,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1695681/Aladji-Bamba",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10261,
+"player": {
+"row_id": 666857,
+"title": "ويسا",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17810447636852.png",
+"age": 30,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/666857/Yoane-Wissa",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10261,
+"player": {
+"row_id": 1258092,
+"title": "أوسولا",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17731721299977.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1258092/William-Osula",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10261,
+"player": {
+"row_id": 1050166,
+"title": "إيلانغا",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17819362787904.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1050166/Anthony-Elanga",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"10203": {
+"sub": [
+{
+"team_id": 10203,
+"player": {
+"row_id": 749834,
+"title": "فيكتور",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/2031693820294.png",
+"age": 30,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/749834/John-Victor",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10203,
+"player": {
+"row_id": 682548,
+"title": "آينا",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/1921691841104.png",
+"age": 30,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/682548/Ola-Aina",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10203,
+"player": {
+"row_id": 846383,
+"title": "أودوي",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/3341690117342.png",
+"age": 26,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/846383/Callum-Hudson-Odoi",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10203,
+"player": {
+"row_id": 827315,
+"title": "دومينغيز",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/781690283237.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/827315/Nicolás-Domínguez",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10203,
+"player": {
+"row_id": 620027,
+"title": "شلاجر",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17811156401690.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/620027/Xaver-Schlager",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10203,
+"player": {
+"row_id": 775614,
+"title": "ييتس",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/7631690117509.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/775614/Ryan-Yates",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10203,
+"player": {
+"row_id": 1082102,
+"title": "جيسوس",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/5801690297544.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1082102/Igor-Jesus",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 17,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1022649,
+"title": "ندوي",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/5481692640904.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1022649/Dan-Ndoye",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+}
+},
+{
+"team_id": 10203,
+"player": {
+"row_id": 1095445,
+"title": "كاليمويندو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/6971690605541.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1095445/Arnaud-Kalimuendo",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10203,
+"player": {
+"row_id": 169719,
+"title": "وود",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/5531690117505.png",
+"age": 35,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/169719/Chris-Wood",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"10261": [
+{
+"team_id": 10261,
+"player": {
+"row_id": 1107910,
+"title": "تينو ليفرامينتو",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/2371692624305.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1107910/Tino-Livramento",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 10261,
+"player": {
+"row_id": 1438570,
+"title": "إيوان جاوين",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/1331738698507.png",
+"age": 21,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1438570/Ewen-Jaouen",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+}
+],
+"10203": [
+{
+"team_id": 10203,
+"player": {
+"row_id": 1622290,
+"title": "نيكولو سافونا",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/5011722004961.png",
+"age": 23,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1622290/Nicolò-Savona",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الركبة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+]
+}
+}
