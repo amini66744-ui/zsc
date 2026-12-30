@@ -19,7 +19,7 @@
   .back{width:38px;height:38px;border-radius:50%;border:1px solid var(--stroke);display:flex;align-items:center;justify-content:center;background:#fff;font-size:18px;color:var(--red);cursor:pointer}
   .top h1{font-size:16px;color:var(--red);margin:0}
   #app{max-width:560px;margin:0 auto}
-  .phero{position:relative;height:300px;overflow:hidden;border-radius:0 0 26px 26px;
+  .phero{position:relative;height:220px;overflow:hidden;border-radius:0 0 26px 26px;
     background:radial-gradient(120% 90% at 16% 8%,rgba(200,16,46,.5),rgba(125,14,30,.22) 46%,rgba(16,9,12,0) 76%),linear-gradient(165deg,#2b1319,#120a0d 76%)}
   .pmark{position:absolute;left:-14px;bottom:-22px;width:170px;height:170px;object-fit:contain;opacity:.12;pointer-events:none;z-index:1}
   .pglow{position:absolute;left:2%;bottom:-30px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle,rgba(200,16,46,.42),rgba(200,16,46,0) 70%);z-index:1;pointer-events:none}
@@ -28,7 +28,7 @@
   .phph{position:absolute;bottom:0;left:8%;width:180px;height:230px;border-radius:22px;background:rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:800;color:#fff;z-index:2}
   .phbar{position:absolute;top:calc(10px + env(safe-area-inset-top));left:0;right:0;display:flex;justify-content:space-between;padding:0 14px;z-index:5}
   .phb{width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-  .pinfo{position:absolute;right:14px;bottom:12px;left:38%;z-index:4;text-align:right;direction:rtl}
+  .pinfo{position:absolute;right:14px;bottom:12px;left:16px;z-index:4;text-align:right;direction:rtl}
   .prow{display:flex;align-items:center;gap:6px;margin-bottom:8px}
   .pface{width:56px;height:56px;border-radius:14px;background:#fff;overflow:hidden;flex:none;box-shadow:0 8px 18px rgba(0,0,0,.45)}
   .pface img{width:100%;height:100%;object-fit:cover;display:block}
@@ -132,11 +132,9 @@ function shareP(){
   toast(u);
 }
 function heroHTML(p){
-  var big=p.body_local||'';
   var h='<section class="phero">';
-  if(p.crest && !big)h+='<img class="pmark" src="'+esc0(p.crest)+'" alt="">';
-  if(!big && p.img)h+='<div class="pglow"></div>';
-  if(big)h+='<img class="pbig" src="'+esc0(big)+'" alt="" onerror="this.style.display=\'none\'">';
+  if(p.crest)h+='<img class="pmark" src="'+esc0(p.crest)+'" alt="">';
+  if(p.img)h+='<div class="pglow"></div>';
   h+='<div class="phbar"><button class="phb" onclick="goBack()" aria-label="رجوع">'+IC_BACK+'</button>'
     +'<button class="phb" onclick="shareP()" aria-label="مشاركة">'+IC_SHARE+'</button></div>';
   var row='';
@@ -148,7 +146,6 @@ function heroHTML(p){
     +'<h1 class="pname">'+esc0(p.name||'')+'</h1>'
     +(p.team?'<div class="pteam">'+esc0(p.team)+'</div>':'')
     +(p.value?'<div class="pval">القيمة السوقية: '+esc0(p.value)+'</div>':'')
-    +(big?'<div class="pcredit">صورة اللاعب: يلاكورة</div>':'')
     +'</div></section>';
   return h;
 }
