@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
@@ -41,6 +42,27 @@
   .sc .item.hdr{background:var(--red);padding:9px 12px}
   .note{margin:0 14px 22px;font-size:11px;color:var(--muted);line-height:1.7}
   .load{padding:18px;text-align:center;color:var(--muted);font-size:12px}
+</style>
+<style>
+@media (prefers-color-scheme: dark){
+:root{--red:#ff4d63;--red-d:#ff7183;--maroon:#b3142c;--bg:#0f0f10;--text:#f2f2f3;--ink:#f2f2f3;--muted:#a6a6ad;--mut:#a6a6ad;--stroke:#2b2b2e;--card:#1b1b1d;--gold:#e8c463}
+html,body{background:var(--bg);color:var(--text)}
+.card,.m,.wrap,.lu,.kvs,.vote div,.stblank,.kvs{background:var(--card);border-color:var(--stroke)}
+.note,.empty,.msg,.load,.loading,.lu .fmt,.sub,.kv .k,.m .r1,.mid .d{color:var(--muted)}
+.det,.kv,.pos,.wk,.h2h li,.sc .item,.card,.m,.wrap,.tabs,.top,.head,.switch,.tab,.sw{border-color:var(--stroke)}
+.tab,.sw{background:var(--card);color:var(--red)}
+.tab.on,.sw.on{background:var(--red);border-color:var(--red);color:#fff}
+.back{background:var(--card);border-color:var(--stroke);color:var(--red)}
+.mid .tm,.side .mono,.rank,.sc .pos,.mid .when{background:#3a1f24;color:#ffb3bd}
+.kvs{background:#232326}
+tr.zsc td,.sc .item.zsc{background:#3a1f24;color:#ffc2cb}
+.btn,.livebtn{background:var(--red);color:#fff}
+.err{background:#3a1f24;border-color:#5a2b34;color:#ffc2cb}
+.otherbtn{background:var(--card);color:var(--red);border-color:var(--red)}
+thead th{background:var(--red);color:#fff}
+tbody td{border-color:var(--stroke);color:var(--text)}
+.stblank{color:var(--muted)}
+.top,.tabs,.wrap{background:var(--card)}.head{background:linear-gradient(90deg,#7d0e1e,#b3142c)}}
 </style>
 </head>
 <body>
