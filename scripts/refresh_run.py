@@ -62,6 +62,11 @@ def main():
     if idx.returncode != 0:
         print('player index failed (exit %d); keeping the previous index' % idx.returncode)
 
+    teams = subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'build_teams.py')],
+                           cwd=ROOT)
+    if teams.returncode != 0:
+        print('team pages failed (exit %d); keeping the previous ones' % teams.returncode)
+
     changed = subprocess.run(['git', 'status', '--porcelain', '--', 'data'],
                              cwd=ROOT, capture_output=True, text=True).stdout.strip()
     if not changed:

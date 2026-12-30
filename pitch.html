@@ -584,11 +584,12 @@ function crestImg(u,name){
   var alt=crestOf(name),src=u||alt;
   if(!src)return '';
   var fb=(alt&&alt!==src)?"this.onerror=null;this.src='"+esc(alt)+"'":"this.onerror=null;this.style.display='none'";
-  return '<img src="'+esc(src)+'" onerror="'+fb+'">';
+  var at=' data-team="'+esc(name||'')+'" data-crest="'+esc(src)+'"';
+  return '<img src="'+esc(src)+'"'+at+' onerror="'+fb+'">';
 }
 function crest(u,name){
   var im=crestImg(u,name);
-  return im||'<span class="mono">'+esc(initials(name))+'</span>';
+  return im||'<span class="mono" data-team="'+esc(name||'')+'" data-crest="'+esc(u||crestOf(name)||'')+'">'+esc(initials(name))+'</span>';
 }
 function loadStaticAux(){
   var t=Math.floor(Date.now()/300000);
@@ -1009,5 +1010,6 @@ function boot2(){
 }
 boot();
 </script>
+<script src="team-link.js"></script>
 </body>
 </html>

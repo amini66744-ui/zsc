@@ -65,7 +65,7 @@ function fmt(d){return WD[d.getDay()]+' '+d.getDate()+' '+AR[d.getMonth()]+' '+d
 function tf(t){if(!t)return '';var p=t.split(':');var h=+p[0];var ap=h<12?'ص':'م';var hh=h%12;if(hh===0)hh=12;return hh+':'+p[1]+' '+ap;}
 function row(l,v){return v?'<div class="kv"><span class="k">'+l+'</span><span class="v">'+v+'</span></div>':'';}
 function crestFallback(el,n){var s=document.createElement('span');s.className='mono';s.textContent=n.replace(/^(ال|نادي )/,'').slice(0,3);el.parentNode.replaceChild(s,el);}
-function logo(n,l){var s=LOCAL[n]||l;return s?'<img src="'+s+'" onerror="crestFallback(this,this.alt)" alt="'+n+'">':'';}
+function logo(n,l){var s=LOCAL[n]||l;var at=' data-team="'+String(n).replace(/"/g,'&quot;')+'" data-crest="'+String(s||'').replace(/"/g,'&quot;')+'"';return s?'<img src="'+s+'"'+at+' onerror="crestFallback(this,this.alt)" alt="'+n+'">':'<span class="mono"'+at+'>'+String(n||'').replace(/^(ال|نادي )/,'').slice(0,3)+'</span>';}
 function qs(k){var m=location.search.match(new RegExp('[?&]'+k+'=([^&]*)'));return m?decodeURIComponent(m[1]):'';}
 function boot(){
   var snap=window.SNAPSHOT||{matches:[]};
@@ -95,5 +95,6 @@ function boot(){
 }
 boot();
 </script>
+<script src="team-link.js"></script>
 </body>
 </html>

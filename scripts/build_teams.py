@@ -1,0 +1,196 @@
+#!/usr/bin/env python3
+"""Build one page of data per club: his matches, his squad, his table, his numbers, his news.
+
+Written as data/teams/<hash>.json with a small index in data/teams.js, so the club page
+fetches one small file instead of every match and every player. Everything comes from files
+we already store; nothing is invented, and a section with nothing behind it says so.
+"""
+import glob
+import hashlib
+import io
+import json
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, 'data')
+OUTDIR = os.path.join(DATA, 'teams')
+INDEX = os.path.join(DATA, 'teams.js')
+
+COMPS = {'lge': 'الدوري المصري', 'cup': 'كأس مصر', 'lc': 'كأس الرابطة',
+         'super': 'السوبر المصري', 'acl': 'دوري أبطال أفريقيا', 'conf': 'كأس الكونفدرالية'}
+
+
+def load(name, default):
+    path = os.path.join(DATA, name)
+    try:
+        return json.load(io.open(path, encoding='utf-8'))
+    except Exception:
+        return default
+
+
+def up128(url):
+    return (url or '').replace('/teams/64/', '/teams/128/')
+
+
+def key(name):
+    return hashlib.md5(name.encode('utf-8')).hexdigest()[:10]
+
+
+def main():
+    fixtures = (load('matches.json', {}) or {}).get('matches') or []
+    results = (load('results.json', {}) or {}).get('matches') or []
+    crests = load('crests.json', {}) or {}
+    standings = load('standings.json', {}) or {}
+    news = (load('news.json', {}) or {}).get('items') or []
+
+    teams = {}
+
+    def team(name):
+        if name not in teams:
+            teams[name] = {'name': name, 'crest': '', 'upcoming': [], 'finished': [], 'squad': []}
+        return teams[name]
+
+    def put_crest(name, url):
+        if not url:
+            return
+        t = team(name)
+        if not t['crest'] or '/teams/128/' in url:
+            t['crest'] = up128(url)
+
+    for m in fixtures:
+        for side, other, crest in (('home', 'away', m.get('hi')), ('away', 'home', m.get('ai'))):
+            t = team(m.get(side) or '')
+            if not m.get(side):
+                continue
+            t['upcoming'].append({
+                'id': m.get('id') or '', 'comp': m.get('comp') or '',
+                'compName': COMPS.get(m.get('comp') or '', m.get('comp') or ''),
+                'round': m.get('round') or '', 'date': m.get('date') or '', 'time': m.get('time') or '',
+                'home': m.get('home') or '', 'away': m.get('away') or '',
+                'hi': m.get('hi') or '', 'ai': m.get('ai') or '',
+                'venue': m.get('venue') or '', 'side': side,
+            })
+            put_crest(m.get(side) or '', crest)
+
+    for m in results:
+        score = (m.get('score') or '').replace(' ', '')
+        parts = re.findall(r'\d+', score)
+        hs = int(parts[0]) if len(parts) > 0 else None
+        as_ = int(parts[1]) if len(parts) > 1 else None
+        for side, crest in (('home', m.get('hi')), ('away', m.get('ai'))):
+            name = m.get(side) or ''
+            if not name:
+                continue
+            t = team(name)
+            gf = hs if side == 'home' else as_
+            ga = as_ if side == 'home' else hs
+            res = ''
+            if gf is not None and ga is not None:
+                res = 'w' if gf > ga else ('d' if gf == ga else 'l')
+            t['finished'].append({
+                'id': m.get('id') or '', 'comp': m.get('comp') or '',
+                'compName': COMPS.get(m.get('comp') or '', m.get('comp') or ''),
+                'round': m.get('round') or '', 'date': m.get('date') or '', 'time': m.get('time') or '',
+                'home': m.get('home') or '', 'away': m.get('away') or '',
+                'hi': m.get('hi') or '', 'ai': m.get('ai') or '',
+                'score': m.get('score') or '', 'side': side, 'result': res,
+            })
+            put_crest(name, crest)
+
+    for name, url in crests.items():
+        if name in teams:
+            put_crest(name, url)
+
+    # squads, from the player files we already store
+    nats = {}
+    for f in glob.glob(os.path.join(DATA, 'players', '*.json')):
+        try:
+            p = json.load(io.open(f, encoding='utf-8'))
+        except Exception:
+            continue
+        club = p.get('team') or ''
+        if not club:
+            continue
+        t = team(club)
+        t['squad'].append({'id': p.get('id') or '', 'name': p.get('name') or '',
+                           'num': p.get('num') or '', 'pos': p.get('position') or '',
+                           'img': p.get('img') or '', 'nat': p.get('nat') or '',
+                           'value': p.get('value') or ''})
+        if p.get('nat'):
+            nats.setdefault(club, {})
+            nats[club][p['nat']] = nats[club].get(p['nat'], 0) + 1
+        if p.get('crest'):
+            put_crest(club, p['crest'])
+
+    # the table: the league row, or the African group he is in
+    def table_for(name):
+        for row in (standings.get('league') or []):
+            if row.get('team') == name:
+                return {'name': COMPS['lge'], 'rows': standings.get('league') or [], 'highlight': name}
+        for comp in ('acl', 'conf'):
+            for group in (standings.get(comp) or []):
+                rows = group.get('rows') or []
+                if any(r.get('team') == name for r in rows):
+                    return {'name': COMPS[comp] + ' - مجموعة ' + str(group.get('group') or ''),
+                            'rows': rows, 'highlight': name}
+        return None
+
+    index = {}
+    os.makedirs(OUTDIR, exist_ok=True)
+    for name, t in teams.items():
+        squad = sorted(t['squad'], key=lambda p: (int(p['num']) if str(p.get('num') or '').isdigit() else 99, p['name']))
+        t['squad'] = squad
+        counts = nats.get(name) or {}
+        country = ''
+        if counts and squad:
+            top, cnt = max(counts.items(), key=lambda kv: kv[1])
+            if cnt >= max(2, int(len(squad) * 0.5)):
+                country = top
+        t['country'] = country
+        t['upcoming'].sort(key=lambda m: (m['date'], m['time']))
+        t['finished'].sort(key=lambda m: (m['date'], m['time']), reverse=True)
+        played = [m for m in t['finished'] if m['result']]
+        stats = {'p': len(played),
+                 'w': sum(1 for m in played if m['result'] == 'w'),
+                 'd': sum(1 for m in played if m['result'] == 'd'),
+                 'l': sum(1 for m in played if m['result'] == 'l')}
+        gf = ga = 0
+        for m in played:
+            parts = re.findall(r'\d+', (m.get('score') or '').replace(' ', ''))
+            if len(parts) < 2:
+                continue
+            hs, as_ = int(parts[0]), int(parts[1])
+            gf += hs if m['side'] == 'home' else as_
+            ga += as_ if m['side'] == 'home' else hs
+        stats['gf'], stats['ga'] = gf, ga
+        stats['pts'] = stats['w'] * 3 + stats['d']
+        t['stats'] = stats
+        t['table'] = table_for(name)
+        short = re.sub(r'^(ال|نادي )', '', name)
+        items = []
+        for it in news:
+            title = it.get('t') or ''
+            if name in title or (len(short) > 3 and short in title):
+                items.append({'t': title, 'u': it.get('u') or ''})
+            if len(items) >= 12:
+                break
+        t['news'] = items
+        fname = key(name) + '.json'
+        json.dump(t, io.open(os.path.join(OUTDIR, fname), 'w', encoding='utf-8'),
+                  ensure_ascii=False, separators=(',', ':'))
+        index[name] = {'c': t['crest'], 'f': fname}
+
+    body = 'window.ZTEAMS=%s;\n' % json.dumps(index, ensure_ascii=False, separators=(',', ':'))
+    old = io.open(INDEX, encoding='utf-8').read() if os.path.exists(INDEX) else ''
+    if old != body:
+        io.open(INDEX, 'w', encoding='utf-8').write(body)
+    print('team pages: %d clubs (%d with a squad, %d with fixtures)'
+          % (len(teams), sum(1 for t in teams.values() if t['squad']),
+             sum(1 for t in teams.values() if t['upcoming'] or t['finished'])))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
