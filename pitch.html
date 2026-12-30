@@ -101,7 +101,14 @@ var J='https://r.jina.ai/';
 function qs(k){var m=new RegExp('[?&]'+k+'=([^&]*)').exec(location.search);return m?decodeURIComponent(m[1].replace(/\+/g,' ')):''}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function parse(h){return new DOMParser().parseFromString(h,'text/html')}
-function get(u,html){return fetch(u,html?{headers:{'X-Return-Format':'html','X-No-Cache':'true'},cache:'no-store'}:{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.text()})}
+function withTimeout(p,ms){
+  return Promise.race([p,new Promise(function(res){setTimeout(function(){res(null)},ms)})]);
+}
+function get(u,html){
+  var req=fetch(u,html?{headers:{'X-Return-Format':'html','X-No-Cache':'true'},cache:'no-store'}:{cache:'no-store'})
+    .then(function(r){if(!r.ok)throw new Error(r.status);return r.text()});
+  return withTimeout(req,9000).then(function(t){if(t===null)throw new Error('timeout');return t});
+}
 function vals(x){if(!x)return [];if(Array.isArray(x))return x;return Object.keys(x).map(function(k){return x[k]})}
 function norm(s){return String(s||'').replace(/\s+/g,'').replace(/^نادي/,'')}
 function initials(n){var w=String(n||'').trim().split(/\s+/)[0]||'';w=w.replace(/^ال/,'')||w;return w.slice(0,2)}
@@ -291,7 +298,7 @@ function render(){
   document.getElementById('head').innerHTML=headHTML();
   document.getElementById('ctl').innerHTML=ctlHTML();
   var o=document.getElementById('out');
-  if(ERR){o.innerHTML='<div class="err">'+esc(ERR)+'</div>';return}
+  if(ERR){o.innerHTML='<div class="err">'+esc(ERR)+'</div>'+infoHTML();return}
   if(!DATA){o.innerHTML='<div class="loading">بجيب بيانات الماتش…</div>';return}
   var h='';
   if(FIN){
@@ -310,6 +317,13 @@ function view(v){CUR=v;render()}
 
 function boot(){
   var names=(H&&A)?{h:H,a:A}:null;
+  document.getElementById('head').innerHTML=headHTML();
+  document.getElementById('out').innerHTML='<div class="loading">بجيب بيانات الماتش…</div>';
+  setTimeout(function(){
+    if(DATA||ERR)return;
+    ERR='مش قادر أجيب التشكيلة دلوقتي. البيانات اللي عندي تحت، وجرب تحديث الصفحة.';
+    render();
+  },14000);
   var resolve=Promise.resolve(null);
   if(!MID&&TH){
     resolve=get(J+'https://www.ysscores.com/ar/team/'+TH+'/x',true).then(function(t){return teamInfo(parse(t),names)}).catch(function(){return null});
