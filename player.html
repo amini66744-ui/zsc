@@ -131,12 +131,11 @@ function shareP(){
   toast(u);
 }
 function heroHTML(p){
-  var big=p.body||p.img||'';
+  var big=p.body_local||'';
   var h='<section class="phero">';
-  if(p.crest && !p.body)h+='<img class="pmark" src="'+esc0(p.crest)+'" alt="">';
-  if(!p.body && p.img)h+='<div class="pglow"></div>';
-  if(big)h+='<img class="pbig'+(p.body?'':' head')+'" src="'+esc0(big)+'" alt="" onerror="this.style.display=\'none\'">';
-  else h+='<div class="phph">'+esc0(initials0(p.name))+'</div>';
+  if(p.crest && !big)h+='<img class="pmark" src="'+esc0(p.crest)+'" alt="">';
+  if(!big && p.img)h+='<div class="pglow"></div>';
+  if(big)h+='<img class="pbig" src="'+esc0(big)+'" alt="" onerror="this.style.display=\'none\'">';
   h+='<div class="phbar"><button class="phb" onclick="goBack()" aria-label="رجوع">'+IC_BACK+'</button>'
     +'<button class="phb" onclick="shareP()" aria-label="مشاركة">'+IC_SHARE+'</button></div>';
   var row='';
@@ -148,7 +147,7 @@ function heroHTML(p){
     +'<h1 class="pname">'+esc0(p.name||'')+'</h1>'
     +(p.team?'<div class="pteam">'+esc0(p.team)+'</div>':'')
     +(p.value?'<div class="pval">القيمة السوقية: '+esc0(p.value)+'</div>':'')
-    +(p.body?'<div class="pcredit">صورة اللاعب: يلاكورة</div>':'')
+    +(big?'<div class="pcredit">صورة اللاعب: يلاكورة</div>':'')
     +'</div></section>';
   return h;
 }
