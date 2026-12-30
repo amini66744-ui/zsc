@@ -960,6 +960,45 @@ function applyLivescore(){
   else if(r.live)S.phase='live';
   return true;
 }
+/* statistics from livescore: the rows the old source never had (corners, cards, xG) as well as
+   the ones it did. Kept for thirty seconds per match so the twelve-second tick does not ask
+   again for the same numbers. */
+var LSSTAT={eid:'',at:0,rows:null};
+function applyLsStats(){
+  var m=(window.ZSC_SRC&&ZSC_SRC.map)?ZSC_SRC.map():null;
+  var pair=m&&m[String(S.mid)];
+  if(!pair||!pair.eid)return Promise.resolve(false);
+  if(LSSTAT.eid===pair.eid&&Date.now()-LSSTAT.at<30000){
+    if(LSSTAT.rows)S.stats=LSSTAT.rows;
+    return Promise.resolve(true);
+  }
+  var url='https://r.jina.ai/https://prod-public-api.livescore.com/v1/api/app/statistics/soccer/'+pair.eid+'?locale=ar';
+  return fetch(url,{cache:'no-store',headers:{'X-Return-Format':'text'}})
+    .then(function(r){if(!r.ok)throw new Error('http '+r.status);return r.text()})
+    .then(function(t){
+      var d=JSON.parse(t), st=(d&&d.Stat)||[];
+      if(st.length<2)throw new Error('no stats');
+      var a=st[0], b=st[1], rows={};
+      function put(label,ka,kb,unit){
+        var x=a[ka], y=b[kb];
+        if(x==null&&y==null)return;
+        rows[label]=[(x==null?'-':x)+(unit||''),(y==null?'-':y)+(unit||'')];
+      }
+      put('الاستحواذ','Pss','Pss','%');
+      put('التسديدات','Ths','Ths');
+      put('على المرمى','Shon','Shon');
+      put('خارج المرمى','Shof','Shof');
+      put('الركنيات','Crs','Crs');
+      put('الأخطاء','Fls','Fls');
+      put('التسلل','Ofs','Ofs');
+      put('البطاقات الصفراء','Ycs','Ycs');
+      put('البطاقات الحمراء','Rcs','Rcs');
+      put('xG','Xg','Xg');
+      LSSTAT={eid:pair.eid,at:Date.now(),rows:rows};
+      S.stats=rows;
+      return true;
+    }).catch(function(){return false});
+}
 function tickLive(){
   /* One rhythm for the whole page: the file and the source page are read together, both are
      applied, and the page is painted once with one timestamp. Nothing on this screen has a
@@ -970,6 +1009,8 @@ function tickLive(){
   var c=(window.ZSC_SRC&&ZSC_SRC.poll)?ZSC_SRC.poll().catch(function(){return false}):Promise.resolve(false);
   return Promise.all([a,b,c]).then(function(){
     applyLivescore();
+    return applyLsStats();
+  }).then(function(){
     S.stamp=stamp;
     try{render()}catch(e){}
     return true;
