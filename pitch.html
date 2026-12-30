@@ -1205,7 +1205,11 @@ function fillFromFixture(){
   }).catch(function(){return false});
 }
 function boot(){
-  if(window.ZSC_SRC&&ZSC_SRC.loadMap)ZSC_SRC.loadMap();
+  /* the poll the list uses runs before the first paint, so the header never starts from an
+     older record and then jumps forward when the poll lands */
+  if(window.ZSC_SRC&&ZSC_SRC.loadMap){
+    ZSC_SRC.loadMap().then(function(){return ZSC_SRC.poll()}).then(function(){try{applyLivescore();render()}catch(e){}}).catch(function(){});
+  }
   fillFromFixture().then(function(changed){
     if(changed)try{render()}catch(e){}
     loadStaticAux().then(boot2);
