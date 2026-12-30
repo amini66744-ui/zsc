@@ -60,13 +60,20 @@ def _cache_key(path):
     return os.path.join(CACHE_DIR, hashlib.md5(path.encode()).hexdigest()[:16])
 
 
-def get(path, tries=3):
+def get(path, tries=3, timeout=40):
     """Source page, cached on disk for the paths that are re-read across a run.
 
     Team pages carry the full fixture run and change slowly; a match page is only worth
     re-reading when the match is near. The cache is what keeps a refresh inside one go.
     """
-    ttl = 6 * 3600 if path.startswith('team/') else (900 if path.startswith('match/') else 0)
+    if path.startswith('team/'):
+        ttl = 6 * 3600
+    elif path.startswith('match/'):
+        ttl = 900
+    elif path.startswith('player/'):
+        ttl = 24 * 3600
+    else:
+        ttl = 0
     key = None
     if ttl:
         key = _cache_key(path)
@@ -78,7 +85,7 @@ def get(path, tries=3):
     url = ('https://www-ysscores-com.translate.goog/ar/' + path +
            '?_x_tr_sl=ar&_x_tr_tl=en&_x_tr_hl=en&cb=%d' % int(time.time() * 1000))
     for i in range(tries):
-        r = subprocess.run(['curl', '-s', '-L', '-m', '40', url], capture_output=True, text=True)
+        r = subprocess.run(['curl', '-s', '-L', '-m', str(timeout), url], capture_output=True, text=True)
         if r.stdout and len(r.stdout) > 20000:
             if key:
                 try:
@@ -249,6 +256,13 @@ def details(mid):
         evs.append({'min': at('min'), 'name': at('player_a'), 'sub': at('player_s'),
                     'en': at('event_name'), 'side': ('a' if 'for-team-a' in cls else 'b')})
     o['events'] = evs
+    stats = {}
+    for m in re.finditer(r'class="stats-text-item[^"]*">\s*<span>([^<]*)</span>\s*<span class="title">([^<]*)</span>\s*<span>([^<]*)</span>', h):
+        a, title, b = clean(m.group(1)), clean(m.group(2)), clean(m.group(3))
+        if title and (a or b):
+            stats[title] = [a, b]
+    if stats:
+        o['stats'] = stats
     mr = re.search(r'class="main-result[^"]*">(.*?)</div>', h, re.S)
     if mr:
         blk = mr.group(1)
@@ -559,6 +573,167 @@ def build_lastxi():
     print('last XI stored for %d teams' % len(best))
 
 
+
+PLAYERS_DIR = os.path.join(DATA, 'players')
+
+
+def player_profile(pid):
+    """The source's own player page: photo, number, position, team and the season numbers
+    it publishes. Nothing invented; a field it does not publish stays absent."""
+    h = get('player/%s/x' % pid, tries=1, timeout=15)
+    if not h:
+        return None
+    o = {'id': str(pid)}
+    m = re.search(r'class="player-page-heading">([^<]*)<', h)
+    if m:
+        o['name'] = clean(m.group(1))
+    m = re.search(r'class="player-img">\s*<img src="([^"]+)"', h)
+    if m:
+        o['img'] = m.group(1)
+    m = re.search(r'class="player-number-item">\s*<a[^>]*>\s*<img title="([^"]*)"[^>]*>\s*</a>\s*<span>(\d+)</span>', h, re.S)
+    if m:
+        o['team'], o['num'] = clean(m.group(1)), m.group(2)
+    m = re.search(r'class="player-subline">([^<]*)<', h)
+    if m:
+        o['sub'] = clean(m.group(1))
+    for mm in re.finditer(r'class="player-info-item[^"]*">\s*<span>(.*?)</span>\s*<p>([^<]*)</p>', h, re.S):
+        val, key = clean(mm.group(1)), clean(mm.group(2))
+        if 'المركز' in key:
+            o['position'] = val
+        elif 'العمر' in key:
+            o['age'] = val
+        elif 'الطول' in key:
+            o['height'] = val
+        elif 'الوزن' in key:
+            o['weight'] = val
+        elif 'القدم' in key:
+            o['foot'] = val
+        elif 'القيمة' in key:
+            o['value'] = val
+    m = re.search(r'class="player-summary-text">(.*?)</p>', h, re.S)
+    if m:
+        t = clean(m.group(1))
+        for key, pat in (('apps', r'المشاركات:\s*(\d+)'), ('goals', r'الأهداف:\s*(\d+)'),
+                         ('assists', r'التمريرات الحاسمة:\s*(\d+)'),
+                         ('comps_count', r'البطولات المسجّلة:\s*(\d+)')):
+            mm = re.search(pat, t)
+            if mm:
+                o[key] = mm.group(1)
+    y = r = 0
+    have = False
+    for mm in re.finditer(r'class="general-stats-item[^"]*"[^>]*>(.*?)<div class="title">([^<]*)</div>', h, re.S):
+        blk, title = mm.group(1), clean(mm.group(2))
+        v = re.search(r'<span>(\d+)</span>', blk)
+        if not v:
+            continue
+        if 'صفراء' in title:
+            y += int(v.group(1))
+            have = True
+        elif 'حمراء' in title:
+            r += int(v.group(1))
+            have = True
+    if have:
+        o['yellow'], o['red'] = str(y), str(r)
+    o['link'] = 'https://www.ysscores.com/ar/player/%s/x' % pid
+    o['fetched'] = datetime.datetime.now(CAIRO).strftime('%Y-%m-%dT%H:%M:%S+02:00')
+    return o if o.get('name') else None
+
+
+def build_players(limit=120):
+    """One small file per player, from the ids already in the stored lineups."""
+    os.makedirs(PLAYERS_DIR, exist_ok=True)
+    have = {}
+    for fn in os.listdir(PLAYERS_DIR):
+        if fn.endswith('.json'):
+            have[fn[:-5]] = os.path.getmtime(os.path.join(PLAYERS_DIR, fn))
+    want = {}
+    d = os.path.join(DATA, 'lineups')
+    if os.path.isdir(d):
+        for fn in sorted(os.listdir(d)):
+            if not fn.endswith('.json'):
+                continue
+            try:
+                lu = json.load(open(os.path.join(d, fn), encoding='utf-8'))
+            except Exception:
+                continue
+            for tid, team in (lu.get('lineup') or {}).items():
+                if not isinstance(team, dict):
+                    continue
+                for g in ('G', 'D', 'M', 'F', 'S'):
+                    grp = team.get(g) or {}
+                    items = list(grp.items()) if isinstance(grp, dict) else list(enumerate(grp or []))
+                    for _, row in items:
+                        pl = (row or {}).get('player') or {}
+                        pid = pl.get('row_id')
+                        if pid:
+                            want[str(pid)] = 1
+    # Baseline for every player the app can reach, built only from data we already hold, so a
+    # player page always opens; the source page then fills the season numbers in over time.
+    base = {}
+    if os.path.isdir(d):
+        for fn in sorted(os.listdir(d)):
+            if not fn.endswith('.json'):
+                continue
+            try:
+                lu = json.load(open(os.path.join(d, fn), encoding='utf-8'))
+            except Exception:
+                continue
+            for tid, team in (lu.get('lineup') or {}).items():
+                if not isinstance(team, dict):
+                    continue
+                for g in ('G', 'D', 'M', 'F', 'S'):
+                    grp = team.get(g) or {}
+                    items = list(grp.items()) if isinstance(grp, dict) else list(enumerate(grp or []))
+                    for _, row in items:
+                        pl = (row or {}).get('player') or {}
+                        pid = pl.get('row_id')
+                        if not pid or not pl.get('title'):
+                            continue
+                        base[str(pid)] = {'id': str(pid), 'name': pl.get('title') or '',
+                                          'num': str(pl.get('player_number') or ''),
+                                          'position': pl.get('position') or '',
+                                          'img': pl.get('image') or '',
+                                          'team': (pl.get('team') or {}).get('title') or '',
+                                          'link': pl.get('link') or ''}
+    for pid, rec in base.items():
+        path = os.path.join(PLAYERS_DIR, '%s.json' % pid)
+        if os.path.exists(path):
+            try:
+                cur = json.load(open(path, encoding='utf-8'))
+            except Exception:
+                cur = {}
+            changed = False
+            for k, v in rec.items():
+                if v and not cur.get(k):
+                    cur[k] = v
+                    changed = True
+            if changed:
+                json.dump(cur, open(path, 'w'), ensure_ascii=False, indent=0)
+        else:
+            json.dump(rec, open(path, 'w'), ensure_ascii=False, indent=0)
+    print('player pages on disk', len([f for f in os.listdir(PLAYERS_DIR) if f.endswith('.json')]))
+    todo = []
+    for pid in base:
+        path = os.path.join(PLAYERS_DIR, '%s.json' % pid)
+        try:
+            cur = json.load(open(path, encoding='utf-8'))
+        except Exception:
+            cur = {}
+        if cur.get('apps') is not None or cur.get('fetched'):
+            continue
+        todo.append(pid)
+    todo = todo[:limit]
+    got = 0
+    if todo:
+        with ThreadPoolExecutor(max_workers=6) as ex:
+            for pid, prof in zip(todo, ex.map(player_profile, todo)):
+                if prof:
+                    json.dump(prof, open(os.path.join(PLAYERS_DIR, '%s.json' % pid), 'w'),
+                              ensure_ascii=False, indent=0)
+                    got += 1
+    print('players stored %d (new %d)' % (len(have) + got, got))
+
+
 def main():
     os.makedirs(DATA, exist_ok=True)
     fixtures = []
@@ -726,6 +901,7 @@ def main():
     try:
         build_lineups(fixtures, det)
         build_lastxi()
+        build_players()
     except Exception as e:
         print('lineups skipped:', e)
     print('upcoming', len(up), 'results', len(res), 'league rows', len(st['league']),

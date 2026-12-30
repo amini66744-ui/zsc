@@ -348,7 +348,7 @@ function parseLineup(txt){
       arr.sort(function(a,b){return (a.formation_position||0)-(b.formation_position||0)});
       lines.push(arr.map(function(p){
         var pl=(p&&p.player)||p||{};
-        return {n:pl.player_number||pl.number||'',name:pl.title||pl.name||'',img:pl.image||'',pos:pl.position||'',cap:!!(p&&p.captain)};
+        return {id:pl.row_id||'',n:pl.player_number||pl.number||'',name:pl.title||pl.name||'',img:pl.image||'',pos:pl.position||'',cap:!!(p&&p.captain)};
       }));
     }
     out.teams[tid]={lines:lines,title:teamTitle(t)};
@@ -358,14 +358,14 @@ function parseLineup(txt){
     out.inj[k2]=vals(inj[k2]).map(function(x){
       var p=(x&&x.player)||{};
       var det=vals(x&&x.injury||[]).map(function(q){return (q&&q.label?q.label+': ':'')+(q&&q.value?q.value:'')}).filter(function(z){return z}).join(' · ');
-      return {name:p.title||'',img:p.image||'',type:(x&&x.type_name)||'',detail:det};
+      return {id:p.row_id||'',name:p.title||'',img:p.image||'',type:(x&&x.type_name)||'',detail:det};
     });
   }
   var sb=d.substitutions||{};
   for(var k3 in sb){
     out.subs[k3]=vals((sb[k3]||{}).sub||[]).map(function(x){
       var p=(x&&x.player)||{};
-      return {name:p.title||'',img:p.image||'',n:p.player_number||'',pos:p.position||'',on:!!(x&&x.substitute_time)};
+      return {id:p.row_id||'',name:p.title||'',img:p.image||'',n:p.player_number||'',pos:p.position||'',on:!!(x&&x.substitute_time)};
     });
   }
   return out;
@@ -615,6 +615,20 @@ function stadiumPhoto(){
   return '';
 }
 function row(k,v){return v?'<div class="kv"><span class="k">'+esc(k)+'</span><span class="v">'+esc(v)+'</span></div>':''}
+function statsHTML(){
+  var st=S.stats||{}, keys=Object.keys(st);
+  if(!keys.length)return '<div class="card"><h2>إحصائيات الماتش</h2><div class="note" style="margin:0">المصدر ما نشرش إحصائيات الماتش ده لسه.</div></div>';
+  var h='<div class="card"><h2>إحصائيات الماتش</h2>';
+  for(var i=0;i<keys.length;i++){
+    var v=st[keys[i]]||[];
+    h+='<div style="display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--stroke)">'
+      +'<span style="width:44px;font-weight:800;font-variant-numeric:tabular-nums">'+esc(v[0]||'')+'</span>'
+      +'<span style="flex:1;text-align:center;font-size:12px;color:var(--muted)">'+esc(keys[i])+'</span>'
+      +'<span style="width:44px;text-align:left;font-weight:800;font-variant-numeric:tabular-nums">'+esc(v[1]||'')+'</span></div>';
+  }
+  h+='<div class="note" style="margin:8px 0 0">اليمين '+esc(A)+' · الشمال '+esc(H)+'</div></div>';
+  return h;
+}
 function detailsHTML(){
   if(!S.venue&&PST)S.venue=PST;
   var h='<div class="card"><h2>التفاصيل</h2>'+stadiumPhoto();
@@ -633,13 +647,14 @@ function detailsHTML(){
     h+='<div class="note">القناة الناقلة والمعلق والحكم لسه المصدر ما نشرهمش للمباراة دي.</div>';
   else if(!seen.ch||!seen.cm)
     h+='<div class="note">'+(seen.ch?'':'القناة الناقلة ')+(seen.ch||seen.cm?'و':'')+(seen.cm?'':'المعلق ')+'لسه المصدر ما نشرهاش.</div>';
-  return h+'</div>';
+  return h+'</div>'+statsHTML();
 }
 function playerCell(p){
   var img=p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.display=\'none\';this.nextElementSibling&&(this.nextElementSibling.style.display=\'flex\')">'
                 +'<span class="noimg" style="display:none">'+esc(p.n||initials(p.name))+'</span>'
               :'<span class="noimg">'+esc(p.n||initials(p.name))+'</span>';
-  return '<div class="p">'+(p.n?'<span class="n">'+esc(p.n)+'</span>':'')+(p.cap?'<span class="cap">C</span>':'')
+  var go=p.id?(' onclick="location.href=\'player.html?id='+encodeURIComponent(p.id)+'\'"'):'';
+  return '<div class="p"'+go+'>'+(p.n?'<span class="n">'+esc(p.n)+'</span>':'')+(p.cap?'<span class="cap">C</span>':'')
     +img+'<b>'+esc(p.name)+'</b>'+(p.pos?'<em>'+esc(p.pos)+'</em>':'')+'</div>';
 }
 function pitchHTML(side){
@@ -663,7 +678,8 @@ function benchHTML(side){
   var h='<div class="card"><h2>الاحتياطي</h2>';
   for(var i=0;i<arr.length;i++){
     var p=arr[i];
-    h+='<div class="abs">'+(p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="noimg">'+esc(initials(p.name))+'</span>')
+    var gb=p.id?(' onclick="location.href=\'player.html?id='+encodeURIComponent(p.id)+'\'"'):'';
+    h+='<div class="abs"'+gb+'>'+(p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="noimg">'+esc(initials(p.name))+'</span>')
       +'<span><b>'+esc(p.name)+'</b><em>'+esc((p.n?p.n+' · ':'')+(p.pos||''))+'</em></span>'
       +(p.on?'<span class="ty">دخل</span>':'')+'</div>';
   }
@@ -675,7 +691,8 @@ function absentHTML(side){
   var h='<div class="card"><h2>الغيابات</h2>';
   for(var i=0;i<arr.length;i++){
     var p=arr[i];
-    h+='<div class="abs">'+(p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="noimg">'+esc(initials(p.name))+'</span>')
+    var ga=p.id?(' onclick="location.href=\'player.html?id='+encodeURIComponent(p.id)+'\'"'):'';
+    h+='<div class="abs"'+ga+'>'+(p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="noimg">'+esc(initials(p.name))+'</span>')
       +'<span><b>'+esc(p.name)+'</b>'+(p.detail?'<em>'+esc(p.detail)+'</em>':'')+'</span>'
       +(p.type?'<span class="ty">'+esc(p.type)+'</span>':'')+'</div>';
   }
@@ -769,6 +786,7 @@ function staticDetails(){
     else if(e.state==='live')S.phase='live';
     else if(S.phase!=='ft')S.phase='pre';
     if(e.score)S.score=e.score;
+    if(e.stats&&typeof e.stats==='object')S.stats=e.stats;
     if(e.events&&e.events.length&&window.ZSCEV){
       try{S.items=ZSCEV.fromData(e.events);S.events=ZSCEV.listHTML(S.items);}catch(x){}
     }
@@ -788,6 +806,7 @@ function liveStatic(){
     if(!e){S.liveFail=0;return false}
     S.liveFail=0;
     if(e.score)S.score=e.score;
+    if(e.stats&&Object.keys(e.stats).length)S.stats=e.stats;
     if(S.phase!=='ft'){
       if(e.state==='finished')S.phase='ft';
       else if(e.state==='live')S.phase='live';

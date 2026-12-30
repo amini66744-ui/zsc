@@ -65,6 +65,14 @@
     return items;
   }
 
+  /* a player named in an event opens his page */
+  document.addEventListener('click', function(e){
+    var el = e.target && e.target.closest ? e.target.closest('[data-p]') : null;
+    if (!el) return;
+    var n = el.getAttribute('data-p');
+    if (n) location.href = 'player.html?n=' + encodeURIComponent(n);
+  });
+
   function listHTML(items){
     var h = '';
     for (var i=0; i<items.length; i++){
@@ -74,7 +82,7 @@
       if (it.sub) line += '<span class="sub"> · خرج '+esc(it.sub)+'</span>';
       if (!/هدف|بطاقة|تبديل|استبدال/.test(it.en)) line += '<span class="sub"> · '+esc(it.en)+'</span>';
       else if (/ملغي|عكسي|ضائع/.test(it.en)) line += '<span class="sub"> · '+esc(it.en)+'</span>';
-      h += '<div class="ev"><span class="m">'+esc(it.min)+"&#39;"+'</span><i class="bdg '+it.kk.c+'">'+it.kk.t+'</i><span class="t '+(it.side==='a'?'side-a':'')+'">'+line+'</span></div>';
+      h += '<div class="ev"><span class="m">'+esc(it.min)+"&#39;"+'</span><i class="bdg '+it.kk.c+'">'+it.kk.t+'</i><span class="t '+(it.side==='a'?'side-a':'')+'" data-p="'+esc(it.name)+'">'+line+'</span></div>';
     }
     return h;
   }

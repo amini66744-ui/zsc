@@ -83,6 +83,7 @@ def main():
             'state': d.get('state') or '',
             'score': d.get('score') or '',
             'events': d.get('events') or [],
+            'stats': d.get('stats') or (old.get(mid) or {}).get('stats') or {},
             'ts': d.get('ts') or (old.get(mid) or {}).get('ts') or '',
             'updated': stamp(),
         }
