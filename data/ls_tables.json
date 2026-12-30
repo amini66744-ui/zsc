@@ -1,0 +1,361 @@
+{
+"updated": "2026-12-31T00:24:09+02:00",
+"comps": {
+"epl": {
+"name": "الدوري الإنجليزي الممتاز",
+"cid": "65",
+"table": [
+{
+"rank": 1,
+"tid": "2773",
+"name": "أرسنال",
+"played": 18,
+"won": 12,
+"drawn": 5,
+"lost": 1,
+"gf": 31,
+"ga": 16,
+"gd": 15,
+"points": 41,
+"img": "enet/9825.png"
+},
+{
+"rank": 2,
+"tid": "12633",
+"name": "مانشستر سيتي",
+"played": 18,
+"won": 10,
+"drawn": 5,
+"lost": 3,
+"gf": 34,
+"ga": 22,
+"gd": 12,
+"points": 35,
+"img": "enet/8456.png"
+},
+{
+"rank": 3,
+"tid": "2918",
+"name": "برايتون أند هوف ألبيون",
+"played": 18,
+"won": 10,
+"drawn": 4,
+"lost": 4,
+"gf": 37,
+"ga": 12,
+"gd": 25,
+"points": 34,
+"img": "enet/10204.png"
+},
+{
+"rank": 4,
+"tid": "3340",
+"name": "ليفربول",
+"played": 18,
+"won": 9,
+"drawn": 6,
+"lost": 3,
+"gf": 29,
+"ga": 19,
+"gd": 10,
+"points": 33,
+"img": "teambadge/liverpool-2024.png"
+},
+{
+"rank": 5,
+"tid": "3143",
+"name": "ليدز يونايتد",
+"played": 18,
+"won": 8,
+"drawn": 6,
+"lost": 4,
+"gf": 27,
+"ga": 14,
+"gd": 13,
+"points": 30,
+"img": "enet/8463.png"
+},
+{
+"rank": 6,
+"tid": "2865",
+"name": "برينتفورد",
+"played": 18,
+"won": 7,
+"drawn": 8,
+"lost": 3,
+"gf": 32,
+"ga": 18,
+"gd": 14,
+"points": 29,
+"img": "enet/9937.png"
+},
+{
+"rank": 7,
+"tid": "2881",
+"name": "تشيلسي",
+"played": 18,
+"won": 9,
+"drawn": 2,
+"lost": 7,
+"gf": 37,
+"ga": 30,
+"gd": 7,
+"points": 29,
+"img": "teambadge/chelsea.png"
+},
+{
+"rank": 8,
+"tid": "3863",
+"name": "أستون فيلا",
+"played": 18,
+"won": 7,
+"drawn": 7,
+"lost": 4,
+"gf": 33,
+"ga": 28,
+"gd": 5,
+"points": 28,
+"img": "teambadge/aston-villa-2024.png"
+},
+{
+"rank": 9,
+"tid": "2986",
+"name": "نيوكاسل يونايتد",
+"played": 18,
+"won": 7,
+"drawn": 5,
+"lost": 6,
+"gf": 28,
+"ga": 25,
+"gd": 3,
+"points": 26,
+"img": "teambadge/newcastle-united-2026.png"
+},
+{
+"rank": 10,
+"tid": "3928",
+"name": "بورنموث",
+"played": 18,
+"won": 7,
+"drawn": 5,
+"lost": 6,
+"gf": 24,
+"ga": 23,
+"gd": 1,
+"points": 26,
+"img": "enet/8678.png"
+},
+{
+"rank": 11,
+"tid": "2871",
+"name": "هل سيتي",
+"played": 18,
+"won": 6,
+"drawn": 7,
+"lost": 5,
+"gf": 23,
+"ga": 22,
+"gd": 1,
+"points": 25,
+"img": "enet/8667.png"
+},
+{
+"rank": 12,
+"tid": "3339",
+"name": "توتنهام هوتسبير",
+"played": 18,
+"won": 6,
+"drawn": 6,
+"lost": 6,
+"gf": 19,
+"ga": 18,
+"gd": 1,
+"points": 24,
+"img": "teambadge/tottenham-hotspur-2024.png"
+},
+{
+"rank": 13,
+"tid": "3060",
+"name": "نوتنجهام فوريست",
+"played": 18,
+"won": 4,
+"drawn": 7,
+"lost": 7,
+"gf": 19,
+"ga": 25,
+"gd": -6,
+"points": 19,
+"img": "enet/10203.png"
+},
+{
+"rank": 14,
+"tid": "2917",
+"name": "إيفرتون",
+"played": 18,
+"won": 4,
+"drawn": 7,
+"lost": 7,
+"gf": 18,
+"ga": 25,
+"gd": -7,
+"points": 19,
+"img": "enet/8668.png"
+},
+{
+"rank": 15,
+"tid": "2810",
+"name": "مانشستر يونايتيد",
+"played": 18,
+"won": 4,
+"drawn": 5,
+"lost": 9,
+"gf": 25,
+"ga": 35,
+"gd": -10,
+"points": 17,
+"img": "enet/10260.png"
+},
+{
+"rank": 16,
+"tid": "2949",
+"name": "سندرلاند",
+"played": 18,
+"won": 4,
+"drawn": 5,
+"lost": 9,
+"gf": 16,
+"ga": 27,
+"gd": -11,
+"points": 17,
+"img": "enet/8472.png"
+},
+{
+"rank": 17,
+"tid": "3039",
+"name": "كوفنتري ستي",
+"played": 18,
+"won": 5,
+"drawn": 1,
+"lost": 12,
+"gf": 19,
+"ga": 40,
+"gd": -21,
+"points": 16,
+"img": "enet/8669.png"
+},
+{
+"rank": 18,
+"tid": "2872",
+"name": "فولهام",
+"played": 18,
+"won": 2,
+"drawn": 7,
+"lost": 9,
+"gf": 16,
+"ga": 29,
+"gd": -13,
+"points": 13,
+"img": "enet/9879.png"
+},
+{
+"rank": 19,
+"tid": "2772",
+"name": "كريستال بالاس",
+"played": 18,
+"won": 3,
+"drawn": 4,
+"lost": 11,
+"gf": 23,
+"ga": 41,
+"gd": -18,
+"points": 13,
+"img": "enet/9826.png"
+},
+{
+"rank": 20,
+"tid": "2786",
+"name": "ايبسويتش تاون",
+"played": 18,
+"won": 3,
+"drawn": 4,
+"lost": 11,
+"gf": 18,
+"ga": 39,
+"gd": -21,
+"points": 13,
+"img": "enet/9902.png"
+}
+],
+"scorers": [
+{
+"rank": 1,
+"name": "إيرلينج هالاند",
+"team": "مانشستر سيتي",
+"img": "enet/8456.png",
+"stats": {
+"g": 16,
+"xG": 13.6,
+"df": 2.4
+}
+},
+{
+"rank": 2,
+"name": "دومينيك كالفرت-وين",
+"team": "ليدز يونايتد",
+"img": "enet/8463.png",
+"stats": {
+"g": 11,
+"xG": 11.2,
+"df": -0.2
+}
+},
+{
+"rank": 3,
+"name": "هارفي بارنز",
+"team": "نيوكاسل يونايتد",
+"img": "teambadge/newcastle-united-2026.png",
+"stats": {
+"g": 10,
+"xG": 6.2,
+"df": 3.8
+}
+}
+],
+"assists": [
+{
+"rank": 1,
+"name": "فيرتز، فلوريان",
+"team": "ليفربول",
+"img": "teambadge/liverpool-2024.png",
+"stats": {
+"a": 8,
+"xA": 4.8,
+"df": 3.2
+}
+},
+{
+"rank": 2,
+"name": "يوهان مانزامبي",
+"team": "أستون فيلا",
+"img": "teambadge/aston-villa-2024.png",
+"stats": {
+"a": 8,
+"xA": 2.9,
+"df": 5.1
+}
+},
+{
+"rank": 3,
+"name": "دي كويبر، ماكسيم",
+"team": "برايتون أند هوف ألبيون",
+"img": "enet/10204.png",
+"stats": {
+"a": 6,
+"xA": 3.8,
+"df": 2.2
+}
+}
+]
+}
+}
+}

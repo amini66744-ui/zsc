@@ -469,6 +469,13 @@ function setDataFrom(lu){
 
 /* ---------- standings ---------- */
 function compName(){var c='';for(var i=0;i<S.info.length;i++){if(/بطولة|مسابقة/.test(S.info[i].k)){c=S.info[i].v;break}}return c}
+function isEnglishComp(){return /إنجليزي|انجليزي|Premier/i.test(compName()||'')}
+function loadLsTables(){
+  var t=Math.floor(Date.now()/300000);
+  return fetch('data/ls_tables.json?t='+t,{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
+    S.lsTables=d||{};try{render()}catch(e){}return d;
+  }).catch(function(){return null});
+}
 function compKind(){var c=compName();if(/أبطال أفريقيا|الكونفدرالية|CAF|أفريقيا/i.test(c))return 'africa';if(/الدوري|Premier/i.test(c))return 'league';return 'cup'}
 var AR2EN_N={};
 function arEn(n){var k=nmKey(n);return AR2EN_N[k]||AR2EN[n]||''}
@@ -545,6 +552,28 @@ function standingsPane(){
     if(!g)return '<div class="card"><h2>الترتيب</h2><div class="note" style="margin:0">مفيش جدول مجموعة للفريقين دول دلوقتي.</div></div>';
     return sumHTML(g.rows)+tableHTML(g.rows,(window.ZSCLeague&&window.ZSCLeague.COMPS[key]?window.ZSCLeague.COMPS[key].name:compName())+' · مجموعة '+g.group)
       +'<div class="note">الجدول كامل في صفحة الترتيب.</div>';
+  }
+  /* an English match shows the English table, not the Egyptian one: the table belongs to the
+     competition the match is in, and it comes from livescore like the scores do */
+  if(isEnglishComp()){
+    if(!S.lsTables){loadLsTables();return '<div class="card"><h2>الترتيب</h2><div class="note" style="margin:0">بجيب جدول الدوري الإنجليزي…</div></div>'}
+    var en=(S.lsTables.comps||{}).epl||{};
+    if(!(en.table||[]).length)return '<div class="card"><h2>الترتيب</h2><div class="note" style="margin:0">المصدر ما نشرش جدول الدوري الإنجليزي دلوقتي.</div></div>';
+    var erows=(en.table||[]).map(function(r){return {rank:r.rank,team:r.name,p:r.played,w:r.won,d:r.drawn,l:r.lost,gf:r.gf,ga:r.ga,gd:r.gd,pts:r.points}});
+    var h='<div class="card"><h2>ترتيب الدوري الإنجليزي</h2>'+tableHTML(erows,'')+'</div>';
+    if((en.scorers||[]).length){
+      h+='<div class="card"><h2>هدافي الدوري الإنجليزي</h2>';
+      for(var i=0;i<en.scorers.length;i++){
+        var g0=en.scorers[i];
+        h+='<div style="display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--stroke)">'
+          +'<span style="width:20px;font-weight:800;color:var(--muted)">'+(g0.rank||i+1)+'</span>'
+          +'<span style="flex:1;font-weight:700">'+esc(g0.name||'')+'</span>'
+          +'<span style="color:var(--muted);font-size:11.5px">'+esc(g0.team||'')+'</span>'
+          +'<span style="font-weight:800;font-variant-numeric:tabular-nums">'+esc((g0.stats||{}).g||'')+'</span></div>';
+      }
+      h+='</div>';
+    }
+    return h;
   }
   var rows=(S.league&&S.league.length)?S.league:((window.SNAPSHOT&&window.SNAPSHOT.standings)||[]);
   if(!rows.length)return '<div class="card"><h2>الترتيب</h2><div class="note" style="margin:0">بجيب جدول الدوري…</div></div>';

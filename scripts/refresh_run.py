@@ -72,6 +72,12 @@ def main():
     if comps.returncode != 0:
         print('competition pages failed (exit %d); keeping the previous ones' % comps.returncode)
 
+    # league tables and top scorers from livescore, so the table is never a day old
+    tables = subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'build_ls_tables.py')],
+                            cwd=ROOT)
+    if tables.returncode != 0:
+        print('livescore tables failed (exit %d); keeping the previous ones' % tables.returncode)
+
     changed = subprocess.run(['git', 'status', '--porcelain', '--', 'data'],
                              cwd=ROOT, capture_output=True, text=True).stdout.strip()
     if not changed:
