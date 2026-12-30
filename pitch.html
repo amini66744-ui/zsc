@@ -142,6 +142,18 @@ html.theme-dark .back{background:#fff;color:#1a1a1a;border:0}
    top of its header clear of the notch and the status icons */
 body{padding-top:env(safe-area-inset-top,0px)}
 .top{top:env(safe-area-inset-top,0px)}
+
+/* the match header: names over the crests, the score around a round clock, the phase below */
+.scline{display:flex;align-items:center;justify-content:center;gap:12px}
+.scline .snum{font-size:26px;font-weight:800;color:var(--text);font-variant-numeric:tabular-nums;min-width:16px;text-align:center}
+.scline .cclock{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:var(--red);color:#fff;font-size:12px;font-weight:800;font-variant-numeric:tabular-nums;padding:0 2px;text-align:center;line-height:1.1}
+.scline .cclock.ft{font-size:10px;background:#3a1f24;color:#ffc2cb}
+.scline .kick{font-size:20px;font-weight:800;color:#8c0d22;background:#f7ebee;border-radius:10px;padding:5px 14px}
+html.theme-dark .scline .kick{background:#3a1f24;color:#ffc2cb}
+.head .phase{font-size:11px;color:var(--muted);margin-top:5px}
+.teams .t b{order:0}
+.teams .t img,.teams .t .mono{order:1}
 </style>
 <script src="zsc-back.js?v=1"></script>
 </head>
@@ -638,17 +650,28 @@ function staticLineup(mid){
   return fetch('data/lineups/'+encodeURIComponent(mid)+'.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null});
 }
 function headHTML(){
+  /* the header follows his reference: the name above the crest on each side, the score either
+     side of a round clock, and the phase in words underneath */
+  var sc=String(S.score||'').split('-'), hs=(sc[0]||'').trim(), as_=(sc[1]||'').trim();
+  var startedNow=(S.phase==='live'||S.phase==='ht'||S.phase==='ft');
   var mid='';
-  if(S.phase==='live')mid='<span class="lv"><i></i> مباشر</span><div class="clock" id="clock">'+esc(clockText())+'</div>';
-  else if(S.phase==='ht')mid='<span class="lv"><i></i> مباشر</span><div class="clock">بين الشوطين</div>';
-  else if(S.phase==='ft')mid='<div class="clock" style="font-size:13px">انتهت المباراة</div>';
-  if(S.score&&(S.phase==='live'||S.phase==='ht'||S.phase==='ft'))mid='<div class="sc">'+esc(S.score)+'</div>'+mid;
-  var when=S.kickText||WHEN;
-  if(when)mid+='<div class="when">'+esc(when)+'</div>';
+  if(startedNow&&hs&&as_){
+    var clockInner=(S.phase==='live')?('<div class="cclock" id="clock">'+esc(clockText())+'</div>')
+      :(S.phase==='ht'?'<div class="cclock">بين الشوطين</div>'
+      :'<div class="cclock ft">انتهت</div>');
+    mid='<div class="scline"><span class="snum">'+esc(hs)+'</span>'+clockInner+'<span class="snum">'+esc(as_)+'</span></div>';
+    if(S.phase==='live')mid+='<div class="phase">'+esc(S.livePhase||'الشوط الأول')+'</div>';
+    else if(S.phase==='ht')mid+='<div class="phase">بين الشوطين</div>';
+    else if(S.phase==='ft')mid+='<div class="phase">انتهت المباراة</div>';
+  }else{
+    var when0=S.kickText||WHEN;
+    mid='<div class="scline"><span class="kick">'+esc(tf(PKT)||'')+'</span></div>';
+    if(when0)mid+='<div class="phase">'+esc(when0)+'</div>';
+  }
   return '<div class="teams">'
-    +'<div class="t">'+crest(CH,H)+'<b>'+esc(H)+'</b></div>'
+    +'<div class="t"><b>'+esc(H)+'</b>'+crest(CH,H)+'</div>'
     +'<div class="mid">'+mid+'</div>'
-    +'<div class="t">'+crest(CA,A)+'<b>'+esc(A)+'</b></div>'
+    +'<div class="t"><b>'+esc(A)+'</b>'+crest(CA,A)+'</div>'
     +'</div>'
     +(S.venue?'<div class="venue">'+esc(S.venue)+'</div>':'');
 }
