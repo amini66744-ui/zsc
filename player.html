@@ -228,6 +228,12 @@ function fullHTML(p){
   if(p.sub)h+='<div class="card"><div class="note" style="text-align:right">'+esc0(p.sub)+'</div></div>';
   return h;
 }
+if(!PID && (PN||PNUM)){
+  /* a player we have no stored id for: still open his page from what the lineup carried */
+  var appEl0=document.getElementById('app');
+  appEl0.innerHTML=heroHTML({name:PN,num:PNUM,position:PPOS,team:PTEAM,img:PIMG})
+    +'<div class="scard"><div class="shdr">إحصائيات</div><div class="sempty">أرقام اللاعب لسه ما نزلتش من المصدر. بياناته الأساسية فوق، وهتتضاف أول ما تتنزل.</div></div>';
+}
 if(PID){
   var appEl=document.getElementById('app');
   /* paint immediately from the link, no waiting */

@@ -653,7 +653,7 @@ function playerCell(p){
   var img=p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.display=\'none\';this.nextElementSibling&&(this.nextElementSibling.style.display=\'flex\')">'
                 +'<span class="noimg" style="display:none">'+esc(p.n||initials(p.name))+'</span>'
               :'<span class="noimg">'+esc(p.n||initials(p.name))+'</span>';
-  var go=p.id?(' onclick="location.href=\'player.html?id='+encodeURIComponent(p.id)+'&n='+encodeURIComponent(p.name||'')+'&num='+encodeURIComponent(p.n||'')+'&pos='+encodeURIComponent(p.pos||'')+'&img='+encodeURIComponent(p.img||'')+'&t='+encodeURIComponent(H)+'\'"'):'';
+  var go=(' onclick="location.href=\'player.html?'+(p.id?('id='+encodeURIComponent(p.id)+'&'):'')+'n='+encodeURIComponent(p.name||'')+'&num='+encodeURIComponent(p.n||'')+'&pos='+encodeURIComponent(p.pos||'')+'&img='+encodeURIComponent(p.img||'')+'"');
   return '<div class="p"'+go+'>'+(p.n?'<span class="n">'+esc(p.n)+'</span>':'')+(p.cap?'<span class="cap">C</span>':'')
     +img+'<b>'+esc(p.name)+'</b>'+(p.pos?'<em>'+esc(p.pos)+'</em>':'')+'</div>';
 }
@@ -678,7 +678,7 @@ function benchHTML(side){
   var h='<div class="card"><h2>الاحتياطي</h2>';
   for(var i=0;i<arr.length;i++){
     var p=arr[i];
-    var gb=p.id?(' onclick="location.href=\'player.html?id='+encodeURIComponent(p.id)+'&n='+encodeURIComponent(p.name||'')+'&num='+encodeURIComponent(p.n||'')+'&pos='+encodeURIComponent(p.pos||'')+'&img='+encodeURIComponent(p.img||'')+'&t='+encodeURIComponent(H)+'\'"'):'';
+    var gb=(' onclick="location.href=\'player.html?'+(p.id?('id='+encodeURIComponent(p.id)+'&'):'')+'n='+encodeURIComponent(p.name||'')+'&num='+encodeURIComponent(p.n||'')+'&pos='+encodeURIComponent(p.pos||'')+'&img='+encodeURIComponent(p.img||'')+'"');
     h+='<div class="abs"'+gb+'>'+(p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="noimg">'+esc(initials(p.name))+'</span>')
       +'<span><b>'+esc(p.name)+'</b><em>'+esc((p.n?p.n+' · ':'')+(p.pos||''))+'</em></span>'
       +(p.on?'<span class="ty">دخل</span>':'')+'</div>';
@@ -691,7 +691,7 @@ function absentHTML(side){
   var h='<div class="card"><h2>الغيابات</h2>';
   for(var i=0;i<arr.length;i++){
     var p=arr[i];
-    var ga=p.id?(' onclick="location.href=\'player.html?id='+encodeURIComponent(p.id)+'&n='+encodeURIComponent(p.name||'')+'&num='+encodeURIComponent(p.n||'')+'&pos='+encodeURIComponent(p.pos||'')+'&img='+encodeURIComponent(p.img||'')+'&t='+encodeURIComponent(H)+'\'"'):'';
+    var ga=(' onclick="location.href=\'player.html?'+(p.id?('id='+encodeURIComponent(p.id)+'&'):'')+'n='+encodeURIComponent(p.name||'')+'&num='+encodeURIComponent(p.n||'')+'&pos='+encodeURIComponent(p.pos||'')+'&img='+encodeURIComponent(p.img||'')+'"');
     h+='<div class="abs"'+ga+'>'+(p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="noimg">'+esc(initials(p.name))+'</span>')
       +'<span><b>'+esc(p.name)+'</b>'+(p.detail?'<em>'+esc(p.detail)+'</em>':'')+'</span>'
       +(p.type?'<span class="ty">'+esc(p.type)+'</span>':'')+'</div>';
