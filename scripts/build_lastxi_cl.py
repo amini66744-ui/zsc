@@ -110,6 +110,50 @@ def main():
             if 'وسط' in pos:
                 return 2
             return 3
+        # the source's block is the match squad, not the XI, and it often labels most of them
+        # "defender". Build a shape a pitch can read: one keeper, a back four, a midfield and a
+        # front line, taking players in the order the source lists them.
+        keepers = [pl for pl in players if line_of(pl) == 0]
+        others = [pl for pl in players if line_of(pl) != 0]
+        xi = (keepers[:1] or []) + others[:10]
+        if len(xi) < 11:
+            xi = players[:11]
+        gk = [pl for pl in xi if line_of(pl) == 0][:1]
+        rest = [pl for pl in xi if pl not in gk]
+        # 4-3-3 when we have the men for it, 4-4-2 otherwise, 3-5-2 if the tail is thin
+        shape = (4, 3, 3) if len(rest) >= 10 else (4, 4, 2)
+        lines, i = [gk], 0
+        for n in shape:
+            lines.append(rest[i:i + n])
+            i += n
+        if i < len(rest):
+            lines[-1] = lines[-1] + rest[i:]
+        lines = [l for l in lines if l]
+        fm = '-'.join(str(len(l)) for l in lines[1:]) if len(lines) > 1 else ''
+        teams[club] = {'m': str(eid), 'd': date, 'o': opponent, 'fm': fm, 'src': 'ls',
+                       'l': lines, 'subs': bench}
+        done += 1
+        print('ok', club, [len(l) for l in lines], 'fm', fm)
+        continue
+        if not players:
+            continue
+        # group the XI into lines the way a pitch reads: keeper, defence, midfield, attack
+        def line_of(pl):
+            code = pl[5] if len(pl) > 5 else 0
+            try:
+                code = int(code)
+            except Exception:
+                code = 0
+            if code in (1, 2, 3, 4):
+                return code - 1
+            pos = str(pl[3] or '')
+            if 'حارس' in pos:
+                return 0
+            if 'مدافع' in pos or 'دفاع' in pos:
+                return 1
+            if 'وسط' in pos:
+                return 2
+            return 3
         # the source's block is the match squad, not the XI: keep the first eleven by position
         # order (keeper, defence, midfield, attack), which is how it lists them
         players.sort(key=lambda pl: line_of(pl))

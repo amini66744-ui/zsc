@@ -1264,6 +1264,21 @@ function retryLineup(){
    filled from the fixture list by match id, so the page never shows an empty name or an empty
    circle where a team should be. */
 function fillFromFixture(){
+  /* a Champions League match may arrive without crests: the competition's own fixture file has
+     them, so a CL match never falls back to two letters where a club badge belongs */
+  if(H&&A&&(!CH||!CA)){
+    fetch('data/cl_fixtures.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
+      .then(function(r){return r.json()}).then(function(d){
+        var list=(d&&d.matches)||[];
+        for(var i=0;i<list.length;i++){
+          var f=list[i];
+          if(nk(f.home)===nk(H)&&!CH)CH=f.hi||'';
+          if(nk(f.away)===nk(A)&&!CA)CA=f.ai||'';
+          if(CH&&CA)break;
+        }
+        if(CH||CA)try{render()}catch(e){}
+      }).catch(function(){});
+  }
   if(H&&A&&CH&&CA)return Promise.resolve(false);
   return fetch('data/matches.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(d){
     var list=(d&&d.matches)||[],f=null;
