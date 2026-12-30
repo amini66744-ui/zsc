@@ -122,7 +122,7 @@ html.theme-dark .mc .csd .mono{background:#3a1f24;color:#ffc2cb}
 .tabs.two .tab{flex:1}
 </style>
 <script src="zsc-back.js?v=1"></script>
-<script src="zsc-clock.js?v=8"></script>
+<script src="zsc-clock.js?v=9"></script>
 </head>
 <body>
 <div class="top"><div class="back" onclick="goBack()">&#8594;</div></div>
@@ -644,7 +644,22 @@ function paintLive(){
   for(var i=0;i<cards.length;i++){
     var id=cards[i].getAttribute('data-mid');
     var st=ZSC_CLOCK.state(id);
-    if(!st||!st.live)continue;
+    if(!st)continue;
+    /* the moment a poll reports the match finished the card says so, instead of waiting for
+       the next full render */
+    if(st.finished){
+      var d2=cards[i].querySelector('.cdot');
+      if(d2&&d2.textContent.trim()!=='انتهت'){d2.textContent='انتهت';d2.className='cdot sm'}
+      var p2=cards[i].querySelector('.cph');
+      if(p2&&p2.textContent.trim()!=='انتهت')p2.textContent='انتهت';
+      var n2=cards[i].querySelectorAll('.cnum');
+      if(n2.length>1){
+        if(st.hs&&n2[0].textContent!==st.hs)n2[0].textContent=st.hs;
+        if(st.as&&n2[1].textContent!==st.as)n2[1].textContent=st.as;
+      }
+      continue;
+    }
+    if(!st.live)continue;
     var dot=cards[i].querySelector('.cdot');
     var txt=st.clock||'';
     if(dot&&txt&&dot.textContent!==txt){
