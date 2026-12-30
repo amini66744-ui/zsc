@@ -645,36 +645,45 @@ def player_profile(pid):
         elif 'القيمة' in key:
             o['value'] = val
 
-    # season numbers, per competition the source lists
-    names = {}
+    # season numbers, per competition the source lists: every tile it actually publishes
+    tabs = []
     for mm in re.finditer(r'class="tab-filter-item[^"]*"[^>]*data-target="(\d+)"[^>]*>(.*?)</a>', h, re.S):
+        crest = re.search(r'<img src="([^"]+)"', mm.group(2))
         nm = re.search(r'<span>([^<]*)</span>', mm.group(2))
-        if nm:
-            names[mm.group(1)] = clean(nm.group(1))
+        tabs.append({'id': mm.group(1), 'name': clean(nm.group(1)) if nm else '',
+                     'crest': crest.group(1) if crest else ''})
     per = {}
     for mm in re.finditer(r'class="general-stats-item[^"]*"[^>]*league="(\d+)"[^>]*>(.*?)<div class="title">([^<]*)</div>', h, re.S):
         lg, blk, title = mm.group(1), mm.group(2), clean(mm.group(3))
         v = re.search(r'<span>(\d+)</span>', blk)
-        if not v:
-            continue
-        per.setdefault(lg, {})[title] = v.group(1)
-    fields = (('المشاركات', 'apps'), ('عدد الأهداف', 'goals'), ('تمريرات حاسمة', 'assists'),
-              ('بطاقة صفراء', 'yellow'), ('بطاقة حمراء', 'red'))
+        if v and title:
+            per.setdefault(lg, {})[title] = v.group(1)
+    pens = {}
+    for mm in re.finditer(r'penalties-info(.*?)(?:</div>\s*</div>\s*</div>|$)', h, re.S):
+        blk = mm.group(1)
+        sc = re.search(r'<i>(\d+)</i>\s*ضربة جزاء ناجحة', blk)
+        ms = re.search(r'<i>(\d+)</i>\s*ضربة جزاء ضائعة', blk)
+        if sc or ms:
+            lg = re.search(r'league="(\d+)"', h[max(0, mm.start() - 4000):mm.start()][::-1][:4000][::-1])
+            ids = re.findall(r'league="(\d+)"', h[max(0, mm.start() - 4000):mm.start()])
+            key = ids[-1] if ids else ''
+            pens.setdefault(key, {})['scored'] = sc.group(1) if sc else '0'
+            pens.setdefault(key, {})['missed'] = ms.group(1) if ms else '0'
     comps = []
-    for lg, d in per.items():
-        row = {'name': names.get(lg, '') or lg}
-        for k, field in fields:
-            if k in d:
-                row[field] = d[k]
-        if len(row) > 1:
+    for t in tabs:
+        d = per.get(t['id']) or {}
+        row = {'name': t['name'], 'crest': t['crest'], 'stats': d}
+        if pens.get(t['id']):
+            row['pens'] = pens[t['id']]
+        if d or row.get('pens'):
             comps.append(row)
     if comps:
         o['comps'] = comps
         tot = {}
-        for _, field in fields:
-            vals = [int(c[field]) for c in comps if c.get(field, '').isdigit()]
-            if vals:
-                tot[field] = str(sum(vals))
+        for c in comps:
+            for k, v in (c.get('stats') or {}).items():
+                if v.isdigit():
+                    tot[k] = str(int(tot.get(k, '0')) + int(v))
         o['totals'] = tot
 
     # clubs he has played for, from the transfer history
@@ -773,7 +782,8 @@ def build_players(limit=120):
             cur = json.load(open(path, encoding='utf-8'))
         except Exception:
             cur = {}
-        if cur.get('dob') and (cur.get('comps') or cur.get('fetched')):
+        cs = cur.get('comps') or []
+        if cur.get('dob') and cs and isinstance(cs[0], dict) and 'stats' in cs[0]:
             continue
         todo.append(pid)
     todo = todo[:limit]
