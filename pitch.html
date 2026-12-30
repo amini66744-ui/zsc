@@ -182,7 +182,8 @@ var VEN={'ستاد القاهرة الدولي':'cairo-international.jpg','ست�
 var AR2EN={'الزمالك':'zamalek','مولودية الجزائر':'mc alger','الإفريقي':'club africain','يانغ أفريكانز':'young africans','الأهلي':'al ahly','بيراميدز':'pyramids'};
 var LAT2AR={'pyramids':'بيراميدز','zamalek':'الزمالك','al ahly':'الأهلي','modern sport':'مودرن سبورت','ceramica':'سيراميكا كليوباترا','enppi':'الشرقية إنبي','smouha':'سموحة','el gouna':'الجونة','masry':'المصري','al masry':'المصري','zed':'زد','ittihad':'الإتحاد','talaea el gaish':'طلائع الجيش','national bank':'البنك الأهلي','petrojet':'بتروجت','qanah':'القناة','mahalla':'غزل المحلة','mokawloon':'المقاولون العرب','wadi degla':'وادي دجلة','mc alger':'مولودية الجزائر','club africain':'الإفريقي','young africans':'يانغ أفريكانز','future':'فيوتشر','ismaily':'الإسماعيلي'};
 function arName(n){var k=norm(n).toLowerCase();return LAT2AR[k]||n}
-function sameNm(a,b){return norm(arName(a))===norm(arName(b))}
+function nmKey(s){return norm(arName(s)).replace(/[أإآ]/g,'ا').replace(/[ىي]/g,'ي').replace(/ة/g,'ه').replace(/[كق]/g,'ك').replace(/[^\u0621-\u064A]/g,'')}
+function sameNm(a,b){return nmKey(a)===nmKey(b)&&nmKey(a)!==''}
 
 var S={mid:MID||'',kickMs:0,kickText:'',phase:(qs('fin')==='1'?'ft':'pre'),score:'',info:[],venue:'',
   events:'',lu:null,luConf:false,luNote:'',fallback:false,side:'home',tab:'',err:'',
@@ -393,6 +394,7 @@ function compKind(){var c=compName();if(/أبطال أفريقيا|الكونف�
 function sameTeam(a,b){
   var x=norm(a).replace(/^ال/,''),y=norm(b).replace(/^ال/,'');
   if(x===y)return true;
+  if(nmKey(a)&&nmKey(a)===nmKey(b))return true;
   var ax=AR2EN[a]||AR2EN[x]||'',by=String(b||'').toLowerCase();
   if(ax&&(by===ax||by.indexOf(ax)>-1))return true;
   var ay=AR2EN[b]||AR2EN[y]||'',bx=String(a||'').toLowerCase();
