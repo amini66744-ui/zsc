@@ -81,14 +81,14 @@ html.theme-dark .kos{color:var(--text)}
 <script>document.write('<scr'+'ipt src="standings-live.js?t='+Math.floor(Date.now()/86400000)+'"><\/scr'+'ipt>')</script>
 <script>
 try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/competition.html"+location.search);}}catch(e){}
+/* Back means one step back, never 'jump to the app's first screen'. The shell used to
+   take over here through ZSC.close(), which is why the arrow landed on the news list. */
 function goBack(){
-  try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}
   var r=document.referrer||'',h=location.host;
-  /* one step back, and never into the news feed: that is what a WebView with no
-     usable history fell through to */
-  if(r&&r.indexOf(h)>=0&&/matches\.html|competition\.html|standings\.html|pitch\.html/.test(r)){history.back();return}
+  if(r&&r.indexOf(h)>=0&&history.length>1){history.back();return}
   location.href='matches.html';
 }
+window.ZSC_BACK=goBack;   /* the shell can call this for its own toolbar arrow */
 var AR=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
 var WD=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
 var MON={january:1,february:2,march:3,april:4,may:5,june:6,july:7,august:8,september:9,october:10,november:11,december:12};

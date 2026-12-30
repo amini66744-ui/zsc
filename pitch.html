@@ -147,14 +147,14 @@ html.theme-dark{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;
 <script>document.write('<scr'+'ipt src="eventfeed.js?t='+Math.floor(Date.now()/3600000)+'"><\/scr'+'ipt>')</script>
 <script>
 try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/pitch.html"+location.search);}}catch(e){}
+/* Back means one step back, never 'jump to the app's first screen'. The shell used to
+   take over here through ZSC.close(), which is why the arrow landed on the news list. */
 function goBack(){
-  try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}
   var r=document.referrer||'',h=location.host;
-  /* one step back, and never into the news feed: that is what a WebView with no
-     usable history fell through to */
-  if(r&&r.indexOf(h)>=0&&/matches\.html|competition\.html|standings\.html|pitch\.html/.test(r)){history.back();return}
+  if(r&&r.indexOf(h)>=0&&history.length>1){history.back();return}
   location.href='matches.html';
 }
+window.ZSC_BACK=goBack;   /* the shell can call this for its own toolbar arrow */
 var J='https://r.jina.ai/';
 function qs(k){var m=new RegExp('[?&]'+k+'=([^&]*)').exec(location.search);return m?decodeURIComponent(m[1].replace(/\+/g,' ')):''}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
