@@ -340,18 +340,25 @@ function patch(doc){
   if(ev&&neu!==S.ev){S.ev=neu;ev.innerHTML='<h2>أحداث المباراة</h2>'+(neu||'<div class="phase">لسه مفيش أحداث.</div>')}
   stamp();
 }
+function hideYet(){
+  if(S.phase!=='pre')return false;
+  if(!S.kick)return true;
+  return (S.kick-Date.now())>5*60000;
+}
 function refresh(){
   if(!S.match)return Promise.resolve();
   return withTimeout(get(TEST?'match.html':MURL(S.match.id),true).catch(function(){return ''}),12000).then(function(h){
     if(!h){return}
     var doc=parse(h);
     setState(doc);
-    if(!S.built)render(S.match,doc,null);else patch(doc);
+    if(!S.built){if(hideYet())render(null,null,null);else render(S.match,doc,null)}else patch(doc);
   }).catch(function(){});
 }
 function loop(){
   clearTimeout(S.poll);
-  var ms=S.phase==='live'?30000:(S.phase==='ht'?60000:(S.phase==='pre'?120000:0));
+  var pre=120000;
+  if(S.phase==='pre'&&S.kick&&(S.kick-Date.now())<900000)pre=60000;
+  var ms=S.phase==='live'?30000:(S.phase==='ht'?60000:(S.phase==='pre'?pre:0));
   if(!ms)return;
   S.poll=setTimeout(function(){refresh().then(loop)},ms);
 }
@@ -367,6 +374,7 @@ function load(){
       try{var t=res[1]||'';var i=t.indexOf('{');if(i>=0)lu=JSON.parse(t.slice(i))}catch(e){}
       var doc=parse(res[0]||'');
       setState(doc);
+      if(hideYet()){render(null,null,null);loop();return}
       render(m,doc,lu);
       loop();
     });
