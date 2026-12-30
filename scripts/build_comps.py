@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""One page of data per competition: its fixtures and results, its table, its scorers, its news.
+
+The competition badge is the source's own championship crest, collected from the player files
+(it prints the crest of every competition a player has numbers in). A competition the source
+publishes no badge for keeps whatever marker the app already draws.
+"""
+import glob
+import io
+import json
+import os
+import re
+import sys
+from collections import Counter
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, 'data')
+OUTDIR = os.path.join(DATA, 'comps')
+INDEX = os.path.join(DATA, 'comps.js')
+
+# app key -> (name, names the source uses for the same competition)
+COMPS = [
+    ('lge', 'الدوري المصري', ['الدوري المصري']),
+    ('cup', 'كأس مصر', ['كأس مصر']),
+    ('lc', 'كأس الرابطة', ['كأس الرابطة المصرية', 'كأس الرابطة']),
+    ('acl', 'دوري أبطال أفريقيا', ['دوري أبطال أفريقيا']),
+    ('conf', 'كأس الكونفدرالية', ['كأس الكونفيدرالية', 'كأس الكونفدرالية']),
+    ('super', 'السوبر المصري', ['السوبر المصري']),
+]
+
+
+def load(name, default):
+    try:
+        return json.load(io.open(os.path.join(DATA, name), encoding='utf-8'))
+    except Exception:
+        return default
+
+
+def badges():
+    """competition name -> the source's championship crest, most common url wins."""
+    counts = {}
+    for f in glob.glob(os.path.join(DATA, 'players', '*.json')):
+        try:
+            p = json.load(io.open(f, encoding='utf-8'))
+        except Exception:
+            continue
+        for c in (p.get('comps') or []):
+            n, cr = (c.get('name') or '').strip(), c.get('crest') or ''
+            if n and cr:
+                counts.setdefault(n, Counter())[cr] += 1
+    return {n: c.most_common(1)[0][0] for n, c in counts.items()}
+
+
+def main():
+    fixtures = (load('matches.json', {}) or {}).get('matches') or []
+    results = (load('results.json', {}) or {}).get('matches') or []
+    standings = load('standings.json', {}) or {}
+    scorers = load('scorers.json', {}) or {}
+    news = (load('news.json', {}) or {}).get('items') or []
+    badge = badges()
+
+    os.makedirs(OUTDIR, exist_ok=True)
+    index = {}
+    for key, name, aliases in COMPS:
+        crest = ''
+        for a in aliases:
+            if badge.get(a):
+                crest = badge[a]
+                break
+        up = [m for m in fixtures if m.get('comp') == key]
+        fin = [m for m in results if m.get('comp') == key]
+        up.sort(key=lambda m: (m.get('date') or '', m.get('time') or ''))
+        fin.sort(key=lambda m: (m.get('date') or '', m.get('time') or ''), reverse=True)
+        table = None
+        if key == 'lge':
+            rows = standings.get('league') or []
+            if rows:
+                table = {'name': name, 'rows': rows, 'highlight': ''}
+        elif key in ('acl', 'conf'):
+            groups = standings.get(key) or []
+            if groups:
+                table = {'name': name, 'groups': groups, 'highlight': ''}
+        sc = scorers.get(key) or scorers.get('lge' if key == 'lge' else key) or []
+        items = []
+        for it in news:
+            t = it.get('t') or ''
+            if name in t or any(a in t for a in aliases):
+                items.append({'t': t, 'u': it.get('u') or ''})
+            if len(items) >= 15:
+                break
+        payload = {'key': key, 'name': name, 'crest': crest,
+                   'upcoming': up, 'finished': fin, 'table': table,
+                   'scorers': [{'player': s.get('player') or '', 'club': s.get('club') or '',
+                                'goals': s.get('goals') or '', 'img': s.get('img') or '',
+                                'id': s.get('id') or ''} for s in sc],
+                   'news': items, 'transfers': []}
+        json.dump(payload, io.open(os.path.join(OUTDIR, key + '.json'), 'w', encoding='utf-8'),
+                  ensure_ascii=False, separators=(',', ':'))
+        index[key] = {'n': name, 'c': crest, 'f': key + '.json'}
+        print('%-5s %-22s badge=%s upcoming=%d finished=%d table=%s scorers=%d'
+              % (key, name, 'yes' if crest else 'NO', len(up), len(fin), 'yes' if table else 'no', len(sc)))
+
+    body = 'window.ZCOMPS=%s;\n' % json.dumps(index, ensure_ascii=False, separators=(',', ':'))
+    old = io.open(INDEX, encoding='utf-8').read() if os.path.exists(INDEX) else ''
+    if old != body:
+        io.open(INDEX, 'w', encoding='utf-8').write(body)
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

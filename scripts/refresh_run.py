@@ -67,6 +67,11 @@ def main():
     if teams.returncode != 0:
         print('team pages failed (exit %d); keeping the previous ones' % teams.returncode)
 
+    comps = subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'build_comps.py')],
+                           cwd=ROOT)
+    if comps.returncode != 0:
+        print('competition pages failed (exit %d); keeping the previous ones' % comps.returncode)
+
     changed = subprocess.run(['git', 'status', '--porcelain', '--', 'data'],
                              cwd=ROOT, capture_output=True, text=True).stdout.strip()
     if not changed:
