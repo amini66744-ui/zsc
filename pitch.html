@@ -170,6 +170,9 @@ var ORDER=['G','D','M','F','S'];
 var H=qs('h'),A=qs('a'),CH=qs('ch'),CA=qs('ca'),MID=qs('m'),TH=qs('th'),TA=qs('ta'),WHEN=qs('d');
 var VEN={'ستاد القاهرة الدولي':'cairo-international.jpg','ستاد الجيش ببرج العرب':'borg-el-arab.jpg','ستاد برج العرب':'borg-el-arab.jpg','ستاد هيئة قناة السويس':'suez-canal-authority.jpg','استاد هيئة قناة السويس':'suez-canal-authority.jpg','ستاد السلام':'al-salam.jpg','ستاد الإسكندرية':'alexandria.jpg','ستاد الكلية الحربية':'military-academy.jpg','ستاد 30 يونيو':'30-june.jpg','ستاد بتروسبورت':'petrosport.jpg','ستاد عثمان أحمد عثمان':'osman-ahmed-osman.jpg','استاد الإسماعيلية':'ismailia.jpg','استاد أمان':'aman.jpg','ستاد الدفاع الجوي':'military-academy.jpg'};
 var AR2EN={'الزمالك':'zamalek','مولودية الجزائر':'mc alger','الإفريقي':'club africain','يانغ أفريكانز':'young africans','الأهلي':'al ahly','بيراميدز':'pyramids'};
+var LAT2AR={'pyramids':'بيراميدز','zamalek':'الزمالك','al ahly':'الأهلي','modern sport':'مودرن سبورت','ceramica':'سيراميكا كليوباترا','enppi':'الشرقية إنبي','smouha':'سموحة','el gouna':'الجونة','masry':'المصري','al masry':'المصري','zed':'زد','ittihad':'الإتحاد','talaea el gaish':'طلائع الجيش','national bank':'البنك الأهلي','petrojet':'بتروجت','qanah':'القناة','mahalla':'غزل المحلة','mokawloon':'المقاولون العرب','wadi degla':'وادي دجلة','mc alger':'مولودية الجزائر','club africain':'الإفريقي','young africans':'يانغ أفريكانز','future':'فيوتشر','ismaily':'الإسماعيلي'};
+function arName(n){var k=norm(n).toLowerCase();return LAT2AR[k]||n}
+function sameNm(a,b){return norm(arName(a))===norm(arName(b))}
 
 var S={mid:MID||'',kickMs:0,kickText:'',phase:(qs('fin')==='1'?'ft':'pre'),score:'',info:[],venue:'',
   events:'',lu:null,luConf:false,luNote:'',fallback:false,side:'home',tab:'',err:'',
@@ -341,7 +344,7 @@ function teamInfo(doc,names){
   var as=doc?doc.querySelectorAll('a[match_id]'):[];
   for(var i=0;i<as.length;i++){
     var a=as[i],hn=a.getAttribute('home_name')||'',an=a.getAttribute('away_name')||'';
-    if(names&&!((hn===names.h&&an===names.a)||(hn===names.a&&an===names.h)))continue;
+    if(names&&!((sameNm(hn,names.h)&&sameNm(an,names.a))||(sameNm(hn,names.a)&&sameNm(an,names.h))))continue;
     var st=parseInt(a.getAttribute('data-status')||'0',10);
     if(!names&&st!==4)continue;
     return {id:a.getAttribute('match_id'),hn:hn,an:an,
@@ -641,7 +644,7 @@ function boot(){
       if(!CH&&found.hi)CH=found.hi;
       if(!CA&&found.ai)CA=found.ai;
       var hid=(found.hid||'').split('/')[0],aid=(found.aid||'').split('/')[0];
-      if(hid&&aid){if(found.hn===H){TH=hid;TA=aid}else{TH=aid;TA=hid}}
+      if(hid&&aid){if(sameNm(found.hn,H)){TH=hid;TA=aid}else{TH=aid;TA=hid}}
     }
     if(!S.mid)return fallbackAll();
     var p=get(J+'https://www.ysscores.com/ar/match/'+S.mid+'/x',true).then(function(mh){
