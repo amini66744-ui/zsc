@@ -20,6 +20,7 @@ COMPS = {
 CAIRO = datetime.timezone(datetime.timedelta(hours=2))
 
 COMP_NAMES = {'الدوري المصري': 'lge', 'كأس مصر': 'cup', 'كأس الرابطة': 'lc',
+              'الدوري الإنجليزي الممتاز': 'epl',
               'دوري أبطال أفريقيا': 'acl', 'كأس الكونفيدرالية': 'conf'}
 COMP_BY_ID = {v[0]: k for k, v in COMPS.items()}
 
@@ -864,7 +865,23 @@ def main():
             if not cur.get(k) and f.get(k):
                 cur[k] = f[k]
     fixtures = list(by_id.values())
-    print('fixtures', len(fixtures), 'across', len(COMPS), 'competitions')
+
+    # The English Premier League is scraped by scripts/build_epl.py into its own file. Its
+    # fixtures join the main list here so they appear on the matches screen as their own
+    # group, under their own header and badge, after the Egyptian competitions.
+    try:
+        epl = json.load(open(os.path.join(DATA, 'comps', 'epl.json'), encoding='utf-8'))
+    except Exception as e:
+        epl = {}
+        print('epl file skipped:', e)
+    for m in (epl.get('upcoming') or []):
+        fixtures.append({'id': m.get('id'), 'comp': 'epl', 'round': m.get('round') or '',
+                         'date': m.get('date') or '', 'time': m.get('time') or '',
+                         'home': m.get('home') or '', 'away': m.get('away') or '',
+                         'hi': m.get('hi') or '', 'ai': m.get('ai') or '',
+                         'venue': m.get('venue') or '', 'channel': '', 'commentator': '',
+                         'referee': '', 'comp_known': True})
+    print('fixtures', len(fixtures), 'across', len(COMPS) + (1 if epl else 0), 'competitions')
 
     # A competition whose page came back empty keeps what we already published for it,
     # so a throttled source can never drop a whole competition from the app.
