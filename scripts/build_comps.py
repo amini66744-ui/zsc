@@ -36,6 +36,13 @@ def load(name, default):
         return default
 
 
+# A competition the source publishes no badge for in the player files still has one on its own
+# match pages; read off the كأس مصر match page at ysscores (imgs.ysscores.com/championship/...).
+KNOWN_BADGES = {
+    'cup': 'https://imgs.ysscores.com/championship/128/17965660112550.png',
+}
+
+
 def badges():
     """competition name -> the source's championship crest, most common url wins."""
     counts = {}
@@ -62,9 +69,9 @@ def main():
     os.makedirs(OUTDIR, exist_ok=True)
     index = {}
     for key, name, aliases in COMPS:
-        crest = ''
+        crest = KNOWN_BADGES.get(key, '')
         for a in aliases:
-            if badge.get(a):
+            if not crest and badge.get(a):
                 crest = badge[a]
                 break
         up = [m for m in fixtures if m.get('comp') == key]
