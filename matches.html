@@ -104,7 +104,7 @@ var COMP={'Egyptian Premier League':'الدوري المصري','Egypt Cup':'ك�
 function cmp(n){return COMP[n]||n}
 var VEN={'استاد السويس الجديد':'suez-new.jpg','ستاد السويس الجديد':'suez-new.jpg','استاد السلام':'al-salam.jpg','استاد القاهرة الدولي':'cairo-international.jpg','استاد الجيش ببرج العرب':'borg-el-arab.jpg','استاد برج العرب':'borg-el-arab.jpg','استاد هيئة قناة السويس':'suez-canal-authority.jpg','استاد الإسكندرية':'alexandria.jpg','استاد الكلية الحربية':'military-academy.jpg','استاد 30 يونيو':'30-june.jpg','استاد بتروسبورت':'petrosport.jpg','استاد عثمان أحمد عثمان':'osman-ahmed-osman.jpg','استاد الإسماعيلية':'ismailia.jpg','استاد أمان':'aman.jpg','ستاد القاهرة الدولي':'cairo-international.jpg','ستاد الجيش ببرج العرب':'borg-el-arab.jpg','ستاد برج العرب':'borg-el-arab.jpg','ستاد هيئة قناة السويس':'suez-canal-authority.jpg','ستاد السلام':'al-salam.jpg','ستاد الإسكندرية':'alexandria.jpg','ستاد الكلية الحربية':'military-academy.jpg','ستاد 30 يونيو':'30-june.jpg','ستاد بتروسبورت':'petrosport.jpg','ستاد عثمان أحمد عثمان':'osman-ahmed-osman.jpg','استاد الإسماعيلية':'ismailia.jpg','استاد أمان':'aman.jpg'};
 var M=[],cur='u';
-var CHS=[['lge','الدوري المصري'],['acl','دوري أبطال أفريقيا'],['cup','كأس مصر'],['lc','كأس الرابطة']];
+var CHS=[['lge','الدوري المصري'],['acl','دوري أبطال أفريقيا'],['conf','كأس الكونفدرالية'],['cup','كأس مصر'],['lc','كأس الرابطة']];
 var IDX=null,DAYS=[],dayKey='',IDXERR=0;
 var FIDX=null,FDAYS=[],fdayKey='';
 function pdate(s){var y=(s.match(/\d{4}/)||['2026'])[0];var m=s.toLowerCase().match(/[a-z]+/g)||[];var mo=1;for(var i=0;i<m.length;i++){if(MON[m[i]]){mo=MON[m[i]];break;}}var d=(s.match(/\d{1,2}/)||['1'])[0];return new Date(+y,mo-1,+d);}
@@ -210,7 +210,7 @@ function pitchHref(x,e){
 }
 function dayRow(e){
   var x=e.x;
-  var mid=x.time?'<div class="tm">'+tf(x.time)+'</div>':'<div class="tm nw">لسه</div>';
+  var mid=x.time?'<div class="tm">'+tf(x.time)+'</div>':(x.notime?'<div class="tm nw">مش منشور</div>':'<div class="tm nw">لسه</div>');
   return '<a class="m'+(isZ(x)?' z':'')+'" href="'+pitchHref(x,e)+'" onclick="return nav(event,this)"><div class="r2">'+side(x.home,x.hi,'r')+'<div class="mid">'+mid+'</div>'+side(x.away,x.ai,'l')+'</div></a>';
 }
 function esc2(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -290,6 +290,7 @@ var prefetchRun=false;
 function prefetchTimes(){
   if(prefetchRun||!IDX||!window.ZSCFixtures)return;
   prefetchRun=true;
+  setTimeout(function(){prefetchRun=false},120000);
   var rest=IDX.filter(function(e){return !e.x.time}).map(function(e){return e.x}),k=0;
   (function chunk(){
     if(k>=rest.length)return;

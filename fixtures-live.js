@@ -6,7 +6,7 @@
   var LEAGUE = 'https://www.ysscores.com/ar/championship/58553/Egyptian-League';
   var JINA = 'https://r.jina.ai/';
   /* championship page ids on ysscores: the four competitions the matches screen filters by */
-  var CHAMPS = { lge: '58553', acl: '77783', cup: '58881', lc: '560100' };
+  var CHAMPS = { lge: '58553', acl: '77783', conf: '76684', cup: '58881', lc: '560100' };
   function champUrl(champ) { return 'https://www.ysscores.com/ar/championship/' + (CHAMPS[champ] || CHAMPS.lge) + '/x'; }
 
   function txt(el) { return el ? el.textContent.replace(/\s+/g, ' ').trim() : ''; }
@@ -175,17 +175,23 @@
     if (onOne) onOne();
     /* three at a time: a day's kickoffs are ready in a couple of seconds */
     var i = 0, active = 0, MAX = 3;
+    /* each request keeps its own fixture: a shared var here handed one fixture's
+       kickoff and venue to whichever fixture the loop had reached last */
     function pump() {
       while (active < MAX && i < todo.length) {
-        var x = todo[i++];
-        active++;
-        fetchTime(x.id).then(function (t) {
-          if (t && t.t) { applyInfo(x, t); cacheSet(x.id, t); }
-        }).catch(function () {}).then(function () {
-          active--;
-          if (onOne) onOne();
-          pump();
-        });
+        (function (x) {
+          active++;
+          fetchTime(x.id).then(function (t) {
+            if (t && t.t) { applyInfo(x, t); cacheSet(x.id, t); x.notime = false; }
+            else { x.notime = true; }   /* the source page has no kickoff yet */
+          }).catch(function () {
+            x.failed = (x.failed || 0) + 1;  /* transient: retried on the next pass */
+          }).then(function () {
+            active--;
+            if (onOne) onOne();
+            pump();
+          });
+        })(todo[i++]);
       }
     }
     pump();

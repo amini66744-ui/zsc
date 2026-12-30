@@ -481,11 +481,19 @@ function row(k,v){return v?'<div class="kv"><span class="k">'+esc(k)+'</span><sp
 function detailsHTML(){
   var h='<div class="card"><h2>التفاصيل</h2>'+stadiumPhoto();
   h+=row('وقت المباراة',S.kickText||WHEN);
+  var seen={ch:false,cm:false,rf:false};
   for(var i=0;i<S.info.length;i++){
     var it=S.info[i];
     if(/وقت|تاريخ/.test(it.k))continue;
+    if(/قناة/.test(it.k))seen.ch=true;
+    else if(/معلق/.test(it.k))seen.cm=true;
+    else if(/حكم/.test(it.k))seen.rf=true;
     h+=row(it.k,it.v);
   }
+  if(!seen.ch&&!seen.cm&&!seen.rf)
+    h+='<div class="note">القناة الناقلة والمعلق والحكم لسه المصدر ما نشرهمش للمباراة دي.</div>';
+  else if(!seen.ch||!seen.cm)
+    h+='<div class="note">'+(seen.ch?'':'القناة الناقلة ')+(seen.ch||seen.cm?'و':'')+(seen.cm?'':'المعلق ')+'لسه المصدر ما نشرهاش.</div>';
   return h+'</div>';
 }
 function playerCell(p){
