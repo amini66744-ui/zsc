@@ -634,11 +634,32 @@ function paintLive(){
   }
 }
 setInterval(paintLive,1000);
-setInterval(function(){
+/* only what he can see is worth a fetch: a card is swept while it sits on screen, or one
+   screen either side of it, and nothing is fetched while the page is hidden or another tab
+   is showing. Thirty seconds between sweeps keeps the bill down on a phone connection. */
+var ONSCREEN={};
+function markVisible(){
+  ONSCREEN={};
+  var cards=document.querySelectorAll('.m[data-mid]');
+  var h=window.innerHeight||700;
+  for(var i=0;i<cards.length;i++){
+    var r=cards[i].getBoundingClientRect();
+    if(r.bottom>-h&&r.top<2*h)ONSCREEN[cards[i].getAttribute('data-mid')]=1;
+  }
+}
+function sweepVisible(){
   if(document.hidden||!window.ZSC_SRC)return;
-  var ids=liveIds();
+  var ids=liveIds().filter(function(id){return ONSCREEN[id]});
   if(ids.length)ZSC_SRC.sweep(ids);
-},20000);
+}
+window.addEventListener('scroll',markVisible,{passive:true});
+window.addEventListener('resize',markVisible);
+document.addEventListener('visibilitychange',function(){
+  if(document.hidden)return;
+  markVisible();sweepVisible();
+});
+setTimeout(function(){markVisible();sweepVisible()},1500);
+setInterval(function(){markVisible();sweepVisible()},30000);
 if(window.ZSC_SRC)ZSC_SRC.onUpdate(function(){paintLive()});
 </script>
 </body>
