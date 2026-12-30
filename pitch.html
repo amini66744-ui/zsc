@@ -666,7 +666,7 @@ function headHTML(){
     else if(S.phase==='ft')mid+='<div class="phase">انتهت المباراة</div>';
   }else{
     var when0=S.kickText||WHEN;
-    mid='<div class="scline"><span class="kick">'+esc(tf(PKT)||'')+'</span></div>';
+    mid='<div class="scline"><span class="kick">'+esc(PKT||S.kickText||'')+'</span></div>';
     if(when0)mid+='<div class="phase">'+esc(when0)+'</div>';
   }
   return '<div class="teams">'
@@ -1073,6 +1073,21 @@ function boot2(){
 boot();
 </script>
 <script src="team-link.js"></script>
-<script src="theme.js"></script>
+<script src="theme.js">
+/* a page that throws must never sit on a loading line: this turns any render failure into a
+   visible message he can act on */
+(function(){
+  var inner=window.render;
+  if(typeof inner!=='function')return;
+  window.render=function(){
+    try{return inner.apply(this,arguments)}
+    catch(e){
+      try{console.error('render failed',e)}catch(x){}
+      var o=document.getElementById('out');
+      if(o)o.innerHTML='<div class="err">حصل خطأ في الصفحة دي. جرّب تحديثها.</div>';
+    }
+  };
+})();
+</script>
 </body>
 </html>
