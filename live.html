@@ -157,16 +157,19 @@ function matchCard(x){
   var href='pitch.html?m='+encodeURIComponent(x.id)+'&h='+encodeURIComponent(m.home||'')+'&a='+encodeURIComponent(m.away||'')
     +'&ch='+encodeURIComponent(m.hi||'')+'&ca='+encodeURIComponent(m.ai||'');
   var h='<div class="card">';
+  /* one score per card, the one in the team row: the big copy at the top was landing on the
+     home team's name and saying the same thing twice */
   h+='<div class="mid">'
     +'<div class="st"><span class="lv"><i></i>'+esc(stateText(e))+'</span></div>'
-    +(e.score?'<div class="clock">'+esc(e.score)+'</div>':'')
-    +(clockText(e)?'<div class="note" style="margin:4px 0 0">'+esc(clockText(e))+'</div>':'')
     +'</div>';
   h+='<div style="display:flex;align-items:center;gap:10px;margin:12px 0">'
     +'<div style="flex:1;display:flex;align-items:center;gap:7px;min-width:0">'
     +(m.hi?'<img src="'+esc(m.hi)+'" width="28" height="28" style="flex:none" onerror="this.style.visibility=\'hidden\'">':'')
     +'<b style="font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(m.home||'')+'</b></div>'
-    +'<div class="mono" style="font-size:16px;font-weight:800;flex:none;direction:ltr">'+esc(e.score||'-')+'</div>'
+    +'<div style="flex:none;text-align:center">'
+    +'<div class="mono" style="font-size:16px;font-weight:800;direction:ltr">'+esc(e.score||'-')+'</div>'
+    +((clockText(e))?('<a class="clk" href="'+href+'&tab=e" onclick="return nav(event,this)">'+esc(clockText(e))+'</a>'):'')
+    +'</div>'
     +'<div style="flex:1;display:flex;align-items:center;gap:7px;justify-content:flex-end;min-width:0">'
     +'<b style="font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(m.away||'')+'</b>'
     +(m.ai?'<img src="'+esc(m.ai)+'" width="28" height="28" style="flex:none" onerror="this.style.visibility=\'hidden\'">':'')
@@ -175,9 +178,10 @@ function matchCard(x){
   if(window.ZSCEV&&e.events&&e.events.length){
     try{items=ZSCEV.fromData(e.events)}catch(err){items=[]}
   }
-  h+='<h2 style="font-size:13px;margin:6px 0 4px">آخر الأحداث</h2>';
-  if(items.length)h+=ZSCEV.listHTML(items);
-  else h+='<div class="phase">الماتش شغال، بنستنى أول حدث.</div>';
+  if(items.length){
+    h+='<h2 style="font-size:13px;margin:6px 0 4px">آخر الأحداث</h2>';
+    h+=ZSCEV.listHTML(items);
+  }
   h+='<div style="text-align:center;margin-top:10px"><a class="tolink" style="float:none" href="'+href+'" onclick="return nav(event,this)">تفاصيل الماتش ›</a></div>';
   h+='</div>';
   if(window.ZSCEV)try{ZSCEV.sync(items,{home:m.home||'',away:m.away||''})}catch(err){}
