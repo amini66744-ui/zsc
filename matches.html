@@ -123,7 +123,7 @@ function loadFixtures(){
     .catch(function(){if(cur==='o'&&!FIX)document.getElementById('out').innerHTML='<div class="empty">مش قادر أجيب مباريات الدوري دلوقتي.</div>'});
 }
 setInterval(function(){if(cur==='o')loadFixtures()},300000);
-function openMatch(i){var x=curList()[i];location.href='pitch.html?h='+encodeURIComponent(x.home)+'&a='+encodeURIComponent(x.away)+'&th=80591&ch='+encodeURIComponent(x.hl||'')+'&ca='+encodeURIComponent(x.al||'')+'&d='+encodeURIComponent(fmt(x)+(x.time?' · '+tf(x.time):''));}
+function openMatch(i){var x=curList()[i];location.href='pitch.html?h='+encodeURIComponent(x.home)+'&a='+encodeURIComponent(x.away)+'&th=80591&ch='+encodeURIComponent(x.hl||'')+'&ca='+encodeURIComponent(x.al||'')+'&d='+encodeURIComponent(fmt(x)+(x.time?' · '+tf(x.time):''))+(played(x)?'&fin=1':'');}
 function tog(i){var m=document.getElementById('m'+i);m.classList.toggle('open');if(m.classList.contains('open'))fill(i);}
 function row(l,v){return v?'<div class="kv"><span class="k">'+l+'</span><span class="v">'+v+'</span></div>':'';}
 function fill(i){
