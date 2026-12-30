@@ -93,6 +93,7 @@ html.theme-dark .lvpill{background:#a3122a}
 <div class="note" id="note">البيانات من يلا كورة وويكيبيديا. الشعارات والقنوات بتتحدث كل مرة تفتح الشاشة.</div>
 <script>document.write('<scr'+'ipt src="matches_data.js?t='+Math.floor(Date.now()/60000)+'"><\/scr'+'ipt>')</script>
 <script>document.write('<scr'+'ipt src="fixtures-live.js?t='+Math.floor(Date.now()/86400000)+'"><\/scr'+'ipt>')</script>
+<script>document.write('<scr'+'ipt src="conf_schedule.js?t='+Math.floor(Date.now()/86400000)+'"><\/scr'+'ipt>')</script>
 <script>try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/matches.html"+location.search);}}catch(e){}
 function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
 function nav(e,a){try{e.preventDefault();e.stopPropagation()}catch(x){}location.href=a.getAttribute('href');return false}
@@ -128,7 +129,7 @@ function curList(){var l=M.filter(function(x){return cur==='u'?upcoming(x):!upco
 function renderStatic(list){
   var o=document.getElementById('out'),h='';
   list.forEach(function(x,i){
-    var mid = played(x)? '<div class="sc">'+x.hs+' - '+x.as+'</div>' : (x.time?'<div class="tm">'+tf(x.time)+'</div>':'<div class="tm">لسه</div>');
+    var mid = played(x)? '<div class="sc">'+x.hs+' - '+x.as+'</div>' : (x.time?'<div class="tm">'+tf(x.time)+'</div>':'<div class="tm nw">الوقت مش معلن</div>');
     h+='<div class="m" id="m'+i+'" onclick="openMatch('+i+')"><div class="r1"><span>'+fmt(x)+'</span><span>'+cmp(x.comp)+'</span></div>';
     h+='<div class="r2">'+side(x.home,x.hl,'r')+'<div class="mid">'+mid+'</div>'+side(x.away,x.al,'l')+'</div>';
     h+='<div class="det" id="d'+i+'"></div></div>';
@@ -204,13 +205,21 @@ function renderDay(){
 function pitchHref(x,e){
   var th=String(x.hlink||'').split('/team/')[1]||''; th=th.split('/')[0];
   var ta=String(x.alink||'').split('/team/')[1]||''; ta=ta.split('/')[0];
+  var ex='';
+  if(x.fixed){
+    if(x.venue)ex+='&st='+encodeURIComponent(x.venue);
+    if(x.ref)ex+='&rf='+encodeURIComponent(x.ref);
+    if(x.time)ex+='&kt='+encodeURIComponent(tf(x.time));
+    else if(x.win)ex+='&kt='+encodeURIComponent(x.win);
+  }
   return 'pitch.html?m='+encodeURIComponent(x.id)+'&h='+encodeURIComponent(x.home)+'&a='+encodeURIComponent(x.away)
     +'&ch='+encodeURIComponent(x.hi||'')+'&ca='+encodeURIComponent(x.ai||'')+'&th='+encodeURIComponent(th)+'&ta='+encodeURIComponent(ta)
+    +ex
     +'&d='+encodeURIComponent((e&&e.date||'')+(x.time?' · '+x.time:''));
 }
 function dayRow(e){
   var x=e.x;
-  var mid=x.time?'<div class="tm">'+tf(x.time)+'</div>':(x.notime?'<div class="tm nw">مش منشور</div>':'<div class="tm nw">لسه</div>');
+  var mid=x.time?'<div class="tm">'+tf(x.time)+'</div>':(x.win?'<div class="tm">'+x.win+'</div>':'<div class="tm nw">الوقت مش معلن</div>');
   return '<a class="m'+(isZ(x)?' z':'')+'" href="'+pitchHref(x,e)+'" onclick="return nav(event,this)"><div class="r2">'+side(x.home,x.hi,'r')+'<div class="mid">'+mid+'</div>'+side(x.away,x.ai,'l')+'</div></a>';
 }
 function esc2(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -256,9 +265,34 @@ function buildDays(){
   var l=document.getElementById('daylbl');if(l)l.textContent=fmtDay(dayKey);
   var p=document.getElementById('dpick');if(p)p.value=dayKey;
 }
+/* Confederation Cup: the CAF schedule is published round by round ahead of the source
+   that the rest of the app reads, so the known group-stage fixtures are merged in here.
+   Anything the live source already lists keeps its own row (it carries the match id). */
+function confKey(h,a){return nmKey(h)+'|'+nmKey(a)}
+function mergeConf(rows){
+  var conf=window.ZSC_CONF;if(!conf||!conf.length)return rows;
+  var have={};
+  rows.forEach(function(e){if(e.comp==='conf')have[confKey(e.x.home,e.x.away)]=e});
+  conf.forEach(function(c){
+    var k=confKey(c.h,c.a),e=have[k];
+    if(e){
+      if(!e.x.time&&c.t)e.x.time=c.t;
+      if(c.win&&!e.x.time)e.x.win=c.win;
+      if(!e.x.venue&&c.st)e.x.venue=c.st;
+      return;
+    }
+    var p=String(c.d||'').split('-'),d=(p.length===3)?new Date(+p[0],+p[1]-1,+p[2]):null;
+    if(!d||isNaN(d.getTime()))return;
+    var CR=window.ZSC_CONF_CREST||{};
+    rows.push({x:{id:'',home:c.h,away:c.a,hi:CR[c.h]||'',ai:CR[c.a]||'',time:c.t||'',win:c.win||'',venue:c.st||'',ref:c.ref||'',fixed:true},
+      comp:'conf',name:'كأس الكونفدرالية',d:d,key:ymd(d),date:c.d,round:''});
+  });
+  return rows;
+}
+function nmKey(s){return String(s||'').replace(/[أإآ]/g,'ا').replace(/[ىي]/g,'ي').replace(/ة/g,'ه').replace(/[كق]/g,'ك').replace(/[^\u0621-\u064A]/g,'')}
 function loadIndex(){
   var cached=idxCacheGet();
-  if(cached&&!IDX){IDX=cached;IDXERR=0;buildDays();if(cur==='u'){render();fillDayTimes();prefetchTimes();}}
+  if(cached&&!IDX){IDX=mergeConf(cached);IDXERR=0;buildDays();if(cur==='u'){render();fillDayTimes();prefetchTimes();}}
   if(!window.ZSCFixtures){if(!IDX){IDX=[];IDXERR=1;render()}return}
   var rows=[],ok={};
   (function next(i){
@@ -282,8 +316,8 @@ function afterIndex(rows,ok){
     if(IDX&&IDX.length){IDXERR=0;buildDays();if(cur==='u')render();return}
     IDX=[];IDXERR=1;buildDays();if(cur==='u')render();return;
   }
-  IDX=rows;IDXERR=0;
-  idxCacheSet(rows);buildDays();
+  IDX=mergeConf(rows);IDXERR=0;
+  idxCacheSet(IDX);buildDays();
   if(cur==='u'){render();fillDayTimes();prefetchTimes();}
 }
 var prefetchRun=false;
@@ -411,6 +445,8 @@ function refresh(){
 }
 
 function boot(){
+  var dm=/[?&]day=(\d{4}-\d{2}-\d{2})/.exec(location.search);
+  if(dm)dayKey=dm[1];
   var snap=window.SNAPSHOT||{matches:[]};
   M=snap.matches.map(function(x){x._d=pdate(x.date);return x;});
   render();loadIndex();setTimeout(refresh,600);

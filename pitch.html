@@ -180,6 +180,7 @@ var S={mid:MID||'',kickMs:0,kickText:'',phase:(qs('fin')==='1'?'ft':'pre'),score
   stadImg:'',stadUrl:'',poll:null,lpoll:null,tick:null,built:false,league:null,leagueTried:false};
 var DATA={home:null,away:null};
 var CK={anchor:null};
+var PST=qs('st'),PRF=qs('rf'),PKT=qs('kt');
 
 /* ---------- match page ---------- */
 function matchInfo(doc){
@@ -479,8 +480,9 @@ function stadiumPhoto(){
 }
 function row(k,v){return v?'<div class="kv"><span class="k">'+esc(k)+'</span><span class="v">'+esc(v)+'</span></div>':''}
 function detailsHTML(){
+  if(!S.venue&&PST)S.venue=PST;
   var h='<div class="card"><h2>التفاصيل</h2>'+stadiumPhoto();
-  h+=row('وقت المباراة',S.kickText||WHEN);
+  h+=row('وقت المباراة',S.kickText||WHEN||PKT);
   var seen={ch:false,cm:false,rf:false};
   for(var i=0;i<S.info.length;i++){
     var it=S.info[i];
@@ -490,6 +492,7 @@ function detailsHTML(){
     else if(/حكم/.test(it.k))seen.rf=true;
     h+=row(it.k,it.v);
   }
+  if(!seen.rf&&PRF)h+=row('الحكم',PRF);
   if(!seen.ch&&!seen.cm&&!seen.rf)
     h+='<div class="note">القناة الناقلة والمعلق والحكم لسه المصدر ما نشرهمش للمباراة دي.</div>';
   else if(!seen.ch||!seen.cm)
