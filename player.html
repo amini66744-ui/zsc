@@ -125,6 +125,7 @@ html.theme-dark .phb,html.theme-dark .tb,html.theme-dark .cb{background:#fff;col
 .back{width:42px;height:42px;border-radius:50%;border:0;background:#fff;color:#1a1a1a;font-size:21px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.18);cursor:pointer;flex:0 0 auto}
 html.theme-dark .back{background:#fff;color:#1a1a1a;border:0}
 </style>
+<script src="zsc-back.js?v=1"></script>
 </head>
 <body>
 <div id="app"></div>
@@ -133,7 +134,9 @@ html.theme-dark .back{background:#fff;color:#1a1a1a;border:0}
 <script src="squad_photos.js"></script>
 <script src="data/player_index.js"></script>
 <script>try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/player.html"+location.search);}}catch(e){}
-function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
+function goBack(){
+  if(window.ZSC_GO_BACK){window.ZSC_GO_BACK();return}
+try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
 function q(k){var m=new RegExp('[?&]'+k+'=([^&]*)').exec(location.search);return m?decodeURIComponent(m[1].replace(/\+/g,' ')):''}
 function norm(s){return (s||'').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/\s+/g,' ').trim()}
 var DB=(window.PLAYERS||{});

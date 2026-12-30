@@ -138,6 +138,7 @@ html.theme-dark{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;
 .back{width:42px;height:42px;border-radius:50%;border:0;background:#fff;color:#1a1a1a;font-size:21px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.18);cursor:pointer;flex:0 0 auto}
 html.theme-dark .back{background:#fff;color:#1a1a1a;border:0}
 </style>
+<script src="zsc-back.js?v=1"></script>
 </head>
 <body>
 <div class="top">
@@ -159,6 +160,8 @@ function goBack(){
   var d=qs('day'),tb=qs('tab'),q='';
   if(d)q+='&day='+encodeURIComponent(d);
   if(tb)q+='&tab='+encodeURIComponent(tb);
+  var toList=function(){location.replace('matches.html'+(q?'?'+q.slice(1):''))};
+  if(window.ZSC_GO_BACK){window.ZSC_GO_BACK(toList);return}
   var r=document.referrer||'',h=location.host;
   if(!q&&r&&r.indexOf(h)>=0&&history.length>1){history.back();return}
   /* replace, not push: pushing a list entry on top of the match page is what made

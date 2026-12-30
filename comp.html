@@ -77,6 +77,7 @@ html.theme-dark .phb,html.theme-dark .tb,html.theme-dark .cb{background:#fff;col
 .back{width:42px;height:42px;border-radius:50%;border:0;background:#fff;color:#1a1a1a;font-size:21px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.18);cursor:pointer;flex:0 0 auto}
 html.theme-dark .back{background:#fff;color:#1a1a1a;border:0}
 </style>
+<script src="zsc-back.js?v=1"></script>
 </head>
 <body>
 <div id="app">
@@ -94,7 +95,9 @@ html.theme-dark .back{background:#fff;color:#1a1a1a;border:0}
 <script>
 function q(k){var m=(location.search.match(new RegExp('[?&]'+k+'=([^&]*)'))||[])[1];return m?decodeURIComponent(m.replace(/\+/g,' ')):''}
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
-function goBack(){try{if(window.ZSC_BACK){window.ZSC_BACK();return}}catch(e){}try{if(history.length>1){history.back();return}}catch(e){}location.href='matches.html'}
+function goBack(){
+  if(window.ZSC_GO_BACK){window.ZSC_GO_BACK();return}
+try{if(window.ZSC_BACK){window.ZSC_BACK();return}}catch(e){}try{if(history.length>1){history.back();return}}catch(e){}location.href='matches.html'}
 function shareC(){var u=location.href;if(navigator.share){try{navigator.share({title:K||'',text:K||'',url:u});return}catch(e){}}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u)}}
 var K=q('k')||q('c')||'lge',D=null,CUR='m',SUB='next';
 var TABS=[['m','المباريات'],['n','الأخبار'],['t','الترتيب'],['s','الهدافون'],['x','الانتقالات']];

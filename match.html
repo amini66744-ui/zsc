@@ -48,13 +48,16 @@ html.theme-dark{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;
 .back{width:42px;height:42px;border-radius:50%;border:0;background:#fff;color:#1a1a1a;font-size:21px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.18);cursor:pointer;flex:0 0 auto}
 html.theme-dark .back{background:#fff;color:#1a1a1a;border:0}
 </style>
+<script src="zsc-back.js?v=1"></script>
 </head>
 <body>
 <div class="top"><div class="back" onclick="goBack()" role="button" aria-label="رجوع">&#8592;</div></div>
 <div id="out"></div>
 <script src="matches_data.js"></script>
 <script>try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/match.html"+location.search);}}catch(e){}
-function goBack(){try{if(history.length>1){history.back();return}}catch(e){}try{ZSC.close()}catch(e){}}
+function goBack(){
+  if(window.ZSC_GO_BACK){window.ZSC_GO_BACK();return}
+try{if(history.length>1){history.back();return}}catch(e){}try{ZSC.close()}catch(e){}}
 var AR=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
 var WD=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
 var ARM={'يناير':1,'فبراير':2,'مارس':3,'أبريل':4,'مايو':5,'يونيو':6,'يوليو':7,'أغسطس':8,'سبتمبر':9,'أكتوبر':10,'نوفمبر':11,'ديسمبر':12};

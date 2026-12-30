@@ -88,6 +88,7 @@ html.theme-dark .lvpill{background:#a3122a}
 .back{width:42px;height:42px;border-radius:50%;border:0;background:#fff;color:#1a1a1a;font-size:21px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.18);cursor:pointer;flex:0 0 auto}
 html.theme-dark .back{background:#fff;color:#1a1a1a;border:0}
 </style>
+<script src="zsc-back.js?v=1"></script>
 </head>
 <body>
 <div class="top"><div class="back" onclick="goBack()">&#8594;</div></div>
@@ -106,6 +107,8 @@ html.theme-dark .back{background:#fff;color:#1a1a1a;border:0}
 /* Back means one step back, never 'jump to the app's first screen'. The shell used to
    take over here through ZSC.close(), which is why the arrow landed on the news list. */
 function goBack(){
+  if(window.ZSC_GO_BACK){window.ZSC_GO_BACK();return}
+
   var r=document.referrer||'',h=location.host;
   if(r&&r.indexOf(h)>=0&&history.length>1){history.back();return}
   location.href='matches.html';

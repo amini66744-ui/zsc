@@ -61,6 +61,7 @@ html.theme-dark{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;
 .back{width:42px;height:42px;border-radius:50%;border:0;background:#fff;color:#1a1a1a;font-size:21px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.18);cursor:pointer;flex:0 0 auto}
 html.theme-dark .back{background:#fff;color:#1a1a1a;border:0}
 </style>
+<script src="zsc-back.js?v=1"></script>
 </head>
 <body>
 <div class="top"><div class="back" onclick="goBack()">&#8594;</div></div>
@@ -77,7 +78,9 @@ html.theme-dark .back{background:#fff;color:#1a1a1a;border:0}
 <script src="data/player_index.js"></script>
 <script src="media-map.js?v=1"></script>
 <script>try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/standings.html"+location.search);}}catch(e){}
-function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
+function goBack(){
+  if(window.ZSC_GO_BACK){window.ZSC_GO_BACK();return}
+try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
 var CLUB={'Al Ahly':'الأهلي','Zamalek':'الزمالك','Pyramids':'بيراميدز','Al Masry':'المصري','Ceramica Cleopatra':'سيراميكا كليوباترا','Modern Sport':'مودرن سبورت','Al Ittihad Alexandria':'الاتحاد السكندري','Al Mokawloon Al Arab':'المقاولون العرب','El Qanah':'القناة','Petrojet':'بتروجت','Enppi':'إنبي','Smouha':'سموحة','Tala\'ea El Gaish':'طلائع الجيش','Wadi Degla':'وادي دجلة','National Bank of Egypt':'البنك الأهلي','ZED':'زد','El Gouna':'الجونة','Ghazl El Mahalla':'غزل المحلة','Abou Qir Fertilizers':'أبو قير للأسمدة','Batrool Asyout':'بترول أسيوط','Ismaily':'الإسماعيلي','Pharco':'فاركو','MC Alger':'مولودية الجزائر','Club Africain':'النادي الإفريقي','Young Africans':'يانغ أفريكانز','Espérance de Tunis':'الترجي التونسي','RS Berkane':'نهضة بركان','Maghreb Fez':'المغرب الفاسي','Mamelodi Sundowns':'صن داونز','Al Hilal':'الهلال السوداني','Simba':'سيمبا','AS FAR':'الجيش الملكي','Djoliba':'جوليبا','US Monastir':'الاتحاد المنستيري','FC Nouadhibou':'نواذيبو','Red Arrows':'ريد أروز','Al Ahly Tripoli':'الأهلي طرابلس','Stade d\'Abidjan':'ستاد أبيدجان','Al Merrikh':'المريخ','APR':'أبريل','Vipers':'فايبرز'};
 var PL={'Mahmoud Mamdouh':'محمود ممدوح','Salah Mohsen':'صلاح محسن','Hossam Hassan':'حسام حسن','Idrissa Thiam':'إدريسا ثيام','Mawuli Wayo':'ماوولي وايو','Zizo':'زيزو','Mohamed Reda':'محمد رضا','Mostafa El Badry':'مصطفى البدري','Ahmed Sherif':'أحمد شريف','Mostafa Ziko':'مصطفى زيكو','Oussama Lamlioui':'أسامة لملوي','Anas El Mahraoui':'أنس المحراوي','Youcef Belaïli':'يوسف بلايلي'};
 var D={standings:[],scorers:[],africa:null,cafscorers:[],updated:''},cur='s';
