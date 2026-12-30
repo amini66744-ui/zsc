@@ -95,6 +95,7 @@ tr.zsc td,.sc .item.zsc{background:#3a1f24;color:#ffc2cb}
 <div class="wrap" id="out"><div class="card"><div class="note">بجيب بيانات المباراة…</div></div></div>
 <div class="note" id="stamp"></div>
 <a class="otherbtn" href="matches.html?tab=other" onclick="return nav(event,this)">مباريات أخرى</a>
+<script>document.write('<scr'+'ipt src="eventfeed.js?t='+Math.floor(Date.now()/3600000)+'"><\/scr'+'ipt>')</script>
 <script>
 try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/live.html"+location.search);}}catch(e){}
 function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
@@ -289,7 +290,9 @@ function render(m,doc,lu){
     h+='<div class="card"><h2>الاستحواذ</h2><div class="poss"><i class="a" style="width:'+a+'%"></i><i class="b" style="width:'+b+'%"></i></div>';
     h+='<div class="poss-lbl"><span>'+esc(poss[0].textContent.trim())+'</span><span>'+esc(poss[2].textContent.trim())+'</span></div></div>';
   }
-  S.ev=eventsHTML(doc);
+  S.items=ZSCEV.parse(doc);
+  S.ev=ZSCEV.listHTML(S.items);
+  ZSCEV.sync(S.items,{home:m.home,away:m.away});
   h+='<div class="card" id="evc"><h2>أحداث المباراة</h2>'+(S.ev||'<div class="phase">لسه مفيش أحداث.</div>')+'</div>';
   if(lu&&lu.lineup&&lu.info){
     var hid=String(lu.info.home_team),aid=String(lu.info.away_team);
@@ -336,7 +339,9 @@ function patch(doc){
   var sc=document.getElementById('sc');
   if(sc&&S.match)sc.outerHTML=scoreCard(S.match,doc);
   var ev=document.getElementById('evc');
-  var neu=eventsHTML(doc);
+  var items=ZSCEV.parse(doc);
+  ZSCEV.sync(items,{home:S.match?S.match.home:'',away:S.match?S.match.away:''});
+  var neu=ZSCEV.listHTML(items);
   if(ev&&neu!==S.ev){S.ev=neu;ev.innerHTML='<h2>أحداث المباراة</h2>'+(neu||'<div class="phase">لسه مفيش أحداث.</div>')}
   stamp();
 }
@@ -382,6 +387,7 @@ function load(){
     document.getElementById('out').innerHTML='<div class="card"><div class="err">مش قادر أجيب البيانات دلوقتي. جرّب تحديث الصفحة.</div></div>';
   });
 }
+ZSCEV.init();
 load();
 S.tick=setInterval(tick,1000);
 document.addEventListener('visibilitychange',function(){

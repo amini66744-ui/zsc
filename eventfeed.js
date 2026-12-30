@@ -1,0 +1,205 @@
+/* ZSC match event feed: parse the events block, render it, and announce new events
+   in-page (banner + sound). Shared by live.html and pitch.html. */
+(function (g) {
+  'use strict';
+  var SND = 'event-sound.ogg';
+  var KEY = 'zsc-snd';
+  var st = { seen: {}, seeded: false, muted: false, unlocked: false, q: [], busy: false, audio: null, el: null, btn: null };
+
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]}) }
+
+  function kind(name){
+    var n = String(name||'');
+    if(/ملغي/.test(n)) return {c:'n',t:'هـ',label:'هدف ملغي'};
+    if(/هدف عكسي/.test(n)) return {c:'n',t:'هـ',label:'هدف عكسي'};
+    if(/ضربة جزاء/.test(n) && /ضائع|مهدرة|ضائعة/.test(n)) return {c:'n',t:'ج',label:'ضربة جزاء ضائعة'};
+    if(/ضربة جزاء/.test(n)) return {c:'g',t:'ج',label:'ضربة جزاء'};
+    if(/هدف/.test(n)) return {c:'g',t:'هـ',label:'هدف'};
+    if(/صفراء/.test(n)) return {c:'y',t:'ص',label:'بطاقة صفراء'};
+    if(/حمراء/.test(n)) return {c:'r',t:'ح',label:'بطاقة حمراء'};
+    if(/تبديل/.test(n)||/استبدال/.test(n)) return {c:'s',t:'ت',label:'تبديل'};
+    return {c:'n',t:'•',label:n};
+  }
+  function isGoal(it){
+    if(it.phase) return false;
+    var n = it.en || '';
+    if(/ملغي/.test(n)||/ضائع|مهدرة|ضائعة/.test(n)) return false;
+    return /هدف|ضربة جزاء/.test(n);
+  }
+
+  function parse(doc){
+    var wraps = doc.querySelectorAll('.match-events-wrap'), best = null, bestN = -1;
+    for (var w=0; w<wraps.length; w++){
+      var n = wraps[w].querySelectorAll('.match-event-item').length;
+      if (n > bestN){ bestN = n; best = wraps[w]; }
+    }
+    var rows = (best||doc).querySelectorAll('.match-event-item'), items = [], seen = {};
+    for (var i=0; i<rows.length; i++){
+      var r = rows[i], cls = r.className;
+      if (/start-end-match/.test(cls)){
+        var tt = r.querySelector('.text .title');
+        var title = tt ? tt.textContent.replace(/\s+/g,' ').trim() : '';
+        if (title && !seen['p|'+title]){ seen['p|'+title]=1; items.push({key:'p|'+title, phase:title}); }
+        continue;
+      }
+      var a = r.querySelector('a[event_name]');
+      if (!a) continue;
+      var nm = a.getAttribute('player_a')||'', sub = a.getAttribute('player_s')||'';
+      var en = a.getAttribute('event_name')||'', min = a.getAttribute('min')||'';
+      var k = min+'|'+nm+'|'+en;
+      if (seen[k]) continue; seen[k]=1;
+      items.push({key:k, min:min, name:nm, sub:sub, en:en, side:(/for-team-a/.test(cls)?'a':'b'), kk:kind(en)});
+    }
+    /* score after each event: walk oldest -> newest */
+    var sa = 0, sb = 0, running = [];
+    for (var j=items.length-1; j>=0; j--){
+      var it = items[j];
+      if (isGoal(it)){
+        var own = /هدف عكسي/.test(it.en);
+        var side = own ? (it.side==='a'?'b':'a') : it.side;
+        if (side==='a') sa++; else sb++;
+      }
+      running[j] = sa+'-'+sb;
+    }
+    for (var q=0; q<items.length; q++) items[q].score = running[q];
+    return items;
+  }
+
+  function listHTML(items){
+    var h = '';
+    for (var i=0; i<items.length; i++){
+      var it = items[i];
+      if (it.phase){ h += '<div class="phase">'+esc(it.phase)+'</div>'; continue; }
+      var line = esc(it.name);
+      if (it.sub) line += '<span class="sub"> · خرج '+esc(it.sub)+'</span>';
+      if (!/هدف|بطاقة|تبديل|استبدال/.test(it.en)) line += '<span class="sub"> · '+esc(it.en)+'</span>';
+      else if (/ملغي|عكسي|ضائع/.test(it.en)) line += '<span class="sub"> · '+esc(it.en)+'</span>';
+      h += '<div class="ev"><span class="m">'+esc(it.min)+"&#39;"+'</span><i class="bdg '+it.kk.c+'">'+it.kk.t+'</i><span class="t '+(it.side==='a'?'side-a':'')+'">'+line+'</span></div>';
+    }
+    return h;
+  }
+
+  /* ---------- banner + sound ---------- */
+  function css(){
+    if (document.getElementById('zsc-bn-css')) return;
+    var s = document.createElement('style');
+    s.id = 'zsc-bn-css';
+    s.textContent =
+      '.zsc-bn{position:fixed;top:0;left:0;right:0;z-index:99;transform:translateY(-130%);transition:transform .32s cubic-bezier(.2,.8,.2,1);'+
+      'background:linear-gradient(90deg,#9b0a22,#c8102e);color:#fff;padding:10px 14px;font-size:13px;font-weight:700;'+
+      'box-shadow:0 8px 22px rgba(0,0,0,.28);display:flex;gap:9px;align-items:center;font-family:inherit;direction:rtl}'+
+      '.zsc-bn.on{transform:translateY(0)}'+
+      '.zsc-bn .zsc-mn{background:rgba(255,255,255,.22);border-radius:9px;padding:3px 8px;font-size:12px;font-variant-numeric:tabular-nums;flex:none}'+
+      '.zsc-bn .zsc-tx{flex:1;min-width:0;line-height:1.35;overflow:hidden}'+
+      '.zsc-bn .zsc-tx b{display:block;font-size:13px}'+
+      '.zsc-bn .zsc-tx em{display:block;font-style:normal;font-size:11px;opacity:.9;font-weight:400;margin-top:1px}'+
+      '.zsc-bn .zsc-sc{font-size:13px;font-weight:800;white-space:nowrap;flex:none;background:rgba(0,0,0,.18);border-radius:9px;padding:3px 8px;font-variant-numeric:tabular-nums}'+
+      '.zsc-snd{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.18);border:0;color:#fff;font-size:15px;'+
+      'display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;font-family:inherit}'+
+      '.zsc-snd.off{opacity:.5}';
+    document.head.appendChild(s);
+  }
+  function audio(){
+    if (st.audio) return st.audio;
+    var a = document.createElement('audio');
+    a.src = SND; a.preload = 'auto'; a.volume = 1;
+    document.body.appendChild(a);
+    st.audio = a;
+    return a;
+  }
+  function play(){
+    if (st.muted) return false;
+    var a = audio();
+    try { a.currentTime = 0; var p = a.play(); if (p && p.catch) p.catch(function(){}); return true; } catch(e){ return false; }
+  }
+  function unlock(){
+    if (st.unlocked) return;
+    st.unlocked = true;
+    var a = audio(), v = a.volume;
+    try { a.volume = 0; var p = a.play(); if (p && p.then) p.then(function(){ a.pause(); a.currentTime = 0; a.volume = v; }).catch(function(){ a.volume = v; }); else { a.pause(); a.volume = v; } }
+    catch(e){ a.volume = v; }
+  }
+  function paintBtn(){
+    if (!st.btn) return;
+    st.btn.textContent = st.muted ? '🔇' : '🔊';
+    st.btn.className = 'zsc-snd' + (st.muted ? ' off' : '');
+    st.btn.title = st.muted ? 'الصوت مقفول' : 'الصوت شغال';
+  }
+  function toggle(){
+    st.muted = !st.muted;
+    try { localStorage.setItem(KEY, st.muted ? '0' : '1'); } catch(e){}
+    paintBtn();
+    if (!st.muted) { unlock(); play(); }
+  }
+  function init(){
+    if (st.ready) return;
+    st.ready = true;
+    try { st.muted = (localStorage.getItem(KEY) === '0'); } catch(e){}
+    css();
+    var bn = document.createElement('div');
+    bn.className = 'zsc-bn'; bn.id = 'zsc-bn';
+    bn.innerHTML = '<span class="zsc-mn" id="zsc-bn-mn"></span><span class="zsc-tx" id="zsc-bn-tx"></span><span class="zsc-sc" id="zsc-bn-sc"></span>';
+    document.body.appendChild(bn);
+    st.el = bn;
+    var top = document.querySelector('.top');
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'zsc-snd';
+    btn.onclick = function(e){ e.stopPropagation(); toggle(); };
+    st.btn = btn;
+    if (top) top.appendChild(btn); else { btn.style.position='fixed'; btn.style.top='10px'; btn.style.left='10px'; btn.style.zIndex='98'; document.body.appendChild(btn); }
+    paintBtn();
+    var once = function(){ unlock(); document.removeEventListener('pointerdown', once, true); document.removeEventListener('touchstart', once, true); };
+    document.addEventListener('pointerdown', once, true);
+    document.addEventListener('touchstart', once, true);
+  }
+  function teamName(side, ctx){
+    if (!ctx) return '';
+    return side === 'a' ? (ctx.home||'') : (ctx.away||'');
+  }
+  function bannerText(it, ctx){
+    var team = teamName(it.side, ctx);
+    var head = it.phase ? it.phase : it.kk.label;
+    var who = it.phase ? '' : (it.name||'');
+    var sub = (!it.phase && it.sub) ? ' · خرج ' + it.sub : '';
+    var mn = it.phase ? '' : (it.min ? it.min + "'" : '');
+    return {mn:mn, head:head, who:who + sub, team:team, score:(it.phase ? '' : (it.score||''))};
+  }
+  function show(it, ctx){
+    var t = bannerText(it, ctx);
+    document.getElementById('zsc-bn-mn').textContent = t.mn || '•';
+    var tx = document.getElementById('zsc-bn-tx');
+    tx.innerHTML = '<b>'+esc(t.head)+(t.who?' · '+esc(t.who):'')+'</b>'+(t.team?'<em>'+esc(t.team)+'</em>':'');
+    document.getElementById('zsc-bn-sc').textContent = t.score || '';
+    document.getElementById('zsc-bn-sc').style.display = t.score ? '' : 'none';
+    st.el.classList.add('on');
+    play();
+    clearTimeout(st.hide);
+    st.hide = setTimeout(function(){ st.el.classList.remove('on'); setTimeout(next, 340); }, 6000);
+  }
+  function next(){
+    st.busy = false;
+    if (!st.q.length) return;
+    var job = st.q.shift();
+    st.busy = true;
+    show(job.it, job.ctx);
+  }
+  function announce(it, ctx){
+    if (st.muted) return;
+    st.q.push({it:it, ctx:ctx});
+    if (!st.busy) next();
+  }
+  /* seed on first sync so nothing is announced for events already on screen */
+  function sync(items, ctx){
+    if (!st.seeded){ st.seeded = true; for (var i=0;i<items.length;i++) st.seen[items[i].key]=1; return []; }
+    var news = [];
+    for (var j=0;j<items.length;j++){
+      if (st.seen[items[j].key]) continue;
+      st.seen[items[j].key]=1;
+      news.push(items[j]);
+    }
+    /* announce oldest first */
+    for (var k=news.length-1;k>=0;k--) announce(news[k], ctx);
+    return news;
+  }
+  g.ZSCEV = {parse:parse, listHTML:listHTML, sync:sync, init:init, toggle:toggle, isMuted:function(){return st.muted}, _st:st};
+})(typeof window !== 'undefined' ? window : globalThis);

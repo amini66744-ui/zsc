@@ -109,9 +109,11 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'ZSC',system-ui,
 .sumrow .pl2{color:var(--mut);font-size:11px}
 .sumrow .pt{font-weight:800;color:var(--red)}
 table.tb{width:100%;border-collapse:collapse;font-size:11.5px}
-.tb th{background:#f7ebee;color:#8c0d22;font-weight:700;padding:6px 3px;font-size:10px}
-.tb td{padding:6px 3px;border-bottom:1px solid #f2f2f2;text-align:center;font-variant-numeric:tabular-nums}
-.tb td.nm{text-align:right;font-weight:700;max-width:110px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tb th{background:#f7ebee;color:#8c0d22;font-weight:700;padding:7px 2px;font-size:9.5px;white-space:nowrap}
+.tb td{padding:7px 2px;border-bottom:1px solid #f2f2f2;text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tb th.nm{text-align:right;padding-right:6px}
+.tb td.nm{text-align:right;font-weight:700;max-width:104px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-right:6px}
+.tb{table-layout:auto;width:100%}
 .tb tr.hl td{background:#fff2f4}
 .tb tr.hl td.nm{color:var(--red)}
 .abs{display:flex;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid #f2f2f2;font-size:11.5px}
@@ -157,6 +159,7 @@ tr.zsc td,.sc .item.zsc{background:#3a1f24;color:#ffc2cb}
 <div class="wrap" id="out"><div class="loading">بجيب بيانات الماتش…</div></div>
 <script>document.write('<scr'+'ipt src="standings_data.js?t='+Math.floor(Date.now()/3600000)+'"><\/scr'+'ipt>')</script>
 <script>document.write('<scr'+'ipt src="standings-live.js?t='+Math.floor(Date.now()/86400000)+'"><\/scr'+'ipt>')</script>
+<script>document.write('<scr'+'ipt src="eventfeed.js?t='+Math.floor(Date.now()/3600000)+'"><\/scr'+'ipt>')</script>
 <script>
 try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/pitch.html"+location.search);}}catch(e){}
 function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
@@ -182,6 +185,7 @@ var VEN={'ستاد القاهرة الدولي':'cairo-international.jpg','ست�
 var AR2EN={'الزمالك':'zamalek','مولودية الجزائر':'mc alger','الإفريقي':'club africain','يانغ أفريكانز':'young africans','الأهلي':'al ahly','بيراميدز':'pyramids'};
 var LAT2AR={'pyramids':'بيراميدز','zamalek':'الزمالك','al ahly':'الأهلي','modern sport':'مودرن سبورت','ceramica':'سيراميكا كليوباترا','enppi':'الشرقية إنبي','smouha':'سموحة','el gouna':'الجونة','masry':'المصري','al masry':'المصري','zed':'زد','ittihad':'الإتحاد','talaea el gaish':'طلائع الجيش','national bank':'البنك الأهلي','petrojet':'بتروجت','qanah':'القناة','mahalla':'غزل المحلة','mokawloon':'المقاولون العرب','wadi degla':'وادي دجلة','mc alger':'مولودية الجزائر','club africain':'الإفريقي','young africans':'يانغ أفريكانز','future':'فيوتشر','ismaily':'الإسماعيلي'};
 function arName(n){var k=norm(n).toLowerCase();return LAT2AR[k]||n}
+function arOf(n){var k=String(n||'').trim().toLowerCase();if(/[\u0621-\u064A]/.test(k))return n;return LAT2AR[k]||n}
 function nmKey(s){return norm(arName(s)).replace(/[أإآ]/g,'ا').replace(/[ىي]/g,'ي').replace(/ة/g,'ه').replace(/[كق]/g,'ك').replace(/[^\u0621-\u064A]/g,'')}
 function sameNm(a,b){return nmKey(a)===nmKey(b)&&nmKey(a)!==''}
 
@@ -246,7 +250,8 @@ function applyMatch(doc){
     if(mn)CK.anchor={at:Date.now(),base:mn.base,extra:mn.extra};
     else if(!CK.anchor&&S.kickMs){var d=derived(S.kickMs,Date.now());if(d&&d.phase==='live')CK.anchor={at:Date.now(),base:d.base,extra:d.extra||0}}
   }
-  S.events=eventsHTML(doc);
+  S.items=ZSCEV.parse(doc);
+  S.events=ZSCEV.listHTML(S.items);
 }
 function derived(kick,now){
   if(!kick)return null;
@@ -409,16 +414,16 @@ function sumHTML(rows){
   var h='<div class="card"><h2>الفريقين</h2>';
   [H,A].forEach(function(nm){
     var r=findRow(rows,nm);
-    if(r)h+='<div class="sumrow"><span class="rk">'+esc(String(r.rank))+'</span><span class="tn">'+esc(nm)+'</span><span class="pl2">'+esc(String(r.p))+' ماتش</span><span class="pt">'+esc(String(r.pts))+' نقطة</span></div>';
+    if(r)h+='<div class="sumrow"><span class="rk">'+esc(String(r.rank))+'</span><span class="tn">'+esc(arOf(nm))+'</span><span class="pl2">'+esc(String(r.p))+' ماتش</span><span class="pt">'+esc(String(r.pts))+' نقطة</span></div>';
     else h+='<div class="sumrow"><span class="rk">—</span><span class="tn">'+esc(nm)+'</span><span class="pl2">مش في الجدول ده</span></div>';
   });
   return h+'</div>';
 }
 function tableHTML(rows,title){
-  var h='<div class="card"><h2>'+esc(title)+'</h2><table class="tb"><thead><tr><th>#</th><th style="text-align:right">الفريق</th><th>لعب</th><th>ف</th><th>ت</th><th>خ</th><th>له</th><th>عليه</th><th>+/-</th><th>نقط</th></tr></thead><tbody>';
+  var h='<div class="card"><h2>'+esc(title)+'</h2><table class="tb"><thead><tr><th>#</th><th class="nm">الفريق</th><th>لعب</th><th>ف</th><th>ت</th><th>خ</th><th>+/-</th><th>نقط</th></tr></thead><tbody>';
   for(var i=0;i<rows.length;i++){
     var r=rows[i],hl=(sameTeam(r.team,H)||sameTeam(r.team,A))?' class="hl"':'';
-    h+='<tr'+hl+'><td>'+esc(String(r.rank))+'</td><td class="nm">'+esc(r.team)+'</td><td>'+esc(String(r.p))+'</td><td>'+esc(String(r.w))+'</td><td>'+esc(String(r.d))+'</td><td>'+esc(String(r.l))+'</td><td>'+esc(String(r.gf))+'</td><td>'+esc(String(r.ga))+'</td><td>'+esc(String(r.gd))+'</td><td><b>'+esc(String(r.pts))+'</b></td></tr>';
+    h+='<tr'+hl+'><td>'+esc(String(r.rank))+'</td><td class="nm">'+esc(arOf(r.team))+'</td><td>'+esc(String(r.p))+'</td><td>'+esc(String(r.w))+'</td><td>'+esc(String(r.d))+'</td><td>'+esc(String(r.l))+'</td><td>'+esc(String(r.gd))+'</td><td><b>'+esc(String(r.pts))+'</b></td></tr>';
   }
   return h+'</tbody></table></div>';
 }
@@ -588,6 +593,7 @@ function render(){
   }
   o.innerHTML=body;
   if(S.phase==='live')paintClock();
+  if(S.built&&started())ZSCEV.sync(S.items||[],{home:H,away:A});
 }
 
 /* ---------- polling ---------- */
@@ -642,6 +648,7 @@ function loadLineup(){
 /* ---------- boot ---------- */
 function boot(){
   buildArEn();
+  try{ZSCEV.init()}catch(e){}
   document.getElementById('head').innerHTML=headHTML();
   document.getElementById('out').innerHTML='<div class="loading">بجيب بيانات الماتش…</div>';
   setTimeout(function(){
