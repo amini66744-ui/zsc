@@ -476,8 +476,12 @@ function refresh(){
 function boot(){
   var dm=/[?&]day=(\d{4}-\d{2}-\d{2})/.exec(location.search);
   if(dm)dayKey=dm[1];
-  var tm=/[?&]tab=([uf])/.exec(location.search);
-  if(tm){cur=tm[1];if(tm[1]==='f')fdayKey=dayKey;}
+  var tm=/[?&]tab=([a-z]+)/.exec(location.search);
+  if(tm){
+    var tv=tm[1];
+    cur=(tv==='f'||tv==='finished'||tv==='fin')?'f':'u';
+    if(cur==='f')fdayKey=dayKey;
+  }
   var snap=window.SNAPSHOT||{matches:[]};
   M=snap.matches.map(function(x){x._d=pdate(x.date);return x;});
   render();loadIndex();setTimeout(refresh,600);
