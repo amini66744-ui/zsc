@@ -20,22 +20,35 @@
   var POLL=20000;
 
   function fetchLive(){
+    /* two copies of the same file: the Pages build and the repository copy. Neither is fast
+       - Pages only serves what its last build saw, and the raw copy is cached for five
+       minutes - so read both and keep whichever carries the later stamp. */
     var bust='?t='+Math.floor(Date.now()/5000);
-    var fallback=function(){
-      return fetch(LOCAL+bust,{cache:'no-store'})
-        .then(function(r){return r.json()})
-        .catch(function(){return null});
-    };
-    try{
-      var ctrl=window.AbortController?new AbortController():null;
-      var timer=ctrl?setTimeout(function(){ctrl.abort()},5000):null;
-      return fetch(RAW+bust,{cache:'no-store',signal:ctrl?ctrl.signal:undefined})
-        .then(function(r){if(timer)clearTimeout(timer);if(!r.ok)throw 0;return r.json()})
-        .then(function(d){if(!d||!d.matches)throw 0;return d})
-        .catch(function(){if(timer)clearTimeout(timer);return fallback()});
-    }catch(e){
-      return fallback();
+    function one(url,ms){
+      var opt={cache:'no-store'};
+      var ctrl=null,timer=null;
+      if(window.AbortController){
+        ctrl=new AbortController();opt.signal=ctrl.signal;
+        timer=setTimeout(function(){try{ctrl.abort()}catch(e){}},ms);
+      }
+      return fetch(url+bust,opt).then(function(r){
+        if(timer)clearTimeout(timer);
+        if(!r.ok)throw 0;
+        return r.json();
+      }).then(function(d){
+        return (d&&d.matches)?d:null;
+      }).catch(function(){
+        if(timer)clearTimeout(timer);
+        return null;
+      });
     }
+    return Promise.all([one(RAW,5000),one(LOCAL,6000)]).then(function(res){
+      var a=res[0],b=res[1];
+      if(!a)return b;
+      if(!b)return a;
+      var ta=Date.parse(a.updated||'')||0, tb=Date.parse(b.updated||'')||0;
+      return ta>=tb?a:b;
+    });
   }
 
   function load(){

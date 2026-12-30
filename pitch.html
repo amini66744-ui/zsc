@@ -889,8 +889,10 @@ function staticDetails(){
     else if(e.state==='live')S.phase='live';
     else if(S.phase!=='ft')S.phase='pre';
     if(e.score)S.score=e.score;
-    S.liveRec=e;
-    if(e.phase)S.livePhase=e.phase;
+    /* details.json is the pre-match card: no minute, no live state. It must never stand in
+       for the live record, or the header clock reads a record that has no clock. */
+    S.detRec=e;
+    if(e.phase&&!S.livePhase)S.livePhase=e.phase;
     if(e.stats&&typeof e.stats==='object')S.stats=e.stats;
     if(e.events&&e.events.length&&window.ZSCEV){
       try{S.items=ZSCEV.fromData(e.events);S.events=ZSCEV.listHTML(S.items);}catch(x){}
@@ -918,6 +920,10 @@ function liveStatic(){
     var rd=(window.ZSC_CLOCK&&ZSC_CLOCK.read)?ZSC_CLOCK.read(S.mid,e):null;
     if(e.state==='finished'||(rd&&rd.finished)){S.phase='ft';S.liveState='finished';}
     else if(rd&&rd.live){S.phase=(rd.half==='ht'?'ht':'live');S.liveState=S.phase;}
+    /* this is the record the header clock and the phase words read: the live file and nothing
+       else, the same record the card reads */
+    S.liveRec=e;
+    if(e.phase)S.livePhase=e.phase;
     S.liveReady=true;
     if(e.stats&&Object.keys(e.stats).length)S.stats=e.stats;
     if(e.events&&e.events.length&&window.ZSCEV){
