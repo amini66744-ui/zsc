@@ -629,10 +629,22 @@ function crestOf(name){
   for(kk in ZCXI){if(k.indexOf(kk)>=0&&kk.length>bl){bl=kk.length;best=ZCXI[kk]}}
   return best||'';
 }
+/* a crest that will not load becomes the team's initials, drawn into the same circle: an
+   empty pale circle is never an acceptable outcome, and it is what hiding a broken image left */
+function initialsSvg(name){
+  var t=initials(name)||'?';
+  var svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">'
+    +'<circle cx="32" cy="32" r="32" fill="#3a1f24"/>'
+    +'<text x="32" y="41" font-size="22" font-family="sans-serif" font-weight="700" '
+    +'text-anchor="middle" fill="#ffc2cb">'+t+'</text></svg>';
+  return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+}
 function crestImg(u,name){
   var alt=crestOf(name),src=u||alt;
-  if(!src)return '';
-  var fb=(alt&&alt!==src)?"this.onerror=null;this.src='"+esc(alt)+"'":"this.onerror=null;this.style.display='none'";
+  var ini=initialsSvg(name);
+  if(!src)return '<img src="'+esc(ini)+'" data-team="'+esc(name||'')+'" data-crest="initials">';
+  var fb=(alt&&alt!==src)?"this.onerror=function(){this.onerror=null;this.src='"+esc(alt)+"'};"
+    :"this.onerror=function(){this.onerror=null;this.src='"+esc(ini)+"'};";
   var at=' data-team="'+esc(name||'')+'" data-crest="'+esc(src)+'"';
   return '<img src="'+esc(src)+'"'+at+' onerror="'+fb+'">';
 }
@@ -1089,9 +1101,29 @@ function retryLineup(){
 }
 
 /* ---------- boot ---------- */
+/* A link that arrives without the team names - or with a crest that no longer resolves - is
+   filled from the fixture list by match id, so the page never shows an empty name or an empty
+   circle where a team should be. */
+function fillFromFixture(){
+  if(H&&A&&CH&&CA)return Promise.resolve(false);
+  return fetch('data/matches.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(d){
+    var list=(d&&d.matches)||[],f=null;
+    for(var i=0;i<list.length;i++){if(String(list[i].id)===String(MID)){f=list[i];break}}
+    if(!f)return false;
+    if(!H)H=f.home||'';
+    if(!A)A=f.away||'';
+    if(!CH)CH=f.hi||'';
+    if(!CA)CA=f.ai||'';
+    if(!WHEN&&f.date)WHEN=f.date;
+    return true;
+  }).catch(function(){return false});
+}
 function boot(){
   if(window.ZSC_SRC&&ZSC_SRC.loadMap)ZSC_SRC.loadMap();
-  loadStaticAux().then(boot2);
+  fillFromFixture().then(function(changed){
+    if(changed)try{render()}catch(e){}
+    loadStaticAux().then(boot2);
+  });
 }
 function boot2(){
   buildArEn();
