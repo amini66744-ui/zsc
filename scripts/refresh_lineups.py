@@ -15,3 +15,4 @@ for name, status in (('results.json', '4'), ('matches.json', '0')):
             fixtures.append({'id': m['id'], 'date': m.get('date', ''), 'status': status})
 ids = B.build_lineups(fixtures, {})
 print('lineups stored', len(ids))
+B.build_lastxi()

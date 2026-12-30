@@ -364,6 +364,99 @@ def build_lineups(fixtures, det):
     return ids
 
 
+
+LASTXI_PATH = os.path.join(DATA, 'lastxi.json')
+
+
+def build_lastxi():
+    """For every team with an upcoming fixture, the most recent lineup we have stored.
+
+    An upcoming match whose lineup the source has not published yet can then show the
+    team's last known XI, labelled with the match it came from, instead of an empty block.
+    Real stored data only; a team with nothing stored is simply absent from the file.
+    """
+    d = os.path.join(DATA, 'lineups')
+    if not os.path.isdir(d):
+        return
+    meta = {}
+    want = set()
+    try:
+        upcoming = json.load(open(os.path.join(DATA, 'matches.json'), encoding='utf-8'))
+    except Exception:
+        upcoming = {}
+    for m in upcoming.get('matches', []):
+        meta[str(m.get('id'))] = m
+        want.add(m.get('home') or '')
+        want.add(m.get('away') or '')
+    try:
+        results = json.load(open(os.path.join(DATA, 'results.json'), encoding='utf-8'))
+    except Exception:
+        results = {}
+    for m in results.get('matches', []):
+        meta.setdefault(str(m.get('id')), m)
+    best = {}
+    for fn in os.listdir(d):
+        if not fn.endswith('.json'):
+            continue
+        mid = fn[:-5]
+        try:
+            lu = json.load(open(os.path.join(d, fn), encoding='utf-8'))
+        except Exception:
+            continue
+        info = lu.get('info') or {}
+        m = meta.get(mid) or {}
+        date = m.get('date') or ''
+        subs = lu.get('substitutions') or {}
+        inj = lu.get('lineup_injureds') or {}
+        for tid, team in (lu.get('lineup') or {}).items():
+            if not isinstance(team, dict):
+                continue
+            name, lines = '', []
+            for g in ('G', 'D', 'M', 'F'):
+                grp = team.get(g) or {}
+                items = list(grp.items()) if isinstance(grp, dict) else list(enumerate(grp or []))
+                arr = []
+                for _, pl_row in items:
+                    pl = (pl_row or {}).get('player') or {}
+                    if not name and (pl.get('team') or {}).get('title'):
+                        name = pl['team']['title']
+                    if not pl.get('title'):
+                        continue
+                    arr.append([pl.get('player_number') or '', pl['title'], pl.get('image') or '',
+                                pl.get('position') or '', 1 if (pl_row or {}).get('captain') else 0,
+                                (pl_row or {}).get('formation_position') or 0])
+                arr.sort(key=lambda x: x[5])
+                if arr:
+                    lines.append([x[:5] for x in arr])
+            if not name or not lines or name not in want:
+                continue
+            prev = best.get(name)
+            if prev and prev.get('d', '') >= date:
+                continue
+            bench = []
+            for x in ((subs.get(tid) or {}).get('sub') or []):
+                pl = (x or {}).get('player') or {}
+                if pl.get('title'):
+                    bench.append([pl.get('player_number') or '', pl['title'], pl.get('image') or '',
+                                  pl.get('position') or ''])
+            absent = []
+            for x in (inj.get(tid) or []):
+                pl = (x or {}).get('player') or {}
+                det = ' · '.join([((q.get('label') + ': ') if q.get('label') else '') + (q.get('value') or '')
+                                  for q in ((x or {}).get('injury') or []) if isinstance(q, dict)])
+                if pl.get('title'):
+                    absent.append([pl['title'], pl.get('image') or '', det, (x or {}).get('type_name') or ''])
+            fm = (info.get('home_formation') if str(info.get('home_team')) == str(tid)
+                  else info.get('away_formation')) or ''
+            opp = m.get('away') if m.get('home') == name else m.get('home')
+            best[name] = {'m': mid, 'd': date, 'o': opp or '', 'fm': fm, 'l': lines,
+                          'b': bench, 'a': absent}
+    payload = {'updated': datetime.datetime.now(CAIRO).strftime('%Y-%m-%dT%H:%M:%S+02:00'),
+               'teams': best}
+    json.dump(payload, open(LASTXI_PATH, 'w'), ensure_ascii=False, indent=0)
+    print('last XI stored for %d teams' % len(best))
+
+
 def main():
     os.makedirs(DATA, exist_ok=True)
     fixtures = []
@@ -450,6 +543,7 @@ def main():
         print('keeping previous standings.json')
     try:
         build_lineups(fixtures, det)
+        build_lastxi()
     except Exception as e:
         print('lineups skipped:', e)
     print('upcoming', len(up), 'results', len(res), 'league rows', len(st['league']),

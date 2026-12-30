@@ -517,6 +517,47 @@ function curTab(){
 function pickTab(k){S.tab=k;render()}
 function pick(s){S.side=s;render()}
 var LU={},ZCX={},ZCXI={},LULOADED=false;
+var LXI=null,LXI_LOADED=false,LXI_WAIT=null;
+function loadLastXI(){
+  if(LXI_LOADED)return Promise.resolve(LXI);
+  if(LXI_WAIT)return LXI_WAIT;
+  LXI_WAIT=fetch('data/lastxi.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(d){
+    LXI=(d&&d.teams)||{};LXI_LOADED=true;return LXI;
+  }).catch(function(){LXI={};LXI_LOADED=true;return LXI});
+  return LXI_WAIT;
+}
+function lastXI(name){
+  if(!LXI||!name)return null;
+  if(LXI[name])return LXI[name];
+  var k=nk(name),kk;
+  for(kk in LXI){if(nk(kk)===k)return LXI[kk]}
+  return null;
+}
+function mkLines(arr){
+  return (arr||[]).map(function(line){
+    return (line||[]).map(function(p){return {n:p[0],name:p[1],img:p[2],pos:p[3],cap:!!p[4]}})
+  });
+}
+function lastXINote(lx,team){
+  if(!lx)return '';
+  var d='';
+  if(lx.d){try{d=new Date(lx.d+'T12:00:00').toLocaleDateString('ar-EG',{day:'numeric',month:'long',year:'numeric'})}catch(e){}}
+  var src=[team,lx.o].filter(function(x){return !!x}).join(' × ');
+  return 'آخر تشكيلة معروفة للفريق'+(src?'، من ماتش '+src:'')+(d?' · '+d:'');
+}
+function applyLastXI(){
+  return loadLastXI().then(function(){
+    var h=lastXI(H),a=lastXI(A);
+    if(!h&&!a){S.lastXI=null;render();return false}
+    S.lastXI={h:h||null,a:a||null};
+    DATA={home:h?{team:{lines:mkLines(h.l),title:H},fm:h.fm}:null,
+          away:a?{team:{lines:mkLines(a.l),title:A},fm:a.fm}:null};
+    S.lu={info:{home_team:'h',away_team:'a'},subs:{h:h?h.b:[],a:a?a.b:[]},inj:{h:h?h.a:[],a:a?a.a:[]}};
+    if(!DATA.home&&DATA.away)S.side='away';
+    render();
+    return true;
+  });
+}
 function nk(s){return String(s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[\s\-_.·()]/g,'').replace(/^نادي/,'').replace(/^ال/,'')}
 function crestOf(name){
   var k=nk(name);if(!k)return '';
@@ -642,7 +683,9 @@ function absentHTML(side){
 }
 function lineupPane(){
   var side=S.side==='away'?'away':'home';
-  var pill=S.luConf?'<span class="st ok">التشكيلة المؤكدة</span>':'<span class="st">التشكيلة المتوقعة</span>';
+  var lx=(!S.luConf&&S.lastXI)?S.lastXI[side==='home'?'h':'a']:null;
+  var pill=S.luConf?'<span class="st ok">التشكيلة المؤكدة</span>'
+    :(lx?'<span class="st">آخر تشكيلة معروفة</span>':'<span class="st">التشكيلة لسه ما نزلتش</span>');
   var h='<div class="lubar">'+pill+'</div>';
   h+='<div class="switch">'
     +'<div class="sw'+(side==='home'?' on':'')+'" onclick="pick(\'home\')">'+crestImg(CH,H)+esc(H)+'</div>'
@@ -651,11 +694,12 @@ function lineupPane(){
   var t=DATA&&DATA[side];
   if(!t||!t.team||!t.team.lines.length){
     h+='<div class="err">التشكيلة لسه ما نزلتش للماتش ده.</div>'
-      +'<div class="retry"><button class="btn" onclick="retryLineup()">حاول تاني</button></div>';
+      +'<div class="retry"><button class="btn" onclick="retryLineup()">حاول تاني</button></div>'
+      +'<div class="note">ومفيش تشكيلة محفوظة للفريق ده لحد دلوقتي، فأول ما المصدر ينزّلها هتظهر هنا.</div>';
   }else{
+    if(lx)h+='<div class="note" style="margin:0 0 10px">'+esc(lastXINote(lx,side==='home'?H:A))+'</div>';
     h+=pitchHTML(side)+benchHTML(side)+absentHTML(side);
   }
-  if(!S.luConf)h+='<div class="note">'+(S.fallback?'دي آخر تشكيلة معروفة للفريق، لأن تشكيلة الماتش ده لسه ما نزلتش.':'أول ما المصدر ينزّل التشكيلة الرسمية (عادة قبل الماتش بساعة) الصفحة بتحوّلها لوحدها.')+'</div>';
   return h;
 }
 function eventsPane(){
@@ -766,7 +810,7 @@ function loadStadium(){
 }
 function applyLineup(lu){
   if(!lu)return false;
-  S.lu=lu;S.luConf=!!lu.conf;
+  S.lu=lu;S.luConf=!!lu.conf;S.lastXI=null;
   if(setDataFrom(lu)){S.fallback=false;S.luNote=''}
   render();
   return true;
@@ -786,9 +830,12 @@ function loadLineup(){
   }).catch(function(){});
 }
 function retryLineup(){
-  S.lu=null;DATA={home:null,away:null};
+  S.lu=null;S.lastXI=null;DATA={home:null,away:null};
   render();
-  loadLineup().then(function(){render()}).catch(function(){render()});
+  loadLineup().then(function(){
+    if(!S.lu)return applyLastXI();
+    render();
+  }).catch(function(){render()});
 }
 
 /* ---------- boot ---------- */
@@ -831,9 +878,12 @@ function boot2(){
       : loadLineup();
     return Promise.all([p,q]).then(function(){
       S.built=true;
-      if(S.phase==='ft'){render();return}
-      if(!S.lu)return fallbackAll();
-      if(!DATA.home&&!DATA.away)return fallbackAll();
+      if(S.phase==='ft'){
+        if(!S.lu)return applyLastXI().then(function(){render()});
+        render();return
+      }
+      if(!S.lu)return applyLastXI().then(function(ok){if(!ok)return fallbackAll()});
+      if(!DATA.home&&!DATA.away)return applyLastXI().then(function(ok){if(!ok)return fallbackAll()});
       render();
     }).then(function(){
       loadLeague();
