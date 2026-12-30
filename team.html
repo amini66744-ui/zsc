@@ -88,6 +88,9 @@ html.theme-dark .back{background:#fff;color:#1a1a1a;border:0}
    top of its header clear of the notch and the status icons */
 body{padding-top:env(safe-area-inset-top,0px)}
 .top{top:env(safe-area-inset-top,0px)}
+
+/* the table header has to be readable at phone width: real words, tight but never clipped */
+thead th{font-size:9.5px;font-weight:700;letter-spacing:-.2px;white-space:nowrap;padding:6px 2px;line-height:1.5}
 </style>
 <script src="zsc-back.js?v=1"></script>
 </head>
@@ -198,7 +201,7 @@ function render(){
   if(CUR==='t'){
     var t=D.table;
     if(!t||!t.rows||!t.rows.length){b.innerHTML=empty('مفيش جدول محفوظ للنادي ده دلوقتي — المصدر مش ناشر ترتيب لبطولته.');return}
-    var h='<div class="card"><h3>'+esc(t.name||'الترتيب')+'</h3><table class="tb2"><thead><tr><th>#</th><th style="text-align:right">الفريق</th><th>لعب</th><th>ف</th><th>ت</th><th>خ</th><th>+/-</th><th>نقاط</th></tr></thead><tbody>';
+    var h='<div class="card"><h3>'+esc(t.name||'الترتيب')+'</h3><table class="tb2"><thead><tr><th>#</th><th style="text-align:right">الفريق</th><th>لعب</th><th>فوز</th><th>تعادل</th><th>خسارة</th><th>+/-</th><th>نقاط</th></tr></thead><tbody>';
     t.rows.forEach(function(r){
       var me=(r.team===t.highlight);
       h+='<tr class="'+(me?'me':'')+'"><td>'+esc(r.rank||'')+'</td><td class="tm">'+crestImg(r.img,'',r.team)+esc(r.team||'')+'</td>'

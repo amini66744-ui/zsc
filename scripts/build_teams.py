@@ -19,7 +19,8 @@ OUTDIR = os.path.join(DATA, 'teams')
 INDEX = os.path.join(DATA, 'teams.js')
 
 COMPS = {'lge': 'الدوري المصري', 'cup': 'كأس مصر', 'lc': 'كأس الرابطة',
-         'super': 'السوبر المصري', 'acl': 'دوري أبطال أفريقيا', 'conf': 'كأس الكونفدرالية'}
+         'super': 'السوبر المصري', 'acl': 'دوري أبطال أفريقيا', 'conf': 'كأس الكونفدرالية',
+         'epl': 'الدوري الإنجليزي الممتاز'}
 
 
 def load(name, default):
@@ -44,6 +45,13 @@ def main():
     crests = load('crests.json', {}) or {}
     standings = load('standings.json', {}) or {}
     news = (load('news.json', {}) or {}).get('items') or []
+
+    # the English Premier League lives in its own file, so its clubs come from there and
+    # never touch the Egyptian feed
+    epl = load(os.path.join('comps', 'epl.json'), {}) or {}
+    fixtures = fixtures + (epl.get('upcoming') or [])
+    results = results + (epl.get('finished') or [])
+    epl_table = ((epl.get('table') or {}).get('rows') or [])
 
     teams = {}
 
@@ -126,6 +134,8 @@ def main():
 
     # the table: the league row, or the African group he is in
     def table_for(name):
+        if any(r.get('team') == name for r in epl_table):
+            return {'name': COMPS['epl'], 'rows': epl_table, 'highlight': name}
         for row in (standings.get('league') or []):
             if row.get('team') == name:
                 return {'name': COMPS['lge'], 'rows': standings.get('league') or [], 'highlight': name}
