@@ -88,6 +88,22 @@
     return 0;
   }
 
+  /* One number for the whole app. The highest minute this device has seen for a match is kept
+     in localStorage, so the list and the match page cannot disagree, a page can never show a
+     value older than the one it already showed, and going back into a match continues from
+     where it was instead of replaying it from an older record. */
+  function mval(b,p){return (b||0)*100+(p||0)}
+  function memoRead(id){
+    try{return JSON.parse(localStorage.getItem('zsc_memo_'+id)||'null')}catch(e){return null}
+  }
+  function memoWrite(id,b,p,written){
+    var cur=memoRead(id), v=mval(b,p);
+    if(cur&&mval(cur.b,cur.p)>=v)return cur;
+    var rec={b:b,p:p,at:written||Date.now()};
+    try{localStorage.setItem('zsc_memo_'+id,JSON.stringify(rec))}catch(e){}
+    return rec;
+  }
+
   /* one reading per match, by arithmetic that cannot be wrong:
        base  = the minute the live record carries
        extra = the seconds since that record was written, and only while the record is under
@@ -127,6 +143,13 @@
        they wrap at sixty, so a poll that fails, stalls or comes back unchanged can never leave
        the clock sitting still. The minute above only changes when a poll changes it. */
     var written=Date.parse(e.updated||'')||0;
+    var memo=memoRead(id);
+    if(memo&&mval(memo.b,memo.p)>mval(base,plus)){
+      base=memo.b;plus=memo.p;
+      if(memo.at)written=memo.at;
+    }else{
+      memoWrite(id,base,plus,written);
+    }
     var age=written?Math.max(0,Math.floor((Date.now()-written)/1000)):0;
     var extra=age;
     r.secs=extra%60;
