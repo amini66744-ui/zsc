@@ -79,18 +79,29 @@
       + 'n=' + encodeURIComponent(n);
   });
 
+  /* One row per event, three fixed columns: the names on the reading side, the icon centred in
+     its own column, the minute always in the same place. A goal is a ball in a soft circle, a
+     substitution is a green arrow over a red one, a card is the card itself. */
   function listHTML(items){
-    var h = '';
+    var h = '<div class="evlist">';
     for (var i=0; i<items.length; i++){
       var it = items[i];
       if (it.phase){ h += '<div class="phase">'+esc(it.phase)+'</div>'; continue; }
-      var line = esc(it.name);
-      if (it.sub) line += '<span class="sub"> · خرج '+esc(it.sub)+'</span>';
-      if (!/هدف|بطاقة|تبديل|استبدال/.test(it.en)) line += '<span class="sub"> · '+esc(it.en)+'</span>';
-      else if (/ملغي|عكسي|ضائع/.test(it.en)) line += '<span class="sub"> · '+esc(it.en)+'</span>';
-      h += '<div class="ev"><span class="m">'+esc(it.min)+"&#39;"+'</span><i class="bdg '+it.kk.c+'">'+it.kk.t+'</i><span class="t '+(it.side==='a'?'side-a':'')+'" data-p="'+esc(it.name)+'">'+line+'</span></div>';
+      var k = it.kk.c, ic = '', second = '';
+      if (k === 'g'){ ic = '<span class="ball">&#9917;</span>'; }
+      else if (k === 'y'){ ic = '<span class="card y"></span>'; }
+      else if (k === 'r'){ ic = '<span class="card r"></span>'; }
+      else if (k === 's'){ ic = '<span class="arrows"><span class="up">&#8594;</span><span class="down">&#8592;</span></span>'; }
+      else if (k === 'n'){ ic = '<span class="ball miss">&#10005;</span>'; }
+      else { ic = '<span class="ball miss">&#8226;</span>'; }
+      if (k === 's') second = esc(it.sub || '');
+      else if (it.sub) second = 'صنع: ' + esc(it.sub);
+      else if (/ملغي|عكسي|ضائع/.test(it.en)) second = esc(it.en);
+      h += '<div class="ev"><span class="t" data-p="'+esc(it.name)+'"><b>'+esc(it.name)+'</b>'
+        + (second ? '<em>'+second+'</em>' : '')
+        + '</span><span class="ic">'+ic+'</span><span class="m">'+esc(it.min)+"&#39;"+'</span></div>';
     }
-    return h;
+    return h + '</div>';
   }
 
   /* ---------- banner + sound ---------- */
