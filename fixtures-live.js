@@ -52,6 +52,43 @@
     return out;
   }
 
+  /* finished matches: same championship page, rows with data-status=4 and a score */
+  function results(doc) {
+    var out = [], date = '', round = '';
+    var all = doc.querySelectorAll('*');
+    for (var i = 0; i < all.length; i++) {
+      var el = all[i], cls = el.className || '';
+      if (typeof cls === 'string' && /matches-week-title/.test(cls)) {
+        date = txt(el.querySelector('.date'));
+        round = txt(el.querySelector('.champ-title b') || el.querySelector('b'));
+        continue;
+      }
+      if (el.tagName !== 'A' || !el.getAttribute('match_id')) continue;
+      var st = el.hasAttribute('data-status') ? parseInt(el.getAttribute('data-status'), 10) : 0;
+      if (st !== 4) continue;
+      var a = el.querySelector('.first-team-result'), b = el.querySelector('.second-team-result');
+      var sc = [a ? txt(a) : '', b ? txt(b) : ''];
+      out.push({
+        id: el.getAttribute('match_id'),
+        home: el.getAttribute('home_name') || '',
+        away: el.getAttribute('away_name') || '',
+        hi: el.getAttribute('home_image') || '',
+        ai: el.getAttribute('away_image') || '',
+        hs: sc[0], as: sc[1],
+        hw: a ? /winner/.test(a.className) : false,
+        aw: b ? /winner/.test(b.className) : false,
+        date: date, round: round
+      });
+    }
+    return out;
+  }
+
+  function fetchResults(champ) {
+    return fetch(JINA + champUrl(champ), { headers: { 'X-Return-Format': 'html', 'X-No-Cache': 'true' }, cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then(function (t) { return group(results(parse(t))); });
+  }
+
   function fetchLive(champ) {
     return fetch(JINA + champUrl(champ), { headers: { 'X-Return-Format': 'html', 'X-No-Cache': 'true' }, cache: 'no-store' })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
@@ -113,5 +150,5 @@
     pump();
   }
 
-  global.ZSCFixtures = { CHAMPS: CHAMPS, fetchLive: fetchLive, parse: parse, rows: rows, group: group, fillTimes: fillTimes, fetchTime: fetchTime };
+  global.ZSCFixtures = { CHAMPS: CHAMPS, fetchLive: fetchLive, fetchResults: fetchResults, parse: parse, rows: rows, group: group, fillTimes: fillTimes, fetchTime: fetchTime };
 })(window);
