@@ -10,7 +10,8 @@ window.ZSC_LS = (function () {
   var JINA = 'https://r.jina.ai/';
   var COMPS = {
     epl: {cid: '65', path: 'anjltra/premier-league', name: 'الدوري الإنجليزي الممتاز'},
-    cl: {cid: '60', path: 'awrwba/champions-league', name: 'دوري أبطال أوروبا'}
+    cl: {cid: '60', path: 'awrwba/champions-league', name: 'دوري أبطال أوروبا'},
+    eg: {cid: '94', path: 'msr/premier-league', name: 'الدوري المصري الممتاز'}
   };
   var TABLE = 'https://prod-cdn-public-api.lsmedia1.com/v1/api/app/competition/%s/leagueTable?locale=ar';
   var STATS = 'https://www.livescore.com/ar/kurat-alqadam/%s/stats/';
@@ -61,7 +62,7 @@ window.ZSC_LS = (function () {
 
   function groups(html) {
     var m = /<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/.exec(html);
-    if (!m) throw new Error('no next data');
+    if (!m) return {};
     var d = JSON.parse(m[1]);
     var st = ((((d.props || {}).pageProps || {}).initialData) || {}).stats || [];
     var out = {};

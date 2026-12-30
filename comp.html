@@ -89,8 +89,13 @@ body{padding-top:env(safe-area-inset-top,0px)}
 /* the table header has to be readable at phone width: real words, tight but never clipped */
 thead th{font-size:9.5px;font-weight:700;letter-spacing:-.2px;white-space:nowrap;padding:6px 2px;line-height:1.5}
 /* a single-colour white mark disappears on the light theme: flip it there, keep it white on dark */
-html:not(.theme-dark) .clogo.w,html:not(.theme-dark) .mk.w{filter:invert(1)}
-html.theme-dark .clogo.w,html.theme-dark .mk.w{filter:none}
+/* the source's Champions League mark is a white star-ball on transparency: white on a white
+   plate disappears and a recoloured black one disappears on the dark theme. Keep the mark and
+   give it a disc that contrasts with the page. */
+html:not(.theme-dark) .clogo.w{background:#1c1c1e !important;border-radius:26px;padding:10px}
+html.theme-dark .clogo.w{background:rgba(255,255,255,.12) !important;border-radius:26px;padding:10px}
+html:not(.theme-dark) .mk.w{background:#1c1c1e;border-radius:50%;padding:2px}
+html.theme-dark .mk.w{background:rgba(255,255,255,.18);border-radius:50%;padding:2px}
 </style>
 <script src="zsc-back.js?v=1"></script>
 <script src="zsc-clock.js?v=9"></script>
