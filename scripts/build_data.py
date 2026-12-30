@@ -239,7 +239,9 @@ def details(mid, fresh=False):
             a, b = clean(hs.group(1)), clean(as_.group(1))
             if re.match(r'^\d+$', a) and re.match(r'^\d+$', b):
                 o['score'] = '%s - %s' % (a, b)
-        mn = re.search(r'data-minutes="(\d+)"', h)
+        # the source prints 45 or 90 while the half runs out; when it prints the stoppage
+        # minute itself (45+2) keep it as printed instead of dropping the plus
+        mn = re.search(r'data-minutes="(\d+(?:\+\d+)?)"', h)
         if mn:
             o['minute'] = mn.group(1)
         st = re.search(r'id="result-detail-status-' + mid + r'"[^>]*>([^<]*)<', h)
@@ -286,6 +288,10 @@ def details(mid, fresh=False):
     cls = det.group(1) if det else ''
     if 'full-match' in cls:
         o['state'] = 'finished'
+    elif 'stopped-match' in cls:
+        # the source stops the match at the break and drops its status words; this class is
+        # what says the half is over, not the minute
+        o['state'] = 'ht'
     elif 'live-match' in cls:
         o['state'] = 'live'
     evs = []
@@ -919,7 +925,7 @@ def main():
                          'home': m.get('home') or '', 'away': m.get('away') or '',
                          'hi': m.get('hi') or '', 'ai': m.get('ai') or '',
                          'venue': m.get('venue') or '', 'channel': '', 'commentator': '',
-                         'referee': '', 'comp_known': True})
+                         'referee': '', 'comp_known': True, 'status': '', 'hs': '', 'as': ''})
     print('fixtures', len(fixtures), 'across', len(COMPS) + (1 if epl else 0), 'competitions')
 
     # A competition whose page came back empty keeps what we already published for it,
@@ -1018,7 +1024,7 @@ def main():
                'commentator': d.get('m', ''), 'referee': d.get('r', '')}
         if not rec['time'] and d:
             rec['tba'] = True
-        if f['status'] == '4':
+        if f.get('status') == '4':
             rec['score'] = ('%s - %s' % (f.get('hs', ''), f.get('as', ''))).strip(' -') or d.get('score', '')
             res.append(rec)
         elif f['status'] == '0':

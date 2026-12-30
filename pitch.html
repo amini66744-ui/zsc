@@ -296,35 +296,38 @@ function derived(kick,now){
   var el=(now-kick)/60000;
   if(el<0)return {phase:'pre'};
   if(el<45)return {phase:'live',base:Math.floor(el)+1,extra:0};
-  if(el<60)return {phase:'ht'};
+  /* elapsed 45..60 with no source minute is the first half running out, not the break */
+  if(el<60)return {phase:'live',base:45,extra:Math.floor(el-44)};
   var m=Math.floor(el-15)+1;
   if(m<=90)return {phase:'live',base:m,extra:0};
   return {phase:'live',base:90,extra:Math.min(m-90,12)};
 }
 function clockText(){
+  /* one rule for this header and for the card, from data/live.json: the source's minute, the
+     source's phase words, and stoppage printed as stoppage. Halftime is never inferred from
+     a number. */
+  if(S.liveRec&&window.ZSC_CLOCK&&ZSC_CLOCK.read){
+    var r=ZSC_CLOCK.read(S.mid,S.liveRec);
+    if(r){
+      if(r.finished)return 'انتهت';
+      if(r.half==='ht')return 'استراحة';
+      if(!r.live)return '';
+      if(r.stoppage)return r.text;
+      return r.text+':'+(r.secs<10?'0':'')+r.secs;
+    }
+  }
   if(S.phase==='ht'||/شوطين/.test(S.livePhase||''))return 'استراحة';
   if(S.phase==='ft')return 'انتهت';
   if(S.phase!=='live')return '';
-  /* The clock is measured from kick-off, never accumulated from the last anchor: an anchor
-     taken from a stale minute field is what produced 90+147 two minutes into a match.
-     Kick-off is stored in Cairo time, so the difference is real elapsed time. */
-  if(S.phase==='ht'||/شوطين/.test(S.livePhase||''))return 'استراحة';
-  if(S.liveRec&&window.ZSC_CLOCK&&ZSC_CLOCK.clockFrom){
-    /* the same function the card uses, so the two can never disagree */
-    var cf=ZSC_CLOCK.clockFrom(S.liveRec);
-    if(cf){
-      var mm2=Math.floor(cf.secs/60), ss=cf.secs%60;
-      return mm2+':'+(ss<10?'0':'')+ss;
-    }
-  }
+  /* no file record for this match: the source page's own minute is still the truth */
   var k=S.kickMs||0;
   if(!k){var a=CK.anchor;if(!a)return '';k=a.at-(a.base||0)*60000;}
   var el=Math.floor((Date.now()-k)/60000);
   if(el<0)return '';
   if(el<45)return (el+1)+"'";
-  if(el<60)return 'بين الشوطين';
+  if(el<60)return '45+'+Math.min(el-44,9);
   if(el<105)return (el-14)+"'";
-  return '90+'+Math.min(el-104,12)+"'";
+  return '90+'+Math.min(el-104,12);
 }
 function paintClock(){var c=document.getElementById('clock');if(!c)return;var t=clockText();if(t&&c.textContent!==t)c.textContent=t}
 
@@ -661,7 +664,11 @@ function headHTML(){
       :(S.phase==='ht'?'<div class="cclock">استراحة</div>'
       :'<div class="cclock ft">انتهت</div>');
     mid='<div class="scline"><span class="snum">'+esc(hs)+'</span>'+clockInner+'<span class="snum">'+esc(as_)+'</span></div>';
-    if(S.phase==='live')mid+='<div class="phase">'+esc(S.livePhase||'الشوط الأول')+'</div>';
+    if(S.phase==='live'){
+      var ph2='';
+      if(S.liveRec&&window.ZSC_CLOCK&&ZSC_CLOCK.read){var rr=ZSC_CLOCK.read(S.mid,S.liveRec);if(rr)ph2=rr.phase||''}
+      mid+='<div class="phase">'+esc(ph2||S.livePhase||'الشوط الأول')+'</div>';
+    }
     else if(S.phase==='ht')mid+='<div class="phase">استراحة</div>';
     else if(S.phase==='ft')mid+='<div class="phase">انتهت المباراة</div>';
   }else{
@@ -899,22 +906,20 @@ function staticDetails(){
    so a blocked third-party source can never blank the screen */
 function liveStatic(){
   if(!S.mid)return Promise.resolve(false);
-  return fetch('data/live.json?t='+Math.floor(Date.now()/15000)).then(function(r){return r.json()}).then(function(d){
+  var p=(window.ZSC_CLOCK&&ZSC_CLOCK.fetchLive)?ZSC_CLOCK.fetchLive()
+        :fetch('data/live.json?t='+Math.floor(Date.now()/15000)).then(function(r){return r.json()});
+  return p.then(function(d){
     var e=((d&&d.matches)||{})[S.mid];
     if(!e){S.liveFail=0;return false}
     S.liveFail=0;
+    /* score and phase come from this file and from nothing else: the list reads the same
+       file, so a source page that is a minute ahead must never make the two disagree */
     if(e.score)S.score=e.score;
-    /* data/live.json is the truth for state, score, minute and phase: it is same-origin and
-       always available, while the source page can be slow or refused */
-    if(e.state==='live'){S.phase='live';S.liveState='live';}
-    else if(e.state==='ht'){S.phase='ht';S.liveState='ht';}
-    else if(e.state==='finished'){S.phase='ft';S.liveState='ft';}
+    var rd=(window.ZSC_CLOCK&&ZSC_CLOCK.read)?ZSC_CLOCK.read(S.mid,e):null;
+    if(e.state==='finished'||(rd&&rd.finished)){S.phase='ft';S.liveState='finished';}
+    else if(rd&&rd.live){S.phase=(rd.half==='ht'?'ht':'live');S.liveState=S.phase;}
     S.liveReady=true;
     if(e.stats&&Object.keys(e.stats).length)S.stats=e.stats;
-    if(S.phase!=='ft'){
-      if(e.state==='finished')S.phase='ft';
-      else if(e.state==='live')S.phase='live';
-    }
     if(e.events&&e.events.length&&window.ZSCEV){
       try{
         var items=ZSCEV.fromData(e.events);
@@ -948,6 +953,15 @@ function refreshMatch(){
     if(!mh)return;
     var keep={score:S.score,phase:S.phase,events:S.events,items:S.items,liveRec:S.liveRec};
     applyMatch(parse(mh));
+    /* the source page corrects the clock, never the score or the phase: those two come from
+       data/live.json so the card and this header cannot disagree. A match the file has no
+       record for is the one case where the source page stands on its own. */
+    if(S.liveRec){
+      if(S.liveRec.score)S.score=S.liveRec.score;
+      var rd=(window.ZSC_CLOCK&&ZSC_CLOCK.read)?ZSC_CLOCK.read(S.mid,S.liveRec):null;
+      if(rd&&rd.finished)S.phase='ft';
+      else if(rd&&rd.live)S.phase=(rd.half==='ht'?'ht':'live');
+    }
     /* a source read that comes back empty must never wipe what is already on screen */
     if(!S.score&&keep.score)S.score=keep.score;
     if(!S.events&&keep.events){S.events=keep.events;S.items=keep.items}
@@ -959,7 +973,7 @@ function refreshMatch(){
 function loop(){
   clearTimeout(S.poll);
   var wait=0;
-  if(S.phase==='live'||S.phase==='ht')wait=25000;
+  if(S.phase==='live'||S.phase==='ht')wait=20000;
   else if(S.phase==='pre'&&S.kickMs){
     var ms=S.kickMs-Date.now();
     if(ms>0&&ms<=7200000)wait=60000;

@@ -10,6 +10,7 @@ Runs on a short cadence; exits without touching the network when no match is in 
 import datetime
 import json
 import os
+import re
 import subprocess
 import sys
 
@@ -91,16 +92,16 @@ def main():
         # fresh, but the source itself lags for a few seconds after a goal
         if not new_score or (new_score in ('0 - 0', '0-0') and (prev.get('score') or '') not in ('', '0 - 0', '0-0')):
             new_score = prev.get('score') or ''
+        # halftime is only ever what the source says it is: the phase words for a match
+        # stopped between the halves. A minute that reached 45 is first-half stoppage, not
+        # the break - inferring the break from the number is what printed بين الشوطين during
+        # 45+2, and what printed it on second-half matches before that.
         st = (d.get('state') or '').strip()
         ph = (d.get('status_text') or '')
-        if not st and ph:
-            st = 'ht' if 'شوطين' in ph else 'live'
-        if not st:
-            mn = str(d.get('minute') or '')
-            if mn == '45':
-                st = 'ht'
-            elif mn and mn != '0':
-                st = 'live'
+        if ph and re.search(r'بين الشوطين|بين شوط|استراحة', ph):
+            st = 'ht'
+        elif not st:
+            st = 'live' if (ph or str(d.get('minute') or '') not in ('', '0')) else st
         rec = {
             'state': st,
             'score': new_score,
