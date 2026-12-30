@@ -61,13 +61,15 @@ def _cache_key(path):
     return os.path.join(CACHE_DIR, hashlib.md5(path.encode()).hexdigest()[:16])
 
 
-def get(path, tries=3, timeout=40):
+def get(path, tries=3, timeout=40, fresh=False):
     """Source page, cached on disk for the paths that are re-read across a run.
 
     Team pages carry the full fixture run and change slowly; a match page is only worth
     re-reading when the match is near. The cache is what keeps a refresh inside one go.
     """
-    if path.startswith('team/'):
+    if fresh:
+        ttl = 0
+    elif path.startswith('team/'):
         ttl = 6 * 3600
     elif path.startswith('match/'):
         ttl = 900
@@ -208,8 +210,8 @@ def championship(key):
     return list(seen.values())
 
 
-def details(mid):
-    h = get('match/%s/x' % mid)
+def details(mid, fresh=False):
+    h = get('match/%s/x' % mid, fresh=fresh)
     if not h:
         return None
     o = {'t': '', 'v': '', 'c': '', 'm': '', 'r': '', 'competition': '', 'round': '', 'score': '', 'state': ''}
@@ -243,6 +245,21 @@ def details(mid):
         st = re.search(r'id="result-detail-status-' + mid + r'"[^>]*>([^<]*)<', h)
         if st:
             o['status_text'] = clean(st.group(1))
+        ck = re.search(r'id="match-detail-time-' + mid + r'"[^>]*>([^<]*)<', h)
+        if ck:
+            o['clock'] = clean(ck.group(1))
+
+    # live statistics: the source prints them as rows of home value / title / away value
+    stats = []
+    for blk in re.split(r'class="stats-text-item', h)[1:]:
+        mm2 = re.search(r'<span>([^<]*)</span>\s*<span class="title">([^<]*)</span>\s*<span>([^<]*)</span>', blk)
+        if not mm2:
+            continue
+        a, t, b = clean(mm2.group(1)), clean(mm2.group(2)), clean(mm2.group(3))
+        if t and (a or b):
+            stats.append({'t': t, 'a': a, 'b': b})
+    if stats:
+        o['stats'] = stats
 
     for blk in re.split(r'<div class="match-info-item">', h)[1:]:
         k = re.search(r'class="title">([^<]*)', blk)
