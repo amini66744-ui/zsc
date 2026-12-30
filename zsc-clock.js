@@ -15,7 +15,17 @@
     if(e.state==='ht')return 'بين الشوطين';
     if(e.state!=='live')return '';
     if(e.phase&&/شوطين|بين/.test(e.phase))return 'بين الشوطين';
-    if(e.minute&&String(e.minute)!=='0')return 'د '+e.minute;
+    if(e.minute&&String(e.minute)!=='0'){
+      /* the file's minute is a baseline taken when the file was written, so the card keeps
+         counting from it instead of freezing until the next fetch */
+      var base=parseInt(e.minute,10);
+      var mins=Math.floor((Date.now()-at)/60000);
+      var cur=base+mins;
+      if(cur<45)return 'د '+(cur+1);
+      if(cur<60)return 'بين الشوطين';
+      if(cur<105)return 'د '+(cur-14);
+      return '90+'+Math.min(cur-104,12);
+    }
     var last=(e.events||[])[0];
     if(last&&last.min)return 'د '+last.min;
     try{
