@@ -59,6 +59,20 @@
     }).catch(function(){});
   }
 
+  /* what the phone itself read from the source, per match, with the moment it was read: this
+     is the live truth when it is fresh, and the file is the safety net behind it */
+  var SRC={};
+  function setLive(id,rec){
+    if(!id||!rec)return;
+    rec.at=rec.at||Date.now();
+    SRC[String(id)]=rec;
+  }
+  function entryFor(id){
+    var s=SRC[String(id)];
+    if(s&&Date.now()-s.at<90000)return s;
+    return M[String(id)]||null;
+  }
+
   function num(v){
     var m=String(v==null?'':v).match(/\d+/);
     return m?parseInt(m[0],10):0;
@@ -81,7 +95,7 @@
        shown = base plus those seconds, as mm:ss
      No kick-off maths, no half mapping, no extrapolation. The phase is the record's own words. */
   function read(id, e){
-    if(e===undefined)e=M[String(id==null?'':id)];
+    if(e===undefined)e=entryFor(id);
     if(!e)return null;
     if(id===undefined||id===null||id==='')id=String(e.id||'');
     id=String(id);
@@ -109,10 +123,13 @@
     r.live=true;
     r.half=/الشوط الثاني/.test(ph)?2:1;
     r.phase=ph||(r.half===2?'الشوط الثاني':'الشوط الأول');
+    /* The seconds always advance: they are counted from the moment the record was written and
+       they wrap at sixty, so a poll that fails, stalls or comes back unchanged can never leave
+       the clock sitting still. The minute above only changes when a poll changes it. */
     var written=Date.parse(e.updated||'')||0;
-    var age=written?Math.floor((Date.now()-written)/1000):9999;
-    var extra=(written&&age>=0&&age<=90)?age:0;
-    r.secs=Math.min(extra,59);
+    var age=written?Math.max(0,Math.floor((Date.now()-written)/1000)):0;
+    var extra=age;
+    r.secs=extra%60;
     if(plus){
       /* the source printed the stoppage minute itself: keep it as printed */
       r.text=base+'+'+plus;
@@ -150,7 +167,7 @@
     return {minute:r.minute,secs:r.minute*60+r.secs,stale:false,text:r.text,stoppage:r.stoppage};
   }
 
-  window.ZSC_CLOCK={read:read,state:state,text:text,clockFrom:clockFrom,
+  window.ZSC_CLOCK={read:read,state:state,text:text,clockFrom:clockFrom,setLive:setLive,
     fetchLive:fetchLive,
     entry:function(id){return M[String(id==null?'':id)]||null},
     all:function(){return M},

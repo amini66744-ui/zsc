@@ -156,7 +156,7 @@ html.theme-dark .scline .kick{background:#3a1f24;color:#ffc2cb}
 .teams .t img,.teams .t .mono{order:1}
 </style>
 <script src="zsc-back.js?v=1"></script>
-<script src="zsc-clock.js?v=3"></script>
+<script src="zsc-clock.js?v=4"></script>
 <script src="zsc-src.js?v=3"></script>
 </head>
 <body>
@@ -1268,8 +1268,11 @@ function boot2(){
     }).then(function(){
       loadLeague();
       loop();luLoop();
-      clearInterval(S.tick);
-      S.tick=setInterval(function(){if(S.phase==='live')paintClock()},1000);
+      /* The clock ticks once a second from page load, for good. It is not re-armed by a poll,
+         not cleared when a poll fails, and not gated on the phase: paintClock() reads whatever
+         record is current and decides what to show, so a failed or slow poll can slow the
+         numbers but can never stop the tick. */
+      if(!S.tick)S.tick=setInterval(function(){try{paintClock()}catch(e){}},1000);
       document.addEventListener('visibilitychange',function(){if(!document.hidden&&(S.phase==='live'||S.phase==='ht'))tickLive().then(loop)});
     });
   }).catch(function(){S.err='مش قادر أجيب بيانات الماتش دلوقتي. جرّب تحديث الصفحة.';render()});
