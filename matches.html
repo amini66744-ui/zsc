@@ -122,7 +122,7 @@ function fmtDay(k){var d=dayDate(k);if(isNaN(d.getTime()))return '';var dd=('0'+
 function curDayKey(){return cur==='f'?fdayKey:dayKey}
 function curDays(){return cur==='f'?FDAYS:DAYS}
 function setDay(k){if(!k)return;if(cur==='f'){fdayKey=k}else{dayKey=k}var l=document.getElementById('daylbl');if(l)l.textContent=fmtDay(k);var p=document.getElementById('dpick');if(p)p.value=k;render();fillDayTimes();}
-function dayStep(dir){var D=curDays(),K=curDayKey();if(!D.length)return;var i=D.indexOf(K);if(i<0){var c=D.filter(function(k){return dir>0?k>K:k<K});if(!c.length)return;setDay(dir>0?c[0]:c[c.length-1]);return}var j=i+dir;if(j<0||j>=D.length)return;setDay(D[j]);}
+function dayStep(dir){var D=curDays();if(!D.length)return;var K=curDayKey(),i=D.indexOf(K);if(i<0){var c=D.filter(function(k){return dir>0?k>K:k<K});if(!c.length){setDay(dir>0?D[0]:D[D.length-1]);return}setDay(dir>0?c[0]:c[c.length-1]);return}var j=(i+dir+D.length)%D.length;setDay(D[j]);}
 function pickDay(){var p=document.getElementById('dpick');if(!p)return;try{if(p.showPicker){p.showPicker();return}}catch(e){}p.click();}
 function jumpDay(v){if(v)setDay(v);}
 function curList(){var l=M.filter(function(x){return cur==='u'?upcoming(x):!upcoming(x)});l.sort(function(a,b){return cur==='u'?a._d-b._d:b._d-a._d});return l;}
@@ -325,12 +325,15 @@ function prefetchTimes(){
   if(prefetchRun||!IDX||!window.ZSCFixtures)return;
   prefetchRun=true;
   setTimeout(function(){prefetchRun=false},120000);
-  var rest=IDX.filter(function(e){return !e.x.time}).map(function(e){return e.x}),k=0;
+  /* only the next couple of days ahead are warmed up: pulling every match page at once
+     is what gets the reader in front of the source to start refusing requests */
+  var D=curDays(),K=curDayKey(),i=D.indexOf(K),warm=D.slice(i<0?0:i,i<0?3:i+3);
+  var rest=IDX.filter(function(e){return !e.x.time&&warm.indexOf(e.key)>=0}).map(function(e){return e.x}),k=0;
   (function chunk(){
     if(k>=rest.length)return;
-    var part=rest.slice(k,k+6);k+=6;
+    var part=rest.slice(k,k+3);k+=3;
     window.ZSCFixtures.fillTimes([{items:part}],function(){if(cur==='u')render()});
-    setTimeout(chunk,4000);
+    setTimeout(chunk,5000);
   })();
 }
 function fillDayTimes(){

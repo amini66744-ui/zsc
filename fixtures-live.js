@@ -182,7 +182,7 @@
     });
     if (onOne) onOne();
     /* three at a time: a day's kickoffs are ready in a couple of seconds */
-    var i = 0, active = 0, MAX = 3;
+    var i = 0, active = 0, MAX = 2;
     /* each request keeps its own fixture: a shared var here handed one fixture's
        kickoff and venue to whichever fixture the loop had reached last */
     function pump() {
