@@ -9,7 +9,7 @@
 @font-face{font-family:'ZSC';src:url('fonts/cairo700.ttf') format('truetype');font-weight:700;font-display:swap}
 :root{--red:#c8102e;--red-d:#9b0a22;--bg:#f8f8f8;--card:#fff;--stroke:#e8e8e8;--ink:#1b1b1b;--mut:#8a8a8a}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);font-family:'ZSC',system-ui,sans-serif;color:var(--ink);padding-bottom:24px}
+body{margin:0;background:var(--bg);font-family:'ZSC',system-ui,sans-serif;color:var(--ink);padding-bottom:72px}
 .top{position:sticky;top:0;z-index:5;background:var(--red);color:#fff;display:flex;align-items:center;gap:10px;padding:12px 14px}
 .top h1{font-size:16px;margin:0;font-weight:700;flex:1}
 .back{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font-size:18px;color:#fff;border:0}
@@ -93,11 +93,15 @@ function pickMatch(doc){
 }
 
 function matchInfo(doc){
-  var out=[],items=doc?doc.querySelectorAll('.match-info-item'):[];
+  var out=[],seen={},items=doc?doc.querySelectorAll('.match-info-item'):[];
   for(var i=0;i<items.length;i++){
     var t=items[i].querySelector('.title'),c=items[i].querySelector('.content');
     var k=t?t.textContent.replace(/\s+/g,' ').trim():'',v=c?c.textContent.replace(/\s+/g,' ').trim():'';
-    if(k&&v)out.push({k:k,v:v});
+    if(!k||!v)continue;
+    if(/وقت|تاريخ/.test(k))continue;            /* the score card above already shows date and time */
+    var key=k+'|'+v;
+    if(seen[key])continue;seen[key]=1;
+    out.push({k:k,v:v});
   }
   return out;
 }
