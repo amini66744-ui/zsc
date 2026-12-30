@@ -79,9 +79,34 @@ function loadLive(){
       var ev=st[i].Events||[];
       for(var j=0;j<ev.length;j++){LS[String(ev[j].Eid)]=ev[j]}
     }
+    polledAt=Date.now();
     return LS;
   }).catch(function(){return LS});
 }
+/* The source gives a minute, not seconds. So the minute is the source's, and the seconds are
+   counted locally from the moment of the last poll: they always advance, they start again at
+   zero on every poll, and the number can never be more than one poll behind the source. The
+   minute only changes when a poll says it changed. */
+var polledAt=0;
+function clockText(eps){
+  var raw=String(eps||'');
+  if(/^HT$/i.test(raw))return 'استراحة';
+  if(/^FT$/i.test(raw))return 'انتهت';
+  var m=raw.match(/^(\d+)(?:\+(\d+))?/);
+  if(!m)return '';
+  var base=m[1]+(m[2]?'+'+m[2]:'');
+  var secs=polledAt?Math.min(Math.floor((Date.now()-polledAt)/1000),59):0;
+  return base+':'+(secs<10?'0':'')+secs;
+}
+function tickClocks(){
+  var els=document.querySelectorAll('.clk');
+  for(var i=0;i<els.length;i++){
+    var t=clockText(els[i].getAttribute('data-eps'));
+    if(t&&els[i].textContent!==t)els[i].textContent=t;
+  }
+}
+setInterval(tickClocks,1000);
+
 function render(){
   var out=[], ids=Object.keys(MAP);
   if(!ids.length){document.getElementById('out').innerHTML='<div class="note">مافيش خريطة لسه (data/lsmap.json).</div>';return}
@@ -97,7 +122,7 @@ function render(){
       +'<div class="top"><div class="teams">'+esc(t.a)+' × '+esc(t.b)+'</div>'
       +'<div class="eps">'+esc(e.Eps||'')+'</div></div>'
       +'<div class="row">'
-      +'<div class="cell"><div class="k">livescore</div><div class="v">'+esc(lsScore)+' · '+esc(lsMin)+"' · "+esc(phaseOf(e.Eps))+'</div></div>'
+      +'<div class="cell"><div class="k">livescore</div><div class="v">'+esc(lsScore)+' · <span class="clk" data-eps="'+esc(e.Eps||'')+'">'+esc(lsMin)+"'</span> · "+esc(phaseOf(e.Eps))+'</div></div>'
       +'<div class="cell"><div class="k">عندنا (data/live.json)</div><div class="v">'+esc(ourScore)+' · '+esc(ourMin)+' · '+esc(f.state==='ht'?'استراحة':(f.phase||f.state||'-'))+'</div></div>'
       +'</div>'
       +'<div class="flag '+(same?'ok':'bad')+'">'+(same?'النتيجة مطابقة':'النتيجة مختلفة')+' · النص الأول '+(e.Trh1!=null?e.Trh1:'-')+' - '+(e.Trh2!=null?e.Trh2:'-')+'</div>'
