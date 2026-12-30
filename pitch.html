@@ -44,8 +44,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'ZSC',system-ui,
 .pitch:after{content:'';position:absolute;left:50%;top:50%;width:88px;height:88px;margin:-44px 0 0 -44px;border:2px solid rgba(255,255,255,.4);border-radius:50%}
 .box{position:absolute;left:50%;transform:translateX(-50%);width:52%;height:11%;border:2px solid rgba(255,255,255,.35);bottom:0;border-bottom:0}
 .box2{position:absolute;left:50%;transform:translateX(-50%);width:26%;height:5%;border:2px solid rgba(255,255,255,.3);bottom:0;border-bottom:0}
-.line{position:relative;display:flex;justify-content:space-around;align-items:flex-start;z-index:1;padding:0 8px;gap:2px}
-.p{position:relative;display:flex;flex-direction:column;align-items:center;flex:1 1 0;min-width:0;max-width:88px}
+.line{position:relative;display:flex;justify-content:space-around;align-items:flex-start;z-index:1;padding:0 8px;gap:2px;direction:ltr}
+.p{direction:rtl;position:relative;display:flex;flex-direction:column;align-items:center;flex:1 1 0;min-width:0;max-width:88px}
 .p img{width:44px;height:44px;border-radius:50%;object-fit:cover;background:#fff;border:2px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.35)}
 .p .noimg{width:44px;height:44px;border-radius:50%;background:#fff;border:2px solid var(--red);display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--red);font-weight:700}
 .p .n{position:absolute;top:-3px;right:50%;transform:translateX(-30px);background:#1a1a1a;color:#fff;font-size:9.5px;font-weight:700;min-width:17px;height:17px;border-radius:9px;display:flex;align-items:center;justify-content:center;padding:0 3px;border:1px solid #fff}
@@ -653,7 +653,7 @@ function playerCell(p){
   var img=p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.display=\'none\';this.nextElementSibling&&(this.nextElementSibling.style.display=\'flex\')">'
                 +'<span class="noimg" style="display:none">'+esc(p.n||initials(p.name))+'</span>'
               :'<span class="noimg">'+esc(p.n||initials(p.name))+'</span>';
-  var go=p.id?(' onclick="location.href=\'player.html?id='+encodeURIComponent(p.id)+'\'"'):'';
+  var go=p.id?(' onclick="location.href=\'player.html?id='+encodeURIComponent(p.id)+'&n='+encodeURIComponent(p.name||'')+'&num='+encodeURIComponent(p.n||'')+'&pos='+encodeURIComponent(p.pos||'')+'&img='+encodeURIComponent(p.img||'')+'&t='+encodeURIComponent(H)+'\'"'):'';
   return '<div class="p"'+go+'>'+(p.n?'<span class="n">'+esc(p.n)+'</span>':'')+(p.cap?'<span class="cap">C</span>':'')
     +img+'<b>'+esc(p.name)+'</b>'+(p.pos?'<em>'+esc(p.pos)+'</em>':'')+'</div>';
 }
@@ -678,7 +678,7 @@ function benchHTML(side){
   var h='<div class="card"><h2>الاحتياطي</h2>';
   for(var i=0;i<arr.length;i++){
     var p=arr[i];
-    var gb=p.id?(' onclick="location.href=\'player.html?id='+encodeURIComponent(p.id)+'\'"'):'';
+    var gb=p.id?(' onclick="location.href=\'player.html?id='+encodeURIComponent(p.id)+'&n='+encodeURIComponent(p.name||'')+'&num='+encodeURIComponent(p.n||'')+'&pos='+encodeURIComponent(p.pos||'')+'&img='+encodeURIComponent(p.img||'')+'&t='+encodeURIComponent(H)+'\'"'):'';
     h+='<div class="abs"'+gb+'>'+(p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="noimg">'+esc(initials(p.name))+'</span>')
       +'<span><b>'+esc(p.name)+'</b><em>'+esc((p.n?p.n+' · ':'')+(p.pos||''))+'</em></span>'
       +(p.on?'<span class="ty">دخل</span>':'')+'</div>';
@@ -691,7 +691,7 @@ function absentHTML(side){
   var h='<div class="card"><h2>الغيابات</h2>';
   for(var i=0;i<arr.length;i++){
     var p=arr[i];
-    var ga=p.id?(' onclick="location.href=\'player.html?id='+encodeURIComponent(p.id)+'\'"'):'';
+    var ga=p.id?(' onclick="location.href=\'player.html?id='+encodeURIComponent(p.id)+'&n='+encodeURIComponent(p.name||'')+'&num='+encodeURIComponent(p.n||'')+'&pos='+encodeURIComponent(p.pos||'')+'&img='+encodeURIComponent(p.img||'')+'&t='+encodeURIComponent(H)+'\'"'):'';
     h+='<div class="abs"'+ga+'>'+(p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="noimg">'+esc(initials(p.name))+'</span>')
       +'<span><b>'+esc(p.name)+'</b>'+(p.detail?'<em>'+esc(p.detail)+'</em>':'')+'</span>'
       +(p.type?'<span class="ty">'+esc(p.type)+'</span>':'')+'</div>';

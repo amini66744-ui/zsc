@@ -82,8 +82,13 @@ def get(path, tries=3, timeout=40):
                 return open(key + '.html', encoding='utf-8', errors='ignore').read()
         except Exception:
             pass
-    url = ('https://www-ysscores-com.translate.goog/ar/' + path +
-           '?_x_tr_sl=ar&_x_tr_tl=en&_x_tr_hl=en&cb=%d' % int(time.time() * 1000))
+    # player pages are plain HTML and read fine straight from the site; going direct keeps them
+    # out of the translate proxy's rate limit, which is what left hundreds of players empty
+    direct = path.startswith('player/')
+    url = (('https://www.ysscores.com/ar/' + path) if direct else
+           ('https://www-ysscores-com.translate.goog/ar/' + path +
+            '?_x_tr_sl=ar&_x_tr_tl=en&_x_tr_hl=en'))
+    url += ('?' if '?' not in url else '&') + 'cb=%d' % int(time.time() * 1000)
     for i in range(tries):
         r = subprocess.run(['curl', '-s', '-L', '-m', str(timeout), url], capture_output=True, text=True)
         if r.stdout and len(r.stdout) > 20000:
@@ -578,9 +583,9 @@ PLAYERS_DIR = os.path.join(DATA, 'players')
 
 
 def player_profile(pid):
-    """The source's own player page: photo, number, position, team and the season numbers
-    it publishes. Nothing invented; a field it does not publish stays absent."""
-    h = get('player/%s/x' % pid, tries=1, timeout=15)
+    """The source's own player page: photo, number, position, team, height, the clubs he has
+    played for, and the season numbers it publishes per competition. Nothing invented."""
+    h = get('player/%s/x' % pid, tries=2, timeout=20)
     if not h:
         return None
     o = {'id': str(pid)}
@@ -593,6 +598,9 @@ def player_profile(pid):
     m = re.search(r'class="player-number-item">\s*<a[^>]*>\s*<img title="([^"]*)"[^>]*>\s*</a>\s*<span>(\d+)</span>', h, re.S)
     if m:
         o['team'], o['num'] = clean(m.group(1)), m.group(2)
+    m = re.search(r'"birthDate"\s*:\s*"([^"]+)"', h)
+    if m:
+        o['dob'] = m.group(1)
     m = re.search(r'class="player-subline">([^<]*)<', h)
     if m:
         o['sub'] = clean(m.group(1))
@@ -610,30 +618,50 @@ def player_profile(pid):
             o['foot'] = val
         elif 'القيمة' in key:
             o['value'] = val
-    m = re.search(r'class="player-summary-text">(.*?)</p>', h, re.S)
-    if m:
-        t = clean(m.group(1))
-        for key, pat in (('apps', r'المشاركات:\s*(\d+)'), ('goals', r'الأهداف:\s*(\d+)'),
-                         ('assists', r'التمريرات الحاسمة:\s*(\d+)'),
-                         ('comps_count', r'البطولات المسجّلة:\s*(\d+)')):
-            mm = re.search(pat, t)
-            if mm:
-                o[key] = mm.group(1)
-    y = r = 0
-    have = False
-    for mm in re.finditer(r'class="general-stats-item[^"]*"[^>]*>(.*?)<div class="title">([^<]*)</div>', h, re.S):
-        blk, title = mm.group(1), clean(mm.group(2))
+
+    # season numbers, per competition the source lists
+    names = {}
+    for mm in re.finditer(r'class="tab-filter-item[^"]*"[^>]*data-target="(\d+)"[^>]*>(.*?)</a>', h, re.S):
+        nm = re.search(r'<span>([^<]*)</span>', mm.group(2))
+        if nm:
+            names[mm.group(1)] = clean(nm.group(1))
+    per = {}
+    for mm in re.finditer(r'class="general-stats-item[^"]*"[^>]*league="(\d+)"[^>]*>(.*?)<div class="title">([^<]*)</div>', h, re.S):
+        lg, blk, title = mm.group(1), mm.group(2), clean(mm.group(3))
         v = re.search(r'<span>(\d+)</span>', blk)
         if not v:
             continue
-        if 'صفراء' in title:
-            y += int(v.group(1))
-            have = True
-        elif 'حمراء' in title:
-            r += int(v.group(1))
-            have = True
-    if have:
-        o['yellow'], o['red'] = str(y), str(r)
+        per.setdefault(lg, {})[title] = v.group(1)
+    fields = (('المشاركات', 'apps'), ('عدد الأهداف', 'goals'), ('تمريرات حاسمة', 'assists'),
+              ('بطاقة صفراء', 'yellow'), ('بطاقة حمراء', 'red'))
+    comps = []
+    for lg, d in per.items():
+        row = {'name': names.get(lg, '') or lg}
+        for k, field in fields:
+            if k in d:
+                row[field] = d[k]
+        if len(row) > 1:
+            comps.append(row)
+    if comps:
+        o['comps'] = comps
+        tot = {}
+        for _, field in fields:
+            vals = [int(c[field]) for c in comps if c.get(field, '').isdigit()]
+            if vals:
+                tot[field] = str(sum(vals))
+        o['totals'] = tot
+
+    # clubs he has played for, from the transfer history
+    clubs = []
+    for mm in re.finditer(r'class="club(?: b)?">(.*?)</a>', h, re.S):
+        nm = re.search(r'<span>([^<]*)</span>', mm.group(1))
+        if nm:
+            c = clean(nm.group(1))
+            if c and c not in clubs:
+                clubs.append(c)
+    if clubs:
+        o['clubs'] = clubs[:12]
+
     o['link'] = 'https://www.ysscores.com/ar/player/%s/x' % pid
     o['fetched'] = datetime.datetime.now(CAIRO).strftime('%Y-%m-%dT%H:%M:%S+02:00')
     return o if o.get('name') else None
@@ -725,7 +753,7 @@ def build_players(limit=120):
     todo = todo[:limit]
     got = 0
     if todo:
-        with ThreadPoolExecutor(max_workers=6) as ex:
+        with ThreadPoolExecutor(max_workers=10) as ex:
             for pid, prof in zip(todo, ex.map(player_profile, todo)):
                 if prof:
                     json.dump(prof, open(os.path.join(PLAYERS_DIR, '%s.json' % pid), 'w'),
