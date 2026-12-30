@@ -19,6 +19,19 @@ GIT_PASS_FILE=/home/sandbox/.vault/github-personal-access-token-xxxx/password sh
 Run it every 3 hours. It is safe to run at any time: if a fetch comes back empty the previous
 file is kept, so a bad run can never blank the app.
 
+
+### News on a short cadence
+
+`scripts/news_refresh.py` refreshes only `data/news.json` (one request to the Google News feed)
+and runs every five minutes, apart from the three-hour full refresh. It keeps the previous file
+when the feed comes back empty or short, doubles the wait between attempts (5 -> 60 minutes) while
+the feed stays refused, and drops back to five minutes after two clean runs. It shares
+`/tmp/zsc-pipeline.lock` with the full refresh so the two never rewrite the tree at once.
+Exit code 3 means the feed has been refused for more than three hours.
+
+Both entry points commit and push through `scripts/push_data.py`, which rebases once when the
+remote moved and keeps the freshly generated copy of any `data/` file that conflicts.
+
 ### What it writes
 
 | file | contents |
