@@ -823,7 +823,12 @@ function pitchHTML(side){
   if(!t||!t.team||!t.team.lines.length)return '';
   var rows=t.team.lines.slice().reverse();
   var h='';
-  if(t.fm)h+='<div class="fmline"><span class="fm">'+esc(t.fm)+'</span></div>';
+  /* the label is the shape we draw, never a stored one: a formation that does not add up to
+     eleven men is not shown at all rather than sitting above a shape it does not describe */
+  var counts=[], total=0;
+  for(var q=0;q<rows.length;q++){counts.push(rows[q].length);total+=rows[q].length}
+  var label=counts.join('-');
+  if(total===11)h+='<div class="fmline"><span class="fm">'+esc(label)+'</span></div>';
   h+='<div class="pitch"><div class="box"></div><div class="box2"></div>';
   for(var i=0;i<rows.length;i++){
     h+='<div class="line">';
@@ -842,7 +847,7 @@ document.addEventListener('click',function(e){
 },true);
 function tidOf(side){return S.lu?String(side==='home'?S.lu.info.home_team:S.lu.info.away_team):''}
 function benchHTML(side){
-  var arr=(S.lu&&S.lu.subs[tidOf(side)])||[];
+  var arr=((S.lu&&S.lu.subs[tidOf(side)])||[]).filter(function(x){return x&&x.name});
   if(!arr.length)return '<div class="card"><h2>الاحتياطي</h2><div class="note" style="margin:0">المصدر بينزّل قائمة الاحتياطي مع التشكيلة الرسمية قبل الماتش.</div></div>';
   var h='<div class="card"><h2>الاحتياطي</h2>';
   for(var i=0;i<arr.length;i++){
@@ -1088,6 +1093,18 @@ function applyLsStats(){
    is the player coming on and IT 4 the one going off, linked by IDo. */
 var LSEV={eid:'',at:0,raw:null};
 var PH={};
+/* "اف سي بورتو" and "بورتو" are the same club: one name containing the other counts */
+function sameTeam(a,b){
+  var x=nk(a),y=nk(b);
+  if(!x||!y)return false;
+  if(x===y||x.indexOf(y)>=0||y.indexOf(x)>=0)return true;
+  var tx={},ty={},i;
+  var ax=x.split(' '),ay=y.split(' ');
+  for(i=0;i<ax.length;i++)if(ax[i].length>=4)tx[ax[i]]=1;
+  for(i=0;i<ay.length;i++)if(ay[i].length>=4)ty[ay[i]]=1;
+  for(var k in tx)if(ty[k])return true;
+  return false;
+}
 function phKey(x){return String(x||'').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^\w\u0600-\u06FF ]/g,' ').replace(/\s+/g,' ').trim()}
 function photoOf(n){return PH[phKey(n)]||''}
 function lsLabel(t){
@@ -1279,8 +1296,8 @@ function fillFromFixture(){
         var list=(d&&d.matches)||[];
         for(var i=0;i<list.length;i++){
           var f=list[i];
-          if(nk(f.home)===nk(H)&&!CH)CH=f.hi||'';
-          if(nk(f.away)===nk(A)&&!CA)CA=f.ai||'';
+          if(sameTeam(f.home,H)&&!CH)CH=f.hi||'';
+          if(sameTeam(f.away,A)&&!CA)CA=f.ai||'';
           if(CH&&CA)break;
         }
         if(CH||CA)try{render()}catch(e){}
@@ -1293,8 +1310,8 @@ function fillFromFixture(){
     if(!f)return false;
     if(!H)H=f.home||'';
     if(!A)A=f.away||'';
-    if(!CH)CH=f.hi||'';
-    if(!CA)CA=f.ai||'';
+    if(!CH&&sameTeam(f.home,H))CH=f.hi||'';
+    if(!CA&&sameTeam(f.away,A))CA=f.ai||'';
     if(!WHEN&&f.date)WHEN=f.date;
     return true;
   }).catch(function(){return false});
