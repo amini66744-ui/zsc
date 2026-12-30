@@ -101,10 +101,10 @@
   var TTL = 6 * 3600 * 1000;
 
   function cacheGet(id) {
-    try { var s = localStorage.getItem('zsc_mt2_' + id); if (!s) return null;
+    try { var s = localStorage.getItem('zsc_mt3_' + id); if (!s) return null;
       var o = JSON.parse(s); if (!o || !o.at || Date.now() - o.at > TTL) return null; return o.t; } catch (e) { return null; }
   }
-  function cacheSet(id, t) { try { localStorage.setItem('zsc_mt2_' + id, JSON.stringify({ t: t, at: Date.now() })); } catch (e) {} }
+  function cacheSet(id, t) { try { localStorage.setItem('zsc_mt3_' + id, JSON.stringify({ t: t, at: Date.now() })); } catch (e) {} }
 
   function fetchTime(id) {
     return fetch(JINA + 'https://www.ysscores.com/ar/match/' + id + '/x',
@@ -112,12 +112,27 @@
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
       .then(function (t) {
         var doc = parse(t), el = doc.querySelector('[id^="match_datetime"]');
-        if (!el || !el.value) return '';
-        var d = new Date(String(el.value).trim());
-        if (isNaN(d.getTime())) return '';
-        /* Western 24h digits: Arabic-Indic digits render badly inside the small time chip */
-        var hm = d.toLocaleTimeString('en-GB', { timeZone: 'Africa/Cairo', hour: '2-digit', minute: '2-digit', hour12: false });
-        return String(hm).replace(/^24:/, '00:');
+        var out = { t: '', v: '', c: '', r: '' };
+        if (el && el.value) {
+          var d = new Date(String(el.value).trim());
+          if (!isNaN(d.getTime())) {
+            /* Western 24h digits: Arabic-Indic digits render badly inside the small time chip */
+            var hm = d.toLocaleTimeString('en-GB', { timeZone: 'Africa/Cairo', hour: '2-digit', minute: '2-digit', hour12: false });
+            out.t = String(hm).replace(/^24:/, '00:');
+          }
+        }
+        /* the same page carries the venue, the channel and the referee */
+        var items = doc.querySelectorAll('.match-info-item');
+        for (var i = 0; i < items.length; i++) {
+          var k = items[i].querySelector('.title'), v = items[i].querySelector('.content');
+          var key = k ? k.textContent.replace(/\s+/g, ' ').trim() : '';
+          var val = v ? v.textContent.replace(/\s+/g, ' ').trim() : '';
+          if (!key || !val) continue;
+          if (/ملعب/.test(key)) out.v = val;
+          else if (/قناة|القناة/.test(key)) out.c = val;
+          else if (/حكم|الحكم/.test(key)) out.r = val;
+        }
+        return out;
       });
   }
 
@@ -127,7 +142,11 @@
       g.items.forEach(function (x) {
         if (x.time) return;
         var c = cacheGet(x.id);
-        if (c) { x.time = c; return; }
+        if (c) {
+          if (typeof c === 'string') { x.time = c; return; }
+          if (c.t) { x.time = c.t; x.venue = c.v || ''; x.channel = c.c || ''; x.ref = c.r || ''; }
+          return;
+        }
         todo.push(x);
       });
     });
@@ -139,7 +158,7 @@
         var x = todo[i++];
         active++;
         fetchTime(x.id).then(function (t) {
-          if (t) { x.time = t; cacheSet(x.id, t); }
+          if (t && t.t) { x.time = t.t; x.venue = t.v || ''; x.channel = t.c || ''; x.ref = t.r || ''; cacheSet(x.id, t); }
         }).catch(function () {}).then(function () {
           active--;
           if (onOne) onOne();
