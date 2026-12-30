@@ -84,7 +84,9 @@ function photo(name){
   return PHO[f]||PHO[key(name)]||'';
 }
 var TEAMS=window.ZTEAMS||{},COMPS=window.ZCOMPS||{},PIDX=window.PIDX||{};
-var TEAM_KEYS=Object.keys(TEAMS).sort(function(a,b){return a.localeCompare(b,'ar')});
+var BAD={'غير معروف':1,'-':1,'--':1,'—':1,'غير محدد':1};
+var TEAM_KEYS=Object.keys(TEAMS).filter(function(n){return !BAD[n]&&n.replace(/\s/g,'').length>1})
+  .sort(function(a,b){return a.localeCompare(b,'ar')});
 var PIDX_KEYS=Object.keys(PIDX);
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function out(html){document.getElementById('out').innerHTML=html}

@@ -139,6 +139,15 @@ def main():
 
     index = {}
     os.makedirs(OUTDIR, exist_ok=True)
+    # placeholders the source emits for an unnamed side: they are not clubs, and a club
+    # called '-' or 'غير معروف' is a dead end, so they never reach the index or the pages
+    PLACEHOLDERS = {'-', '--', '—', 'غير معروف', 'غير محدد', ''}
+    for junk in [n for n in teams if n.strip() in PLACEHOLDERS or len(n.strip()) < 2]:
+        teams.pop(junk, None)
+        try:
+            os.remove(os.path.join(OUTDIR, key(junk) + '.json'))
+        except OSError:
+            pass
     for name, t in teams.items():
         squad = sorted(t['squad'], key=lambda p: (int(p['num']) if str(p.get('num') or '').isdigit() else 99, p['name']))
         t['squad'] = squad
