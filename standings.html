@@ -109,7 +109,8 @@ function scHTML(list){
     var club=tr(s.club);
     var pn=PL[s.player]||s.player;
     var isZ=/زمالك/.test(club);
-    h+='<div class="item'+(isZ?' zsc':'')+'" onclick="location.href=\'player.html?n='+encodeURIComponent(pn)+'\'"><div class="pos">'+(i+1)+'</div>'+avHTML(pn,s.img)+'<div class="nm">'+pn+'<small>'+club+'</small></div><div class="g">'+s.goals+'</div></div>';
+    var plink='player.html?n='+encodeURIComponent(pn)+(s.id?('&id='+encodeURIComponent(s.id)):'');
+    h+='<div class="item'+(isZ?' zsc':'')+'" onclick="location.href=\''+plink+'\'"><div class="pos">'+(i+1)+'</div>'+avHTML(pn,s.img)+'<div class="nm">'+pn+'<small>'+club+'</small></div><div class="g">'+s.goals+'</div></div>';
   });
   return h+'</div>';
 }

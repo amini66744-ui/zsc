@@ -341,6 +341,29 @@ def group_tables(key, crests=None):
             groups.append({'group': letter, 'rows': uniq[:4]})
     return groups
 
+PLAYER_IDS = {}
+
+
+def player_ids():
+    global PLAYER_IDS
+    if PLAYER_IDS:
+        return PLAYER_IDS
+    try:
+        for fn in os.listdir(PLAYERS_DIR):
+            if not fn.endswith('.json'):
+                continue
+            try:
+                d = json.load(open(os.path.join(PLAYERS_DIR, fn), encoding='utf-8'))
+            except Exception:
+                continue
+            nm = d.get('name')
+            if nm and nm not in PLAYER_IDS:
+                PLAYER_IDS[nm] = d.get('id') or fn[:-5]
+    except Exception:
+        pass
+    return PLAYER_IDS
+
+
 def scorers(key):
     _, slug = COMPS[key]
     h = get('championship/%s/%s-goals' % (COMPS[key][0], slug))
@@ -353,9 +376,12 @@ def scorers(key):
         pic = re.search(r'<div class="img">\s*<img[^>]+src="([^"]+)"', blk, re.S)
         if not nm:
             continue
-        out.append({'player': clean(nm.group(1)), 'club': clean(club.group(1)) if club else '',
+        nmv = clean(nm.group(1))
+        pid = player_ids().get(nmv) or player_ids().get(nmv.replace('أ', 'ا'))
+        out.append({'player': nmv, 'club': clean(club.group(1)) if club else '',
                     'goals': goals.group(1) if goals else '',
-                    'img': (pic.group(1) if pic else '').replace('&amp;', '&')})
+                    'img': (pic.group(1) if pic else '').replace('&amp;', '&'),
+                    'id': pid or ''})
         if len(out) >= 15:
             break
     return out
