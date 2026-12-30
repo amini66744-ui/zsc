@@ -997,8 +997,13 @@ function boot2(){
   try{ZSCEV.init()}catch(e){}
   document.getElementById('head').innerHTML=headHTML();
   document.getElementById('out').innerHTML='<div class="loading">بجيب بيانات الماتش…</div>';
+  /* A match in play has everything the page needs in the live record: score, minute, phase,
+     events and statistics. Paint from it at once, so a missing details.json entry can never
+     leave the page on a loading line while the rest fills in behind it. */
+  liveStatic().then(function(ok){ if(ok){ S.built=true; render(); } }).catch(function(){});
   setTimeout(function(){
     if(S.built)return;
+    if(S.score||S.phase){S.built=true;render();return}
     S.err='مش قادر أجيب بيانات الماتش دلوقتي. جرّب تحديث الصفحة.';
     render();
   },16000);
