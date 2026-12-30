@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+<script>try{if(location.protocol!=="file:"&&!/[?&]t=/.test(location.search)){var q=location.search?location.search+"&":"?";location.replace(location.pathname+q+"t="+Date.now()+location.hash)}}catch(e){}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 <title>المباراة المباشرة</title>
@@ -66,10 +67,11 @@ h2{font-size:13px;margin:0 0 10px;color:var(--red);font-weight:700}
 </div>
 <div class="wrap" id="out"><div class="card"><div class="note">بجيب بيانات المباراة…</div></div></div>
 <div class="note" id="stamp"></div>
-<a class="otherbtn" href="matches.html?tab=other">مباريات أخرى</a>
+<a class="otherbtn" href="matches.html?tab=other" onclick="return nav(event,this)">مباريات أخرى</a>
 <script>
 try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/live.html"+location.search);}}catch(e){}
 function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
+function nav(e,a){try{e.preventDefault();e.stopPropagation()}catch(x){}location.href=a.getAttribute('href');return false}
 var TEST=/[?&]test=1/.test(location.search);
 var TEAM='https://r.jina.ai/https://www.ysscores.com/ar/team/80591/Zamalek-SC';
 function MURL(id){return 'https://r.jina.ai/https://www.ysscores.com/ar/match/'+id+'/x'}
@@ -183,7 +185,7 @@ function render(m,doc,lu){
   if(lu&&lu.lineup&&lu.info){
     var hid=String(lu.info.home_team),aid=String(lu.info.away_team);
     if(lu.lineup[hid]||lu.lineup[aid]){
-      h+='<div class="card"><h2>التشكيلة <a class="tolink" href="pitch.html?m='+encodeURIComponent(m.id)+'&h='+encodeURIComponent(m.home)+'&a='+encodeURIComponent(m.away)+'&ch='+encodeURIComponent(m.hi||'')+'&ca='+encodeURIComponent(m.ai||'')+'">على الملعب ›</a></h2><div class="lineups">';
+      h+='<div class="card"><h2>التشكيلة <a class="tolink" href="pitch.html?m='+encodeURIComponent(m.id)+'&h='+encodeURIComponent(m.home)+'&a='+encodeURIComponent(m.away)+'&ch='+encodeURIComponent(m.hi||'')+'&ca='+encodeURIComponent(m.ai||'')+'" onclick="return nav(event,this)">على الملعب ›</a></h2><div class="lineups">';
       h+=luCol(m.home,lu.lineup[hid],lu.info.home_formation);
       h+=luCol(m.away,lu.lineup[aid],lu.info.away_formation);
       h+='</div></div>';
