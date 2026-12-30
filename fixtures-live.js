@@ -100,10 +100,6 @@
      Cached for 6 hours so the tab stays fast; a fixture whose fetch fails keeps no time. */
   var TTL = 6 * 3600 * 1000;
 
-  function cacheGet(id) {
-    try { var s = localStorage.getItem('zsc_mt3_' + id); if (!s) return null;
-      var o = JSON.parse(s); if (!o || !o.at || Date.now() - o.at > TTL) return null; return o.t; } catch (e) { return null; }
-  }
   function cacheSet(id, t) { try { localStorage.setItem('zsc_mt3_' + id, JSON.stringify({ t: t, at: Date.now() })); } catch (e) {} }
 
   function fetchTime(id) {
@@ -112,7 +108,7 @@
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
       .then(function (t) {
         var doc = parse(t), el = doc.querySelector('[id^="match_datetime"]');
-        var out = { t: '', v: '', c: '', r: '' };
+        var out = { t: '', v: '', c: '', r: '', m: '' };
         if (el && el.value) {
           var d = new Date(String(el.value).trim());
           if (!isNaN(d.getTime())) {
@@ -130,10 +126,36 @@
           if (!key || !val) continue;
           if (/ملعب/.test(key)) out.v = val;
           else if (/قناة|القناة/.test(key)) out.c = val;
+          else if (/معلق|المعلق/.test(key)) out.m = val;
           else if (/حكم|الحكم/.test(key)) out.r = val;
         }
         return out;
       });
+  }
+
+  function applyInfo(x, o) {
+    if (!x || !o) return;
+    if (o.t) x.time = o.t;
+    if (o.v) x.venue = o.v;
+    if (o.c) x.channel = o.c;
+    if (o.r) x.ref = o.r;
+    if (o.m) x.commentator = o.m;
+  }
+
+  /* a cached entry with no channel, referee or commentator goes stale fast:
+     those appear on the source only as kickoff gets closer */
+  function cacheGet(id) {
+    try {
+      var s = localStorage.getItem('zsc_mt3_' + id);
+      if (!s) return null;
+      var o = JSON.parse(s);
+      if (!o || !o.at) return null;
+      var fresh = Date.now() - o.at <= TTL;
+      var full = o.c || o.r || o.m;
+      if (!fresh) return null;
+      if (typeof o === 'object' && !full && Date.now() - o.at > 10 * 60 * 1000) return null;
+      return o;
+    } catch (e) { return null; }
   }
 
   function fillTimes(list, onOne) {
@@ -144,7 +166,7 @@
         var c = cacheGet(x.id);
         if (c) {
           if (typeof c === 'string') { x.time = c; return; }
-          if (c.t) { x.time = c.t; x.venue = c.v || ''; x.channel = c.c || ''; x.ref = c.r || ''; }
+          if (c.t) { applyInfo(x, c); }
           return;
         }
         todo.push(x);
@@ -158,7 +180,7 @@
         var x = todo[i++];
         active++;
         fetchTime(x.id).then(function (t) {
-          if (t && t.t) { x.time = t.t; x.venue = t.v || ''; x.channel = t.c || ''; x.ref = t.r || ''; cacheSet(x.id, t); }
+          if (t && t.t) { applyInfo(x, t); cacheSet(x.id, t); }
         }).catch(function () {}).then(function () {
           active--;
           if (onOne) onOne();
@@ -169,5 +191,5 @@
     pump();
   }
 
-  global.ZSCFixtures = { CHAMPS: CHAMPS, fetchLive: fetchLive, fetchResults: fetchResults, parse: parse, rows: rows, group: group, fillTimes: fillTimes, fetchTime: fetchTime };
+  global.ZSCFixtures = { CHAMPS: CHAMPS, fetchLive: fetchLive, fetchResults: fetchResults, fetchTime: fetchTime, cacheInfo: cacheSet, applyInfo: applyInfo, parse: parse, rows: rows, group: group, fillTimes: fillTimes, fetchTime: fetchTime };
 })(window);
