@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""Refresh data/live.json: the live state and events of every match in play.
+
+One match page per live match, every competition the app carries. A fetch that comes back
+empty keeps the previous entry, so a blocked source can never blank the live screen; a match
+that has finished keeps its final entry for a day so the page can show the full event list.
+
+Runs on a short cadence; exits without touching the network when no match is in its window.
+"""
+import datetime
+import json
+import os
+import subprocess
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import build_data as B
+
+BEFORE = datetime.timedelta(minutes=15)
+AFTER = datetime.timedelta(minutes=210)
+KEEP = datetime.timedelta(hours=30)
+
+
+def stamp():
+    return datetime.datetime.now(B.CAIRO).strftime('%Y-%m-%dT%H:%M:%S+02:00')
+
+
+def live_window(now):
+    """Matches whose kickoff puts them in play (or about to be), newest first."""
+    try:
+        det = json.load(open(os.path.join(B.DATA, 'details.json'), encoding='utf-8')).get('matches') or {}
+    except Exception:
+        det = {}
+    try:
+        up = json.load(open(os.path.join(B.DATA, 'matches.json'), encoding='utf-8')).get('matches') or []
+    except Exception:
+        up = []
+    out = []
+    for m in up:
+        mid = str(m.get('id') or '')
+        if not mid:
+            continue
+        ts = (det.get(mid) or {}).get('ts') or ''
+        if not ts:
+            continue
+        try:
+            kick = datetime.datetime.fromisoformat(ts)
+        except Exception:
+            continue
+        if kick - BEFORE <= now <= kick + AFTER:
+            out.append(mid)
+    return out
+
+
+def main():
+    now = datetime.datetime.now(B.CAIRO)
+    path = os.path.join(B.DATA, 'live.json')
+    try:
+        prev = json.load(open(path, encoding='utf-8'))
+    except Exception:
+        prev = {}
+    old = prev.get('matches') or {}
+    out = dict(old)
+
+    for mid, e in list(out.items()):
+        try:
+            if now - datetime.datetime.fromisoformat(e.get('ts') or '1970-01-01T00:00:00+02:00') > KEEP:
+                out.pop(mid)
+        except Exception:
+            out.pop(mid)
+
+    ids = live_window(now)
+    if not ids:
+        print('no match in its live window')
+    kept = 0
+    for mid in ids:
+        d = B.details(mid)
+        if not d:
+            kept += 1
+            print(mid, 'fetch empty, keeping previous state')
+            continue
+        rec = {
+            'state': d.get('state') or '',
+            'score': d.get('score') or '',
+            'events': d.get('events') or [],
+            'ts': d.get('ts') or (old.get(mid) or {}).get('ts') or '',
+            'updated': stamp(),
+        }
+        if not rec['events'] and (old.get(mid) or {}).get('events'):
+            rec['events'] = old[mid]['events']
+            print(mid, 'no events in the fetch, keeping the %d already stored' % len(rec['events']))
+        out[mid] = rec
+        print(mid, rec['state'], rec['score'], len(rec['events']), 'events')
+
+    payload = {'updated': stamp(), 'matches': out}
+    if not out:
+        print('nothing to publish yet')
+        return 0
+    if out == old:
+        print('live state unchanged')
+        return 0
+    json.dump(payload, open(path, 'w'), ensure_ascii=False, indent=0)
+    print('wrote', path, 'with', len(out), 'matches')
+    msg = 'data: live state %s' % stamp()
+    push = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'push_data.py')
+    r = subprocess.run([sys.executable, push, msg, 'data/live.json'],
+                       cwd=os.path.dirname(B.DATA), capture_output=True, text=True)
+    print((r.stdout or '').strip())
+    return r.returncode
+
+
+if __name__ == '__main__':
+    sys.exit(main())

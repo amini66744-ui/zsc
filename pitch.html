@@ -704,7 +704,17 @@ function lineupPane(){
 }
 function eventsPane(){
   var h='<div class="card"><h2>أحداث المباراة</h2>';
-  h+=S.events||'<div class="phase">لسه مفيش أحداث.</div>';
+  var live=(S.phase==='live'||S.phase==='ht');
+  if(S.events)h+=S.events;
+  else if(live)h+='<div class="phase">الماتش شغال، بنستنى أول حدث.</div>';
+  else h+='<div class="phase">لسه مفيش أحداث.</div>';
+  if(live){
+    var when='';
+    if(S.liveAt){try{when=new Date(S.liveAt).toLocaleTimeString('ar-EG',{hour:'2-digit',minute:'2-digit'})}catch(e){}}
+    h+='<div class="note">'+(S.liveFail
+      ? 'المصدر مش رادّ دلوقتي، بنعرض آخر حالة معروفة'+(when?' من '+when:'')+' وبنجرب تاني لوحده.'
+      : 'الصفحة بتتحدّث لوحدها كل نص دقيقة'+(when?' · آخر تحديث '+when:'')+'.')+'</div>';
+  }
   return h+'</div>';
 }
 function render(){
@@ -769,6 +779,36 @@ function staticDetails(){
 }
 
 /* ---------- polling ---------- */
+/* the live feed is a file in this repo, written by the generator while a match is on,
+   so a blocked third-party source can never blank the screen */
+function liveStatic(){
+  if(!S.mid)return Promise.resolve(false);
+  return fetch('data/live.json?t='+Math.floor(Date.now()/15000)).then(function(r){return r.json()}).then(function(d){
+    var e=((d&&d.matches)||{})[S.mid];
+    if(!e){S.liveFail=0;return false}
+    S.liveFail=0;
+    if(e.score)S.score=e.score;
+    if(S.phase!=='ft'){
+      if(e.state==='finished')S.phase='ft';
+      else if(e.state==='live')S.phase='live';
+    }
+    if(e.events&&e.events.length&&window.ZSCEV){
+      try{
+        var items=ZSCEV.fromData(e.events);
+        if(items&&items.length){S.items=items;S.events=ZSCEV.listHTML(items)}
+      }catch(x){}
+    }
+    S.liveAt=Date.now();
+    render();
+    return true;
+  }).catch(function(){S.liveFail=(S.liveFail||0)+1;return false});
+}
+function tickLive(){
+  return liveStatic().then(function(ok){
+    if(ok||S.staticOnly)return ok;
+    return refreshMatch().then(function(){return true});
+  });
+}
 function refreshMatch(){
   if(!S.mid)return Promise.resolve();
   return get(J+'https://www.ysscores.com/ar/match/'+S.mid+'/x',true).then(function(mh){
@@ -780,16 +820,15 @@ function refreshMatch(){
 }
 function loop(){
   clearTimeout(S.poll);
-  if(S.staticOnly)return;
   var wait=0;
-  if(S.phase==='live'||S.phase==='ht')wait=30000;
+  if(S.phase==='live'||S.phase==='ht')wait=25000;
   else if(S.phase==='pre'&&S.kickMs){
     var ms=S.kickMs-Date.now();
     if(ms>0&&ms<=7200000)wait=60000;
     else if(ms>0&&ms<=21600000)wait=300000;
   }
   if(!wait)return;
-  S.poll=setTimeout(function(){refreshMatch().then(loop)},wait);
+  S.poll=setTimeout(function(){tickLive().then(loop)},wait);
 }
 function luLoop(){
   clearTimeout(S.lpoll);
@@ -890,7 +929,7 @@ function boot2(){
       loop();luLoop();
       clearInterval(S.tick);
       S.tick=setInterval(function(){if(S.phase==='live')paintClock()},1000);
-      document.addEventListener('visibilitychange',function(){if(!document.hidden&&(S.phase==='live'||S.phase==='ht'))refreshMatch().then(loop)});
+      document.addEventListener('visibilitychange',function(){if(!document.hidden&&(S.phase==='live'||S.phase==='ht'))tickLive().then(loop)});
     });
   }).catch(function(){S.err='مش قادر أجيب بيانات الماتش دلوقتي. جرّب تحديث الصفحة.';render()});
 

@@ -161,9 +161,23 @@ def details(mid):
         evs.append({'min': at('min'), 'name': at('player_a'), 'sub': at('player_s'),
                     'en': at('event_name'), 'side': ('a' if 'for-team-a' in cls else 'b')})
     o['events'] = evs
-    bs = re.findall(r'class="main-result[^"]*">\s*<b>([^<]*)</b>', h)
-    if len(bs) > 1:
-        o['score'] = '%s - %s' % (bs[0].strip(), bs[1].strip())
+    mr = re.search(r'class="main-result[^"]*">(.*?)</div>', h, re.S)
+    if mr:
+        blk = mr.group(1)
+        bs = re.findall(r'<b[^>]*>([^<]*)</b>', blk)
+        if len(bs) > 1:
+            o['score'] = '%s - %s' % (clean(bs[0]), clean(bs[1]))
+        st = re.search(r'<span[^>]*>([^<]*)</span>', blk)
+        if st:
+            o['state_text'] = clean(st.group(1))
+    if not o['state'] and o.get('state_text'):
+        t = o['state_text']
+        if 'انتهت' in t:
+            o['state'] = 'finished'
+        elif 'الشوط' in t or 'بين' in t:
+            o['state'] = 'ht'
+        elif 'مباشر' in t or 'جارية' in t:
+            o['state'] = 'live'
     return o
 
 def league_table(crests=None):
@@ -502,6 +516,12 @@ def main():
             rec['score'] = ('%s - %s' % (f.get('hs', ''), f.get('as', ''))).strip(' -') or d.get('score', '')
             res.append(rec)
         elif f['status'] == '0':
+            up.append(rec)
+        else:
+            # 1/2/3 are in play: keep it in the fixture list, flagged live, so the app can
+            # open it and the live feed can take over
+            rec['score'] = ('%s - %s' % (f.get('hs', ''), f.get('as', ''))).strip(' -') or d.get('score', '')
+            rec['live'] = True
             up.append(rec)
     def keep(name, payload):
         path = os.path.join(DATA, name)
