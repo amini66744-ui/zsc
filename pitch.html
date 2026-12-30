@@ -565,7 +565,7 @@ function tabsList(){
   return t;
 }
 function curTab(){
-  if(S.tab===undefined||S.tab===''){try{var t0=q('dt')||q('tab');if(t0)S.tab=t0}catch(e){}}
+  if(S.tab===undefined||S.tab===''){try{var t0=q('dt');if(t0&&'edls'.indexOf(t0)>=0)S.tab=t0}catch(e){}}
   var t=tabsList(),ok=false;
   for(var i=0;i<t.length;i++)if(t[i][0]===S.tab)ok=true;
   if(!ok)S.tab=started()?'e':'d';

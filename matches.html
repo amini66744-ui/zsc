@@ -106,7 +106,10 @@ body{padding-top:env(safe-area-inset-top,0px)}
 .mc .cc .crow2{display:flex;align-items:center;justify-content:center;gap:10px;width:100%}
 .mc .cc .cnum{font-size:17px;font-weight:800;color:var(--text);font-variant-numeric:tabular-nums;min-width:15px;text-align:center}
 .mc .cc .cdot{width:27px;height:27px;border-radius:50%;display:flex;align-items:center;justify-content:center;
-  background:#f4e6e9;color:var(--red);font-size:11.5px;font-weight:800;flex:0 0 auto}
+  background:#f4e6e9;color:var(--red);font-size:10px;font-weight:800;flex:0 0 auto;line-height:1;
+  padding:0;overflow:hidden;letter-spacing:-.2px;white-space:nowrap}
+.mc .cc .cdot.sm{font-size:8px;letter-spacing:-.4px}
+.mc .cc .cdot.xs{font-size:7px;letter-spacing:-.5px}
 .mc .cc .cdot.run{background:var(--red);color:#fff}
 .mc .cc .cph{font-size:9.5px;color:var(--muted);margin-top:0;line-height:1.1}
 .mc .cc .ckt{font-size:13px;font-weight:800;color:#8c0d22;background:#f7ebee;border-radius:9px;padding:4px 11px}
@@ -307,7 +310,7 @@ function dayRow(e){
     var phase=st.phase||'';
     mid='<div class="cc">'+ev
       +'<div class="crow2"><div class="cnum">'+esc2(st.hs)+'</div>'
-      +'<div class="cdot run">'+esc2(st.clock||"")+'</div>'
+      +'<div class="cdot run'+(String(st.clock||'').length>5?' xs':(String(st.clock||'').length>3?' sm':''))+'">'+esc2(st.clock||"")+'</div>'
       +'<div class="cnum">'+esc2(st.as)+'</div></div>'
       +(phase?'<div class="cph">'+esc2(phase)+'</div>':'')+'</div>';
   }else if(st&&st.finished){
