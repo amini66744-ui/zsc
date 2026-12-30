@@ -40,6 +40,22 @@ var MON={'Jan':'يناير','Feb':'فبراير','Mar':'مارس','Apr':'أبر�
 var FEED='https://news.google.com/rss/search?q=%D9%86%D8%A7%D8%AF%D9%8A+%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83&hl=ar&gl=EG&ceid=EG:ar';
 function load(){
   var out=document.getElementById('out');
+  /* the headlines come from the repo's own file, built on the refresh side */
+  fetch('data/news.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(d){
+    var items=(d.items||[]).map(function(x){return {t:x.t,u:x.u,d:x.d,ts:x.ts||0}});
+    if(!items.length){fail();return;}
+    document.getElementById('sub').textContent=items.length+' خبر · بيتحدث تلقائي';
+    var h='';
+    items.forEach(function(x,i){
+      var parts=String(x.t).split(' - ');
+      var src=(parts.length>1?parts.pop():'').trim();
+      var title=parts.join(' - ');
+      h+='<div class="card" onclick="open_('+i+')"><div class="src">'+src+'</div><div class="t">'+title+'</div>'+(x.d?('<div class="d">'+x.d+'</div>'):'')+'</div>';
+    });
+    out.innerHTML=h;
+    window.ITEMS=items;
+  }).catch(fail);
+  return;
   fetch('https://r.jina.ai/'+FEED).then(function(r){return r.text()}).then(function(txt){
     var lines=txt.split('\n'),items=[],cur=null;
     lines.forEach(function(l){

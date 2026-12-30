@@ -187,6 +187,37 @@ def scorers(key):
     return out
 
 
+FEED = ('https://news.google.com/rss/search?q=%D9%86%D8%A7%D8%AF%D9%8A+'
+        '%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83&hl=ar&gl=EG&ceid=EG:ar')
+
+AR_MON = {'Jan': 'يناير', 'Feb': 'فبراير', 'Mar': 'مارس', 'Apr': 'أبريل', 'May': 'مايو', 'Jun': 'يونيو',
+          'Jul': 'يوليو', 'Aug': 'أغسطس', 'Sep': 'سبتمبر', 'Oct': 'أكتوبر', 'Nov': 'نوفمبر', 'Dec': 'ديسمبر'}
+
+def news():
+    r = subprocess.run(['curl', '-s', '-L', '-m', '40', '-A', 'zsc-bot/1.0', FEED],
+                       capture_output=True, text=True)
+    items = []
+    for it in re.findall(r'<item>(.*?)</item>', r.stdout, re.S):
+        t = re.search(r'<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>', it, re.S)
+        l = re.search(r'<link>(.*?)</link>', it, re.S)
+        d = re.search(r'<pubDate>(.*?)</pubDate>', it, re.S)
+        if not t or not l:
+            continue
+        title = clean(t.group(1))
+        date = ''
+        ts = 0
+        if d:
+            try:
+                dt = datetime.datetime.strptime(d.group(1).strip()[:16], '%a, %d %b %Y')
+                date = '%d %s %d' % (dt.day, AR_MON.get(dt.strftime('%b'), dt.strftime('%b')), dt.year)
+                ts = int(dt.timestamp())
+            except Exception:
+                pass
+        items.append({'t': title, 'u': l.group(1).strip(), 'd': date, 'ts': ts})
+    items.sort(key=lambda x: -(x['ts'] or 0))
+    return items[:40]
+
+
 def main():
     os.makedirs(DATA, exist_ok=True)
     fixtures = []
@@ -249,6 +280,12 @@ def main():
     keep('results.json', {'updated': stamp, 'matches': res})
     keep('details.json', {'updated': stamp, 'matches': det})
     st = {'updated': stamp, 'league': league_table(), 'acl': group_tables('acl'), 'conf': group_tables('conf')}
+    nw = news()
+    npath = os.path.join(DATA, 'news.json')
+    if nw or not os.path.exists(npath):
+        json.dump({'updated': stamp, 'items': nw}, open(npath, 'w'), ensure_ascii=False, indent=0)
+    else:
+        print('keeping previous news.json')
     sc = {'updated': stamp, 'lge': scorers('lge'), 'acl': scorers('acl'), 'conf': scorers('conf')}
     scp = os.path.join(DATA, 'scorers.json')
     if sc['lge'] or sc['acl'] or not os.path.exists(scp):
