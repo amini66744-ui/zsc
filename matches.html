@@ -90,8 +90,8 @@ function render(){
   var h='';
   list.forEach(function(x,i){
     var mid = played(x)? '<div class="sc">'+x.hs+' - '+x.as+'</div>' : (x.time?'<div class="tm">'+tf(x.time)+'</div>':'<div class="tm">لسه</div>');
-    h+='<div class="m" id="m'+i+'"><div class="r1"><span>'+fmt(x)+'</span><span>'+cmp(x.comp)+'</span></div>';
-    h+='<div class="r2" onclick="openMatch('+i+')">'+side(x.home,x.hl,'r')+'<div class="mid">'+mid+'</div>'+side(x.away,x.al,'l')+'</div>';
+    h+='<div class="m" id="m'+i+'" onclick="openMatch('+i+')"><div class="r1"><span>'+fmt(x)+'</span><span>'+cmp(x.comp)+'</span></div>';
+    h+='<div class="r2">'+side(x.home,x.hl,'r')+'<div class="mid">'+mid+'</div>'+side(x.away,x.al,'l')+'</div>';
     h+='<div class="det" id="d'+i+'"></div></div>';
   });
   o.innerHTML=h;
