@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<script src="zsc-picker.js?v=1"></script>
 <script>(function(){var d=document.documentElement;try{var m=(location.search.match(/[?&]theme=(dark|light)/)||[])[1];if(m){try{localStorage.setItem("zsc-theme",m)}catch(e){}}else{try{m=localStorage.getItem("zsc-theme")}catch(e){}}if(!m){m=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}if(m==="dark")d.className=(d.className?d.className+" ":"")+"theme-dark";}catch(e){}})();</script>
 <meta name="color-scheme" content="light dark">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -178,7 +179,16 @@ function curDayKey(){return cur==='f'?fdayKey:dayKey}
 function curDays(){return cur==='f'?FDAYS:DAYS}
 function setDay(k){if(!k)return;if(cur==='f'){fdayKey=k}else{dayKey=k}var l=document.getElementById('daylbl');if(l)l.textContent=fmtDay(k);var p=document.getElementById('dpick');if(p)p.value=k;render();fillDayTimes();}
 function dayStep(dir){var D=curDays();if(!D.length)return;var K=curDayKey(),i=D.indexOf(K);if(i<0){var c=D.filter(function(k){return dir>0?k>K:k<K});if(!c.length){setDay(dir>0?D[0]:D[D.length-1]);return}setDay(dir>0?c[0]:c[c.length-1]);return}var j=(i+dir+D.length)%D.length;setDay(D[j]);}
-function pickDay(){var p=document.getElementById('dpick');if(!p)return;try{if(p.showPicker){p.showPicker();return}}catch(e){}p.click();}
+function pickDay(){
+  /* our own picker, not the system dialog: same value out (YYYY-MM-DD), so the list reloads on
+     the day chosen exactly as it did with the native control */
+  if(window.ZSC_PICKER){ZSC_PICKER.open({value:curDayKey(),onPick:function(k){setDay(k)}});return}
+  var p=document.getElementById('dpick');if(!p)return;
+  try{if(p.showPicker){p.showPicker();return}}catch(e){}
+  p.click();
+}
+/* a link can still open the picker directly (and it lets the served page be checked) */
+try{if(/[?&]pick=1/.test(location.search)&&window.ZSC_PICKER)ZSC_PICKER.open({value:curDayKey(),onPick:function(k){setDay(k)}});}catch(e){}
 function jumpDay(v){if(v)setDay(v);}
 function curList(){var l=M.filter(function(x){return cur==='u'?upcoming(x):!upcoming(x)});l.sort(function(a,b){return cur==='u'?a._d-b._d:b._d-a._d});return l;}
 function renderStatic(list){
