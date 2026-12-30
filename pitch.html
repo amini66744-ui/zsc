@@ -933,15 +933,24 @@ function liveStatic(){
   });
 }
 function tickLive(){
+  /* Both feeds run on every tick: the file gives an instant answer and survives a proxy
+     failure, and the source page gives the true live minute and score. Whichever has the
+     newer minute wins, so a goal shows within twenty seconds instead of two minutes. */
+  var before=S.liveMinute||'';
   return liveStatic().then(function(ok){
-    if(ok||S.staticOnly)return ok;
+    if(S.staticOnly)return ok;
     return refreshMatch().then(function(){return true});
-  });
+  }).catch(function(){return false});
 }
 function refreshMatch(){
   if(!S.mid)return Promise.resolve();
   return get(J+'https://www.ysscores.com/ar/match/'+S.mid+'/x',true).then(function(mh){
+    if(!mh)return;
+    var keep={score:S.score,phase:S.phase,events:S.events,items:S.items,liveRec:S.liveRec};
     applyMatch(parse(mh));
+    /* a source read that comes back empty must never wipe what is already on screen */
+    if(!S.score&&keep.score)S.score=keep.score;
+    if(!S.events&&keep.events){S.events=keep.events;S.items=keep.items}
     S.built=true;
     if(S.stadUrl&&!S.stadImg)loadStadium();
     render();
