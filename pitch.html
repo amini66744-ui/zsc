@@ -89,7 +89,7 @@ function parse(h){return new DOMParser().parseFromString(h,'text/html')}
 function get(u,html){return fetch(u,html?{headers:{'X-Return-Format':'html','X-No-Cache':'true'},cache:'no-store'}:{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.text()})}
 function vals(x){if(!x)return [];if(Array.isArray(x))return x;return Object.keys(x).map(function(k){return x[k]})}
 function norm(s){return String(s||'').replace(/\s+/g,'').replace(/^نادي/,'')}
-function initials(n){var p=String(n||'').trim().split(/\s+/);return (p[0]||'').slice(0,2)}
+function initials(n){var w=String(n||'').trim().split(/\s+/)[0]||'';w=w.replace(/^ال/,'')||w;return w.slice(0,2)}
 var POSL={G:'حراسة المرمى',D:'دفاع',M:'وسط',F:'هجوم',S:'رأس حربة'};
 var ORDER=['G','D','M','F','S'];
 
@@ -150,11 +150,13 @@ function lastLineup(teamId){
   }).catch(function(){return null});
 }
 function matchInfo(doc){
-  var out=[],items=doc?doc.querySelectorAll('.match-info-item'):[];
+  var out=[],seen={},items=doc?doc.querySelectorAll('.match-info-item'):[];
   for(var i=0;i<items.length;i++){
     var t=items[i].querySelector('.title'),c=items[i].querySelector('.content');
     var k=t?t.textContent.replace(/\s+/g,' ').trim():'',v=c?c.textContent.replace(/\s+/g,' ').trim():'';
-    if(k&&v)out.push({k:k,v:v});
+    if(!k||!v)continue;
+    var key=k+'|'+v;if(seen[key])continue;seen[key]=1;
+    out.push({k:k,v:v});
   }
   return out;
 }
