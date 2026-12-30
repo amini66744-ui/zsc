@@ -196,14 +196,39 @@ function render(){
   renderLiveBar();
 }
 function loadFin(){
-  fetch('data/results.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(d){
-    var rows=[];
-    (d.matches||[]).forEach(function(f){
+  /* The finished tab used to read results.json alone, and that file carries only the Egyptian
+     and African competitions - so a day of English matches showed an empty tab. It now merges
+     three things: what the live feed saw finish, the results file, and the fixture list that
+     holds the team names. The live feed wins, because it is the one that saw the last goal. */
+  Promise.all([
+    fetch('data/live.json?t='+Math.floor(Date.now()/60000),{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return {}}),
+    fetch('data/results.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).catch(function(){return {}}),
+    fetch('data/matches.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).catch(function(){return {}})
+  ]).then(function(res){
+    var rows=[], seen={};
+    function add(f,hs,as_){
+      if(!f||!f.id||seen[f.id])return;
       var p=String(f.date||'').split('-'),dt=(p.length===3)?new Date(+p[0],+p[1]-1,+p[2]):null;
       if(!dt||isNaN(dt.getTime()))return;
-      var sc=String(f.score||'').split('-');
-      rows.push({x:{id:f.id,home:f.home,away:f.away,hi:f.hi||'',ai:f.ai||'',hs:(sc[0]||'').trim(),as:(sc[1]||'').trim()},
+      seen[f.id]=1;
+      rows.push({x:{id:f.id,home:f.home,away:f.away,hi:f.hi||'',ai:f.ai||'',hs:hs,as:as_},
                  comp:f.comp,name:nameOf(f.comp),d:dt,key:ymd(dt),date:f.date,round:f.round||''});
+    }
+    var live=(res[0]||{}).matches||{};
+    var fx=((res[2]||{}).matches)||[];
+    var byid={};
+    fx.forEach(function(m){byid[String(m.id)]=m});
+    Object.keys(live).forEach(function(id){
+      var e=live[id]||{};
+      if(e.state!=='finished')return;
+      var f=byid[String(id)];
+      if(!f)return;
+      var sc=String(e.score||'').split('-');
+      add(f,(sc[0]||'').trim(),(sc[1]||'').trim());
+    });
+    ((res[1]||{}).matches||[]).forEach(function(f){
+      var sc=String(f.score||'').split('-');
+      add(f,(sc[0]||'').trim(),(sc[1]||'').trim());
     });
     afterFin(rows);
   }).catch(function(){afterFin([])});
@@ -222,7 +247,8 @@ function finRow(e){
   var href='pitch.html?m='+encodeURIComponent(x.id)+'&h='+encodeURIComponent(x.home)+'&a='+encodeURIComponent(x.away)
     +'&ch='+encodeURIComponent(x.hi||'')+'&ca='+encodeURIComponent(x.ai||'')+'&fin=1'
     +'&day='+encodeURIComponent(e.key||'')+'&tab=f';
-  var mid='<div class="tm sc">'+esc2(x.hs)+' - '+esc2(x.as)+'</div>';
+  var mid='<div class="tm sc">'+esc2(x.hs)+' - '+esc2(x.as)+'</div>'
+    +'<div style="font-size:9.5px;color:var(--muted);text-align:center;margin-top:1px">انتهت</div>';
   return '<a class="m'+(isZ(x)?' z':'')+'" href="'+href+'" onclick="return nav(event,this)"><div class="r2">'+side(x.home,x.hi,'r')+'<div class="mid">'+mid+'</div>'+side(x.away,x.ai,'l')+'</div></a>';
 }
 function compHead(c,rd){
