@@ -16,7 +16,7 @@
   .tab{flex:1;text-align:center;padding:9px 4px;border-radius:18px;background:#fff;border:1px solid var(--stroke);color:var(--red);font-size:11.5px;font-weight:700;white-space:nowrap}
   .tab.on{background:var(--red);color:#fff;border-color:var(--red)}
   .list{padding:12px 14px 24px}
-  .m{background:#fff;border:1px solid var(--stroke);border-radius:16px;padding:11px 12px;margin-bottom:9px}
+  .m{background:#fff;border:1px solid var(--stroke);border-radius:16px;padding:11px 12px;margin-bottom:9px;display:block;text-decoration:none;color:inherit}
   .m .r1{display:flex;align-items:center;justify-content:space-between;font-size:10.5px;color:var(--muted)}
   .m .r2{display:flex;align-items:center;justify-content:space-between;margin-top:9px;gap:6px}
   .side{display:flex;align-items:center;gap:6px;flex:1;min-width:0}
@@ -106,7 +106,12 @@ function renderOther(){
     h+='<div class="wk">'+esc2(g.date)+(g.round?' · '+esc2(g.round):'')+'</div>';
     g.items.forEach(function(x){
       var t=x.time?(x.time+(x.mer?' '+x.mer:'')):'لسه';
-      h+='<div class="m"><div class="r2">'+side(x.home,x.hi,'r')+'<div class="mid"><div class="tm">'+esc2(t)+'</div></div>'+side(x.away,x.ai,'l')+'</div></div>';
+      var th=String(x.hlink||'').split('/team/')[1]||''; th=th.split('/')[0];
+      var ta=String(x.alink||'').split('/team/')[1]||''; ta=ta.split('/')[0];
+      var href='pitch.html?m='+encodeURIComponent(x.id)+'&h='+encodeURIComponent(x.home)+'&a='+encodeURIComponent(x.away)
+        +'&ch='+encodeURIComponent(x.hi||'')+'&ca='+encodeURIComponent(x.ai||'')+'&th='+encodeURIComponent(th)+'&ta='+encodeURIComponent(ta)
+        +'&d='+encodeURIComponent(g.date+(t&&t!=='لسه'?' · '+t:''));
+      h+='<a class="m" href="'+href+'"><div class="r2">'+side(x.home,x.hi,'r')+'<div class="mid"><div class="tm">'+esc2(t)+'</div></div>'+side(x.away,x.ai,'l')+'</div></a>';
     });
   });
   o.innerHTML=h;
@@ -117,7 +122,7 @@ function loadFixtures(){
     .catch(function(){if(cur==='o'&&!FIX)document.getElementById('out').innerHTML='<div class="empty">مش قادر أجيب مباريات الدوري دلوقتي.</div>'});
 }
 setInterval(function(){if(cur==='o')loadFixtures()},300000);
-function openMatch(i){var x=curList()[i];location.href='match.html?d='+encodeURIComponent(x.date)+'&h='+encodeURIComponent(x.home);}
+function openMatch(i){var x=curList()[i];location.href='pitch.html?h='+encodeURIComponent(x.home)+'&a='+encodeURIComponent(x.away)+'&th=80591&ch='+encodeURIComponent(x.hl||'')+'&ca='+encodeURIComponent(x.al||'')+'&d='+encodeURIComponent(fmt(x)+(x.time?' · '+tf(x.time):''));}
 function tog(i){var m=document.getElementById('m'+i);m.classList.toggle('open');if(m.classList.contains('open'))fill(i);}
 function row(l,v){return v?'<div class="kv"><span class="k">'+l+'</span><span class="v">'+v+'</span></div>':'';}
 function fill(i){

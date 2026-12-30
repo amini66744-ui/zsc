@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>التشكيلة</title>
+<style>
+@font-face{font-family:'ZSC';src:url('fonts/cairo400.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'ZSC';src:url('fonts/cairo700.ttf') format('truetype');font-weight:700;font-display:swap}
+:root{--red:#c8102e;--red-d:#9b0a22;--bg:#f8f8f8;--card:#fff;--stroke:#f4e6e9;--ink:#1a1a1a;--mut:#666}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'ZSC',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;padding-bottom:26px}
+.top{position:sticky;top:0;z-index:6;background:var(--red);color:#fff;display:flex;align-items:center;gap:10px;padding:11px 14px}
+.top h1{font-size:15px;margin:0;font-weight:700;flex:1}
+.back{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font-size:18px;color:#fff;border:0}
+.head{background:#fff;padding:12px 14px 10px;border-bottom:1px solid var(--stroke)}
+.teams{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.t{flex:1;display:flex;flex-direction:column;align-items:center;gap:5px;min-width:0}
+.t img{width:42px;height:42px;object-fit:contain}
+.t .mono{width:42px;height:42px;border-radius:50%;background:#f7ebee;color:#8c0d22;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.t b{font-size:12.5px;font-weight:700;text-align:center;line-height:1.2}
+.when{flex:none;text-align:center;min-width:96px;max-width:120px;font-size:10.5px;color:var(--mut);line-height:1.5}
+.venue{text-align:center;font-size:10.5px;color:var(--mut);margin-top:8px}
+.tabs{display:flex;gap:7px;padding:10px 14px;background:#fff}
+.tab{flex:1;text-align:center;padding:9px 4px;border-radius:18px;background:#fff;border:1px solid var(--stroke);color:var(--red);font-size:12px;font-weight:700}
+.tab.on{background:var(--red);color:#fff;border-color:var(--red)}
+.wrap{padding:12px 14px}
+.pitch{position:relative;border-radius:16px;overflow:hidden;height:560px;display:flex;flex-direction:column;justify-content:space-between;
+  background:repeating-linear-gradient(0deg,#2f7d3a 0,#2f7d3a 7%,#357f3f 7%,#357f3f 14%)}
+.pitch:before{content:'';position:absolute;left:4%;right:4%;top:50%;border-top:2px solid rgba(255,255,255,.45)}
+.pitch:after{content:'';position:absolute;left:50%;top:50%;width:86px;height:86px;margin:-43px 0 0 -43px;border:2px solid rgba(255,255,255,.4);border-radius:50%}
+.box{position:absolute;left:50%;transform:translateX(-50%);width:44%;height:9%;border:2px solid rgba(255,255,255,.35)}
+.box.top{top:0;border-top:0}
+.box.bot{bottom:0;border-bottom:0}
+.half{position:relative;flex:1;display:flex;flex-direction:column;justify-content:space-around;padding:10px 4px;z-index:1}
+.line{display:flex;justify-content:space-around;align-items:flex-start}
+.p{position:relative;display:flex;flex-direction:column;align-items:center;width:20%;min-width:0}
+.p img{width:34px;height:34px;border-radius:50%;object-fit:cover;background:#fff;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.p .noimg{width:34px;height:34px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:10px;color:#8c0d22;font-weight:700}
+.p .n{position:absolute;top:-4px;left:50%;transform:translateX(26px);background:#1a1a1a;color:#fff;font-size:9px;font-weight:700;min-width:15px;height:15px;border-radius:8px;display:flex;align-items:center;justify-content:center;padding:0 3px;border:1px solid #fff}
+.p .cap{position:absolute;top:-4px;left:50%;transform:translateX(-40px);background:#fff;color:var(--red);font-size:8.5px;font-weight:700;width:15px;height:15px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:1px solid var(--red)}
+.p b{font-size:9px;color:#fff;font-weight:700;text-align:center;line-height:1.15;margin-top:3px;max-width:64px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.p em{font-style:normal;font-size:8px;color:rgba(255,255,255,.8);margin-top:1px}
+.fm{position:absolute;bottom:6px;left:8px;background:#fff;color:var(--red);font-size:10px;font-weight:700;border-radius:99px;padding:2px 8px;z-index:2}
+.fm.top{top:6px;bottom:auto}
+.note{text-align:center;font-size:10.5px;color:var(--mut);margin-top:10px;line-height:1.6}
+.card{background:#fff;border:1px solid var(--stroke);border-radius:16px;padding:12px;margin-bottom:10px}
+.card h2{font-size:12.5px;color:var(--red);margin:0 0 8px;font-weight:700}
+.lu{display:flex;gap:10px}
+.lu>div{flex:1;min-width:0}
+.lu h3{font-size:12px;margin:0 0 2px}
+.lu .fmt{font-size:10.5px;color:var(--mut);margin-bottom:6px}
+.pos{font-size:10px;color:var(--red);font-weight:700;margin:8px 0 2px;padding-top:6px;border-top:1px solid #f2f2f2}
+.pl{display:flex;gap:6px;align-items:center;padding:3px 0}
+.pl img{width:26px;height:26px;border-radius:50%;object-fit:cover;background:#f2f2f2;flex:none}
+.pl .noimg{width:26px;height:26px;border-radius:50%;background:#f2f2f2;flex:none}
+.pl b{color:var(--red);min-width:16px;font-size:11px;text-align:center}
+.pl span{display:flex;flex-direction:column;font-size:11px;line-height:1.2;min-width:0}
+.pl em{font-style:normal;font-size:9.5px;color:var(--mut)}
+.err{background:#fff3f4;border:1px solid #f6d3d8;color:var(--red-d);border-radius:12px;padding:12px;font-size:12.5px;text-align:center;line-height:1.7}
+.loading{text-align:center;font-size:12px;color:var(--mut);padding:18px 0}
+</style>
+</head>
+<body>
+<div class="top">
+  <button class="back" onclick="goBack()">›</button>
+  <h1>التشكيلة</h1>
+</div>
+<div class="head" id="head"></div>
+<div class="tabs"><div class="tab on" id="tabP" onclick="view('p')">على الملعب</div><div class="tab" id="tabL" onclick="view('l')">قائمة</div></div>
+<div class="wrap" id="out"><div class="loading">بجيب التشكيلة…</div></div>
+<script>
+try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/pitch.html"+location.search);}}catch(e){}
+function goBack(){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}history.back()}
+var J='https://r.jina.ai/';
+function qs(k){var m=new RegExp('[?&]'+k+'=([^&]*)').exec(location.search);return m?decodeURIComponent(m[1].replace(/\+/g,' ')):''}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function parse(h){return new DOMParser().parseFromString(h,'text/html')}
+function get(u,html){return fetch(u,html?{headers:{'X-Return-Format':'html','X-No-Cache':'true'},cache:'no-store'}:{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.text()})}
+function vals(x){if(!x)return [];if(Array.isArray(x))return x;return Object.keys(x).map(function(k){return x[k]})}
+var POSL={G:'حراسة المرمى',D:'دفاع',M:'وسط',F:'هجوم',S:'رأس حربة'};
+var ORDER=['G','D','M','F','S'];
+
+var H=qs('h'),A=qs('a'),CH=qs('ch'),CA=qs('ca'),MID=qs('m'),TH=qs('th'),TA=qs('ta'),WHEN=qs('d'),VENUE=qs('v');
+var CUR='p',DATA=null,ERR='',FALLBACK=false;
+
+function arr0(t){
+  for(var k=0;k<ORDER.length;k++){var a=vals(t[ORDER[k]]);if(a.length){var p=(a[0]&&a[0].player)||a[0]||{};return (p.team&&p.team.title)||''}}
+  return '';
+}
+function norm(s){return String(s||'').replace(/\s+/g,'').replace(/^نادي/,'')}
+function parseLineup(txt){
+  var i=txt.indexOf('{');if(i<0)return null;
+  var d;try{d=JSON.parse(txt.slice(i))}catch(e){return null}
+  if(!d||!d.info||!d.lineup)return null;
+  var out={info:d.info,teams:{}};
+  for(var tid in d.lineup){
+    var t=d.lineup[tid]||{},lines=[],flat=[];
+    for(var k=0;k<ORDER.length;k++){
+      var arr=vals(t[ORDER[k]]);
+      if(!arr.length)continue;
+      arr.sort(function(a,b){return (a.formation_position||0)-(b.formation_position||0)});
+      var pls=arr.map(function(p){
+        var pl=(p&&p.player)||p||{};
+        var o={n:pl.player_number||pl.number||'',name:pl.title||pl.name||'',img:pl.image||'',pos:pl.position||'',cap:!!(p&&p.captain)};
+        flat.push(o);return o;
+      });
+      lines.push(pls);
+    }
+    var ttl='';
+    if(flat.length){var p0=arr0(t);if(p0)ttl=p0}
+    out.teams[tid]={lines:lines,flat:flat,title:ttl};
+  }
+  return out;
+}
+
+function teamInfo(doc,names){
+  var as=doc?doc.querySelectorAll('a[match_id]'):[];
+  for(var i=0;i<as.length;i++){
+    var a=as[i],hn=a.getAttribute('home_name')||'',an=a.getAttribute('away_name')||'';
+    if(names && !((hn===names.h&&an===names.a)||(hn===names.a&&an===names.h)))continue;
+    var st=parseInt(a.getAttribute('data-status')||'0',10);
+    if(names)return {id:a.getAttribute('match_id'),st:st,hn:hn,an:an,
+      hid:(a.getAttribute('home_link')||'').split('/team/')[1],aid:(a.getAttribute('away_link')||'').split('/team/')[1],
+      hi:a.getAttribute('home_image')||'',ai:a.getAttribute('away_image')||''};
+    if(st===4)return {id:a.getAttribute('match_id'),st:st,hn:hn,an:an,
+      hid:(a.getAttribute('home_link')||'').split('/team/')[1],aid:(a.getAttribute('away_link')||'').split('/team/')[1],
+      hi:a.getAttribute('home_image')||'',ai:a.getAttribute('away_image')||''};
+  }
+  return null;
+}
+function tidOf(link){return link?String(link).split('/team/')[1].split('/')[0]:''}
+
+function lastLineup(teamId){
+  if(!teamId)return Promise.resolve(null);
+  return get(J+'https://www.ysscores.com/ar/team/'+teamId+'/x',true).then(function(t){
+    var info=teamInfo(parse(t),null);
+    if(!info)return null;
+    return get(J+'https://www.ysscores.com/ar/match_lineup?match_code='+info.id).then(function(x){
+      var lu=parseLineup(x);if(!lu)return null;
+      var key=String(teamId),team=lu.teams[key];
+      if(!team)return null;
+      return {team:team,formation:(key===String(lu.info.home_team)?lu.info.home_formation:lu.info.away_formation)||'',name:team.title||'',from:info.id};
+    });
+  }).catch(function(){return null});
+}
+
+function headHTML(){
+  var w=WHEN||'';
+  return '<div class="teams">'
+    +'<div class="t">'+(CH?'<img src="'+esc(CH)+'" onerror="this.style.display=\'none\'">':'<span class="mono">'+esc((H||'').slice(0,3))+'</span>')+'<b>'+esc(H)+'</b></div>'
+    +'<div class="when">'+esc(w||'التشكيلة')+'</div>'
+    +'<div class="t">'+(CA?'<img src="'+esc(CA)+'" onerror="this.style.display=\'none\'">':'<span class="mono">'+esc((A||'').slice(0,3))+'</span>')+'<b>'+esc(A)+'</b></div>'
+    +'</div>'
+    +(VENUE?'<div class="venue">'+esc(VENUE)+'</div>':'');
+}
+
+function playerCell(p){
+  var img=p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.visibility=\'hidden\'">':'<span class="noimg">'+esc(p.n)+'</span>';
+  return '<div class="p">'+(p.n?'<span class="n">'+esc(p.n)+'</span>':'')+(p.cap?'<span class="cap">C</span>':'')
+    +img+'<b>'+esc(p.name)+'</b>'+(p.pos?'<em>'+esc(p.pos)+'</em>':'')+'</div>';
+}
+function halfHTML(team,side,fm){
+  if(!team)return '<div class="half '+side+'"></div>';
+  var rows=team.lines.slice();
+  if(side==='home')rows=rows.slice().reverse();
+  var h='<div class="half '+side+'">';
+  if(fm)h+='<span class="fm '+(side==='away'?'top':'')+'">'+esc(fm)+'</span>';
+  for(var i=0;i<rows.length;i++){
+    h+='<div class="line">';
+    for(var j=0;j<rows[i].length;j++)h+=playerCell(rows[i][j]);
+    h+='</div>';
+  }
+  return h+'</div>';
+}
+function listHTML(){
+  var h='';
+  [['home',DATA&&DATA.home],['away',DATA&&DATA.away]].forEach(function(pair){
+    var t=pair[1];if(!t)return;
+    h+='<div class="card"><h2>'+esc(pair[0]==='home'?H:A)+(t.fm?' · '+esc(t.fm):'')+'</h2>';
+    for(var k=0;k<t.team.lines.length;k++){
+      h+='<div class="pos">'+esc(POSL[ORDER[k]]||'')+'</div>';
+      for(var j=0;j<t.team.lines[k].length;j++){
+        var p=t.team.lines[k][j];
+        h+='<div class="pl">'+(p.img?'<img src="'+esc(p.img)+'" loading="lazy" onerror="this.style.visibility=\'hidden\'">':'<span class="noimg"></span>')
+          +'<b>'+esc(p.n)+'</b><span>'+esc(p.name)+(p.pos?'<em>'+esc(p.pos)+'</em>':'')+'</span></div>';
+      }
+    }
+    h+='</div>';
+  });
+  return h;
+}
+function render(){
+  var o=document.getElementById('out');
+  document.getElementById('head').innerHTML=headHTML();
+  if(ERR){o.innerHTML='<div class="err">'+esc(ERR)+'</div>';return}
+  if(!DATA){o.innerHTML='<div class="loading">بجيب التشكيلة…</div>';return}
+  if(!DATA.home&&!DATA.away){o.innerHTML='<div class="err">التشكيلة لسه مش متاحة للماتش ده.<br>بتنزل قبل الماتش بساعات.</div>';return}
+  var h='';
+  if(CUR==='p'){
+    h='<div class="pitch"><div class="box top"></div><div class="box bot"></div>'
+      +halfHTML(DATA.away&&DATA.away.team,'away',DATA.away&&DATA.away.fm)
+      +halfHTML(DATA.home&&DATA.home.team,'home',DATA.home&&DATA.home.fm)
+      +'</div>';
+  }else{h=listHTML();}
+  if(FALLBACK)h+='<div class="note">التشكيلة المتوقعة: دي آخر تشكيلة معروفة لكل فريق، لأن تشكيلة الماتش ده لسه ما نزلتش.</div>';
+  o.innerHTML=h;
+}
+function view(v){CUR=v;document.getElementById('tabP').className='tab'+(v==='p'?' on':'');document.getElementById('tabL').className='tab'+(v==='l'?' on':'');render();}
+
+function boot(){
+  var names=(H&&A)?{h:H,a:A}:null;
+  var resolve=Promise.resolve(null);
+  if(!MID&&TH){
+    resolve=get(J+'https://www.ysscores.com/ar/team/'+TH+'/x',true).then(function(t){return teamInfo(parse(t),names)}).catch(function(){return null});
+  }
+  resolve.then(function(found){
+    if(found){
+      MID=found.id;
+      if(!CH&&found.hi)CH=found.hi;
+      if(!CA&&found.ai)CA=found.ai;
+      var hid=(found.hid||'').split('/')[0],aid=(found.aid||'').split('/')[0];
+      if(hid&&aid){if(found.hn===H){TH=hid;TA=aid}else{TH=aid;TA=hid}}
+    }
+    var head=document.getElementById('head');head.innerHTML=headHTML();
+    if(!MID){
+      // no match id: go straight to last-known lineups
+      return loadFallback();
+    }
+    return get(J+'https://www.ysscores.com/ar/match_lineup?match_code='+MID).then(function(txt){
+      var lu=parseLineup(txt);
+      if(!lu)return loadFallback();
+      var hid=String(lu.info.home_team),aid=String(lu.info.away_team);
+      var home=lu.teams[hid],away=lu.teams[aid];
+      if(!home&&!away)return loadFallback();
+      DATA={home:home?{team:home,fm:lu.info.home_formation||''}:null,away:away?{team:away,fm:lu.info.away_formation||''}:null};
+      render();
+      return get(J+'https://www.ysscores.com/ar/match/'+MID+'/x',true).then(function(mh){
+        var inf=matchInfo(parse(mh));
+        for(var i=0;i<inf.length;i++){if(/ملعب/.test(inf[i].k)&&!VENUE){VENUE=inf[i].v;document.getElementById('head').innerHTML=headHTML()}}
+      }).catch(function(){});
+    }).catch(function(){return loadFallback()});
+  });
+
+  function loadFallback(){
+    FALLBACK=true;
+    var p1=TH?lastLineup(TH):Promise.resolve(null);
+    var p2=TA?lastLineup(TA):Promise.resolve(null);
+    return Promise.all([p1,p2]).then(function(r){setFallback(r[0],r[1])}).catch(function(){setFallback(null,null)});
+  }
+  function setFallback(a,b){
+    var home=null,away=null;
+    [a,b].forEach(function(x){
+      if(!x)return;
+      if(!home&&norm(x.name)===norm(H)){home=x;return}
+      if(!away&&norm(x.name)===norm(A)){away=x;return}
+    });
+    if(!home&&!away){home=a;away=b}
+    else if(!home&&a&&!b)home=a;
+    else if(!away&&b&&!home)away=b;
+    DATA={home:home?{team:home.team,fm:home.formation}:null,away:away?{team:away.team,fm:away.formation}:null};
+    render();
+  }
+}
+function matchInfo(doc){
+  var out=[],items=doc?doc.querySelectorAll('.match-info-item'):[];
+  for(var i=0;i<items.length;i++){
+    var t=items[i].querySelector('.title'),c=items[i].querySelector('.content');
+    var k=t?t.textContent.replace(/\s+/g,' ').trim():'',v=c?c.textContent.replace(/\s+/g,' ').trim():'';
+    if(k&&v)out.push({k:k,v:v});
+  }
+  return out;
+}
+boot();
+</script>
+</body>
+</html>

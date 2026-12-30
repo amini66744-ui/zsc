@@ -32,6 +32,8 @@
         away: el.getAttribute('away_name') || '',
         hi: el.getAttribute('home_image') || '',
         ai: el.getAttribute('away_image') || '',
+        hlink: el.getAttribute('home_link') || '',
+        alink: el.getAttribute('away_link') || '',
         time: time, mer: merTxt, date: date, round: round
       });
     }

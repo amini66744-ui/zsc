@@ -55,6 +55,7 @@ h2{font-size:13px;margin:0 0 10px;color:var(--red);font-weight:700}
 .stphoto{width:100%;height:120px;object-fit:cover;border-radius:12px;margin-bottom:9px;border:1px solid #f0f0f0}
 .note{text-align:center;font-size:11px;color:var(--mut);margin-top:10px}
 .err{background:#fff3f4;border:1px solid #f6d3d8;color:var(--red-d);border-radius:12px;padding:12px;font-size:13px;text-align:center}
+.tolink{float:left;font-size:11px;color:var(--red);font-weight:700;text-decoration:none}
 .otherbtn{position:fixed;left:14px;bottom:16px;z-index:20;background:#fff;color:var(--red);border:1px solid var(--red);text-decoration:none;padding:9px 15px;border-radius:99px;font-family:inherit;font-size:12.5px;font-weight:700;box-shadow:0 3px 10px rgba(0,0,0,.08)}
 </style>
 </head>
@@ -182,7 +183,7 @@ function render(m,doc,lu){
   if(lu&&lu.lineup&&lu.info){
     var hid=String(lu.info.home_team),aid=String(lu.info.away_team);
     if(lu.lineup[hid]||lu.lineup[aid]){
-      h+='<div class="card"><h2>التشكيلة</h2><div class="lineups">';
+      h+='<div class="card"><h2>التشكيلة <a class="tolink" href="pitch.html?m='+encodeURIComponent(m.id)+'&h='+encodeURIComponent(m.home)+'&a='+encodeURIComponent(m.away)+'&ch='+encodeURIComponent(m.hi||'')+'&ca='+encodeURIComponent(m.ai||'')+'">على الملعب ›</a></h2><div class="lineups">';
       h+=luCol(m.home,lu.lineup[hid],lu.info.home_formation);
       h+=luCol(m.away,lu.lineup[aid],lu.info.away_formation);
       h+='</div></div>';
