@@ -130,13 +130,7 @@ def details(mid):
             return mm.group(1) if mm else ''
         evs.append({'min': at('min'), 'name': at('player_a'), 'sub': at('player_s'),
                     'en': at('event_name'), 'side': ('a' if 'for-team-a' in cls else 'b')})
-    seen_ev = set(); uniq_ev = []
-    for e in evs:
-        k = (e['min'], e['name'], e['en'], e['sub'], e['side'])
-        if k in seen_ev:
-            continue
-        seen_ev.add(k); uniq_ev.append(e)
-    o['events'] = uniq_ev
+    o['events'] = evs
     bs = re.findall(r'class="main-result[^"]*">\s*<b>([^<]*)</b>', h)
     if len(bs) > 1:
         o['score'] = '%s - %s' % (bs[0].strip(), bs[1].strip())
@@ -237,6 +231,31 @@ def news():
     return items[:40]
 
 
+
+def news_only():
+    """Refresh only data/news.json (short cadence). Exit 0 when the file is current,
+    1 when the feed came back empty or short and the previous file was kept."""
+    path = os.path.join(DATA, 'news.json')
+    prev = []
+    if os.path.exists(path):
+        try:
+            prev = json.load(open(path)).get('items') or []
+        except Exception:
+            prev = []
+    nw = news()
+    if not nw or (len(nw) < 5 and len(prev) >= 5):
+        print('news fetch empty/short (%d items); keeping previous news.json (%d items)'
+              % (len(nw or []), len(prev)))
+        return 1
+    if nw == prev:
+        print('news unchanged (%d items)' % len(nw))
+        return 0
+    stamp = datetime.datetime.now(CAIRO).strftime('%Y-%m-%dT%H:%M:%S+02:00')
+    json.dump({'updated': stamp, 'items': nw}, open(path, 'w'), ensure_ascii=False, indent=0)
+    print('news %d items (was %d)' % (len(nw), len(prev)))
+    return 0
+
+
 def main():
     os.makedirs(DATA, exist_ok=True)
     fixtures = []
@@ -322,4 +341,6 @@ def main():
           'acl groups', len(st['acl']), 'conf groups', len(st['conf']))
 
 if __name__ == '__main__':
+    if len(sys.argv) > 1 and sys.argv[1] == 'news':
+        sys.exit(news_only())
     main()

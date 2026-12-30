@@ -1,0 +1,56 @@
+#!/usr/bin/env python3
+"""Full data refresh: take the pipeline lock, generate every data file, commit and push.
+
+Called by scripts/refresh.sh. Needs GIT_PASS_FILE (the GitHub token file). The lock keeps a
+news-only run from touching the tree while the generator is rewriting it.
+"""
+import datetime
+import fcntl
+import os
+import subprocess
+import sys
+import time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LOCK = '/tmp/zsc-pipeline.lock'
+
+
+def take_lock(wait_seconds):
+    fd = os.open(LOCK, os.O_CREAT | os.O_RDWR, 0o666)
+    deadline = time.time() + wait_seconds
+    while True:
+        try:
+            fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            return fd
+        except OSError:
+            if time.time() > deadline:
+                return None
+            time.sleep(5)
+
+
+def main():
+    fd = take_lock(300)
+    if fd is None:
+        print('another refresh is still running; skipped this run')
+        return 1
+
+    gen = subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'build_data.py')],
+                         cwd=ROOT)
+    if gen.returncode != 0:
+        print('generator failed (exit %d); nothing pushed' % gen.returncode)
+        return 1
+
+    changed = subprocess.run(['git', 'status', '--porcelain', '--', 'data'],
+                             cwd=ROOT, capture_output=True, text=True).stdout.strip()
+    if not changed:
+        print('no data change')
+        return 0
+
+    msg = 'data: automatic refresh %s' % datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ')
+    push = subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'push_data.py'),
+                           msg, 'data'], cwd=ROOT)
+    return push.returncode
+
+
+if __name__ == '__main__':
+    sys.exit(main())
