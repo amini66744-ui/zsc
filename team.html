@@ -93,6 +93,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
 thead th{font-size:9.5px;font-weight:700;letter-spacing:-.2px;white-space:nowrap;padding:6px 2px;line-height:1.5}
 </style>
 <script src="zsc-back.js?v=1"></script>
+<script src="zsc-clock.js?v=1"></script>
 </head>
 <body>
 <div id="app">
@@ -153,7 +154,8 @@ function matchRow(m,finished){
     var r=m.result?'<span class="res '+m.result+'">'+(m.result==='w'?'فوز':m.result==='d'?'تعادل':'خسارة')+'</span>':'';
     mid='<b dir="ltr">'+esc(m.score)+'</b><span>'+esc(when(m.date))+'</span>'+r;
   }else{
-    mid='<b dir="ltr">'+esc(tf(m.time))+'</b><span>'+esc(when(m.date))+'</span>';
+    if(window.ZSC_CLOCK&&ZSC_CLOCK.text(m.id))mid='<b class="clk" dir="rtl">'+esc(ZSC_CLOCK.text(m.id))+'</b><span>'+esc(when(m.date))+'</span>';
+    else mid='<b dir="ltr">'+esc(tf(m.time))+'</b><span>'+esc(when(m.date))+'</span>';
   }
   var href='pitch.html?h='+encodeURIComponent(home)+'&a='+encodeURIComponent(away)
     +(m.id?('&m='+encodeURIComponent(m.id)):'')
@@ -247,6 +249,8 @@ function boot(){
 boot();
 </script>
 <script src="team-link.js"></script>
-<script src="theme.js"></script>
+<script src="theme.js">
+if(window.ZSC_CLOCK)ZSC_CLOCK.start(function(){try{render()}catch(e){}});
+</script>
 </body>
 </html>

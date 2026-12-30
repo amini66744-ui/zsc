@@ -94,6 +94,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
 .top{top:env(safe-area-inset-top,0px)}
 </style>
 <script src="zsc-back.js?v=1"></script>
+<script src="zsc-clock.js?v=1"></script>
 </head>
 <body>
 <div class="top"><div class="back" onclick="goBack()">&#8594;</div></div>
@@ -269,7 +270,8 @@ function pitchHref(x,e){
 }
 function dayRow(e){
   var x=e.x;
-  var mid=x.time?'<div class="tm">'+tf(x.time)+'</div>':(x.win?'<div class="tm">'+x.win+'</div>':'<div class="tm nw">الوقت مش معلن</div>');
+  var clk=(window.ZSC_CLOCK&&ZSC_CLOCK.text(x.id))||'';
+  var mid=clk?('<div class="tm live">'+clk+'</div>'):(x.time?'<div class="tm">'+tf(x.time)+'</div>':(x.win?'<div class="tm">'+x.win+'</div>':'<div class="tm nw">الوقت مش معلن</div>'));
   return '<a class="m'+(isZ(x)?' z':'')+'" href="'+pitchHref(x,e)+'" onclick="return nav(event,this)"><div class="r2">'+side(x.home,x.hi,'r')+'<div class="mid">'+mid+'</div>'+side(x.away,x.ai,'l')+'</div></a>';
 }
 function esc2(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -412,6 +414,7 @@ function fillDayTimes(){
   window.ZSCFixtures.fillTimes([{items:items}],function(){if(cur==='u')render()});
 }
 setInterval(function(){if(cur==='u')loadIndex()},300000);
+if(window.ZSC_CLOCK)ZSC_CLOCK.start(function(){if(typeof renderDay==='function'&&cur==='u')try{renderDay()}catch(e){}});
 
 /* ---- live strip: any match starting within 5 minutes, or already under way ---- */
 function kickAt(e){
