@@ -156,6 +156,7 @@ html.theme-dark .scline .kick{background:#3a1f24;color:#ffc2cb}
 .teams .t img,.teams .t .mono{order:1}
 </style>
 <script src="zsc-back.js?v=1"></script>
+<script src="zsc-clock.js?v=1"></script>
 </head>
 <body>
 <div class="top">
@@ -308,16 +309,13 @@ function clockText(){
      taken from a stale minute field is what produced 90+147 two minutes into a match.
      Kick-off is stored in Cairo time, so the difference is real elapsed time. */
   if(S.phase==='ht'||/شوطين/.test(S.livePhase||''))return 'استراحة';
-  if(S.liveMinute&&String(S.liveMinute)!=='0'){
-    /* the header clock counts in minutes and seconds, from the source's own minute, and keeps
-       ticking on the page without a reload */
-    var base=parseInt(S.liveMinute,10)*60;
-    var written=Date.parse(S.liveUpdated||'')||S.liveMinAt||Date.now();
-    var el2=Math.floor((Date.now()-written)/1000);
-    var tot=Math.max(0,base+el2);
-    if(tot>102*60)tot=102*60;
-    var mm2=Math.floor(tot/60), ss=tot%60;
-    return mm2+':'+(ss<10?'0':'')+ss;
+  if(S.liveRec&&window.ZSC_CLOCK&&ZSC_CLOCK.clockFrom){
+    /* the same function the card uses, so the two can never disagree */
+    var cf=ZSC_CLOCK.clockFrom(S.liveRec);
+    if(cf){
+      var mm2=Math.floor(cf.secs/60), ss=cf.secs%60;
+      return mm2+':'+(ss<10?'0':'')+ss;
+    }
   }
   var k=S.kickMs||0;
   if(!k){var a=CK.anchor;if(!a)return '';k=a.at-(a.base||0)*60000;}
@@ -884,8 +882,7 @@ function staticDetails(){
     else if(e.state==='live')S.phase='live';
     else if(S.phase!=='ft')S.phase='pre';
     if(e.score)S.score=e.score;
-    if(e.minute){S.liveMinute=e.minute;S.liveAt2=Date.now();}
-    if(e.updated)S.liveUpdated=e.updated;
+    S.liveRec=e;
     if(e.phase)S.livePhase=e.phase;
     if(e.stats&&typeof e.stats==='object')S.stats=e.stats;
     if(e.events&&e.events.length&&window.ZSCEV){

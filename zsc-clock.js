@@ -56,6 +56,22 @@
     if(m<105)return 'د '+(m-14);
     return '90+'+Math.min(m-104,12);
   }
+
+  /* One function decides the minute, for the card and for the detail header alike.
+     Rule: the source's minute plus the time since the file was written, never extrapolated
+     more than 90 seconds ahead, and if the file itself is older than five minutes we stop
+     guessing and show the plain source minute. */
+  function clockFrom(e){
+    if(!e)return null;
+    var min=parseInt(e.minute||'0',10)||0;
+    var written=Date.parse(e.updated||'')||0;
+    var age=written?Math.floor((Date.now()-written)/1000):9999;
+    var extra=0;
+    if(written&&age<=300)extra=Math.min(age,90);
+    if(!written)extra=0;
+    var total=min*60+extra;
+    return {minute:min+Math.floor(extra/60), secs:total, stale:age>300};
+  }
   function state(id){
     var e=M[String(id||'')];
     if(!e)return null;
@@ -74,13 +90,14 @@
       else if(/أصفر|yellow/i.test(n))mark='🟨';
       else if(/أحمر|red/i.test(n))mark='🟥';
     }
-    var mm=started?mins(id,e):{m:-1,src:false};
+    var cf=clockFrom(e);
+    var mm=started?{m:(cf?cf.minute:-1),src:true}:{m:-1,src:false};
     var half=(e.state==='ht')||/بين الشوطين|استراحة/.test(ph);
     return {live:!!started&&!fin,finished:fin,hs:hs||'0',as:as_||'0',
             clock:fin?'':(half?'HT':(started?label(mm.m,mm.src):'')),
             phase:(started&&!fin)?(half?'استراحة':(ph||'')):'',marker:mark};
   }
-  window.ZSC_CLOCK={state:state,
+  window.ZSC_CLOCK={state:state,clockFrom:clockFrom,
     text:text,
     refresh:load,
     start:function(fn){
