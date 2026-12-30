@@ -107,8 +107,6 @@ html.theme-dark .back{background:#fff;color:#1a1a1a;border:0}
 /* Back means one step back, never 'jump to the app's first screen'. The shell used to
    take over here through ZSC.close(), which is why the arrow landed on the news list. */
 function goBack(){
-  /* the matches tab always opens the news page, whatever route brought him here */
-  location.replace('news.html');return;
   if(window.ZSC_GO_BACK){window.ZSC_GO_BACK();return}
 
   var r=document.referrer||'',h=location.host;

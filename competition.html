@@ -89,8 +89,6 @@ try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://
 /* Back means one step back, never 'jump to the app's first screen'. The shell used to
    take over here through ZSC.close(), which is why the arrow landed on the news list. */
 function goBack(){
-  /* a competition always returns to the matches screen */
-  location.replace('matches.html');return;
   if(window.ZSC_GO_BACK){window.ZSC_GO_BACK();return}
 
   var r=document.referrer||'',h=location.host;
