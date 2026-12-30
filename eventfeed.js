@@ -93,8 +93,27 @@
     flush();
     return out;
   }
+  /* One row per event, decided by the event itself: minute, kind, player and the second line
+     (the assist, or the player going off). Two feeds can hand the same event twice; the key is
+     the event, not the array position or which feed wrote last, so the second copy is dropped
+     before anything reaches the DOM. */
+  function ekey(it){
+    if(it.phase)return 'p|'+it.phase;
+    var k=(it.kk&&it.kk.c)||'n';
+    var second=String(it.sub||it.en||'').replace(/\s+/g,' ').trim();
+    return mnum(it.min)+'|'+k+'|'+String(it.name||'').replace(/\s+/g,' ').trim()+'|'+second;
+  }
+  function dedupe(items){
+    var out=[],seen={};
+    for(var i=0;i<items.length;i++){
+      var k=ekey(items[i]);
+      if(seen[k])continue;
+      seen[k]=1;out.push(items[i]);
+    }
+    return out;
+  }
   function listHTML(items){
-    items = inOrder(items||[]);
+    items = inOrder(dedupe(items||[]));
     var h = '<div class="evlist">';
     for (var i=0; i<items.length; i++){
       var it = items[i];
