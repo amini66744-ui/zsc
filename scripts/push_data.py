@@ -62,7 +62,7 @@ def main():
 
         print('push rejected, rebasing on origin/main')
         git('fetch', 'origin', 'main')
-        rb = git('rebase', 'origin/main')
+        rb = git('rebase', '--autostash', 'origin/main')
         if rb.returncode != 0:
             conflicted = [f for f in git('diff', '--name-only', '--diff-filter=U')
                           .stdout.split() if f]
