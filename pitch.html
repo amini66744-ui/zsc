@@ -312,7 +312,8 @@ function clockText(){
     /* the header clock counts in minutes and seconds, from the source's own minute, and keeps
        ticking on the page without a reload */
     var base=parseInt(S.liveMinute,10)*60;
-    var el2=Math.floor((Date.now()-(S.liveMinAt||Date.now()))/1000);
+    var written=Date.parse(S.liveUpdated||'')||S.liveMinAt||Date.now();
+    var el2=Math.floor((Date.now()-written)/1000);
     var tot=Math.max(0,base+el2);
     if(tot>102*60)tot=102*60;
     var mm2=Math.floor(tot/60), ss=tot%60;
@@ -874,7 +875,8 @@ function staticDetails(){
     else if(e.state==='live')S.phase='live';
     else if(S.phase!=='ft')S.phase='pre';
     if(e.score)S.score=e.score;
-    if(e.minute){S.liveMinute=e.minute;S.liveMinAt=Date.now();}
+    if(e.minute){S.liveMinute=e.minute;S.liveAt2=Date.now();}
+    if(e.updated)S.liveUpdated=e.updated;
     if(e.phase)S.livePhase=e.phase;
     if(e.stats&&typeof e.stats==='object')S.stats=e.stats;
     if(e.events&&e.events.length&&window.ZSCEV){

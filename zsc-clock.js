@@ -19,7 +19,8 @@
       /* the file's minute is a baseline taken when the file was written, so the card keeps
          counting from it instead of freezing until the next fetch */
       var base=parseInt(e.minute,10);
-      var mins=Math.floor((Date.now()-at)/60000);
+      var written=Date.parse(e.updated||'')||at;
+      var mins=Math.floor((Date.now()-written)/60000);
       var cur=base+mins;
       if(cur<45)return 'د '+(cur+1);
       if(cur<60)return 'بين الشوطين';
