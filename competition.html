@@ -60,6 +60,16 @@ html.theme-dark .mid .tm{background:#3a1f24;color:#ffc2cb}
 html.theme-dark .m.z .mid .tm{background:#fff;color:var(--red-bg)}
 html.theme-dark .sc-item.z{background:#3a1f24}
 </style>
+<style>
+.koround{font-size:12px;font-weight:700;color:var(--red);margin:14px 14px 6px}
+.konote{font-size:11.5px;color:var(--muted);line-height:1.7;padding:10px 14px 0}
+.ko{background:#fff;border:1px solid var(--stroke);border-radius:14px;margin:0 14px 8px;padding:10px 12px}
+.kot{font-size:10.5px;color:var(--muted);margin-bottom:6px}
+.kos{font-size:13.5px;font-weight:700;color:var(--ink)}
+.kovs{font-size:10px;color:var(--muted);margin:2px 0}
+html.theme-dark .ko{background:var(--card);border-color:var(--stroke)}
+html.theme-dark .kos{color:var(--text)}
+</style>
 </head>
 <body>
 <div class="top"><div class="back" onclick="goBack()">&#8594;</div></div>
@@ -82,7 +92,7 @@ function goBack(){
 var AR=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
 var WD=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
 var MON={january:1,february:2,march:3,april:4,may:5,june:6,july:7,august:8,september:9,october:10,november:11,december:12};
-var COMP={lge:'الدوري المصري',acl:'دوري أبطال أفريقيا',cup:'كأس مصر',lc:'كأس الرابطة'};
+var COMP={lge:'الدوري المصري',acl:'دوري أبطال أفريقيا',conf:'كأس الكونفدرالية',cup:'كأس مصر',lc:'كأس الرابطة'};
 var key=(location.search.match(/[?&]c=([a-z]+)/)||[])[1]||'lge';
 if(!COMP[key])key='lge';
 var tab='m',sub='u',UP=null,FIN=null,SCORERS=null;
@@ -112,15 +122,65 @@ function groupsHTML(list,fn){
   });
   return h;
 }
+/* ---------- knockout path (CAF competitions) ---------- */
+function isCaf(){return key==='acl'||key==='conf'}
+var KN={groups:null,tried:false};
+function loadGroups(){
+  if(KN.tried||!window.ZSCLeague||!window.ZSCLeague.fetchComp)return;
+  KN.tried=true;
+  window.ZSCLeague.fetchComp(key).then(function(d){KN.groups=(d&&d.groups)||[];if(tab==='k')render()})
+    .catch(function(){KN.groups=[];if(tab==='k')render()});
+}
+/* a group counts as settled once every side has played all six rounds */
+function settled(g){
+  var r=g.rows||[];
+  if(r.length<4)return false;
+  for(var i=0;i<r.length;i++){if(!(parseInt(r[i].p,10)>=6))return false}
+  return true;
+}
+function slot(groups,letter,pos){
+  for(var i=0;i<(groups||[]).length;i++){
+    var g=groups[i];
+    if(String(g.group)!==letter)continue;
+    if(settled(g)&&g.rows[pos])return g.rows[pos].team;
+    return pos===0?('بطل مجموعة '+letter):('ثاني مجموعة '+letter);
+  }
+  return pos===0?('بطل مجموعة '+letter):('ثاني مجموعة '+letter);
+}
+function koHTML(){
+  if(KN.groups===null){loadGroups();return '<div class="load">بجيب المجموعات…</div>'}
+  var g=KN.groups,letters=['A','B','C','D'];
+  if(!g.length)letters=letters;
+  var qf=[
+    [slot(g,'A',0),slot(g,'B',1)],
+    [slot(g,'B',0),slot(g,'A',1)],
+    [slot(g,'C',0),slot(g,'D',1)],
+    [slot(g,'D',0),slot(g,'C',1)]
+  ];
+  function tie(a,b,tag){
+    return '<div class="ko"><div class="kot">'+esc(tag)+'</div><div class="kos">'+esc(a)+'</div><div class="kovs">×</div><div class="kos">'+esc(b)+'</div></div>';
+  }
+  var h='<div class="konote">الطريق من ربع النهائي للنهائي. أول ما المجموعات تتحسم الأسماء بتتحول للمتأهلين الحقيقيين، وتوزيع ربع النهائي مبدئي لحد ما يتعلن رسميًا.</div>';
+  h+='<div class="koround">ربع النهائي</div>';
+  for(var i=0;i<qf.length;i++)h+=tie(qf[i][0],qf[i][1],'ربع النهائي '+(i+1));
+  h+='<div class="koround">نصف النهائي</div>';
+  h+=tie('الفائز من ربع 1','الفائز من ربع 2','نصف النهائي 1');
+  h+=tie('الفائز من ربع 3','الفائز من ربع 4','نصف النهائي 2');
+  h+='<div class="koround">النهائي</div>';
+  h+=tie('الفائز من نصف 1','الفائز من نصف 2','النهائي');
+  return h;
+}
 function render(){
   document.getElementById('title').textContent=COMP[key];
   var tabs='<div class="tab'+(tab==='m'?' on':'')+'" onclick="setTab(\'m\')">المباريات</div>';
+  if(isCaf())tabs+='<div class="tab'+(tab==='k'?' on':'')+'" onclick="setTab(\'k\')">الدور الإقصائي</div>';
   if(SCORERS&&SCORERS.length)tabs+='<div class="tab'+(tab==='s'?' on':'')+'" onclick="setTab(\'s\')">الهدافون</div>';
   document.getElementById('tabs').innerHTML=tabs;
   document.getElementById('sub').style.display=tab==='m'?'':'none';
   document.getElementById('subU').className='s'+(sub==='u'?' on':'');
   document.getElementById('subF').className='s'+(sub==='f'?' on':'');
   var o=document.getElementById('out');
+  if(tab==='k'){o.innerHTML=koHTML();return}
   if(tab==='s'){
     if(!SCORERS||!SCORERS.length){o.innerHTML='<div class="empty">مفيش قائمة هدافين للبطولة دي دلوقتي.</div>';return}
     var h='';
@@ -148,7 +208,7 @@ function loadMatches(){
 function loadScorers(){
   if(!window.ZSCLeague)return;
   var p=null;
-  if(key==='acl')p=window.ZSCLeague.fetchComp('acl').then(function(d){return d.scorers||[]});
+  if(key==='acl'||key==='conf')p=window.ZSCLeague.fetchComp(key).then(function(d){return d.scorers||[]});
   else if(key==='lge')p=window.ZSCLeague.fetchLive().then(function(d){return d.scorers||[]});
   if(!p)return;
   p.then(function(list){SCORERS=list||[];render()}).catch(function(){});
