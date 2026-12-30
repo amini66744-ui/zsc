@@ -5,6 +5,9 @@
 
   var LEAGUE = 'https://www.ysscores.com/ar/championship/58553/Egyptian-League';
   var JINA = 'https://r.jina.ai/';
+  /* championship page ids on ysscores: the four competitions the matches screen filters by */
+  var CHAMPS = { lge: '58553', acl: '77783', cup: '58881', lc: '560100' };
+  function champUrl(champ) { return 'https://www.ysscores.com/ar/championship/' + (CHAMPS[champ] || CHAMPS.lge) + '/x'; }
 
   function txt(el) { return el ? el.textContent.replace(/\s+/g, ' ').trim() : ''; }
   function parse(html) { return new DOMParser().parseFromString(html, 'text/html'); }
@@ -49,8 +52,8 @@
     return out;
   }
 
-  function fetchLive() {
-    return fetch(JINA + LEAGUE, { headers: { 'X-Return-Format': 'html', 'X-No-Cache': 'true' }, cache: 'no-store' })
+  function fetchLive(champ) {
+    return fetch(JINA + champUrl(champ), { headers: { 'X-Return-Format': 'html', 'X-No-Cache': 'true' }, cache: 'no-store' })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
       .then(function (t) { return group(rows(parse(t))); });
   }
@@ -61,10 +64,10 @@
   var TTL = 6 * 3600 * 1000;
 
   function cacheGet(id) {
-    try { var s = localStorage.getItem('zsc_mt_' + id); if (!s) return null;
+    try { var s = localStorage.getItem('zsc_mt2_' + id); if (!s) return null;
       var o = JSON.parse(s); if (!o || !o.at || Date.now() - o.at > TTL) return null; return o.t; } catch (e) { return null; }
   }
-  function cacheSet(id, t) { try { localStorage.setItem('zsc_mt_' + id, JSON.stringify({ t: t, at: Date.now() })); } catch (e) {} }
+  function cacheSet(id, t) { try { localStorage.setItem('zsc_mt2_' + id, JSON.stringify({ t: t, at: Date.now() })); } catch (e) {} }
 
   function fetchTime(id) {
     return fetch(JINA + 'https://www.ysscores.com/ar/match/' + id + '/x',
@@ -75,7 +78,9 @@
         if (!el || !el.value) return '';
         var d = new Date(String(el.value).trim());
         if (isNaN(d.getTime())) return '';
-        return d.toLocaleTimeString('ar-EG', { timeZone: 'Africa/Cairo', hour: '2-digit', minute: '2-digit' });
+        /* Western 24h digits: Arabic-Indic digits render badly inside the small time chip */
+        var hm = d.toLocaleTimeString('en-GB', { timeZone: 'Africa/Cairo', hour: '2-digit', minute: '2-digit', hour12: false });
+        return String(hm).replace(/^24:/, '00:');
       });
   }
 
@@ -103,5 +108,5 @@
     next();
   }
 
-  global.ZSCFixtures = { fetchLive: fetchLive, parse: parse, rows: rows, group: group, fillTimes: fillTimes, fetchTime: fetchTime };
+  global.ZSCFixtures = { CHAMPS: CHAMPS, fetchLive: fetchLive, parse: parse, rows: rows, group: group, fillTimes: fillTimes, fetchTime: fetchTime };
 })(window);

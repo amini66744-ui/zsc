@@ -352,22 +352,36 @@ function loop(){
   if(!ms)return;
   S.poll=setTimeout(function(){refresh().then(loop)},ms);
 }
+function qp(k){
+  var m=location.search.match(new RegExp('[?&]'+k+'=([^&]*)'));
+  if(!m)return '';
+  try{return decodeURIComponent(m[1].replace(/\+/g,' '))}catch(e){return m[1]}
+}
+function start(m){
+  S.match=m;
+  var p1=withTimeout(get(TEST?'match.html':MURL(m.id),true).catch(function(){return ''}),12000);
+  var p2=withTimeout(get(TEST?'lineup.txt':LURL(m.id),false).catch(function(){return ''}),9000);
+  Promise.all([p1,p2]).then(function(res){
+    var lu=null;
+    try{var t=res[1]||'';var i=t.indexOf('{');if(i>=0)lu=JSON.parse(t.slice(i))}catch(e){}
+    var doc=parse(res[0]||'');
+    setState(doc);
+    if(hideYet()){render(null,null,null);loop();return}
+    render(m,doc,lu);
+    loop();
+  });
+}
 function load(){
+  /* any match can be opened directly: live.html?m=<match_id>&h=<home>&a=<away> */
+  var qm=(location.search.match(/[?&]m=(\d+)/)||[])[1];
+  if(qm){
+    start({id:qm,st:1,home:qp('h'),away:qp('a'),hi:'',ai:''});
+    return;
+  }
   get(TEST?'team.html':TEAM,true).then(function(th){
     var m=pickMatch(parse(th));
     if(!m){render(null,null,null);return}
-    S.match=m;
-    var p1=withTimeout(get(TEST?'match.html':MURL(m.id),true).catch(function(){return ''}),12000);
-    var p2=withTimeout(get(TEST?'lineup.txt':LURL(m.id),false).catch(function(){return ''}),9000);
-    Promise.all([p1,p2]).then(function(res){
-      var lu=null;
-      try{var t=res[1]||'';var i=t.indexOf('{');if(i>=0)lu=JSON.parse(t.slice(i))}catch(e){}
-      var doc=parse(res[0]||'');
-      setState(doc);
-      if(hideYet()){render(null,null,null);loop();return}
-      render(m,doc,lu);
-      loop();
-    });
+    start(m);
   }).catch(function(){
     document.getElementById('out').innerHTML='<div class="card"><div class="err">مش قادر أجيب البيانات دلوقتي. جرّب تحديث الصفحة.</div></div>';
   });
