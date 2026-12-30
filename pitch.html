@@ -157,6 +157,7 @@ html.theme-dark .scline .kick{background:#3a1f24;color:#ffc2cb}
 </style>
 <script src="zsc-back.js?v=1"></script>
 <script src="zsc-clock.js?v=1"></script>
+<script src="zsc-src.js?v=1"></script>
 </head>
 <body>
 <div class="top">
@@ -306,8 +307,10 @@ function clockText(){
   /* one rule for this header and for the card, from data/live.json: the source's minute, the
      source's phase words, and stoppage printed as stoppage. Halftime is never inferred from
      a number. */
-  if(S.liveRec&&window.ZSC_CLOCK&&ZSC_CLOCK.read){
-    var r=ZSC_CLOCK.read(S.mid,S.liveRec);
+  if(window.ZSC_CLOCK&&ZSC_CLOCK.read){
+    /* no entry passed: the shared reader prefers what the phone read from livescore and falls
+       back to the file, so the header and the list tick from the same poll */
+    var r=ZSC_CLOCK.read(S.mid);
     if(r){
       if(r.finished)return 'انتهت';
       if(r.half==='ht')return 'استراحة';
@@ -666,7 +669,7 @@ function headHTML(){
     mid='<div class="scline"><span class="snum">'+esc(hs)+'</span>'+clockInner+'<span class="snum">'+esc(as_)+'</span></div>';
     if(S.phase==='live'){
       var ph2='';
-      if(S.liveRec&&window.ZSC_CLOCK&&ZSC_CLOCK.read){var rr=ZSC_CLOCK.read(S.mid,S.liveRec);if(rr)ph2=rr.phase||''}
+      if(window.ZSC_CLOCK&&ZSC_CLOCK.read){var rr=ZSC_CLOCK.read(S.mid);if(rr)ph2=rr.phase||''}
       mid+='<div class="phase">'+esc(ph2||S.livePhase||'الشوط الأول')+'</div>';
     }
     else if(S.phase==='ht')mid+='<div class="phase">استراحة</div>';
@@ -944,6 +947,19 @@ function liveStatic(quiet){
     return false;
   });
 }
+/* the header's score, minute and phase come from the livescore poll when this match is in the
+   map; the events list keeps coming from the old source until tomorrow, and its own minutes
+   are left alone. Livescore wins any disagreement about the score. */
+function applyLivescore(){
+  if(!window.ZSC_CLOCK||!ZSC_CLOCK.read)return false;
+  var r=ZSC_CLOCK.read(S.mid);
+  if(!r)return false;
+  if(r.hs!==''&&r.as!=='')S.score=r.hs+' - '+r.as;
+  if(r.finished)S.phase='ft';
+  else if(r.half==='ht')S.phase='ht';
+  else if(r.live)S.phase='live';
+  return true;
+}
 function tickLive(){
   /* One rhythm for the whole page: the file and the source page are read together, both are
      applied, and the page is painted once with one timestamp. Nothing on this screen has a
@@ -951,7 +967,9 @@ function tickLive(){
   var stamp=Date.now();
   var a=liveStatic(true).catch(function(){return false});
   var b=S.staticOnly?Promise.resolve(false):refreshMatch(true).catch(function(){return false});
-  return Promise.all([a,b]).then(function(){
+  var c=(window.ZSC_SRC&&ZSC_SRC.poll)?ZSC_SRC.poll().catch(function(){return false}):Promise.resolve(false);
+  return Promise.all([a,b,c]).then(function(){
+    applyLivescore();
     S.stamp=stamp;
     try{render()}catch(e){}
     return true;
@@ -978,7 +996,7 @@ function loop(){
   clearTimeout(S.poll);
   var wait=0;
   /* twenty seconds for the whole page, whatever it is showing: one rhythm, one timestamp */
-  if(S.phase!=='ft')wait=20000;
+  if(S.phase!=='ft')wait=12000;
   if(!wait)return;
   S.poll=setTimeout(function(){tickLive().then(loop)},wait);
 }
@@ -1031,6 +1049,7 @@ function retryLineup(){
 
 /* ---------- boot ---------- */
 function boot(){
+  if(window.ZSC_SRC&&ZSC_SRC.loadMap)ZSC_SRC.loadMap();
   loadStaticAux().then(boot2);
 }
 function boot2(){
