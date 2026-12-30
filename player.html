@@ -168,7 +168,7 @@ function heroHTML(p){
   if(p.crest)h+='<img class="pmark" src="'+esc0(p.crest)+'" alt="">';
   if(p.img)h+='<div class="pglow"></div>';
   h+='<div class="phbar"><button class="phb" onclick="goBack()" aria-label="رجوع">'+IC_BACK+'</button>'
-    +'<button class="phb" onclick="shareP()" aria-label="مشاركة">'+IC_SHARE+'</button></div>';
+    +'</div>';
   var row='';
   if(p.img)row+='<span class="pface"><img src="'+esc0(p.img)+'" alt=""></span>';
   if(p.crest)row+='<span class="pcrest"><img src="'+esc0(p.crest)+'" alt="">'+(p.num?'<b>'+esc0(p.num)+'</b>':'')+'</span>';
