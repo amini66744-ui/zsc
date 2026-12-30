@@ -593,24 +593,53 @@ function boot(){
 boot();
 </script>
 <script src="team-link.js"></script>
-<script src="theme.js">
-/* the circle turns over on the same second the detail header does: one tick a second, using
-   the shared clock function, and only the text inside the circle is touched */
-setInterval(function(){
-  if(document.hidden||cur!=='u'||!window.ZSC_CLOCK)return;
+<script src="theme.js"></script>
+<script src="zsc-src.js"></script>
+<script>
+/* One tick a second paints the circle, the score and the phase of every live card from the
+   shared clock; every twenty seconds the live matches are swept straight from the source, one
+   request at a time three seconds apart, so the list is as fresh as the match page itself.
+   The file is still what paints the page first and what a failed fetch falls back to. */
+function liveIds(){
+  var out=[];
+  if(!window.ZSC_CLOCK)return out;
   var cards=document.querySelectorAll('.m[data-mid]');
   for(var i=0;i<cards.length;i++){
     var id=cards[i].getAttribute('data-mid');
-    var dot=cards[i].querySelector('.cdot');
-    if(!dot)continue;
     var st=ZSC_CLOCK.state(id);
-    var txt=(st&&st.live)?(st.clock||''):(st&&st.finished?'-':'');
-    if(txt&&dot.textContent!==txt){
-      dot.textContent=txt;
-      dot.className='cdot'+(st&&st.live?' run':'')+(txt.length>5?' xs':(txt.length>3?' sm':''));
-    }
+    if(st&&st.live)out.push(id);
   }
-},1000);
+  return out;
+}
+function paintLive(){
+  if(document.hidden||!window.ZSC_CLOCK)return;
+  var cards=document.querySelectorAll('.m[data-mid]');
+  for(var i=0;i<cards.length;i++){
+    var id=cards[i].getAttribute('data-mid');
+    var st=ZSC_CLOCK.state(id);
+    if(!st||!st.live)continue;
+    var dot=cards[i].querySelector('.cdot');
+    var txt=st.clock||'';
+    if(dot&&txt&&dot.textContent!==txt){
+      dot.textContent=txt;
+      dot.className='cdot run'+(txt.length>5?' xs':(txt.length>3?' sm':''));
+    }
+    var nums=cards[i].querySelectorAll('.cnum');
+    if(nums.length>1){
+      if(nums[0].textContent!==st.hs)nums[0].textContent=st.hs;
+      if(nums[1].textContent!==st.as)nums[1].textContent=st.as;
+    }
+    var ph=cards[i].querySelector('.cph');
+    if(ph&&st.phase&&ph.textContent!==st.phase)ph.textContent=st.phase;
+  }
+}
+setInterval(paintLive,1000);
+setInterval(function(){
+  if(document.hidden||!window.ZSC_SRC)return;
+  var ids=liveIds();
+  if(ids.length)ZSC_SRC.sweep(ids);
+},20000);
+if(window.ZSC_SRC)ZSC_SRC.onUpdate(function(){paintLive()});
 </script>
 </body>
 </html>

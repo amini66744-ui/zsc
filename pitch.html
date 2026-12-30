@@ -914,9 +914,10 @@ function liveStatic(quiet){
     var e=((d&&d.matches)||{})[S.mid];
     if(!e){S.liveFail=0;return false}
     S.liveFail=0;
-    /* score and phase come from this file and from nothing else: the list reads the same
-       file, so a source page that is a minute ahead must never make the two disagree */
-    if(e.score)S.score=e.score;
+    /* the file is the safety net: it fills the score only when the source read has not
+       answered recently, so a slow source never makes the page fall behind the list */
+    var fresh=S.srcAt&&(Date.now()-S.srcAt<60000);
+    if(e.score&&!fresh)S.score=e.score;
     var rd=(window.ZSC_CLOCK&&ZSC_CLOCK.read)?ZSC_CLOCK.read(S.mid,e):null;
     if(e.state==='finished'||(rd&&rd.finished)){S.phase='ft';S.liveState='finished';}
     else if(rd&&rd.live){S.phase=(rd.half==='ht'?'ht':'live');S.liveState=S.phase;}
@@ -962,15 +963,9 @@ function refreshMatch(quiet){
     if(!mh)return;
     var keep={score:S.score,phase:S.phase,events:S.events,items:S.items,liveRec:S.liveRec};
     applyMatch(parse(mh));
-    /* the source page corrects the clock, never the score or the phase: those two come from
-       data/live.json so the card and this header cannot disagree. A match the file has no
-       record for is the one case where the source page stands on its own. */
-    if(S.liveRec){
-      if(S.liveRec.score)S.score=S.liveRec.score;
-      var rd=(window.ZSC_CLOCK&&ZSC_CLOCK.read)?ZSC_CLOCK.read(S.mid,S.liveRec):null;
-      if(rd&&rd.finished)S.phase='ft';
-      else if(rd&&rd.live)S.phase=(rd.half==='ht'?'ht':'live');
-    }
+    /* the source page is the live truth for this match, and the list now reads the same source
+       for its cards, so the two agree. The file still fills anything the source did not give. */
+    if(S.score||S.phase)S.srcAt=Date.now();
     /* a source read that comes back empty must never wipe what is already on screen */
     if(!S.score&&keep.score)S.score=keep.score;
     if(!S.events&&keep.events){S.events=keep.events;S.items=keep.items}
