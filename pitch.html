@@ -593,7 +593,7 @@ function render(){
   }
   o.innerHTML=body;
   if(S.phase==='live')paintClock();
-  if(S.built&&started())ZSCEV.sync(S.items||[],{home:H,away:A});
+  if(S.built&&started())ZSCEV.sync(S.items||[],{home:arOf(H),away:arOf(A)});
 }
 
 /* ---------- polling ---------- */
