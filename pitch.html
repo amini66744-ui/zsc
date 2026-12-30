@@ -166,9 +166,10 @@ html.theme-dark .scline .kick{background:#3a1f24;color:#ffc2cb}
 .teams .t img,.teams .t .mono{order:1}
 </style>
 <script src="zsc-back.js?v=1"></script>
+<script src="zsc-net.js?v=1"></script>
 <script src="zsc-clock.js?v=9"></script>
-<script src="ls-live.js?v=1"></script>
-<script src="zsc-src.js?v=6"></script>
+<script src="ls-live.js?v=3"></script>
+<script src="zsc-src.js?v=7"></script>
 </head>
 <body>
 <div class="top">
@@ -200,6 +201,13 @@ function goBack(){
 }
 window.ZSC_BACK=goBack;   /* the shell can call this for its own toolbar arrow */
 var J='https://r.jina.ai/';
+/* every source read on this page goes through one gate: it retries once, then gives up and the
+   page keeps the last state it painted instead of blanking */
+function lsText(u){
+  if(window.ZSC_NET&&ZSC_NET.get)return ZSC_NET.get(u,{fmt:'text',timeout:9000,tries:2});
+  return fetch(J+u,{headers:{'X-Return-Format':'text'},cache:'no-store'})
+    .then(function(r){return r.ok?r.text():null}).catch(function(){return null});
+}
 function qs(k){var m=new RegExp('[?&]'+k+'=([^&]*)').exec(location.search);return m?decodeURIComponent(m[1].replace(/\+/g,' ')):''}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function parse(h){return new DOMParser().parseFromString(h,'text/html')}
@@ -1046,10 +1054,10 @@ function applyLsStats(){
     if(LSSTAT.rows)S.stats=LSSTAT.rows;
     return Promise.resolve(true);
   }
-  var url='https://r.jina.ai/https://prod-public-api.livescore.com/v1/api/app/statistics/soccer/'+pair.eid+'?locale=ar';
-  return fetch(url,{cache:'no-store',headers:{'X-Return-Format':'text'}})
-    .then(function(r){if(!r.ok)throw new Error('http '+r.status);return r.text()})
+  var url='https://prod-public-api.livescore.com/v1/api/app/statistics/soccer/'+pair.eid+'?locale=ar';
+  return lsText(url)
     .then(function(t){
+      if(!t)throw new Error('no read');
       var d=JSON.parse(t), st=(d&&d.Stat)||[];
       if(st.length<2)throw new Error('no stats');
       var a=st[0], b=st[1], rows={};
@@ -1148,9 +1156,8 @@ function applyLsEvents(){
     if(LSEV.raw&&window.ZSCEV){try{S.items=ZSCEV.fromData(LSEV.raw);S.events=ZSCEV.listHTML(S.items)}catch(e){}}
     return Promise.resolve(true);
   }
-  var base='https://r.jina.ai/https://prod-public-api.livescore.com/v1/api/app/';
-  var o={cache:'no-store',headers:{'X-Return-Format':'text'}};
-  function j(u){return fetch(u,o).then(function(r){if(!r.ok)throw new Error('http '+r.status);return r.text()}).then(function(t){return JSON.parse(t)}).catch(function(){return null})}
+  var base='https://prod-public-api.livescore.com/v1/api/app/';
+  function j(u){return lsText(u).then(function(t){return t?JSON.parse(t):null}).catch(function(){return null})}
   return Promise.all([
     j(base+'incidents/soccer/'+pair.eid+'?locale=ar'),
     j(base+'lineups/soccer/'+pair.eid+'?locale=ar')
@@ -1335,10 +1342,9 @@ function boot2(){
     var m=(window.ZSC_SRC&&ZSC_SRC.map)?ZSC_SRC.map():null;
     var pair=m&&m[String(S.mid)];
     if(!pair||!pair.eid)return;
-    fetch('https://r.jina.ai/https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/'+pair.eid+'?locale=ar',
-          {headers:{'X-Return-Format':'text'},cache:'no-store'})
-      .then(function(r){return r.text()})
+    lsText('https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/'+pair.eid+'?locale=ar')
       .then(function(t){
+        if(!t)return;
         var d=JSON.parse(t);if(!d||!d.Eid)return;
         var t1=(d.T1||[])[0]||{},t2=(d.T2||[])[0]||{};
         if(t1.Nm&&!H)H=t1.Nm; if(t2.Nm&&!A)A=t2.Nm;

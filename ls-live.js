@@ -18,6 +18,12 @@ window.ZSC_LS = (function () {
   var CREST = 'https://storage.lsmedia1.com/images/team/high/';
 
   function get(url, fmt) {
+    /* one read per URL per two minutes, and a failed read returns null so the caller keeps
+       the table it already painted from data/ls_tables.json */
+    if (window.ZSC_NET && ZSC_NET.get) {
+      return ZSC_NET.get(url, {fmt: fmt || 'text', ttl: 120000, tries: 2, timeout: 9000})
+        .then(function (t) { if (!t) throw new Error('no read'); return t; });
+    }
     return fetch(JINA + url, {headers: {'X-Return-Format': fmt || 'text'}, cache: 'no-store'})
       .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.text(); });
   }

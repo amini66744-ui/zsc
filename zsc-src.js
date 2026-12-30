@@ -11,7 +11,7 @@
   var API='https://prod-public-api.livescore.com/v1/api/app/';
   var PROXY='https://r.jina.ai/';
   var SIDS={'25545':1,'26043':1};      // England, Egypt
-  var MAP={}, LIVE={}, at=0, busy=false, waiters=[], fails=0;
+  var MAP={}, LIVE={}, at=0, busy=false, waiters=[], fails=0, lastFail=0;
 
   function loadMap(){
     return fetch('data/lsmap.json?t='+Math.floor(Date.now()/600000),{cache:'no-store'})
@@ -21,23 +21,21 @@
   }
 
   function getJson(url){
-    var opt={cache:'no-store',headers:{'X-Return-Format':'text'}};
-    var ctrl=null,timer=null;
-    if(window.AbortController){
-      ctrl=new AbortController();opt.signal=ctrl.signal;
-      timer=setTimeout(function(){try{ctrl.abort()}catch(e){}},8000);
+    if(window.ZSC_NET&&ZSC_NET.json){
+      return ZSC_NET.json(url,{fmt:'text',timeout:8000,tries:2}).then(function(d){
+        if(!d)throw new Error('no read');
+        if(!d.Stages)throw new Error('shape');
+        return d;
+      });
     }
+    var opt={cache:'no-store',headers:{'X-Return-Format':'text'}};
     return fetch(PROXY+url,opt).then(function(r){
-      if(timer)clearTimeout(timer);
       if(!r.ok)throw new Error('http '+r.status);
       return r.text();
     }).then(function(t){
       var d=JSON.parse(t);
       if(!d||!d.Stages)throw new Error('shape');
       return d;
-    }).catch(function(e){
-      if(timer)clearTimeout(timer);
-      throw e;
     });
   }
 
@@ -91,6 +89,8 @@
 
   function poll(){
     if(busy)return Promise.resolve(false);
+    /* after three dead polls in a row wait a minute: the files stay on screen meanwhile */
+    if(fails>=3&&Date.now()-(lastFail||0)<60000)return Promise.resolve(false);
     busy=true;
     return getJson(API+'live/soccer/0?locale=ar&MD=1').then(function(d){
       busy=false;fails=0;
@@ -98,7 +98,7 @@
       for(var i=0;i<waiters.length;i++){try{waiters[i]()}catch(e){}}
       return true;
     }).catch(function(e){
-      busy=false;fails++;
+      busy=false;fails++;lastFail=Date.now();
       if(window.console&&console.log)console.log('zsc-src poll failed',e&&e.message,'fails',fails);
       return false;
     });
