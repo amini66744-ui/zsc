@@ -90,315 +90,124 @@ function goBack(){
 }
 window.ZSC_BACK=goBack;
 function nav(e,a){try{e.preventDefault();e.stopPropagation()}catch(x){}location.href=a.getAttribute('href');return false}
-var TEST=/[?&]test=1/.test(location.search);
-var TEAM='https://r.jina.ai/https://www.ysscores.com/ar/team/80591/Zamalek-SC';
-function MURL(id){return 'https://r.jina.ai/https://www.ysscores.com/ar/match/'+id+'/x'}
-function LURL(id){return 'https://r.jina.ai/https://www.ysscores.com/ar/match_lineup?match_code='+id}
-function get(u,html){return fetch(u,html?{headers:{'X-Return-Format':'html'}}:{}).then(function(r){if(!r.ok)throw new Error(r.status);return r.text()})}
-function withTimeout(p,ms){return Promise.race([p,new Promise(function(res){setTimeout(function(){res('')},ms)})])}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function parse(h){return new DOMParser().parseFromString(h,'text/html')}
-function kickoff(doc){var md=doc?doc.querySelector('[id^="match_datetime"]'):null;if(!md||!md.value)return null;var v=String(md.value).trim(),d=new Date(v);if(isNaN(d.getTime()))d=new Date(v.replace(' GMT','Z'));return isNaN(d.getTime())?null:d.getTime()}
 
-function pickMatch(doc){
-  var as=doc.querySelectorAll('a[match_id]'),live=null,next=null,lastFin=null;
-  for(var i=0;i<as.length;i++){
-    var a=as[i],st=parseInt(a.getAttribute('data-status')||'0',10);
-    var o={id:a.getAttribute('match_id'),st:st,
-      home:a.getAttribute('home_name')||'',away:a.getAttribute('away_name')||'',
-      hi:a.getAttribute('home_image')||'',ai:a.getAttribute('away_image')||''};
-    if(st>=1&&st<=3&&!live)live=o;
-    if(st===0&&!next)next=o;
-    if(st===4&&!lastFin)lastFin=o;
-  }
-  return live||next||lastFin;
+/* Everything on this screen comes from the repo's own files: data/live.json is written by the
+   generator while matches are on, so the phone never calls a third-party source. */
+var S={live:null,meta:{},fail:0,at:0,built:false};
+var T=Math.floor(Date.now()/15000);
+
+function loadMeta(){
+  return Promise.all([
+    fetch('data/matches.json?t='+T).then(function(r){return r.json()}).catch(function(){return null}),
+    fetch('data/results.json?t='+T).then(function(r){return r.json()}).catch(function(){return null})
+  ]).then(function(res){
+    [res[0],res[1]].forEach(function(d){
+      var ms=(d&&d.matches)||[];
+      for(var i=0;i<ms.length;i++){
+        var m=ms[i];
+        if(m&&m.id&&!S.meta[m.id])S.meta[m.id]={home:m.home,away:m.away,hi:m.hi,ai:m.ai,date:m.date,time:m.time,comp:m.comp,round:m.round};
+      }
+    });
+  });
 }
 
-function matchInfo(doc){
-  var out=[],seen={},items=doc?doc.querySelectorAll('.match-info-item'):[];
-  for(var i=0;i<items.length;i++){
-    var t=items[i].querySelector('.title'),c=items[i].querySelector('.content');
-    var k=t?t.textContent.replace(/\s+/g,' ').trim():'',v=c?c.textContent.replace(/\s+/g,' ').trim():'';
-    if(!k||!v)continue;
-    if(/وقت|تاريخ/.test(k))continue;
-    var key=k+'|'+v;
-    if(seen[key])continue;seen[key]=1;
-    out.push({k:k,v:v});
+function loadLive(){
+  return fetch('data/live.json?t='+Math.floor(Date.now()/15000)).then(function(r){return r.json()}).then(function(d){
+    S.live=(d&&d.matches)||{};
+    S.fail=0;S.at=Date.now();S.built=true;
+    return true;
+  }).catch(function(){S.fail++;return false});
+}
+
+function inPlay(){
+  var out=[];
+  for(var id in (S.live||{})){
+    var e=S.live[id];
+    if(!e)continue;
+    if(e.state==='live'||e.state==='ht')out.push({id:id,e:e,m:S.meta[id]||{}});
   }
+  out.sort(function(a,b){return String(b.e.ts||'').localeCompare(String(a.e.ts||''))});
   return out;
 }
 
-/* ---- live clock ------------------------------------------------------ */
-var S={match:null,phase:'pre',kick:null,anchor:null,built:false,ev:'',poll:null,tick:null,stamp:''};
-
-function srcMinute(doc){
-  var el=doc?doc.querySelector('[id^="match-detail-time"]'):null;
-  if(!el)return null;
-  var sp=el.querySelector('[data-minutes]');
-  var raw=sp?sp.getAttribute('data-minutes'):el.textContent;
-  raw=String(raw||'').replace(/[^\d+]/g,'');
-  var m=raw.match(/^(\d+)(?:\+(\d+))?$/);
-  if(!m)return null;
-  var b=+m[1],x=m[2]?+m[2]:0;
-  if(!b)return null;
-  return {base:b,extra:x};
+function stateText(e){
+  if(e.state==='ht')return 'بين الشوطين';
+  return 'مباشر';
 }
-function derivedMinute(kick,now){
-  if(!kick)return null;
-  var el=(now-kick)/60000;
-  if(el<0)return {phase:'pre'};
-  if(el<45)return {phase:'live',base:Math.floor(el)+1,extra:0};
-  if(el<60)return {phase:'ht'};
-  var m=Math.floor(el-15)+1;
-  if(m<=90)return {phase:'live',base:m,extra:0};
-  return {phase:'live',base:90,extra:Math.min(m-90,12)};
-}
-function clockText(){
-  if(S.phase==='ht')return 'بين الشوطين';
-  if(S.phase==='ft')return 'انتهت';
-  if(S.phase==='pre')return '';
-  var a=S.anchor;if(!a)return '';
-  var el=Math.max(0,Math.floor((Date.now()-a.at)/60000));
-  var b=a.base+el,x=a.extra||0;
-  if(b>90){x+=b-90;b=90;}
-  return x>0?(b+'+'+x+"'"):(b+"'");
-}
-function paintClock(){
-  var c=document.getElementById('clock');
-  if(!c)return;
-  var t=clockText();
-  if(t&&c.textContent!==t)c.textContent=t;
-}
-function tick(){
-  if(S.phase==='live')paintClock();
-  if(S.phase==='pre'&&S.kick&&Date.now()>=S.kick){refresh().then(loop)}
+function clockText(e){
+  var last=(e.events||[])[0];
+  return (last&&last.min)?('د '+last.min):'';
 }
 
-/* ---- events ---------------------------------------------------------- */
-function evKind(name){
-  var n=String(name||'');
-  if(/ملغي/.test(n))return {c:'n',t:'هـ',l:'هدف ملغي'};
-  if(/هدف عكسي/.test(n))return {c:'n',t:'هـ',l:'هدف عكسي'};
-  if(/هدف/.test(n))return {c:'g',t:'هـ',l:'هدف'};
-  if(/ضربة جزاء/.test(n)&&/ضائع|مهدرة|ضائعة/.test(n))return {c:'n',t:'ج',l:'ضربة جزاء ضائعة'};
-  if(/ضربة جزاء/.test(n))return {c:'g',t:'ج',l:'ضربة جزاء'};
-  if(/صفراء/.test(n))return {c:'y',t:'ص',l:'بطاقة صفراء'};
-  if(/حمراء/.test(n))return {c:'r',t:'ح',l:'بطاقة حمراء'};
-  if(/تبديل/.test(n))return {c:'s',t:'ت',l:'تبديل'};
-  if(/استبدال/.test(n))return {c:'s',t:'ت',l:'تبديل'};
-  return {c:'n',t:'•',l:n};
-}
-function eventsHTML(doc){
-  var wraps=doc.querySelectorAll('.match-events-wrap'),best=null,bestN=-1;
-  for(var w=0;w<wraps.length;w++){var nn=wraps[w].querySelectorAll('.match-event-item').length;if(nn>bestN){bestN=nn;best=wraps[w]}}
-  var rows=(best||doc).querySelectorAll('.match-event-item'),h='',seen={};
-  for(var i=0;i<rows.length;i++){
-    var r=rows[i],c=r.className;
-    if(/start-end-match/.test(c)){
-      var tt=r.querySelector('.text .title');
-      if(tt)h+='<div class="phase">'+esc(tt.textContent.replace(/\s+/g,' ').trim())+'</div>';
-      continue;
-    }
-    var a2=r.querySelector('a[event_name]');
-    if(!a2)continue;
-    var nm=a2.getAttribute('player_a')||'',sub=a2.getAttribute('player_s')||'';
-    var en=a2.getAttribute('event_name')||'',min=a2.getAttribute('min')||'';
-    var key=(min+'|'+nm+'|'+en).replace(/\s+/g,' ');
-    if(seen[key])continue;seen[key]=1;
-    var k=evKind(en);
-    var side=/for-team-a/.test(c)?'side-a':'';
-    var line=esc(nm);
-    if(sub)line+='<span class="sub"> · خرج '+esc(sub)+'</span>';
-    if(!/هدف|بطاقة|تبديل|استبدال/.test(en))line+='<span class="sub"> · '+esc(en)+'</span>';
-    else if(/ملغي|عكسي|ضائع/.test(en))line+='<span class="sub"> · '+esc(en)+'</span>';
-    h+='<div class="ev"><span class="m">'+esc(min)+"&#39;"+'</span><i class="bdg '+k.c+'">'+k.t+'</i><span class="t '+side+'">'+line+'</span></div>';
+function matchCard(x){
+  var e=x.e,m=x.m;
+  var href='pitch.html?m='+encodeURIComponent(x.id)+'&h='+encodeURIComponent(m.home||'')+'&a='+encodeURIComponent(m.away||'')
+    +'&ch='+encodeURIComponent(m.hi||'')+'&ca='+encodeURIComponent(m.ai||'');
+  var h='<div class="card">';
+  h+='<div class="mid">'
+    +'<div class="st"><span class="lv"><i></i>'+esc(stateText(e))+'</span></div>'
+    +(e.score?'<div class="clock">'+esc(e.score)+'</div>':'')
+    +(clockText(e)?'<div class="note" style="margin:4px 0 0">'+esc(clockText(e))+'</div>':'')
+    +'</div>';
+  h+='<div class="scoreline" style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin:10px 0">'
+    +'<div class="side" style="display:flex;align-items:center;gap:8px">'+(m.hi?'<img src="'+esc(m.hi)+'" width="26" height="26" onerror="this.style.visibility=\'hidden\'">':'')+'<b>'+esc(m.home||'')+'</b></div>'
+    +'<div class="mono">'+esc(e.score||'-')+'</div>'
+    +'<div class="side" style="display:flex;align-items:center;gap:8px"><b>'+esc(m.away||'')+'</b>'+(m.ai?'<img src="'+esc(m.ai)+'" width="26" height="26" onerror="this.style.visibility=\'hidden\'">':'')+'</div>'
+    +'</div>';
+  var items=[];
+  if(window.ZSCEV&&e.events&&e.events.length){
+    try{items=ZSCEV.fromData(e.events)}catch(err){items=[]}
   }
-  return h;
-}
-
-/* ---- render ---------------------------------------------------------- */
-var POSL={G:'حراسة المرمى',D:'دفاع',M:'وسط',F:'هجوم',S:'رأس حربة'};
-var VEN={'ستاد القاهرة الدولي':'cairo-international.jpg','ستاد الجيش ببرج العرب':'borg-el-arab.jpg','ستاد برج العرب':'borg-el-arab.jpg','ستاد هيئة قناة السويس':'suez-canal-authority.jpg','استاد هيئة قناة السويس':'suez-canal-authority.jpg','ستاد السلام':'al-salam.jpg','ستاد الإسكندرية':'alexandria.jpg','ستاد الكلية الحربية':'military-academy.jpg','ستاد 30 يونيو':'30-june.jpg','ستاد بتروسبورت':'petrosport.jpg','ستاد عثمان أحمد عثمان':'osman-ahmed-osman.jpg','استاد الإسماعيلية':'ismailia.jpg','استاد أمان':'aman.jpg'};
-function vals(x){if(!x)return [];if(Array.isArray(x))return x;return Object.keys(x).map(function(k){return x[k]})}
-function luCol(name,team,fm){
-  if(!team)return '';
-  var h='<div class="lu"><h3>'+esc(name)+'</h3><div class="fm">'+esc(fm||'')+'</div>';
-  var order=['G','D','M','F','S'];
-  for(var k=0;k<order.length;k++){
-    var arr=vals(team[order[k]]);
-    if(!arr||!arr.length)continue;
-    arr.sort(function(a,b){return (a.formation_position||0)-(b.formation_position||0)});
-    h+='<div class="pos">'+esc(POSL[order[k]]||'')+'</div>';
-    for(var i=0;i<arr.length;i++){
-      var p=arr[i]||{},pl=p.player||p;
-      var ph=pl.image?'<img src="'+esc(pl.image)+'" loading="lazy" onerror="this.style.visibility=\'hidden\'">':'<i class="noimg"></i>';
-      h+='<div class="pl">'+ph+'<b>'+esc(pl.player_number||pl.number||'')+'</b><span class="nm">'+esc(pl.title||pl.name||'')+(pl.position?'<em>'+esc(pl.position)+'</em>':'')+'</span></div>';
-    }
-  }
-  return h+'</div>';
-}
-function scoreCard(m,doc){
-  var det=doc.querySelector('[id^="detail"]');
-  var bs=det?det.querySelectorAll('.main-result b'):[];
-  var started=(S.phase==='live'||S.phase==='ht'||S.phase==='ft');
-  var hs=started&&bs.length>0?bs[0].textContent.trim():'–';
-  var as_=started&&bs.length>1?bs[1].textContent.trim():'–';
-  var h='<div class="card" id="sc"><div class="score">';
-  h+='<div class="side"><img src="'+esc(m.hi)+'" onerror="this.style.visibility=\'hidden\'"><span class="nm">'+esc(m.home)+'</span><span class="num">'+esc(hs)+'</span></div>';
-  h+='<div class="mid">';
-  if(S.phase==='live'){h+='<div class="live"><span class="dot"></span> مباشر</div><div class="clock" id="clock">'+esc(clockText()||'')+'</div>'}
-  else if(S.phase==='ht'){h+='<div class="st">بين الشوطين</div><div class="clock" id="clock" style="font-size:15px">HT</div>'}
-  else if(S.phase==='ft'){h+='<div class="st">انتهت المباراة</div>'}
-  else{h+='<div class="st">'+esc(kickText(doc))+'</div>'}
+  h+='<h2 style="font-size:13px;margin:6px 0 4px">آخر الأحداث</h2>';
+  if(items.length)h+=ZSCEV.listHTML(items);
+  else h+='<div class="phase">الماتش شغال، بنستنى أول حدث.</div>';
+  h+='<div style="text-align:center;margin-top:10px"><a class="tolink" style="float:none" href="'+href+'" onclick="return nav(event,this)">تفاصيل الماتش ›</a></div>';
   h+='</div>';
-  h+='<div class="side"><img src="'+esc(m.ai)+'" onerror="this.style.visibility=\'hidden\'"><span class="nm">'+esc(m.away)+'</span><span class="num">'+esc(as_)+'</span></div>';
-  h+='</div></div>';
+  if(window.ZSCEV)try{ZSCEV.sync(items,{home:m.home||'',away:m.away||''})}catch(err){}
   return h;
 }
-function kickText(doc){
-  var md=doc?doc.querySelector('[id^="match_datetime"]'):null;
-  if(md&&md.value){try{var d=new Date(String(md.value).replace(' GMT','Z'));if(!isNaN(d.getTime()))return d.toLocaleString('ar-EG',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}catch(e){}}
-  return '';
-}
-function render(m,doc,lu){
+
+function render(){
   var out=document.getElementById('out');
-  if(!m){out.innerHTML='<div class="card"><div class="err">مفيش مباريات دلوقتي</div></div>';return}
-  var h=scoreCard(m,doc);
-  var inf=matchInfo(doc);
-  if(inf.length){
-    var stn='',q;
-    for(q=0;q<inf.length;q++){if(/ملعب/.test(inf[q].k))stn=inf[q].v}
-    var sf=VEN[stn]||'';
-    h+='<div class="card"><h2>معلومات اللقاء</h2>';
-    if(sf)h+='<img class="stphoto" src="stadiums/'+sf+'" onerror="this.style.display=\'none\'">';
-    for(q=0;q<inf.length;q++){h+='<div class="kv"><span class="k">'+esc(inf[q].k)+'</span><span class="v">'+esc(inf[q].v)+'</span></div>'}
-    h+='</div>';
+  if(!S.built){out.innerHTML='<div class="card"><div class="note">بجيب بيانات المباراة…</div></div>';return}
+  var list=inPlay();
+  if(!list.length){
+    out.innerHTML='<div class="card"><div class="err">مفيش مباريات دلوقتي</div>'
+      +(S.fail?'<div class="note">المصدر مش رادّ دلوقتي، وبنجرب تاني لوحده.</div>':'')+'</div>';
+    return;
   }
-  var poss=doc.querySelectorAll('.stats-text-item.poss-row span');
-  if(poss.length>=3){
-    var a=parseFloat(poss[0].textContent)||50,b=parseFloat(poss[2].textContent)||50;
-    h+='<div class="card"><h2>الاستحواذ</h2><div class="poss"><i class="a" style="width:'+a+'%"></i><i class="b" style="width:'+b+'%"></i></div>';
-    h+='<div class="poss-lbl"><span>'+esc(poss[0].textContent.trim())+'</span><span>'+esc(poss[2].textContent.trim())+'</span></div></div>';
-  }
-  S.items=ZSCEV.parse(doc);
-  S.ev=ZSCEV.listHTML(S.items);
-  ZSCEV.sync(S.items,{home:m.home,away:m.away});
-  h+='<div class="card" id="evc"><h2>أحداث المباراة</h2>'+(S.ev||'<div class="phase">لسه مفيش أحداث.</div>')+'</div>';
-  if(lu&&lu.lineup&&lu.info){
-    var hid=String(lu.info.home_team),aid=String(lu.info.away_team);
-    if(lu.lineup[hid]||lu.lineup[aid]){
-      h+='<div class="card"><h2>التشكيلة <a class="tolink" href="pitch.html?m='+encodeURIComponent(m.id)+'&h='+encodeURIComponent(m.home)+'&a='+encodeURIComponent(m.away)+'&ch='+encodeURIComponent(m.hi||'')+'&ca='+encodeURIComponent(m.ai||'')+'" onclick="return nav(event,this)">على الملعب ›</a></h2><div class="lineups">';
-      h+=luCol(m.home,lu.lineup[hid],lu.info.home_formation);
-      h+=luCol(m.away,lu.lineup[aid],lu.info.away_formation);
-      h+='</div></div>';
-    }
-  }
+  var h='';
+  for(var i=0;i<list.length;i++)h+=matchCard(list[i]);
+  if(S.fail)h+='<div class="note">المصدر مش رادّ دلوقتي، بنعرض آخر حالة معروفة وبنجرب تاني لوحده.</div>';
   out.innerHTML=h;
-  S.built=true;
   stamp();
 }
+
 function stamp(){
   var el=document.getElementById('stamp');
   if(!el)return;
-  var t=new Date().toLocaleTimeString('ar-EG',{hour:'2-digit',minute:'2-digit'});
-  var extra=S.phase==='live'?' · بيتحدث كل ٣٠ ثانية':(S.phase==='ht'?' · بيتحدث كل دقيقة':'');
-  el.textContent='آخر تحديث '+t+extra+' · المصدر: يلا شووت';
+  if(!S.at){el.textContent='';return}
+  var t='';
+  try{t=new Date(S.at).toLocaleTimeString('ar-EG',{hour:'2-digit',minute:'2-digit'})}catch(e){}
+  el.textContent=t?('آخر تحديث '+t+' · الصفحة بتتحدّث لوحدها كل نص دقيقة'):'';
 }
 
-/* ---- state + polling ------------------------------------------------- */
-function setState(doc){
-  var det=doc.querySelector('[id^="detail"]');
-  var cls=det?det.className:'';
-  S.kick=kickoff(doc);
-  var fin=/full-match/.test(cls);
-  var htCls=/stopped-match/.test(cls)&&!/full-match/.test(cls);
-  var liveCls=/live-match/.test(cls)&&!/full-match/.test(cls);
-  var d=derivedMinute(S.kick,Date.now());
-  var sm=srcMinute(doc);
-  if(fin)S.phase='ft';
-  else if(liveCls)S.phase='live';
-  else if(htCls)S.phase='ht';
-  else if(d)S.phase=d.phase;
-  else S.phase='pre';
-  if(S.phase==='live'||S.phase==='ht'){
-    if(sm)S.anchor={base:sm.base,extra:sm.extra,at:Date.now()};
-    else if(d&&d.base)S.anchor={base:d.base,extra:d.extra||0,at:Date.now()};
-  }else{S.anchor=null}
-}
-function patch(doc){
-  var sc=document.getElementById('sc');
-  if(sc&&S.match)sc.outerHTML=scoreCard(S.match,doc);
-  var ev=document.getElementById('evc');
-  var items=ZSCEV.parse(doc);
-  ZSCEV.sync(items,{home:S.match?S.match.home:'',away:S.match?S.match.away:''});
-  var neu=ZSCEV.listHTML(items);
-  if(ev&&neu!==S.ev){S.ev=neu;ev.innerHTML='<h2>أحداث المباراة</h2>'+(neu||'<div class="phase">لسه مفيش أحداث.</div>')}
-  stamp();
-}
-function hideYet(){
-  if(S.phase!=='pre')return false;
-  if(!S.kick)return true;
-  return (S.kick-Date.now())>5*60000;
-}
-function refresh(){
-  if(!S.match)return Promise.resolve();
-  return withTimeout(get(TEST?'match.html':MURL(S.match.id),true).catch(function(){return ''}),12000).then(function(h){
-    if(!h){return}
-    var doc=parse(h);
-    setState(doc);
-    if(!S.built){if(hideYet())render(null,null,null);else render(S.match,doc,null)}else patch(doc);
-  }).catch(function(){});
-}
 function loop(){
-  clearTimeout(S.poll);
-  var pre=120000;
-  if(S.phase==='pre'&&S.kick&&(S.kick-Date.now())<900000)pre=60000;
-  var ms=S.phase==='live'?30000:(S.phase==='ht'?60000:(S.phase==='pre'?pre:0));
-  if(!ms)return;
-  S.poll=setTimeout(function(){refresh().then(loop)},ms);
+  setTimeout(function(){
+    loadLive().then(function(){render();loop()});
+  },25000);
 }
-function qp(k){
-  var m=location.search.match(new RegExp('[?&]'+k+'=([^&]*)'));
-  if(!m)return '';
-  try{return decodeURIComponent(m[1].replace(/\+/g,' '))}catch(e){return m[1]}
-}
-function start(m){
-  S.match=m;
-  var p1=withTimeout(get(TEST?'match.html':MURL(m.id),true).catch(function(){return ''}),12000);
-  var p2=withTimeout(get(TEST?'lineup.txt':LURL(m.id),false).catch(function(){return ''}),9000);
-  Promise.all([p1,p2]).then(function(res){
-    var lu=null;
-    try{var t=res[1]||'';var i=t.indexOf('{');if(i>=0)lu=JSON.parse(t.slice(i))}catch(e){}
-    var doc=parse(res[0]||'');
-    setState(doc);
-    if(hideYet()){render(null,null,null);loop();return}
-    render(m,doc,lu);
-    loop();
-  });
-}
+
 function load(){
-  /* any match can be opened directly: live.html?m=<match_id>&h=<home>&a=<away> */
-  var qm=(location.search.match(/[?&]m=(\d+)/)||[])[1];
-  if(qm){
-    start({id:qm,st:1,home:qp('h'),away:qp('a'),hi:'',ai:''});
-    return;
-  }
-  get(TEST?'team.html':TEAM,true).then(function(th){
-    var m=pickMatch(parse(th));
-    if(!m){render(null,null,null);return}
-    start(m);
-  }).catch(function(){
-    document.getElementById('out').innerHTML='<div class="card"><div class="err">مش قادر أجيب البيانات دلوقتي. جرّب تحديث الصفحة.</div></div>';
-  });
+  if(window.ZSCEV)try{ZSCEV.init()}catch(e){}
+  loadMeta().then(loadLive).then(function(){render();loop()});
 }
-ZSCEV.init();
 load();
-S.tick=setInterval(tick,1000);
 document.addEventListener('visibilitychange',function(){
   if(document.hidden)return;
-  refresh().then(loop);
+  loadLive().then(render);
 });
-
 </script>
 </body>
 </html>
