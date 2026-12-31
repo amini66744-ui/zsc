@@ -1,0 +1,265 @@
+{
+"name": "إيك أثينا",
+"crest": "https://storage.lsmedia1.com/images/team/high/enet/8563.png",
+"country": "",
+"upcoming": [
+{
+"id": "1882858",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "7",
+"date": "2027-01-19",
+"time": "22:00",
+"home": "إيك أثينا",
+"away": "إيه إس روما",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/8563.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8686.png"
+},
+{
+"id": "1882773",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "8",
+"date": "2027-01-27",
+"time": "22:00",
+"home": "بوروسيا دورتموند",
+"away": "إيك أثينا",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/9789.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8563.png"
+}
+],
+"finished": [
+{
+"id": "1882860",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "1",
+"date": "2026-09-08",
+"time": "18:45",
+"home": "إيك أثينا",
+"away": "طلقة",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/8563.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/9977.png"
+},
+{
+"id": "1882840",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "2",
+"date": "2026-10-14",
+"time": "21:00",
+"home": "شاختار دونيتسك",
+"away": "إيك أثينا",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/9728.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8563.png"
+},
+{
+"id": "1882776",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "League Stage",
+"date": "2026-10-20",
+"time": "21:00",
+"home": "مانشستر سيتي",
+"away": "إيك أثينا",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/8456.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8563.png"
+},
+{
+"id": "1882853",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "4",
+"date": "2026-11-04",
+"time": "19:45",
+"home": "إيك أثينا",
+"away": "ريال مدريد",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/8563.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8633.png"
+},
+{
+"id": "1882868",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "5",
+"date": "2026-11-24",
+"time": "22:00",
+"home": "كومو 1907",
+"away": "إيك أثينا",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/10171.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8563.png"
+},
+{
+"id": "1882854",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "6",
+"date": "2026-12-08",
+"time": "22:00",
+"home": "إيك أثينا",
+"away": "غلطة سراي",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/8563.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/teambadge/galatasaray.png"
+}
+],
+"squad": [
+{
+"id": "ls-16072",
+"name": "توماس ستراكوشا",
+"num": "1",
+"pos": "حارس مرمى",
+"img": "https://storage.lsmedia1.com/images/player/43115047.png"
+},
+{
+"id": "ls-2945",
+"name": "هارولد مكودي",
+"num": "2",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/85133797.png"
+},
+{
+"id": "ls-51130",
+"name": "بيليوس، ستافروس",
+"num": "3",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/36151960.png"
+},
+{
+"id": "ls-32347",
+"name": "كيرينن، كان",
+"num": "6",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/33057521.png"
+},
+{
+"id": "ls-19746",
+"name": "ديريك كوتيسا",
+"num": "7",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/98035163.png"
+},
+{
+"id": "ls-25444",
+"name": "ميجات جاسينوفيتش",
+"num": "8",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/62096212.png"
+},
+{
+"id": "ls-18767",
+"name": "يوفيتش",
+"num": "9",
+"pos": "إلى الأمام",
+"img": "https://storage.lsmedia1.com/images/player/62113639.png"
+},
+{
+"id": "ls-4793",
+"name": "أولكسندر زوبكوف",
+"num": "10",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/71081398.png"
+},
+{
+"id": "ls-19454",
+"name": "أبوبكاري كويتا",
+"num": "11",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/18101721.png"
+},
+{
+"id": "ls-25583",
+"name": "روتا، لازاروس",
+"num": "12",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/36126363.png"
+},
+{
+"id": "ls-2571",
+"name": "ماجر",
+"num": "14",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/24053458.png"
+},
+{
+"id": "ls-30926",
+"name": "أرياجا، كيرفين",
+"num": "16",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/87040726.png"
+},
+{
+"id": "ls-16736",
+"name": "مارين، رازفان",
+"num": "18",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/57113505.png"
+},
+{
+"id": "ls-44211",
+"name": "فارجا، برنابا",
+"num": "19",
+"pos": "إلى الأمام",
+"img": "https://storage.lsmedia1.com/images/player/16159906.png"
+},
+{
+"id": "ls-25563",
+"name": "بيتروس مندالوس",
+"num": "20",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/36035173.png"
+},
+{
+"id": "ls-21959",
+"name": "دوماغوج فيدا",
+"num": "21",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/24003525.png"
+},
+{
+"id": "ls-16729",
+"name": "شارالامبوس ليكوجيانيس",
+"num": "22",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/36045542.png"
+},
+{
+"id": "ls-21367",
+"name": "خواو ماريو",
+"num": "23",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/55022391.png"
+},
+{
+"id": "ls-54563",
+"name": "Milan Vitalis",
+"num": "27",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/38063192.png"
+},
+{
+"id": "ls-109331",
+"name": "Marios Balamotis",
+"num": "41",
+"pos": "حارس مرمى",
+"img": ""
+},
+{
+"id": "ls-21807",
+"name": "فيليبي ريلفاس",
+"num": "44",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/83261445.png"
+},
+{
+"id": "ls-25440",
+"name": "برينيولي، ألبرتو",
+"num": "91",
+"pos": "حارس مرمى",
+"img": "https://storage.lsmedia1.com/images/player/43038613.png"
+}
+],
+"stats": null,
+"table": null,
+"news": [],
+"src": "ls"
+}

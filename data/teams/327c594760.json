@@ -1,0 +1,454 @@
+{
+"name": "نادي ليل",
+"crest": "https://storage.lsmedia1.com/images/team/high/enet/8639.png",
+"country": "",
+"upcoming": [
+{
+"id": "1882814",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "7",
+"date": "2027-01-19",
+"time": "22:00",
+"home": "نادي ليل",
+"away": "نادي سلوفان براتيسلافا",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/8639.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/6019.png"
+},
+{
+"id": "1882777",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "8",
+"date": "2027-01-27",
+"time": "22:00",
+"home": "إيه إس روما",
+"away": "نادي ليل",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/8686.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8639.png"
+}
+],
+"finished": [
+{
+"id": "1882813",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "1",
+"date": "2026-09-08",
+"time": "21:00",
+"home": "نادي ليل",
+"away": "ريال بيتيس بالومبي",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/8639.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8603.png"
+},
+{
+"id": "1882760",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "2",
+"date": "2026-10-13",
+"time": "21:00",
+"home": "أرسنال",
+"away": "نادي ليل",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/9825.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8639.png"
+},
+{
+"id": "1882812",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "3",
+"date": "2026-10-21",
+"time": "18:45",
+"home": "نادي ليل",
+"away": "غلطة سراي",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/8639.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/teambadge/galatasaray.png"
+},
+{
+"id": "1882818",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "4",
+"date": "2026-11-03",
+"time": "22:00",
+"home": "بودو/غليمت",
+"away": "نادي ليل",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/8402.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8639.png"
+},
+{
+"id": "1882810",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "5",
+"date": "2026-11-25",
+"time": "22:00",
+"home": "نادي ليل",
+"away": "نادي بايرن ميونيخ",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/8639.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/9823.png"
+},
+{
+"id": "1882850",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "League Stage",
+"date": "2026-12-09",
+"time": "22:00",
+"home": "شتوتجارت",
+"away": "نادي ليل",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/10269.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8639.png"
+}
+],
+"squad": [
+{
+"id": "ls-22049",
+"name": "أوزر ، بيرك",
+"num": "1",
+"pos": "حارس مرمى",
+"img": "https://storage.lsmedia1.com/images/player/70104047.png"
+},
+{
+"id": "ls-93961",
+"name": "صردانوفيتش، لون",
+"num": "2",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/2000221745.png"
+},
+{
+"id": "ls-11531",
+"name": "صامويل كوزلوفسكي",
+"num": "2",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/63033571.png"
+},
+{
+"id": "ls-19592",
+"name": "ناثان نجوي",
+"num": "3",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/18114991.png"
+},
+{
+"id": "ls-12280",
+"name": "بوكورني، بيتر",
+"num": "3",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/16279505.png"
+},
+{
+"id": "ls-21778",
+"name": "ريبيرو ، أليكساندرو",
+"num": "4",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/83282675.png"
+},
+{
+"id": "ls-11552",
+"name": "إبراهيم، رحيم",
+"num": "5",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/95080975.png"
+},
+{
+"id": "ls-3082",
+"name": "نبيل بن طالب",
+"num": "6",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/28085752.png"
+},
+{
+"id": "ls-6624",
+"name": "ڢيمر كيڢن",
+"num": "6",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/16023937.png"
+},
+{
+"id": "ls-2179",
+"name": "ديلان بكوا",
+"num": "7",
+"pos": "إلى الأمام",
+"img": "https://storage.lsmedia1.com/images/player/49048348.png"
+},
+{
+"id": "ls-72638",
+"name": "مبابي لوتين، إيثان",
+"num": "8",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/2000276967.png"
+},
+{
+"id": "ls-11553",
+"name": "غاجدوس، أرتور",
+"num": "8",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/2000064689.png"
+},
+{
+"id": "ls-15866",
+"name": "جيرو",
+"num": "9",
+"pos": "إلى الأمام",
+"img": "https://storage.lsmedia1.com/images/player/34000647.png"
+},
+{
+"id": "ls-1039",
+"name": "هارالدسون، هاكون أرنار",
+"num": "10",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/39060464.png"
+},
+{
+"id": "ls-63991",
+"name": "مارسيلي، نينو",
+"num": "10",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/2000256503.png"
+},
+{
+"id": "ls-647",
+"name": "اسامه صحراوي",
+"num": "11",
+"pos": "إلى الأمام",
+"img": "https://storage.lsmedia1.com/images/player/53170352.png"
+},
+{
+"id": "ls-11655",
+"name": "بارسيغيان، تيغران",
+"num": "11",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/59034042.png"
+},
+{
+"id": "ls-81208",
+"name": "Orlando Gill",
+"num": "12",
+"pos": "حارس مرمى",
+"img": "https://storage.lsmedia1.com/images/player/79032827.png"
+},
+{
+"id": "ls-3398",
+"name": "باجريك، كنان",
+"num": "12",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/62115495.png"
+},
+{
+"id": "ls-11679",
+"name": "سيريبكاي، روماني",
+"num": "13",
+"pos": "إلى الأمام",
+"img": "https://storage.lsmedia1.com/images/player/43486452.png"
+},
+{
+"id": "ls-6487",
+"name": "كيايرغارد، موريتس",
+"num": "14",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/27156352.png"
+},
+{
+"id": "ls-31869",
+"name": "رومان بيرود",
+"num": "15",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/48036809.png"
+},
+{
+"id": "ls-25382",
+"name": "ماركوفيتش، سفيتوزار",
+"num": "15",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/62201063.png"
+},
+{
+"id": "ls-52858",
+"name": "Mukau",
+"num": "17",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/2000058381.png"
+},
+{
+"id": "ls-23315",
+"name": "أيأسه أويدا",
+"num": "18",
+"pos": "إلى الأمام",
+"img": "https://storage.lsmedia1.com/images/player/45111868.png"
+},
+{
+"id": "ls-19975",
+"name": "باسار أونال",
+"num": "19",
+"pos": "إلى الأمام",
+"img": "https://storage.lsmedia1.com/images/player/2000144613.png"
+},
+{
+"id": "ls-11678",
+"name": "موستافيتش، ألين",
+"num": "20",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/21034774.png"
+},
+{
+"id": "ls-2092",
+"name": "اندريه بنيامين",
+"num": "21",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/85028361.png"
+},
+{
+"id": "ls-12121",
+"name": "Suleiman Camara",
+"num": "21",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/2000083792.png"
+},
+{
+"id": "ls-53589",
+"name": "سانتوس، تياجو",
+"num": "22",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/83283239.png"
+},
+{
+"id": "ls-15392",
+"name": "نيانزو تانجوي كواسي",
+"num": "23",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/49048365.png"
+},
+{
+"id": "ls-91778",
+"name": "ماركو، ماكسيميليان",
+"num": "23",
+"pos": "لاعب خط وسط",
+"img": ""
+},
+{
+"id": "ls-20364",
+"name": "كالفين فيردونك",
+"num": "24",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/37050680.png"
+},
+{
+"id": "ls-95779",
+"name": "إسحاق كوزير",
+"num": "26",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/2000289600.png"
+},
+{
+"id": "ls-2207",
+"name": "غايتان بيرين",
+"num": "28",
+"pos": "إلى الأمام",
+"img": "https://storage.lsmedia1.com/images/player/48036655.png"
+},
+{
+"id": "ls-11288",
+"name": "بلاكمان، سيزار",
+"num": "28",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/80030343.png"
+},
+{
+"id": "ls-114157",
+"name": "ماروس، أليكسي",
+"num": "29",
+"pos": "إلى الأمام",
+"img": "https://storage.lsmedia1.com/images/player/2000310247.png"
+},
+{
+"id": "ls-100668",
+"name": "ديون، سوريبا",
+"num": "35",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/2000289673.png"
+},
+{
+"id": "ls-109555",
+"name": "جوفي، ماكسيما أديجان",
+"num": "38",
+"pos": "مدافع",
+"img": ""
+},
+{
+"id": "ls-115165",
+"name": "Zadig Lanssade",
+"num": "40",
+"pos": "حارس مرمى",
+"img": ""
+},
+{
+"id": "ls-8300",
+"name": "ماتوس ماتشيك",
+"num": "44",
+"pos": "حارس مرمى",
+"img": "https://storage.lsmedia1.com/images/player/63011879.png"
+},
+{
+"id": "ls-70964",
+"name": "Sahmkou Camara",
+"num": "49",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/2000247747.png"
+},
+{
+"id": "ls-108806",
+"name": "سجوس، توماس",
+"num": "50",
+"pos": "حارس مرمى",
+"img": ""
+},
+{
+"id": "ls-21387",
+"name": "كروز، ساندرو",
+"num": "57",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/83209469.png"
+},
+{
+"id": "ls-35734",
+"name": "كريستيان مارتينيز",
+"num": "70",
+"pos": "لاعب خط وسط",
+"img": ""
+},
+{
+"id": "ls-11698",
+"name": "تاكاك، دومينيك",
+"num": "71",
+"pos": "حارس مرمى",
+"img": "https://storage.lsmedia1.com/images/player/63031757.png"
+},
+{
+"id": "ls-2170",
+"name": "إغناتينكو، دانيلو",
+"num": "77",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/71087288.png"
+},
+{
+"id": "ls-23280",
+"name": "دايكي ماتسووكا",
+"num": "88",
+"pos": "مدافع",
+"img": ""
+},
+{
+"id": "ls-28210",
+"name": "سبورار، أندراز",
+"num": "99",
+"pos": "إلى الأمام",
+"img": "https://storage.lsmedia1.com/images/player/62083377.png"
+}
+],
+"stats": null,
+"table": null,
+"news": [],
+"src": "ls"
+}

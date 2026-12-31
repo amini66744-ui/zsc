@@ -1,0 +1,286 @@
+{
+"name": "شتوتجارت",
+"crest": "https://storage.lsmedia1.com/images/team/high/enet/10269.png",
+"country": "",
+"upcoming": [
+{
+"id": "1882855",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "7",
+"date": "2027-01-19",
+"time": "22:00",
+"home": "شتوتجارت",
+"away": "برووج",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/10269.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/teambadge/club-brugge.png"
+},
+{
+"id": "1882806",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "8",
+"date": "2027-01-27",
+"time": "22:00",
+"home": "بي اس في ايندهوفن",
+"away": "شتوتجارت",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/8640.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/10269.png"
+}
+],
+"finished": [
+{
+"id": "1882857",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "1",
+"date": "2026-09-09",
+"time": "18:45",
+"home": "شتوتجارت",
+"away": "الفايكنج FK",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/10269.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8478.png"
+},
+{
+"id": "1882851",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "2",
+"date": "2026-10-14",
+"time": "21:00",
+"home": "نادي سلوفان براتيسلافا",
+"away": "شتوتجارت",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/6019.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/10269.png"
+},
+{
+"id": "1882852",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "3",
+"date": "2026-10-20",
+"time": "21:00",
+"home": "شتوتجارت",
+"away": "اتلتيكو مدريد",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/10269.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/teambadge/atletico-madrid-2024.png"
+},
+{
+"id": "1882843",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "4",
+"date": "2026-11-03",
+"time": "19:45",
+"home": "غلطة سراي",
+"away": "شتوتجارت",
+"hi": "https://storage.lsmedia1.com/images/team/high/teambadge/galatasaray.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/10269.png"
+},
+{
+"id": "1882753",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "5",
+"date": "2026-11-25",
+"time": "22:00",
+"home": "إنتر ميلان",
+"away": "شتوتجارت",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/8636.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/10269.png"
+},
+{
+"id": "1882850",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "League Stage",
+"date": "2026-12-09",
+"time": "22:00",
+"home": "شتوتجارت",
+"away": "نادي ليل",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/10269.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8639.png"
+}
+],
+"squad": [
+{
+"id": "ls-15523",
+"name": "بريدلو فابيان",
+"num": "1",
+"pos": "حارس مرمى",
+"img": "https://storage.lsmedia1.com/images/player/16162879.png"
+},
+{
+"id": "ls-19460",
+"name": "الدخيل، أمين",
+"num": "2",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/18115004.png"
+},
+{
+"id": "ls-20273",
+"name": "رامون هندريكس",
+"num": "3",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/37065561.png"
+},
+{
+"id": "ls-15508",
+"name": "فاجنومان، جوشا",
+"num": "4",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/91184445.png"
+},
+{
+"id": "ls-14741",
+"name": "ستيلر",
+"num": "6",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/91184426.png"
+},
+{
+"id": "ls-13862",
+"name": "ميتيلستاد ماكسيميليان",
+"num": "7",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/91143714.png"
+},
+{
+"id": "ls-15546",
+"name": "توماس، تياجو",
+"num": "8",
+"pos": "إلى الأمام",
+"img": "https://storage.lsmedia1.com/images/player/83261927.png"
+},
+{
+"id": "ls-14060",
+"name": "ديميروفيتش",
+"num": "9",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/91158071.png"
+},
+{
+"id": "ls-15533",
+"name": "فوهريش",
+"num": "10",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/91178612.png"
+},
+{
+"id": "ls-91002",
+"name": "الخنوس، بلال",
+"num": "11",
+"pos": "إلى الأمام",
+"img": "https://storage.lsmedia1.com/images/player/2000055184.png"
+},
+{
+"id": "ls-12765",
+"name": "Jaquez",
+"num": "14",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/2000039991.png"
+},
+{
+"id": "ls-15526",
+"name": "كرازور ، أتاكان",
+"num": "16",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/92074021.png"
+},
+{
+"id": "ls-53144",
+"name": "بيجسينوفيتش ، دزينان",
+"num": "17",
+"pos": "إلى الأمام",
+"img": "https://storage.lsmedia1.com/images/player/2000147146.png"
+},
+{
+"id": "ls-14356",
+"name": "ليويلنج، جيمي",
+"num": "18",
+"pos": "إلى الأمام",
+"img": "https://storage.lsmedia1.com/images/player/92103754.png"
+},
+{
+"id": "ls-14247",
+"name": "بروميل",
+"num": "21",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/91144397.png"
+},
+{
+"id": "ls-2583",
+"name": "أسينيون، لورنز",
+"num": "22",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/49053443.png"
+},
+{
+"id": "ls-15356",
+"name": "جوليان شابوت",
+"num": "24",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/91177332.png"
+},
+{
+"id": "ls-34076",
+"name": "أون ديف ، دينيز",
+"num": "26",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/91157307.png"
+},
+{
+"id": "ls-15537",
+"name": "نيكولاس نارتي",
+"num": "28",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/27135742.png"
+},
+{
+"id": "ls-76194",
+"name": "فين يلتش",
+"num": "29",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/2000180889.png"
+},
+{
+"id": "ls-14341",
+"name": "ماريوس فانك",
+"num": "33",
+"pos": "حارس مرمى",
+"img": "https://storage.lsmedia1.com/images/player/92057939.png"
+},
+{
+"id": "ls-67124",
+"name": "سيمين، دينيس",
+"num": "41",
+"pos": "حارس مرمى",
+"img": "https://storage.lsmedia1.com/images/player/2000175080.png"
+},
+{
+"id": "ls-76203",
+"name": "de Nascimiento Malanga",
+"num": "43",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/2000257650.png"
+},
+{
+"id": "ls-66859",
+"name": "سوير، ليو",
+"num": "44",
+"pos": "إلى الأمام",
+"img": "https://storage.lsmedia1.com/images/player/2000192797.png"
+},
+{
+"id": "ls-104518",
+"name": "Yanik Spalt",
+"num": "47",
+"pos": "لاعب خط وسط",
+"img": ""
+}
+],
+"stats": null,
+"table": null,
+"news": [],
+"src": "ls"
+}
