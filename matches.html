@@ -23,6 +23,16 @@
   .m{background:#fff;border:1px solid var(--stroke);border-radius:14px;padding:2px 8px;margin-bottom:7px;display:block;text-decoration:none;color:inherit}
   .m .r1{display:flex;align-items:center;justify-content:space-between;font-size:10.5px;color:var(--muted)}
   .m .r2{display:flex;align-items:center;justify-content:space-between;margin-top:9px;gap:6px}
+  /* the loading state: three card-shaped placeholders with a slow shimmer and no words at all.
+     Same box as a fixture card, so the cards drop into the place they were already holding. */
+  .sk{height:84px;border-radius:14px;border:1px solid var(--stroke);background:var(--card,#fff);
+      margin-bottom:7px;box-sizing:border-box;overflow:hidden;position:relative}
+  .sk:after{content:'';position:absolute;inset:0;
+      background:linear-gradient(100deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.045) 50%,rgba(0,0,0,0) 70%);
+      background-size:240% 100%;animation:zscsk 1.15s linear infinite}
+  html.theme-dark .sk:after{background-image:linear-gradient(100deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.065) 50%,rgba(255,255,255,0) 70%)}
+  @keyframes zscsk{from{background-position:130% 0}to{background-position:-130% 0}}
+  @media (prefers-reduced-motion:reduce){.sk:after{animation:none}}
   .side{display:flex;align-items:center;gap:6px;flex:1;min-width:0}
   .side.l{justify-content:flex-start}
   .side.r{justify-content:flex-end}
@@ -206,6 +216,7 @@ function cmp(n){return COMP[n]||n}
 var VEN={'استاد السويس الجديد':'suez-new.jpg','ستاد السويس الجديد':'suez-new.jpg','استاد السلام':'al-salam.jpg','استاد القاهرة الدولي':'cairo-international.jpg','استاد الجيش ببرج العرب':'borg-el-arab.jpg','استاد برج العرب':'borg-el-arab.jpg','استاد هيئة قناة السويس':'suez-canal-authority.jpg','استاد الإسكندرية':'alexandria.jpg','استاد الكلية الحربية':'military-academy.jpg','استاد 30 يونيو':'30-june.jpg','استاد بتروسبورت':'petrosport.jpg','استاد عثمان أحمد عثمان':'osman-ahmed-osman.jpg','استاد الإسماعيلية':'ismailia.jpg','استاد أمان':'aman.jpg','ستاد القاهرة الدولي':'cairo-international.jpg','ستاد الجيش ببرج العرب':'borg-el-arab.jpg','ستاد برج العرب':'borg-el-arab.jpg','ستاد هيئة قناة السويس':'suez-canal-authority.jpg','ستاد السلام':'al-salam.jpg','ستاد الإسكندرية':'alexandria.jpg','ستاد الكلية الحربية':'military-academy.jpg','ستاد 30 يونيو':'30-june.jpg','ستاد بتروسبورت':'petrosport.jpg','ستاد عثمان أحمد عثمان':'osman-ahmed-osman.jpg','استاد الإسماعيلية':'ismailia.jpg','استاد أمان':'aman.jpg'};
 var M=[];
 var CHS=[['lge','الدوري المصري'],['acl','دوري أبطال أفريقيا'],['conf','كأس الكونفدرالية'],['cup','كأس مصر'],['lc','كأس الرابطة']];
+var SKEL='<div class="sk"></div><div class="sk"></div><div class="sk"></div>';
 var IDX=null,DAYS=[],dayKey='',IDXERR=0;
 var FIDX=null,FDAYS=[],FIDXERR=0,FINSEEN={};
 function pdate(s){var y=(s.match(/\d{4}/)||['2026'])[0];var m=s.toLowerCase().match(/[a-z]+/g)||[];var mo=1;for(var i=0;i<m.length;i++){if(MON[m[i]]){mo=MON[m[i]];break;}}var d=(s.match(/\d{1,2}/)||['1'])[0];return new Date(+y,mo-1,+d);}
@@ -310,7 +321,7 @@ function render(){
   var o=document.getElementById('out');
   var items=dayItems();
   if(!items.length){
-    if(IDX===null||FIDX===null){o.innerHTML='<div class="load">بجيب المباريات…</div>';renderLiveBar();return}
+    if(IDX===null||FIDX===null){o.innerHTML=SKEL;renderLiveBar();return}
     var bad=(IDXERR||!IDX||!IDX.length)&&(FIDXERR||!FIDX||!FIDX.length);
     o.innerHTML='<div class="empty">'+(bad?'مش قادر أجيب المباريات دلوقتي. جرّب تحديث الصفحة.':'مفيش مباريات في اليوم ده.')+'</div>';
     renderLiveBar();return;
