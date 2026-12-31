@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <script src="zsc-net.js?v=1"></script>
 <script src="ls-live.js?v=4"></script>
-<script>(function(){var d=document.documentElement;try{var m=(location.search.match(/[?&]theme=(dark|light)/)||[])[1];if(m){try{localStorage.setItem("zsc-theme",m)}catch(e){}}else{try{m=localStorage.getItem("zsc-theme")}catch(e){}}if(!m){m=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}if(m==="dark")d.className=(d.className?d.className+" ":"")+"theme-dark";}catch(e){}})();</script>
+<script>
+(function(){var d=document.documentElement;try{var m=(location.search.match(/[?&]theme=(dark|light)/)||[])[1];if(m){try{localStorage.setItem("zsc-theme",m)}catch(e){}}else{try{m=localStorage.getItem("zsc-theme")}catch(e){}}if(!m){m=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}if(m==="dark")d.className=(d.className?d.className+" ":"")+"theme-dark";}catch(e){}})();</script>
 <meta name="color-scheme" content="light dark">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
@@ -133,7 +134,7 @@ var REG={'lge':{'n':'الدوري المصري','c':'https://imgs.ysscores.com/c
          'epl':{'n':'الدوري الإنجليزي الممتاز','c':'https://imgs.ysscores.com/championship/150/3411694791422.png','f':'epl.json'},
          'cl':{'n':'دوري أبطال أوروبا','c':'https://storage.lsmedia1.com/images/competition/high/2023-champions-league.png','f':'','w':1}};
 var LIVEK={'epl':'epl','cl':'cl'};
-var LS=null,MT=[],LOADING=false,PH={};
+var LS=null,MT=[],LOADING=false,PH={},RES={};
 function phKey(x){return String(x||'').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^\w\u0600-\u06FF ]/g,' ').replace(/\s+/g,' ').trim()}
 function photoOf(n){return PH[phKey(n)]||''}
 var WD=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
@@ -252,6 +253,12 @@ function fixtures(){
   if(!base.length&&PRE.length)base=PRE.slice();
   MT=dedupeList(base);
   if(base.length&&base!==PRE)savePre(MT);
+  /* a match that has a result is over, whatever day it was played: the fixture list carries no
+     score, so the result file is what marks it finished and puts the numbers on the row */
+  MT.forEach(function(m){
+    var r=RES[String(m.id)];
+    if(r&&r.score&&!m.score){m.score=r.score;m.hs=(String(r.score).split('-')[0]||'').trim();m.as=(String(r.score).split('-')[1]||'').trim()}
+  });
   MT.forEach(function(m){
     var p=String(m.date||'').split('-');if(p.length!==3)return;
     var d=new Date(+p[0],+p[1]-1,+p[2]);if(isNaN(d.getTime()))return;
@@ -383,6 +390,11 @@ function boot(){
   var f=reg().f||((window.ZCOMPS||{})[K]||{}).f||'';
   var jobs=[];
   if(f)jobs.push(fetch('data/comps/'+f+'?t='+Math.floor(Date.now()/300000),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){D=d}).catch(function(){}));
+  /* the day's results, so a match that finished today is not still listed as a kick-off time */
+  jobs.push(fetch('data/results.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
+    .then(function(r){return r.json()}).then(function(d){
+      RES={};(d.matches||[]).forEach(function(m){if(m&&m.id)RES[String(m.id)]=m});
+    }).catch(function(){}));
   jobs.push(fetch('data/player_photos.json?t='+Math.floor(Date.now()/3600000)).then(function(r){return r.json()}).then(function(d){PH=d||{}}).catch(function(){}));
   jobs.push(fetch('data/matches.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
     .then(function(r){return r.json()}).then(function(d){MT=(d.matches||[]).filter(function(m){return m.comp===K})})
@@ -401,5 +413,6 @@ boot();
 if(window.ZSC_CLOCK)ZSC_CLOCK.start(function(){try{render()}catch(e){}});
 </script>
 <script src="ver.js?v=20261231094202"></script>
+<script src="zsc-nav.js?v=1"></script>
 </body>
 </html>

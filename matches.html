@@ -587,7 +587,7 @@ function dayRow(e){
   }else if(st&&st.finished){
     /* a finished card says so in the circle: a bare dash read as a broken value */
     mid='<div class="cc"><div class="crow2"><div class="cnum">'+esc2(st.hs)+'</div>'
-      +'<div class="cdot sm">انتهت</div><div class="cnum">'+esc2(st.as)+'</div></div><div class="cph">انتهت</div></div>';
+      +'<div class="cdot sm">انتهت</div><div class="cnum">'+esc2(st.as)+'</div></div></div>';
   }else{
     var kt=x.time?('<div class="ckt">'+esc2(tf(x.time))+'</div>'):(x.win?('<div class="ckt">'+esc2(x.win)+'</div>'):'<div class="cph">الوقت مش معلن</div>');
     mid='<div class="cc">'+kt+'</div>';
@@ -1038,5 +1038,6 @@ setInterval(function(){markVisible();sweepVisible()},12000);
 if(window.ZSC_SRC)ZSC_SRC.onUpdate(function(){paintLive()});
 </script>
 <script src="ver.js?v=20261231131500"></script>
+<script src="zsc-nav.js?v=1"></script>
 </body>
 </html>

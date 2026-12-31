@@ -221,7 +221,7 @@ function render(){
   if(!S.built){out.innerHTML='<div class="card"><div class="note">بجيب بيانات المباراة…</div></div>';return}
   var list=inPlay();
   if(!list.length){
-    out.innerHTML='<div class="card"><div class="err">مفيش مباريات دلوقتي</div>'
+    out.innerHTML='<div class="card"><div class="err">مفيش مباريات دلوقتي</div><div style="text-align:center;margin-top:8px"><a href="matches.html" style="color:var(--red);font-weight:700;text-decoration:none">شوف مباريات النهارده ›</a></div>'
       +(S.fail?'<div class="note">المصدر مش رادّ دلوقتي، وبنجرب تاني لوحده.</div>':'')+'</div>';
     return;
   }
@@ -259,3 +259,5 @@ document.addEventListener('visibilitychange',function(){
 </script>
 <script src="data/player_index.js"></script>
 <script src="theme.js"></script>
+
+<script src="zsc-nav.js?v=1"></script>

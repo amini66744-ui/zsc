@@ -1,0 +1,37 @@
+/* One bottom bar for every page. The app's own shell used to carry it, so a page opened
+   directly had none; this draws it in the page, pins it to the bottom, marks the tab that is
+   open, and pads the page so nothing scrolls under it. */
+(function(){
+  if(window.__ZSCNAV)return; window.__ZSCNAV=1;
+  var TABS=[
+    ['matches.html','المباريات','M4 5h16M4 12h16M4 19h10'],
+    ['standings.html','الترتيب','M4 20h4V10H4zm6 0h4V4h-4zm6 0h4v-7h-4z'],
+    ['news.html','الأخبار','M4 5h13v14H4zm13 4h3v8a2 2 0 0 1-3 2M7 9h7M7 12h7M7 15h4'],
+    ['search.html','بحث','M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm5 12 4 4']
+  ];
+  var here=(location.pathname.split('/').pop()||'index.html');
+  var css=document.createElement('style');
+  css.textContent=
+    '.zscnav{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;background:#fff;'
+    +'border-top:1px solid #f4e6e9;padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));'
+    +'box-shadow:0 -2px 10px rgba(0,0,0,.06)}'
+    +'html.theme-dark .zscnav{background:#1b1b1d;border-top-color:#2c2c30}'
+    +'.zscnav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;'
+    +'color:#8a8a90;font:700 10.5px ZSC,system-ui,sans-serif;padding:2px 0;min-width:0}'
+    +'.zscnav a svg{width:22px;height:22px;display:block;fill:none;stroke:currentColor;stroke-width:1.9;'
+    +'stroke-linecap:round;stroke-linejoin:round}'
+    +'.zscnav a.on{color:#c8102e}'
+    +'html.theme-dark .zscnav a.on{color:#ff5c72}'
+    +'body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))!important}';
+  document.head.appendChild(css);
+  var bar=document.createElement('nav');
+  bar.className='zscnav';
+  bar.innerHTML=TABS.map(function(t){
+    var on=(here===t[0])||(here==='index.html'&&t[0]==='matches.html');
+    return '<a href="'+t[0]+'"'+(on?' class="on" aria-current="page"':'')+'>'
+      +'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+t[2]+'"/></svg>'
+      +'<span>'+t[1]+'</span></a>';
+  }).join('');
+  function add(){if(!document.body)return;document.body.appendChild(bar)}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();
+})();

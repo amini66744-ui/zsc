@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<script>(function(){var d=document.documentElement;try{var m=(location.search.match(/[?&]theme=(dark|light)/)||[])[1];if(m){try{localStorage.setItem("zsc-theme",m)}catch(e){}}else{try{m=localStorage.getItem("zsc-theme")}catch(e){}}if(!m){m=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}if(m==="dark")d.className=(d.className?d.className+" ":"")+"theme-dark";}catch(e){}})();</script>
+<script>var RES={};(function(){var d=document.documentElement;try{var m=(location.search.match(/[?&]theme=(dark|light)/)||[])[1];if(m){try{localStorage.setItem("zsc-theme",m)}catch(e){}}else{try{m=localStorage.getItem("zsc-theme")}catch(e){}}if(!m){m=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}if(m==="dark")d.className=(d.className?d.className+" ":"")+"theme-dark";}catch(e){}})();</script>
 <meta name="color-scheme" content="light dark">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
@@ -211,7 +211,14 @@ function render(){
   var b=document.getElementById('body');
   if(!D){b.innerHTML=empty('مفيش بيانات محفوظة للنادي ده دلوقتي. جرّب تحديث الصفحة.');return}
   if(CUR==='m'){
-    var up=D.upcoming||[],fin=D.finished||[];
+    var up=(D.upcoming||[]).slice(),fin=(D.finished||[]).slice();
+    /* a match that has a result is over: the club file lists it under upcoming until the file is
+       rebuilt, so the day's results move it across and put the score on the row */
+    for(var _i=up.length-1;_i>=0;_i--){
+      var _r=RES[String(up[_i].id)];
+      if(_r&&_r.score){var _m=up.splice(_i,1)[0];_m.score=_r.score;fin.push(_m)}
+    }
+    fin.sort(function(a,b){return String(b.date+b.time).localeCompare(String(a.date+a.time))});
     var h='<div class="toggle"><div class="'+(SUB==='next'?'on':'')+'" onclick="SUB=\'next\';render()">القادمة</div>'
       +'<div class="'+(SUB==='done'?'on':'')+'" onclick="SUB=\'done\';render()">انتهت</div></div>';
     if(SUB==='next')h+=up.length?grouped(up,false):empty('مفيش مباريات قادمة محفوظة للنادي ده دلوقتي.');
@@ -274,7 +281,7 @@ function nk(s){return String(s||'').replace(/[\u064B-\u0652\u0640]/g,'').replace
 function nk2(s){return nk(s).split(' ').map(function(w){return (w.indexOf('ال')===0&&w.length>3)?w.slice(2):w}).map(function(w){return w==='مانشستر'?'مان':w}).join(' ')}
 function boot(){
   head();
-  if(!T&&!CR){document.getElementById('body').innerHTML=empty('مفيش نادي محدد في اللينك.');return}
+  if(!T&&!CR){document.getElementById('body').innerHTML=empty('مفيش نادي محدد في اللينك. <a href="matches.html" style="color:var(--red);font-weight:700;text-decoration:none">روح للمباريات ›</a>');return}
   /* nothing is resolved and no empty card is drawn until every index has actually loaded: a
      missing index used to look exactly like a club with no data */
   /* the club file this page read last time paints first; the loading note only stands when
@@ -347,6 +354,8 @@ function boot(){
       document.getElementById('body').innerHTML=empty('مش لاقي النادي ده في الفهرس. ابعت اللينك اللي فتحته وأنا أضيفه.');
       return;
     }
+    fetch('data/results.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
+      .then(function(r){return r.json()}).then(function(d){RES={};(d.matches||[]).forEach(function(m){if(m&&m.id)RES[String(m.id)]=m})}).catch(function(){});
     fetch('data/teams/'+f+'?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(d){D=d;head();render();
       try{localStorage.setItem('zsc_team_'+nk(T||CR||''),JSON.stringify({at:Date.now(),d:d}))}catch(e){}})
       .catch(function(){document.getElementById('body').innerHTML=empty('مش قادر أجيب ملف النادي دلوقتي. جرّب تحديث الصفحة.');});
@@ -361,5 +370,6 @@ boot();
 if(window.ZSC_CLOCK)ZSC_CLOCK.start(function(){try{render()}catch(e){}});
 </script>
 <script src="ver.js?v=20261231094202"></script>
+<script src="zsc-nav.js?v=1"></script>
 </body>
 </html>

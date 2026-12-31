@@ -821,7 +821,7 @@ function headHTML(){
       if(_add)mid+='<div class="phase" style="color:var(--red);font-weight:700">وقت بدل ضايع: '+esc(String(_add))+'</div>';
     }
     else if(S.phase==='ht')mid+='<div class="phase">استراحة</div>';
-    else if(S.phase==='ft')mid+='<div class="phase">انتهت المباراة</div>';
+    /* the circle already says انتهت: the line under it carries the venue-side detail only */
   }else{
     var when0=S.kickText||WHEN, pill=PKT;
     /* the pill carries the clock and the line under it the day: the source's own kickoff text is
@@ -984,7 +984,14 @@ function statsHTML(){
       +'<span style="width:44px;text-align:left;font-weight:800;font-variant-numeric:tabular-nums'+(v?'':';color:var(--muted)')+'">'+esc(b)+'</span></div>';
   }
   for(var i=0;i<STAT_ROWS.length;i++)h+=line(STAT_ROWS[i][0],statVal(st,STAT_ROWS[i][1]));
-  for(var k in st)if(!statAlias(k))h+=line(k,st[k]);
+  for(var k in st){
+    if(statAlias(k))continue;
+    var v=st[k];
+    /* a row the source sent with only one side is not a stat anyone can read: it is skipped
+       rather than shown as a dash beside a number */
+    if(!v||!v[0]||!v[1])continue;
+    h+=line(/^xg$/i.test(k)?'الأهداف المتوقعة':k,v);
+  }
   h+='<div class="note" style="margin:8px 0 0">اليمين '+esc(H)+' · الشمال '+esc(A)
     +(missing?' · الشرطة معناها إن المصدر ما نزّلش الرقم ده لسه':'')+'</div></div>';
   return h;
@@ -1395,6 +1402,19 @@ function evMerge(id,fresh){
   var seen={},out=[];
   (fresh||[]).forEach(function(it){if(it&&it.key&&!seen[it.key]){seen[it.key]=1;out.push(it)}});
   evLoad(id).forEach(function(it){if(it&&it.key&&!seen[it.key]){seen[it.key]=1;out.push(it)}});
+  /* the list is read newest first, so it is sorted that way here: an event that arrived in a
+     later batch takes its place by its minute instead of landing at the bottom. The phase rows
+     (half time, the whistle) keep the position the source gave them. */
+  function mins(it){
+    if(!it||it.phase)return null;
+    var m=String(it.min||'').match(/^(\d+)(?:\+(\d+))?/);
+    return m?(parseInt(m[1],10)*60+(m[2]?parseInt(m[2],10):0)):null;
+  }
+  out.sort(function(a,b){
+    var x=mins(a),y=mins(b);
+    if(x===null||y===null)return 0;
+    return y-x;
+  });
   evSave(id,out);
   return out;
 }
@@ -1898,5 +1918,6 @@ boot();
 })();
 </script>
 <script src="ver.js?v=20261231131600"></script>
+<script src="zsc-nav.js?v=1"></script>
 </body>
 </html>
