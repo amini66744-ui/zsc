@@ -348,7 +348,7 @@ function boot(){
   head();render();
   var f=reg().f||((window.ZCOMPS||{})[K]||{}).f||'';
   var jobs=[];
-  if(f)jobs.push(fetch('data/comps/'+f).then(function(r){return r.json()}).then(function(d){D=d}).catch(function(){}));
+  if(f)jobs.push(fetch('data/comps/'+f+'?t='+Math.floor(Date.now()/300000),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){D=d}).catch(function(){}));
   jobs.push(fetch('data/player_photos.json?t='+Math.floor(Date.now()/3600000)).then(function(r){return r.json()}).then(function(d){PH=d||{}}).catch(function(){}));
   jobs.push(fetch('data/matches.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
     .then(function(r){return r.json()}).then(function(d){MT=(d.matches||[]).filter(function(m){return m.comp===K})})
