@@ -81,7 +81,6 @@ body{padding-top:env(safe-area-inset-top,0px)}
   <div class="tab" id="tabL" onclick="show('l')">أبطال أوروبا</div>
 </div>
 <div id="out"><div class="load">جاري التحميل…</div></div>
-<div class="note" id="note"></div>
 <script src="zsc-net.js?v=1"></script>
 <script>document.write('<scr'+'ipt src="standings_data.js?t='+Math.floor(Date.now()/60000)+'"><\/scr'+'ipt>')</script>
 <script>document.write('<scr'+'ipt src="standings-live.js?t='+Math.floor(Date.now()/900000)+'"><\/scr'+'ipt>')</script>
@@ -302,7 +301,6 @@ function boot(){
     if(res[1]&&res[1].length){D.scorers=res[1];live=true;}
     if(res[2]&&res[2].table.length){D.africa=res[2];live=true;}
     if(res[3]&&res[3].length){D.cafscorers=res[3];live=true;}
-    document.getElementById('note').textContent=(live?'بيانات محدّثة من ويكيبيديا. ':'لسه مفيش نت، دي آخر بيانات محفوظة. ')+'المصدر: ويكيبيديا.';
     render();
     pullLive();
   });
@@ -315,7 +313,6 @@ function pullLive(){
     if(d.standings&&d.standings.length){D.standings=d.standings;got=true}
     if(d.scorers&&d.scorers.length){D.scorers=d.scorers;got=true}
     if(!got)return;
-    document.getElementById('note').textContent='بيانات محدّثة من يلا شووت. جداول مجموعات أبطال أفريقيا والكونفدرالية والهدافين بتتحدث كل ما تفتح الشاشة.';
     render();
   }).catch(function(){});
 }
@@ -337,8 +334,6 @@ function loadStatic(){
     C.acl={name:'دوري أبطال أفريقيا',groups:st.acl||[],scorers:sc.acl||[]};
     C.conf={name:'كأس الكونفدرالية',groups:st.conf||[],scorers:sc.conf||[]};
     if(sc.lge&&sc.lge.length)D.scorers=sc.lge;
-    var n=document.getElementById('note');
-    if(n)n.textContent='البيانات من ملفات التطبيق، بتتحدث لوحدها. آخر تحديث: '+(st.updated||'').slice(0,16).replace('T',' ');
     render();
     return true;
   }).catch(function(){return false});
