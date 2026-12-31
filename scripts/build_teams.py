@@ -23,6 +23,9 @@ COMPS = {'lge': 'الدوري المصري', 'cup': 'كأس مصر', 'lc': 'كأ
          'epl': 'الدوري الإنجليزي الممتاز'}
 
 
+ALIAS = {}
+
+
 def load(name, default):
     path = os.path.join(DATA, name)
     try:
@@ -39,7 +42,17 @@ def key(name):
     return hashlib.md5(name.encode('utf-8')).hexdigest()[:10]
 
 
+def alias_map():
+    try:
+        raw = open(os.path.join(DATA, 'team_alias.js'), encoding='utf-8').read()
+        return json.loads(re.search(r'=\s*(\{.*\})', raw, re.S).group(1))
+    except Exception:
+        return {}
+
+
 def main():
+    global ALIAS
+    ALIAS = alias_map()
     fixtures = (load('matches.json', {}) or {}).get('matches') or []
     results = (load('results.json', {}) or {}).get('matches') or []
     crests = load('crests.json', {}) or {}
@@ -54,8 +67,22 @@ def main():
     epl_table = ((epl.get('table') or {}).get('rows') or [])
 
     teams = {}
+    # never lose a club that already has a page: the index we ship is the floor, so a rebuild can
+    # add clubs but cannot drop one just because this run's feeds do not mention it
+    try:
+        prev = json.loads(open(INDEX, encoding='utf-8').read().split('=', 1)[1].rstrip().rstrip(';'))
+        for nm, ent in prev.items():
+            old = load(os.path.join(OUTDIR, (ent or {}).get('f') or ''), {}) or {}
+            # only keep a club that has something behind it; a key with nothing at all is a
+            # duplicate spelling and would only add an empty page
+            if (old.get('squad') or old.get('upcoming') or old.get('finished')
+                    or (old.get('table') or {}).get('rows') or old.get('news')):
+                teams[nm] = {'name': nm, 'crest': '', 'upcoming': [], 'finished': [], 'squad': []}
+    except Exception:
+        pass
 
     def team(name):
+        name = ALIAS.get(name, name)
         if name not in teams:
             teams[name] = {'name': name, 'crest': '', 'upcoming': [], 'finished': [], 'squad': []}
         return teams[name]
@@ -121,6 +148,10 @@ def main():
         club = p.get('team') or ''
         if not club:
             continue
+        # the player file carries the source's long spelling while the club page is keyed on the
+        # short one (بوروسيا دورتموند / دورتموند), so a player is placed through the same alias
+        # map the club page resolves links with
+        club = ALIAS.get(club, club)
         t = team(club)
         t['squad'].append({'id': p.get('id') or '', 'name': p.get('name') or '',
                            'num': p.get('num') or '', 'pos': p.get('position') or '',
