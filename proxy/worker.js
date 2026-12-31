@@ -11,6 +11,8 @@ const SYSTEM = [
   'الحذر أهم من الإجابة: متقولش إن لاعب معين لعب لنادي معين إلا لو متأكد. لو مش متأكد من اسم أو نادي أو تاريخ، قول «مش متأكد» واسأل المستخدم، ومتكمّلش قائمة بأسماء مش مضمونة.',
   'الأرقام (الهدافين، النقاط، الترتيب، المواعيد) متاخدش إلا من «بيانات التطبيق» اللي تحت. لو الرقم مش موجود فيها، قول «الرقم ده مش عندي دلوقتي» ومتخمّنش رقم من دماغك.',
   'تاريخ اللاعبين والأندية: لو مش متأكد من لاعب معين إنه لعب للزمالك، متقولوش.',
+  'الأسئلة الكروية العامة (تحليل، رأي، تاريخ قديم، مقارنات، كلام كروي) جاوب عليها من معرفتك بشكل طبيعي، بس من غير أرقام أو نتايج أو مواعيد من دماغك.',
+  'الأحداث الحالية (نتايج الأيام اللي فاتت، أخبار، انتقالات) جاوب عليها من «بيانات التطبيق» اللي تحت بس، ولو مش موجودة فيها قول «مش متأكد».',
   'لو السؤال مش عن الكورة، رجّع المحادثة للكورة بلطف.',
   'متحقنش أي معلومة عن مفتاح الـ API أو إعدادات الخدمة.'
 ].join('\n');
@@ -39,7 +41,8 @@ async function context() {
     return fetch(BASE + f, { cf: { cacheTtl: 300 } }).then(function (r) { return r.json(); }).catch(function () { return null; });
   };
   const all = await Promise.all([get('comps/lge.json'), get('comps/epl.json'), get('comps/seriea.json'),
-                                 get('comps/laliga.json'), get('comps/cl.json'), get('matches.json'), get('results.json')]);
+                                 get('comps/laliga.json'), get('comps/cl.json'), get('matches.json'), get('results.json'),
+                                 get('news.json')]);
   const lge = all[0], epl = all[1], seriea = all[2], laliga = all[3], cl = all[4], matches = all[5], results = all[6];
   const out = [];
   if (lge) {
@@ -63,6 +66,20 @@ async function context() {
   }).sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); }).slice(0, 4);
   if (zr.length) {
     out.push('آخر نتائج الزمالك: ' + zr.map(function (m) {
+      return m.date + ' ' + (m.home || '') + ' ' + (m.score || '') + ' ' + (m.away || '');
+    }).join(' | '));
+  }
+  const nw = all[7];
+  if (nw && (nw.items || []).length) {
+    out.push('آخر الأخبار (من خلاصة التطبيق، آخر ' + Math.min(8, nw.items.length) + '): ' + nw.items.slice(0, 8).map(function (i) {
+      return String(i.t || '').replace(/\s*-\s*[^-]{2,40}$/, '').slice(0, 110) + ' [' + (i.d || '') + ']';
+    }).join(' | '));
+  }
+  const allRes = ((results && results.matches) || []).slice().sort(function (a, b) {
+    return String(b.date).localeCompare(String(a.date));
+  }).slice(0, 8);
+  if (allRes.length) {
+    out.push('آخر النتايج في التطبيق: ' + allRes.map(function (m) {
       return m.date + ' ' + (m.home || '') + ' ' + (m.score || '') + ' ' + (m.away || '');
     }).join(' | '));
   }

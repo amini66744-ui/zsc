@@ -1,15 +1,16 @@
-/* One bottom bar for every page. The app's own shell used to carry it, so a page opened
-   directly had none; this draws it in the page, pins it to the bottom, marks the tab that is
-   open, and pads the page so nothing scrolls under it. */
+/* One bottom bar for every page, and the search button in the header.
+   The bar carries exactly four tabs, right to left: المباريات، الأخبار، الترتيب، المساعد.
+   Search left the bar and sits at the top-left of the header instead, so every page keeps it
+   without each page having to draw it. */
 (function(){
   if(window.__ZSCNAV)return; window.__ZSCNAV=1;
   var TABS=[
     ['matches.html','المباريات','M4 5h16M4 12h16M4 19h10'],
-    ['standings.html','الترتيب','M4 20h4V10H4zm6 0h4V4h-4zm6 0h4v-7h-4z'],
     ['news.html','الأخبار','M4 5h13v14H4zm13 4h3v8a2 2 0 0 1-3 2M7 9h7M7 12h7M7 15h4'],
-    ['search.html','بحث','M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm5 12 4 4'],
+    ['standings.html','الترتيب','M4 20h4V10H4zm6 0h4V4h-4zm6 0h4v-7h-4z'],
     ['chat.html','المساعد','M12 3a8 8 0 0 0-6.9 12L4 21l6-1.9A8 8 0 1 0 12 3z']
   ];
+  var SEARCH='M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm5 12 4 4';
   var here=(location.pathname.split('/').pop()||'index.html');
   var css=document.createElement('style');
   css.textContent=
@@ -23,16 +24,38 @@
     +'stroke-linecap:round;stroke-linejoin:round}'
     +'.zscnav a.on{color:#c8102e}'
     +'html.theme-dark .zscnav a.on{color:#ff5c72}'
-    +'body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))!important}';
+    +'body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))!important}'
+    +'.zscsearch{margin-inline-start:auto;width:38px;height:38px;border-radius:50%;display:flex;'
+    +'align-items:center;justify-content:center;color:#8a8a90;text-decoration:none;flex:0 0 auto}'
+    +'.zscsearch svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;'
+    +'stroke-linecap:round;stroke-linejoin:round}'
+    +'html.theme-dark .zscsearch{color:#a9a9b0}'
+    +'.zscsearch.on{color:#c8102e}'
+    +'html.theme-dark .zscsearch.on{color:#ff5c72}';
   document.head.appendChild(css);
-  var bar=document.createElement('nav');
-  bar.className='zscnav';
-  bar.innerHTML=TABS.map(function(t){
-    var on=(here===t[0])||(here==='index.html'&&t[0]==='matches.html');
-    return '<a href="'+t[0]+'"'+(on?' class="on" aria-current="page"':'')+'>'
-      +'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+t[2]+'"/></svg>'
-      +'<span>'+t[1]+'</span></a>';
-  }).join('');
-  function add(){if(!document.body)return;document.body.appendChild(bar)}
+
+  function bar(){
+    var nav=document.createElement('nav');
+    nav.className='zscnav';
+    nav.innerHTML=TABS.map(function(t){
+      var on=(here===t[0])||(here==='index.html'&&t[0]==='matches.html');
+      return '<a href="'+t[0]+'"'+(on?' class="on" aria-current="page"':'')+'>'
+        +'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+t[2]+'"/></svg>'
+        +'<span>'+t[1]+'</span></a>';
+    }).join('');
+    document.body.appendChild(nav);
+  }
+  /* the header's search button: last child in a right-to-left flex row, so it lands on the left */
+  function searchBtn(){
+    var top=document.querySelector('.top');
+    if(!top||top.querySelector('.zscsearch'))return;
+    var a=document.createElement('a');
+    a.className='zscsearch'+(here==='search.html'?' on':'');
+    a.href='search.html';
+    a.setAttribute('aria-label','بحث');
+    a.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+SEARCH+'"/></svg>';
+    top.appendChild(a);
+  }
+  function add(){if(!document.body)return;bar();searchBtn()}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();
 })();
