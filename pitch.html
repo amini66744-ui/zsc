@@ -172,7 +172,7 @@ html.theme-dark .scline .kick{background:#3a1f24;color:#ffc2cb}
 </style>
 <script src="zsc-back.js?v=1"></script>
 <script src="zsc-net.js?v=1"></script>
-<script src="zsc-clock.js?v=15"></script>
+<script src="zsc-clock.js?v=16"></script>
 <script src="ls-live.js?v=4"></script>
 <script src="zsc-src.js?v=8"></script>
 <meta name="zsc-build" content="20261231131600">
@@ -1347,6 +1347,15 @@ function statsMerge(rows){
    is never read as the announcement, so nothing is shown until the source says the figure. */
 function parseAdded(doc){
   if(!doc)return 0;
+  /* the source prints its own extra-time block as "<countdown> / <announced>", so the figure
+     after the slash is the number the referee announced for this half */
+  try{
+    var el=doc.querySelector('[id^="extra-detail-time"]');
+    if(el){
+      var m0=String(el.textContent||'').replace(/\s+/g,' ').match(/\/\s*(\d{1,2})\b/);
+      if(m0)return Math.min(20,parseInt(m0[1],10)||0);
+    }
+  }catch(e){}
   var txt='';
   try{txt=(doc.body?doc.body.textContent:'')||''}catch(e){return 0}
   var m=txt.match(/(?:وقت\s+بدل\s+ضايع|وقت\s+بدل\s+ضائع|دقائق\s+إضافية|دقائق\s+اضافية)\s*[:：]?\s*(\d{1,2})/);
