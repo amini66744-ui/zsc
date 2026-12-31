@@ -1384,7 +1384,6 @@ function applyYssStats(tries){
   if(YSST.mid===S.mid&&Date.now()-YSST.at<4000)return Promise.resolve(!!Object.keys(S.stats||{}).length);
   /* a reader that starts refusing is given more room instead of being hammered: the gap
      doubles on every failed read up to half a minute and drops back as soon as one answers */
-  if(S.mid&&S.evGap&&Date.now()-(S.evTry||0)<0)return Promise.resolve(false);
   return get(J+'https://www.ysscores.com/ar/match/'+S.mid+'/x',true).then(function(h){
     S.evFails=0;S.evGap=6000;
     if(!h){
