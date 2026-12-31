@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T01:11:20+02:00",
+"updated": "2026-12-31T04:01:54",
 "source": "https://prod-public-api.livescore.com/v1/api/app/live/soccer/0?locale=ar&MD=1",
 "date_source": "https://prod-public-api.livescore.com/v1/api/app/date/soccer/YYYYMMDD/0?locale=ar&MD=1",
 "sids": [
@@ -15,7 +15,7 @@
 "swap": false,
 "confidence": 0.96,
 "ls_score": "1 - 3",
-"ls_eps": "90+5'"
+"ls_eps": "FT"
 },
 "5795587": {
 "eid": "1793692",
@@ -24,8 +24,8 @@
 "away": "بورنموث",
 "swap": false,
 "confidence": 1.0,
-"ls_score": "0 - 1",
-"ls_eps": "90+2'"
+"ls_score": "0 - 2",
+"ls_eps": "FT"
 },
 "5795589": {
 "eid": "1793698",
@@ -55,7 +55,7 @@
 "swap": false,
 "confidence": 0.76,
 "ls_score": "2 - 2",
-"ls_eps": "90+7'"
+"ls_eps": "FT"
 },
 "5795585": {
 "eid": "1793688",
@@ -64,8 +64,8 @@
 "away": "ليفربول",
 "swap": false,
 "confidence": 1.0,
-"ls_score": "2 - 1",
-"ls_eps": "HT"
+"ls_score": "2 - 5",
+"ls_eps": "FT"
 },
 "5795591": {
 "eid": "1793705",
@@ -74,8 +74,8 @@
 "away": "تشيلسي",
 "swap": false,
 "confidence": 0.96,
-"ls_score": "0 - 2",
-"ls_eps": "53'"
+"ls_score": "0 - 4",
+"ls_eps": "FT"
 },
 "5795600": {
 "eid": "1793699",
@@ -183,7 +183,8 @@
 "home": "بودو/غليمت",
 "away": "اتلتيكو مدريد",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882841": {
 "eid": "1882841",
@@ -191,7 +192,8 @@
 "home": "غلطة سراي",
 "away": "فيينورد روتيردام",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882784": {
 "eid": "1882784",
@@ -199,7 +201,8 @@
 "home": "أستون فيلا",
 "away": "بوروسيا دورتموند",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882749": {
 "eid": "1882749",
@@ -207,7 +210,8 @@
 "home": "إنتر ميلان",
 "away": "ليفربول",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882858": {
 "eid": "1882858",
@@ -215,7 +219,8 @@
 "home": "إيك أثينا",
 "away": "إيه إس روما",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882789": {
 "eid": "1882789",
@@ -223,7 +228,8 @@
 "home": "اف سي بورتو",
 "away": "سلافيا براغ",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882792": {
 "eid": "1882792",
@@ -231,7 +237,8 @@
 "home": "ريال مدريد",
 "away": "طلقة",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882855": {
 "eid": "1882855",
@@ -239,7 +246,8 @@
 "home": "شتوتجارت",
 "away": "برووج",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882814": {
 "eid": "1882814",
@@ -247,7 +255,8 @@
 "home": "نادي ليل",
 "away": "نادي سلوفان براتيسلافا",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882878": {
 "eid": "1882878",
@@ -255,7 +264,8 @@
 "home": "Sabah Masazir",
 "away": "نادي نابولي",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882834": {
 "eid": "1882834",
@@ -263,7 +273,8 @@
 "home": "فينيرباخه",
 "away": "فياريال",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882824": {
 "eid": "1882824",
@@ -271,7 +282,8 @@
 "home": "آر بي لايبزيغ",
 "away": "شاختار دونيتسك",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882875": {
 "eid": "1882875",
@@ -279,7 +291,8 @@
 "home": "الفايكنج FK",
 "away": "بي اس في ايندهوفن",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882870": {
 "eid": "1882870",
@@ -287,7 +300,8 @@
 "home": "راسينج كلوب دي لنس",
 "away": "مانشستر سيتي",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882797": {
 "eid": "1882797",
@@ -295,7 +309,8 @@
 "home": "ريال بيتيس بالومبي",
 "away": "أرسنال",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882778": {
 "eid": "1882778",
@@ -303,7 +318,8 @@
 "home": "سبورتنج لشبونة",
 "away": "برشلونة",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882859": {
 "eid": "1882859",
@@ -311,7 +327,8 @@
 "home": "كومو 1907",
 "away": "باريس سان جيرمان",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882790": {
 "eid": "1882790",
@@ -319,7 +336,8 @@
 "home": "مانشستر يونايتيد",
 "away": "نادي بايرن ميونيخ",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882759": {
 "eid": "1882759",
@@ -327,7 +345,8 @@
 "home": "أرسنال",
 "away": "Sabah Masazir",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882777": {
 "eid": "1882777",
@@ -335,7 +354,8 @@
 "home": "إيه إس روما",
 "away": "نادي ليل",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882767": {
 "eid": "1882767",
@@ -343,7 +363,8 @@
 "home": "اتلتيكو مدريد",
 "away": "فينيرباخه",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882739": {
 "eid": "1882739",
@@ -351,7 +372,8 @@
 "home": "باريس سان جيرمان",
 "away": "غلطة سراي",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882764": {
 "eid": "1882764",
@@ -359,7 +381,8 @@
 "home": "برشلونة",
 "away": "كومو 1907",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882798": {
 "eid": "1882798",
@@ -367,7 +390,8 @@
 "home": "برووج",
 "away": "بودو/غليمت",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882773": {
 "eid": "1882773",
@@ -375,7 +399,8 @@
 "home": "بوروسيا دورتموند",
 "away": "إيك أثينا",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882806": {
 "eid": "1882806",
@@ -383,7 +408,8 @@
 "home": "بي اس في ايندهوفن",
 "away": "شتوتجارت",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882844": {
 "eid": "1882844",
@@ -391,7 +417,8 @@
 "home": "سلافيا براغ",
 "away": "أستون فيلا",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882836": {
 "eid": "1882836",
@@ -399,7 +426,8 @@
 "home": "شاختار دونيتسك",
 "away": "ريال مدريد",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882856": {
 "eid": "1882856",
@@ -407,7 +435,8 @@
 "home": "طلقة",
 "away": "اف سي بورتو",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882829": {
 "eid": "1882829",
@@ -415,7 +444,8 @@
 "home": "فياريال",
 "away": "مانشستر يونايتيد",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882809": {
 "eid": "1882809",
@@ -423,7 +453,8 @@
 "home": "فيينورد روتيردام",
 "away": "آر بي لايبزيغ",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882751": {
 "eid": "1882751",
@@ -431,7 +462,8 @@
 "home": "ليفربول",
 "away": "راسينج كلوب دي لنس",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882757": {
 "eid": "1882757",
@@ -439,7 +471,8 @@
 "home": "مانشستر سيتي",
 "away": "سبورتنج لشبونة",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882738": {
 "eid": "1882738",
@@ -447,7 +480,8 @@
 "home": "نادي بايرن ميونيخ",
 "away": "ريال بيتيس بالومبي",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882845": {
 "eid": "1882845",
@@ -455,7 +489,8 @@
 "home": "نادي سلوفان براتيسلافا",
 "away": "إنتر ميلان",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "1882822": {
 "eid": "1882822",
@@ -463,7 +498,8 @@
 "home": "نادي نابولي",
 "away": "الفايكنج FK",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "6106250": {
 "eid": "1882749",
@@ -471,7 +507,8 @@
 "home": "إنتر ميلان",
 "away": "ليفربول",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "6106283": {
 "eid": "1882784",
@@ -479,7 +516,8 @@
 "home": "أستون فيلا",
 "away": "دورتموند",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "6106298": {
 "eid": "1882797",
@@ -487,7 +525,8 @@
 "home": "ريال بيتيس",
 "away": "أرسنال",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "6106390": {
 "eid": "1882844",
@@ -495,7 +534,8 @@
 "home": "سلافيا براغ",
 "away": "أستون فيلا",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_eps": "NS"
 },
 "6106255": {
 "eid": "1882757",
@@ -503,7 +543,8 @@
 "home": "مان سيتي",
 "away": "سبورتينغ لشبونة",
 "swap": false,
-"confidence": 0.5
+"confidence": 0.5,
+"ls_eps": "NS"
 },
 "1882860": {
 "eid": "1882860",
@@ -511,7 +552,9 @@
 "home": "إيك أثينا",
 "away": "طلقة",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
 },
 "1882801": {
 "eid": "1882801",
@@ -519,7 +562,9 @@
 "home": "برووج",
 "away": "أستون فيلا",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 3",
+"ls_eps": "FT"
 },
 "1882785": {
 "eid": "1882785",
@@ -527,7 +572,9 @@
 "home": "اف سي بورتو",
 "away": "مانشستر سيتي",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 2",
+"ls_eps": "FT"
 },
 "1882771": {
 "eid": "1882771",
@@ -535,7 +582,9 @@
 "home": "بوروسيا دورتموند",
 "away": "فياريال",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 2",
+"ls_eps": "FT"
 },
 "1882742": {
 "eid": "1882742",
@@ -543,7 +592,9 @@
 "home": "ريال مدريد",
 "away": "إنتر ميلان",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
 },
 "1882813": {
 "eid": "1882813",
@@ -551,7 +602,9 @@
 "home": "نادي ليل",
 "away": "ريال بيتيس بالومبي",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 3",
+"ls_eps": "FT"
 },
 "1882763": {
 "eid": "1882763",
@@ -559,7 +612,9 @@
 "home": "برشلونة",
 "away": "فيينورد روتيردام",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "5 - 1",
+"ls_eps": "FT"
 },
 "1882857": {
 "eid": "1882857",
@@ -567,7 +622,9 @@
 "home": "شتوتجارت",
 "away": "الفايكنج FK",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 1",
+"ls_eps": "FT"
 },
 "1882743": {
 "eid": "1882743",
@@ -575,7 +632,9 @@
 "home": "باريس سان جيرمان",
 "away": "نادي سلوفان براتيسلافا",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "6 - 1",
+"ls_eps": "FT"
 },
 "1882779": {
 "eid": "1882779",
@@ -583,7 +642,9 @@
 "home": "سبورتنج لشبونة",
 "away": "غلطة سراي",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 1",
+"ls_eps": "FT"
 },
 "1882748": {
 "eid": "1882748",
@@ -591,7 +652,9 @@
 "home": "ليفربول",
 "away": "اتلتيكو مدريد",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
 },
 "1882820": {
 "eid": "1882820",
@@ -599,7 +662,9 @@
 "home": "نادي نابولي",
 "away": "أرسنال",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 1",
+"ls_eps": "FT"
 },
 "1882805": {
 "eid": "1882805",
@@ -607,7 +672,9 @@
 "home": "بي اس في ايندهوفن",
 "away": "شاختار دونيتسك",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
 },
 "1882833": {
 "eid": "1882833",
@@ -615,7 +682,9 @@
 "home": "فينيرباخه",
 "away": "إيه إس روما",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
 },
 "1882869": {
 "eid": "1882869",
@@ -623,7 +692,9 @@
 "home": "سلافيا براغ",
 "away": "راسينج كلوب دي لنس",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 3",
+"ls_eps": "FT"
 },
 "1882861": {
 "eid": "1882861",
@@ -631,7 +702,9 @@
 "home": "كومو 1907",
 "away": "آر بي لايبزيغ",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "4 - 1",
+"ls_eps": "FT"
 },
 "1882794": {
 "eid": "1882794",
@@ -639,7 +712,9 @@
 "home": "مانشستر يونايتيد",
 "away": "Sabah Masazir",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "4 - 0",
+"ls_eps": "FT"
 },
 "1882740": {
 "eid": "1882740",
@@ -647,7 +722,9 @@
 "home": "نادي بايرن ميونيخ",
 "away": "بودو/غليمت",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "5 - 0",
+"ls_eps": "FT"
 },
 "1882879": {
 "eid": "1882879",
@@ -655,7 +732,9 @@
 "home": "Sabah Masazir",
 "away": "سلافيا براغ",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
 },
 "1882863": {
 "eid": "1882863",
@@ -663,7 +742,9 @@
 "home": "راسينج كلوب دي لنس",
 "away": "سبورتنج لشبونة",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 2",
+"ls_eps": "FT"
 },
 "1882825": {
 "eid": "1882825",
@@ -671,7 +752,9 @@
 "home": "آر بي لايبزيغ",
 "away": "بي اس في ايندهوفن",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
 },
 "1882760": {
 "eid": "1882760",
@@ -679,7 +762,9 @@
 "home": "أرسنال",
 "away": "نادي ليل",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 0",
+"ls_eps": "FT"
 },
 "1882752": {
 "eid": "1882752",
@@ -687,7 +772,9 @@
 "home": "إنتر ميلان",
 "away": "برووج",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 4",
+"ls_eps": "FT"
 },
 "1882765": {
 "eid": "1882765",
@@ -695,7 +782,9 @@
 "home": "اتلتيكو مدريد",
 "away": "مانشستر يونايتيد",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
 },
 "1882874": {
 "eid": "1882874",
@@ -703,7 +792,9 @@
 "home": "الفايكنج FK",
 "away": "نادي بايرن ميونيخ",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 3",
+"ls_eps": "FT"
 },
 "1882842": {
 "eid": "1882842",
@@ -711,7 +802,9 @@
 "home": "غلطة سراي",
 "away": "برشلونة",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 4",
+"ls_eps": "FT"
 },
 "1882830": {
 "eid": "1882830",
@@ -719,7 +812,9 @@
 "home": "فياريال",
 "away": "نادي نابولي",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 1",
+"ls_eps": "FT"
 },
 "1882862": {
 "eid": "1882862",
@@ -727,7 +822,9 @@
 "home": "طلقة",
 "away": "ليفربول",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 6",
+"ls_eps": "FT"
 },
 "1882811": {
 "eid": "1882811",
@@ -735,7 +832,9 @@
 "home": "فيينورد روتيردام",
 "away": "كومو 1907",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 2",
+"ls_eps": "FT"
 },
 "1882783": {
 "eid": "1882783",
@@ -743,7 +842,9 @@
 "home": "أستون فيلا",
 "away": "فينيرباخه",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "6 - 0",
+"ls_eps": "FT"
 },
 "1882774": {
 "eid": "1882774",
@@ -751,7 +852,9 @@
 "home": "إيه إس روما",
 "away": "ريال مدريد",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 4",
+"ls_eps": "FT"
 },
 "1882817": {
 "eid": "1882817",
@@ -759,7 +862,9 @@
 "home": "بودو/غليمت",
 "away": "بوروسيا دورتموند",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
 },
 "1882796": {
 "eid": "1882796",
@@ -767,7 +872,9 @@
 "home": "ريال بيتيس بالومبي",
 "away": "اف سي بورتو",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 2",
+"ls_eps": "FT"
 },
 "1882840": {
 "eid": "1882840",
@@ -775,7 +882,9 @@
 "home": "شاختار دونيتسك",
 "away": "إيك أثينا",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 1",
+"ls_eps": "FT"
 },
 "1882755": {
 "eid": "1882755",
@@ -783,7 +892,9 @@
 "home": "مانشستر سيتي",
 "away": "باريس سان جيرمان",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 4",
+"ls_eps": "FT"
 },
 "1882851": {
 "eid": "1882851",
@@ -791,7 +902,9 @@
 "home": "نادي سلوفان براتيسلافا",
 "away": "شتوتجارت",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 3",
+"ls_eps": "FT"
 },
 "1882871": {
 "eid": "1882871",
@@ -799,7 +912,9 @@
 "home": "Sabah Masazir",
 "away": "بوروسيا دورتموند",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 2",
+"ls_eps": "FT"
 },
 "1882835": {
 "eid": "1882835",
@@ -807,7 +922,9 @@
 "home": "فينيرباخه",
 "away": "سلافيا براغ",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 2",
+"ls_eps": "FT"
 },
 "1882772": {
 "eid": "1882772",
@@ -815,7 +932,9 @@
 "home": "إيه إس روما",
 "away": "نادي سلوفان براتيسلافا",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "4 - 0",
+"ls_eps": "FT"
 },
 "1882787": {
 "eid": "1882787",
@@ -823,7 +942,9 @@
 "home": "اف سي بورتو",
 "away": "بي اس في ايندهوفن",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 1",
+"ls_eps": "FT"
 },
 "1882807": {
 "eid": "1882807",
@@ -831,7 +952,9 @@
 "home": "باريس سان جيرمان",
 "away": "برشلونة",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "4 - 2",
+"ls_eps": "FT"
 },
 "1882852": {
 "eid": "1882852",
@@ -839,7 +962,9 @@
 "home": "شتوتجارت",
 "away": "اتلتيكو مدريد",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
 },
 "1882746": {
 "eid": "1882746",
@@ -847,7 +972,9 @@
 "home": "ليفربول",
 "away": "فياريال",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "4 - 3",
+"ls_eps": "FT"
 },
 "1882776": {
 "eid": "1882776",
@@ -855,7 +982,9 @@
 "home": "مانشستر سيتي",
 "away": "إيك أثينا",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "5 - 1",
+"ls_eps": "FT"
 },
 "1882823": {
 "eid": "1882823",
@@ -863,7 +992,9 @@
 "home": "نادي نابولي",
 "away": "بودو/غليمت",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "4 - 3",
+"ls_eps": "FT"
 },
 "1882866": {
 "eid": "1882866",
@@ -871,7 +1002,9 @@
 "home": "كومو 1907",
 "away": "مانشستر يونايتيد",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "4 - 1",
+"ls_eps": "FT"
 },
 "1882812": {
 "eid": "1882812",
@@ -879,7 +1012,9 @@
 "home": "نادي ليل",
 "away": "غلطة سراي",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 4",
+"ls_eps": "FT"
 },
 "1882786": {
 "eid": "1882786",
@@ -887,7 +1022,9 @@
 "home": "أستون فيلا",
 "away": "الفايكنج FK",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 1",
+"ls_eps": "FT"
 },
 "1882750": {
 "eid": "1882750",
@@ -895,7 +1032,9 @@
 "home": "إنتر ميلان",
 "away": "شاختار دونيتسك",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
 },
 "1882799": {
 "eid": "1882799",
@@ -903,7 +1042,9 @@
 "home": "برووج",
 "away": "راسينج كلوب دي لنس",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 0",
+"ls_eps": "FT"
 },
 "1882800": {
 "eid": "1882800",
@@ -911,7 +1052,9 @@
 "home": "ريال بيتيس بالومبي",
 "away": "فيينورد روتيردام",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
 },
 "1882744": {
 "eid": "1882744",
@@ -919,7 +1062,9 @@
 "home": "ريال مدريد",
 "away": "آر بي لايبزيغ",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "4 - 1",
+"ls_eps": "FT"
 },
 "1882781": {
 "eid": "1882781",
@@ -927,7 +1072,9 @@
 "home": "سبورتنج لشبونة",
 "away": "طلقة",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 3",
+"ls_eps": "FT"
 },
 "1882737": {
 "eid": "1882737",
@@ -935,7 +1082,9 @@
 "home": "نادي بايرن ميونيخ",
 "away": "أرسنال",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 2",
+"ls_eps": "FT"
 },
 "1882837": {
 "eid": "1882837",
@@ -943,7 +1092,9 @@
 "home": "شاختار دونيتسك",
 "away": "سبورتنج لشبونة",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 1",
+"ls_eps": "FT"
 },
 "1882843": {
 "eid": "1882843",
@@ -951,7 +1102,9 @@
 "home": "غلطة سراي",
 "away": "شتوتجارت",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
 },
 "1882766": {
 "eid": "1882766",
@@ -959,7 +1112,9 @@
 "home": "اتلتيكو مدريد",
 "away": "نادي بايرن ميونيخ",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 2",
+"ls_eps": "FT"
 },
 "1882762": {
 "eid": "1882762",
@@ -967,7 +1122,9 @@
 "home": "برشلونة",
 "away": "أستون فيلا",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 0",
+"ls_eps": "FT"
 },
 "1882818": {
 "eid": "1882818",
@@ -975,7 +1132,9 @@
 "home": "بودو/غليمت",
 "away": "نادي ليل",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 0",
+"ls_eps": "FT"
 },
 "1882865": {
 "eid": "1882865",
@@ -983,7 +1142,9 @@
 "home": "طلقة",
 "away": "نادي سلوفان براتيسلافا",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "4 - 0",
+"ls_eps": "FT"
 },
 "1882827": {
 "eid": "1882827",
@@ -991,7 +1152,9 @@
 "home": "فياريال",
 "away": "باريس سان جيرمان",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 6",
+"ls_eps": "FT"
 },
 "1882808": {
 "eid": "1882808",
@@ -999,7 +1162,9 @@
 "home": "فيينورد روتيردام",
 "away": "إنتر ميلان",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 3",
+"ls_eps": "FT"
 },
 "1882793": {
 "eid": "1882793",
@@ -1007,7 +1172,9 @@
 "home": "مانشستر يونايتيد",
 "away": "إيه إس روما",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 2",
+"ls_eps": "FT"
 },
 "1882853": {
 "eid": "1882853",
@@ -1015,7 +1182,9 @@
 "home": "إيك أثينا",
 "away": "ريال مدريد",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 3",
+"ls_eps": "FT"
 },
 "1882832": {
 "eid": "1882832",
@@ -1023,7 +1192,9 @@
 "home": "فينيرباخه",
 "away": "ليفربول",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 2",
+"ls_eps": "FT"
 },
 "1882826": {
 "eid": "1882826",
@@ -1031,7 +1202,9 @@
 "home": "آر بي لايبزيغ",
 "away": "مانشستر سيتي",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 3",
+"ls_eps": "FT"
 },
 "1882788": {
 "eid": "1882788",
@@ -1039,7 +1212,9 @@
 "home": "اف سي بورتو",
 "away": "نادي نابولي",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "4 - 1",
+"ls_eps": "FT"
 },
 "1882876": {
 "eid": "1882876",
@@ -1047,7 +1222,9 @@
 "home": "الفايكنج FK",
 "away": "Sabah Masazir",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "4 - 1",
+"ls_eps": "FT"
 },
 "1882769": {
 "eid": "1882769",
@@ -1055,7 +1232,9 @@
 "home": "بوروسيا دورتموند",
 "away": "ريال بيتيس بالومبي",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
 },
 "1882804": {
 "eid": "1882804",
@@ -1063,7 +1242,9 @@
 "home": "بي اس في ايندهوفن",
 "away": "برووج",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 2",
+"ls_eps": "FT"
 },
 "1882873": {
 "eid": "1882873",
@@ -1071,7 +1252,9 @@
 "home": "راسينج كلوب دي لنس",
 "away": "كومو 1907",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 9",
+"ls_eps": "FT"
 },
 "1882846": {
 "eid": "1882846",
@@ -1079,7 +1262,9 @@
 "home": "سلافيا براغ",
 "away": "أرسنال",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 2",
+"ls_eps": "FT"
 },
 "1882819": {
 "eid": "1882819",
@@ -1087,7 +1272,9 @@
 "home": "بودو/غليمت",
 "away": "طلقة",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
 },
 "1882839": {
 "eid": "1882839",
@@ -1095,7 +1282,9 @@
 "home": "غلطة سراي",
 "away": "أستون فيلا",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
 },
 "1882828": {
 "eid": "1882828",
@@ -1103,7 +1292,9 @@
 "home": "آر بي لايبزيغ",
 "away": "راسينج كلوب دي لنس",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 1",
+"ls_eps": "FT"
 },
 "1882758": {
 "eid": "1882758",
@@ -1111,7 +1302,9 @@
 "home": "أرسنال",
 "away": "بوروسيا دورتموند",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
 },
 "1882747": {
 "eid": "1882747",
@@ -1119,7 +1312,9 @@
 "home": "ريال مدريد",
 "away": "بي اس في ايندهوفن",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "5 - 1",
+"ls_eps": "FT"
 },
 "1882816": {
 "eid": "1882816",
@@ -1127,7 +1322,9 @@
 "home": "فيينورد روتيردام",
 "away": "اف سي بورتو",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 1",
+"ls_eps": "FT"
 },
 "1882868": {
 "eid": "1882868",
@@ -1135,7 +1332,9 @@
 "home": "كومو 1907",
 "away": "إيك أثينا",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
 },
 "1882756": {
 "eid": "1882756",
@@ -1143,7 +1342,9 @@
 "home": "مانشستر سيتي",
 "away": "نادي نابولي",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 2",
+"ls_eps": "FT"
 },
 "1882847": {
 "eid": "1882847",
@@ -1151,7 +1352,9 @@
 "home": "نادي سلوفان براتيسلافا",
 "away": "ريال بيتيس بالومبي",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 2",
+"ls_eps": "FT"
 },
 "1882877": {
 "eid": "1882877",
@@ -1159,7 +1362,9 @@
 "home": "Sabah Masazir",
 "away": "برشلونة",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 4",
+"ls_eps": "FT"
 },
 "1882848": {
 "eid": "1882848",
@@ -1167,7 +1372,9 @@
 "home": "سلافيا براغ",
 "away": "فياريال",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 1",
+"ls_eps": "FT"
 },
 "1882753": {
 "eid": "1882753",
@@ -1175,7 +1382,9 @@
 "home": "إنتر ميلان",
 "away": "شتوتجارت",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
 },
 "1882770": {
 "eid": "1882770",
@@ -1183,7 +1392,9 @@
 "home": "اتلتيكو مدريد",
 "away": "الفايكنج FK",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
 },
 "1882736": {
 "eid": "1882736",
@@ -1191,7 +1402,9 @@
 "home": "باريس سان جيرمان",
 "away": "إيه إس روما",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 2",
+"ls_eps": "FT"
 },
 "1882795": {
 "eid": "1882795",
@@ -1199,7 +1412,9 @@
 "home": "برووج",
 "away": "ليفربول",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 3",
+"ls_eps": "FT"
 },
 "1882780": {
 "eid": "1882780",
@@ -1207,7 +1422,9 @@
 "home": "سبورتنج لشبونة",
 "away": "مانشستر يونايتيد",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 2",
+"ls_eps": "FT"
 },
 "1882838": {
 "eid": "1882838",
@@ -1215,7 +1432,9 @@
 "home": "شاختار دونيتسك",
 "away": "فينيرباخه",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 1",
+"ls_eps": "FT"
 },
 "1882810": {
 "eid": "1882810",
@@ -1223,7 +1442,9 @@
 "home": "نادي ليل",
 "away": "نادي بايرن ميونيخ",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
 },
 "1882867": {
 "eid": "1882867",
@@ -1231,7 +1452,9 @@
 "home": "الفايكنج FK",
 "away": "فيينورد روتيردام",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 2",
+"ls_eps": "FT"
 },
 "1882831": {
 "eid": "1882831",
@@ -1239,7 +1462,9 @@
 "home": "فياريال",
 "away": "Sabah Masazir",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "4 - 2",
+"ls_eps": "FT"
 },
 "1882782": {
 "eid": "1882782",
@@ -1247,7 +1472,9 @@
 "home": "أستون فيلا",
 "away": "باريس سان جيرمان",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
 },
 "1882854": {
 "eid": "1882854",
@@ -1255,7 +1482,9 @@
 "home": "إيك أثينا",
 "away": "غلطة سراي",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 3",
+"ls_eps": "FT"
 },
 "1882775": {
 "eid": "1882775",
@@ -1263,7 +1492,9 @@
 "home": "إيه إس روما",
 "away": "سبورتنج لشبونة",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 0",
+"ls_eps": "FT"
 },
 "1882761": {
 "eid": "1882761",
@@ -1271,7 +1502,9 @@
 "home": "برشلونة",
 "away": "مانشستر سيتي",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
 },
 "1882791": {
 "eid": "1882791",
@@ -1279,7 +1512,9 @@
 "home": "مانشستر يونايتيد",
 "away": "آر بي لايبزيغ",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
 },
 "1882741": {
 "eid": "1882741",
@@ -1287,7 +1522,9 @@
 "home": "نادي بايرن ميونيخ",
 "away": "سلافيا براغ",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "3 - 5",
+"ls_eps": "FT"
 },
 "1882821": {
 "eid": "1882821",
@@ -1295,7 +1532,9 @@
 "home": "نادي نابولي",
 "away": "برووج",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
 },
 "1882802": {
 "eid": "1882802",
@@ -1303,7 +1542,9 @@
 "home": "ريال بيتيس بالومبي",
 "away": "كومو 1907",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 0",
+"ls_eps": "FT"
 },
 "1882849": {
 "eid": "1882849",
@@ -1311,7 +1552,9 @@
 "home": "نادي سلوفان براتيسلافا",
 "away": "شاختار دونيتسك",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 3",
+"ls_eps": "FT"
 },
 "1882754": {
 "eid": "1882754",
@@ -1319,7 +1562,9 @@
 "home": "أرسنال",
 "away": "ريال مدريد",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 4",
+"ls_eps": "FT"
 },
 "1882768": {
 "eid": "1882768",
@@ -1327,7 +1572,9 @@
 "home": "بوروسيا دورتموند",
 "away": "إنتر ميلان",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
 },
 "1882803": {
 "eid": "1882803",
@@ -1335,7 +1582,9 @@
 "home": "بي اس في ايندهوفن",
 "away": "اتلتيكو مدريد",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
 },
 "1882872": {
 "eid": "1882872",
@@ -1343,7 +1592,9 @@
 "home": "راسينج كلوب دي لنس",
 "away": "بودو/غليمت",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "4 - 0",
+"ls_eps": "FT"
 },
 "1882850": {
 "eid": "1882850",
@@ -1351,7 +1602,9 @@
 "home": "شتوتجارت",
 "away": "نادي ليل",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "0 - 1",
+"ls_eps": "FT"
 },
 "1882864": {
 "eid": "1882864",
@@ -1359,7 +1612,9 @@
 "home": "طلقة",
 "away": "فينيرباخه",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "2 - 2",
+"ls_eps": "FT"
 },
 "1882745": {
 "eid": "1882745",
@@ -1367,7 +1622,9 @@
 "home": "ليفربول",
 "away": "اف سي بورتو",
 "swap": false,
-"confidence": 1.0
+"confidence": 1.0,
+"ls_score": "1 - 2",
+"ls_eps": "FT"
 }
 },
 "unmatched": [
