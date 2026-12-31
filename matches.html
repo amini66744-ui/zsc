@@ -195,6 +195,12 @@ html.theme-dark .rank:not(.r1){color:#ffd7de}
 html:not(.theme-dark) thead th{background:#a80f28}
 html.theme-dark thead th{background:#b8122f}
 </style>
+<style>
+/* a team name stays on one line: a long one is cut with an ellipsis, so it can never wrap,
+   push its card taller than the one beside it, or spill past the card's border */
+.mc .csd .cnm{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.side .nm{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block;max-height:none;min-width:0}
+</style>
 </head>
 <body>
 <div class="top"></div>
