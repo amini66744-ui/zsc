@@ -217,8 +217,12 @@ function fixtures(){
      fallback for the feed, so a round the feed had not reached yet rendered short. */
   var base=[];
   if(D){(D.upcoming||[]).forEach(function(m){base.push(m)});(D.finished||[]).forEach(function(m){base.push(m)})}
-  if(CLF&&CLF.length)CLF.forEach(function(m){base.push(m)});
-  MT.forEach(function(m){base.push(m)});
+  /* the Champions League list is the source's own league stage, whole; the live feed also
+     carries European ties the feed files under this competition, and those are not the
+     Champions League, so they stay off this page */
+  if(K==='cl'&&CLF&&CLF.length){CLF.forEach(function(m){base.push(m)})}
+  else{MT.forEach(function(m){base.push(m)})}
+  if(K!=='cl'&&CLF&&CLF.length)CLF.forEach(function(m){base.push(m)});
   MT=dedupeList(base);
   MT.forEach(function(m){
     var p=String(m.date||'').split('-');if(p.length!==3)return;
