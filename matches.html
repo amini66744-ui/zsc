@@ -154,6 +154,7 @@ html.theme-dark .mc .csd .mono{background:#3a1f24;color:#ffc2cb}
        border-radius:999px;padding:6px 11px;text-decoration:none;color:var(--ink,#1a1a1a);
        font:700 11.5px ZSC,system-ui,sans-serif;white-space:nowrap}
 .hchip img{width:20px;height:20px;object-fit:contain;display:block;flex:0 0 auto}
+.hchip img.onDark{background:#141416;border-radius:50%;padding:2px;box-sizing:border-box}
 .hchip.on{background:var(--red);border-color:var(--red);color:#fff}
 html.theme-dark .hchip{background:var(--card,#1b1b1d);border-color:var(--stroke,#2c2c30);color:var(--text,#f2f2f3)}
 html.theme-dark .hchip.on{background:var(--red-bg,#a3122a);border-color:var(--red-bg,#a3122a);color:#fff}
@@ -1062,6 +1063,10 @@ if(window.ZSC_SRC)ZSC_SRC.onUpdate(function(){paintLive()});
 (function(){
   var HUB=[['team.html?t=%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83','الفريق والتشكيلة','']];
   var ORDER=['lge','cup','acl','conf','epl','seriea','laliga','cl','lc','super'];
+  /* the Champions League mark is white on nothing, so it sits on a dark disc like it does in the
+     competition header; every other chip uses the crest the source publishes */
+  var SRC={cl:'data/comp_logos/9482748787.png'};
+  var DARK={cl:1};
   function draw(){
     var z=window.ZCOMPS||{},box=document.getElementById('hub');
     if(!box)return;
@@ -1069,7 +1074,8 @@ if(window.ZSC_SRC)ZSC_SRC.onUpdate(function(){paintLive()});
     HUB.forEach(function(x){h+='<a class="hchip" href="'+x[0]+'">'+x[1]+'</a>'});
     ORDER.forEach(function(k){
       var c=z[k];if(!c||!c.n)return;
-      h+='<a class="hchip" href="comp.html?k='+k+'">'+(c.c?'<img src="'+c.c+'" alt="" onerror="this.remove()">':'')+c.n+'</a>';
+      var src=SRC[k]||c.c||'';
+      h+='<a class="hchip" href="comp.html?k='+k+'">'+(src?'<img class="'+(DARK[k]?'onDark':'')+'" src="'+src+'" alt="" onerror="this.remove()">':'')+c.n+'</a>';
     });
     box.innerHTML=h;
   }
