@@ -1100,14 +1100,15 @@ if(window.ZSC_SRC)ZSC_SRC.onUpdate(function(){paintLive()});
 /* the home entries: the team, the competitions with their scorers, and the news */
 (function(){
   var HUB=[['team.html?t=%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83','الفريق والتشكيلة','']];
-  var ORDER=['lge','cup','acl','conf','epl','seriea','laliga','cl','lc','super'];
+  var ORDER=['lge','cup','acl','conf','epl','seriea','laliga','cl','lc','super','saudi'];
   /* the Champions League mark is white on nothing, so it sits on a dark disc like it does in the
      competition header; every other chip uses the crest the source publishes */
   var SRC={lge:'data/comp_logos/lge-white.png',cup:'data/comp_logos/cup.png',
            lc:'data/comp_logos/lc.png',acl:'data/comp_logos/acl.png',
            conf:'data/comp_logos/conf.png',super:'data/comp_logos/super.png',
            epl:'data/comp_logos/epl.png',seriea:'data/comp_logos/seriea.png',
-           laliga:'data/comp_logos/laliga.png',cl:'data/comp_logos/9482748787.png'};
+           laliga:'data/comp_logos/laliga.png',cl:'data/comp_logos/9482748787.png',
+           saudi:'data/comp_logos/saudi.png'};
   var DARK={cl:1};var TILE={lge:1,cup:1};var LITE={acl:1,conf:1};
   function draw(){
     var z=window.ZCOMPS||{},box=document.getElementById('hub');
