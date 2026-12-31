@@ -120,7 +120,7 @@ function goBack(){
   if(window.ZSC_GO_BACK){window.ZSC_GO_BACK();return}
 try{if(window.ZSC_BACK){window.ZSC_BACK();return}}catch(e){}try{if(history.length>1){history.back();return}}catch(e){}location.href='matches.html'}
 function shareT(){var n=T||'',u=location.href;if(navigator.share){try{navigator.share({title:n,text:n,url:u});return}catch(e){}}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u);}}
-var SIL="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23efe3e6'/%3E%3Ccircle cx='20' cy='15' r='6.5' fill='%23c9b3b8'/%3E%3Cpath d='M6 40c1.5-8 7-12 14-12s12.5 4 14 12z' fill='%23c9b3b8'/%3E%3C/svg%3E";
+var SIL="data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Ccircle cx=%2720%27 cy=%2720%27 r=%2720%27 fill=%27%23efe3e6%27/%3E%3Ccircle cx=%2720%27 cy=%2715%27 r=%276.5%27 fill=%27%23c9b3b8%27/%3E%3Cpath d=%27M6 40c1.5-8 7-12 14-12s12.5 4 14 12z%27 fill=%27%23c9b3b8%27/%3E%3C/svg%3E";
 var T=q('t'),CR=q('cr'),D=null,CUR=q('tab')||'m',SUB='next';
 /* a raw source id must never be printed as a club name: if the link carried only an id we
    show the crest and no name until the stored file gives us a real one */
