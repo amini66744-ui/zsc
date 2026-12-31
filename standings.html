@@ -170,7 +170,10 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return
    short cache key so it is never a day old */
 var LS=null,LSBUSY=false,PH={};
 function phKey(x){return String(x||'').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^\w\u0600-\u06FF ]/g,' ').replace(/\s+/g,' ').trim()}
-function photoOf(n){return PH[phKey(n)]||''}
+function photoOf(n){var k=phKey(n),u=PH[k]||'';if(!u){/* the source writes a player's name in its own order (دوفيكاس، أناستاسيوس) while the store
+   may key him on the family name alone, so the family name is tried before giving up */
+var t=String(k||'').split(/[\s،,]+/).filter(Boolean);if(t.length){u=PH[t[t.length-1]]||PH[t[0]]||''}}
+return u}
 /* the table and the scorers come from livescore in the page itself, re-read on every open of
    the tab and on the refresh interval; the stored file is only the fallback for a failed read */
 function lsFile(){
