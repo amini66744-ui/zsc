@@ -75,9 +75,65 @@ body{padding-top:env(safe-area-inset-top,0px)}
 try{if(location.protocol==='file:'&&navigator.onLine){location.replace('https://amini66744-ui.github.io/zsc/news.html');}}catch(e){}
 var MON={'Jan':'يناير','Feb':'فبراير','Mar':'مارس','Apr':'أبريل','May':'مايو','Jun':'يونيو','Jul':'يوليو','Aug':'أغسطس','Sep':'سبتمبر','Oct':'أكتوبر','Nov':'نوفمبر','Dec':'ديسمبر'};
 var FEED='https://news.google.com/rss/search?q=%D9%86%D8%A7%D8%AF%D9%8A+%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83&hl=ar&gl=EG&ceid=EG:ar';
-function load(){
+/* The page refreshes itself while it is open: the list is re-read every few minutes, and the
+   «آخر تحديث» line plus each card's age are recomputed every half minute so nothing on screen
+   looks frozen. Both timers stop when the page is hidden and the list is re-read as soon as it
+   comes back, so a phone left in a pocket costs nothing. */
+var REFRESH_MS=180000, TICK_MS=30000;
+var lastLoad=0, sig='', refreshTimer=null, tickTimer=null, busy=false;
+
+function two(n){return (n<10?'0':'')+n}
+function clock(d){var h=d.getHours(),ap=h<12?'ص':'م',hh=h%12;if(hh===0)hh=12;return hh+':'+two(d.getMinutes())+' '+ap}
+function age(ts){
+  if(!ts)return '';
+  var mins=Math.floor((Date.now()-ts)/60000);
+  if(mins<1)return 'دلوقتي';
+  if(mins<60)return 'من '+mins+' دقيقة';
+  var hrs=Math.floor(mins/60);
+  if(hrs<24)return 'من '+hrs+' ساعة';
+  var days=Math.floor(hrs/24);
+  if(days===1)return 'امبارح';
+  if(days<7)return 'من '+days+' أيام';
+  return '';
+}
+function subLine(){
+  var n=(window.ITEMS||[]).length, s='';
+  if(n)s+=n+' خبر · ';
+  s+=(lastLoad?('آخر تحديث '+clock(new Date(lastLoad))):'بيجيب الأخبار…');
+  if(lastLoad&&(Date.now()-lastLoad)>REFRESH_MS*2)s+=' · ';
+  var el=document.getElementById('sub');
+  if(el)el.textContent=s;
+}
+function tick(){
+  subLine();
+  var cards=document.querySelectorAll('#out .d[data-ts]');
+  for(var i=0;i<cards.length;i++){
+    var t=+cards[i].getAttribute('data-ts');
+    var a=age(t);
+    var txt=a||cards[i].getAttribute('data-date')||'';
+    if(cards[i].textContent!==txt)cards[i].textContent=txt;
+  }
+}
+function render(items){
+  var h='';
+  items.forEach(function(x,i){
+    var parts=x.t.split(' - ');
+    var src=(parts.length>1?parts.pop():'').trim();
+    var title=parts.join(' - ');
+    h+='<div class="card" onclick="open_('+i+')"><div class="src">'+src+'</div><div class="t">'+title+'</div>'
+      +((x.ts||x.d)?('<div class="d"'+(x.ts?(' data-ts="'+x.ts+'"'):'')+' data-date="'+(x.d||'')+'">'+(age(x.ts)||x.d||'')+'</div>'):'')
+      +'</div>';
+  });
   var out=document.getElementById('out');
-  fetch('https://r.jina.ai/'+FEED).then(function(r){return r.text()}).then(function(txt){
+  var keep=out.scrollTop;
+  out.innerHTML=h;
+  out.scrollTop=keep;
+}
+function load(silent){
+  if(busy)return; busy=true;
+  var out=document.getElementById('out');
+  if(!silent&&!window.ITEMS)out.innerHTML='<div class="msg">جاري التحميل…</div>';
+  fetch('https://r.jina.ai/'+FEED,{cache:'no-store'}).then(function(r){return r.text()}).then(function(txt){
     var lines=txt.split('\n'),items=[],cur=null;
     lines.forEach(function(l){
       var m=l.match(/^###\s*\[(.+?)\]\((.+?)\)\s*$/);
@@ -85,7 +141,6 @@ function load(){
       if(cur&&!cur.d){ var d=l.match(/(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4})/); if(d){var pp=d[1].split(/\s+/);cur.d=pp[0]+' '+(MON[pp[1]]||pp[1])+' '+pp[2];cur.ts=Date.parse(pp[0]+' '+pp[1]+' '+pp[2])||0;} }
     });
     if(cur)items.push(cur);
-    /* newest first; anything without a usable date goes to the end, keeping feed order */
     items.sort(function(a,b){
       var at=a.ts||0,bt=b.ts||0;
       if(at&&bt)return bt-at;
@@ -94,24 +149,36 @@ function load(){
       return 0;
     });
     items=items.slice(0,40);
-    if(!items.length){fail();return;}
-    document.getElementById('sub').textContent=items.length+' خبر · بيتحدث تلقائي';
-    var h='';
-    items.forEach(function(x,i){
-      var parts=x.t.split(' - ');
-      var src=(parts.length>1?parts.pop():'').trim();
-      var title=parts.join(' - ');
-      h+='<div class="card" onclick="open_('+i+')"><div class="src">'+src+'</div><div class="t">'+title+'</div>'+(x.d?('<div class="d">'+x.d+'</div>'):'')+'</div>';
-    });
-    out.innerHTML=h;
+    busy=false;
+    if(!items.length){ if(!window.ITEMS)fail(); return; }
+    lastLoad=Date.now();
     window.ITEMS=items;
-  }).catch(fail);
+    var s2=items.length+'|'+(items[0]||{}).t+'|'+(items[0]||{}).ts;
+    if(s2!==sig){ sig=s2; render(items); }
+    tick();
+  }).catch(function(){ busy=false; if(!window.ITEMS)fail(); else subLine(); });
 }
 function open_(i){var x=(window.ITEMS||[])[i];if(x)location.href=x.u;}
 function fail(){
   document.getElementById('out').innerHTML='<div class="msg">مش قادر أجيب الأخبار دلوقتي. اتأكد من النت وجرب تاني.<div><span class="btn" onclick="load()">جرب تاني</span></div></div>';
 }
+function startTimers(){
+  stopTimers();
+  refreshTimer=setInterval(function(){load(true)},REFRESH_MS);
+  tickTimer=setInterval(tick,TICK_MS);
+}
+function stopTimers(){
+  if(refreshTimer){clearInterval(refreshTimer);refreshTimer=null}
+  if(tickTimer){clearInterval(tickTimer);tickTimer=null}
+}
+document.addEventListener('visibilitychange',function(){
+  if(document.hidden){stopTimers();return}
+  startTimers();
+  if(Date.now()-lastLoad>REFRESH_MS)load(true); else tick();
+});
+window.addEventListener('online',function(){load(true)});
 load();
+startTimers();
 </script>
 <script src="theme.js"></script>
 <script src="ver.js?v=20261231113100"></script>
