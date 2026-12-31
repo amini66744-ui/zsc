@@ -144,9 +144,24 @@ html.theme-dark .mc .csd .mono{background:#3a1f24;color:#ffc2cb}
 <script src="zsc-back.js?v=1"></script>
 <script src="zsc-clock.js?v=16"></script>
 <meta name="zsc-build" content="20261231094202">
+
+<style>
+/* the home screen carries what the app's old side menu used to: the team, the competitions and
+   their scorers, and the news. A row of crest pills, scrolled sideways. */
+.hub{display:flex;gap:8px;overflow-x:auto;padding:8px 12px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.hub::-webkit-scrollbar{display:none}
+.hchip{flex:0 0 auto;display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--stroke);
+       border-radius:999px;padding:6px 11px;text-decoration:none;color:var(--ink,#1a1a1a);
+       font:700 11.5px ZSC,system-ui,sans-serif;white-space:nowrap}
+.hchip img{width:18px;height:18px;object-fit:contain;display:block}
+.hchip.on{background:var(--red);border-color:var(--red);color:#fff}
+html.theme-dark .hchip{background:var(--card,#1b1b1d);border-color:var(--stroke,#2c2c30);color:var(--text,#f2f2f3)}
+html.theme-dark .hchip.on{background:var(--red-bg,#a3122a);border-color:var(--red-bg,#a3122a);color:#fff}
+</style>
 </head>
 <body>
-<div class="top"><div class="back" onclick="goBack()">&#8594;</div></div>
+<div class="top"></div>
+<div class="hub" id="hub"></div>
 <div id="livebar" class="livebar" style="display:none"></div>
 <div class="daybar" id="daybar"><div class="dayrow"><div class="daylbl" id="daylbl">&#8212;</div><span class="ic cal" onclick="pickDay()"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M4 7.2h16v12.3H4zM4 10.6h16M8 4.4v3.6M16 4.4v3.6"/></svg></span><span class="daysp"></span><span class="ic" onclick="dayStep(-1)">&#8249;</span><span class="ic" onclick="dayStep(1)">&#8250;</span></div><input type="date" id="dpick" onchange="jumpDay(this.value)"></div>
 <div class="list" id="out"></div>
@@ -1041,5 +1056,27 @@ if(window.ZSC_SRC)ZSC_SRC.onUpdate(function(){paintLive()});
 </script>
 <script src="ver.js?v=20261231131500"></script>
 <script src="zsc-nav.js?v=7"></script>
+
+<script>
+/* the home entries: the team, the competitions with their scorers, and the news */
+(function(){
+  var HUB=[['team.html?t=%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83','الفريق والتشكيلة',''],
+           ['news.html','كل الأخبار','']];
+  var ORDER=['lge','cup','acl','conf','epl','seriea','laliga','cl','lc','super'];
+  function draw(){
+    var z=window.ZCOMPS||{},box=document.getElementById('hub');
+    if(!box)return;
+    var h='';
+    HUB.forEach(function(x){h+='<a class="hchip" href="'+x[0]+'">'+x[1]+'</a>'});
+    ORDER.forEach(function(k){
+      var c=z[k];if(!c||!c.n)return;
+      h+='<a class="hchip" href="comp.html?k='+k+'">'+(c.c?'<img src="'+c.c+'" alt="">':'')+c.n+'</a>';
+    });
+    box.innerHTML=h;
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',draw);else draw();
+  var n=0,t=setInterval(function(){draw();if(++n>10)clearInterval(t)},400);
+})();
+</script>
 </body>
 </html>

@@ -48,7 +48,8 @@
   }
   /* the header's search button: last child in a right-to-left flex row, so it lands on the left */
   function searchBtn(){
-    var top=document.querySelector('.top');
+    var hosts=['.top','.thero .bar','.chero .bar','.bar'],top=null;
+    for(var i=0;i<hosts.length;i++){var el=document.querySelector(hosts[i]);if(el){top=el;break}}
     if(!top||top.querySelector('.zscsearch'))return;
     var a=document.createElement('a');
     a.className='zscsearch'+(here==='search.html'?' on':'');
@@ -57,6 +58,11 @@
     a.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+SEARCH+'"/></svg>';
     top.appendChild(a);
   }
-  function add(){if(!document.body)return;bar();searchBtn()}
+  function add(){
+    if(!document.body)return;
+    bar();searchBtn();
+    /* some pages draw their header after the data arrives */
+    var n=0,t=setInterval(function(){searchBtn();if(++n>12)clearInterval(t)},300);
+  }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();
 })();
