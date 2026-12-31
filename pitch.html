@@ -371,6 +371,12 @@ function clockText(){
   /* one rule for this header and for the card, from data/live.json: the source's minute, the
      source's phase words, and stoppage printed as stoppage. Halftime is never inferred from
      a number. */
+  /* nothing counts before the whistle: while the kickoff instant is still ahead the page shows
+     the pre-match state, whatever a source record says about the match being in play. The
+     source lists a fixture as live before it starts, with no minute on it, and that is what
+     used to put a running clock on a match that had not begun. */
+  var _pre=localClock();
+  if(_pre&&_pre.phase==='pre')return '';
   if(window.ZSC_CLOCK&&ZSC_CLOCK.read){
     /* no entry passed: the shared reader prefers what the phone read from livescore and falls
        back to the file, so the header and the list tick from the same poll */
@@ -1209,6 +1215,9 @@ function liveStatic(quiet){
    are left alone. Livescore wins any disagreement about the score. */
 function applyLivescore(){
   if(!window.ZSC_CLOCK||!ZSC_CLOCK.read)return false;
+  /* the same rule for the phase: a record cannot make the match live before its kickoff */
+  var _lc=localClock();
+  if(_lc&&_lc.phase==='pre'){if(S.phase!=='ft')S.phase='pre';return false}
   var r=ZSC_CLOCK.read(S.mid)||ZSC_CLOCK.read(S.mid,S.liveRec);
   if(!r)return false;
   if(r.hs!==''&&r.as!=='')S.score=r.hs+' - '+r.as;
