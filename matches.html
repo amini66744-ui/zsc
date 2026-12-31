@@ -775,7 +775,13 @@ function loadComps(){
     var up=[],fin=[];
     list.forEach(function(o){if(!o)return;up=up.concat(o.up);fin=fin.concat(o.fin)});
     COMPX.up=up;COMPX.fin=fin;
-    buildDays();render();
+    /* the competition files can land after the fixture list has already been built, so the day
+       index is merged again here; mergeConf and afterFin skip a row they already hold, so a
+       second pass adds what arrived late and never duplicates it */
+    IDX=mergeConf(IDX||[]);
+    buildDays();
+    afterFin(FIDX||[]);
+    render();
     return COMPX;
   });
 }
