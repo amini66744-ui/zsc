@@ -328,6 +328,45 @@ function derived(kick,now){
   if(m<=90)return {phase:'live',base:m,extra:0};
   return {phase:'live',base:90,extra:Math.min(m-90,12)};
 }
+/* ---------- the clock counted on the phone ----------
+   Kickoff is a fixed instant, so the minute and the seconds can be counted here instead of
+   waiting for the next poll: the seconds move every second and the minute turns on its own.
+   A record from either source still wins whenever it carries a clock; this is what fills the
+   seconds and what keeps the clock moving when a poll is late or refused.
+   It can never run past the final whistle: the first half ends at 45 plus its stoppage, the
+   second half at 90 plus its stoppage, and after that the numbers hold where they stopped. */
+var LHF=45*60000, LFHSTOP=4, LBREAK=15*60000, LSHSTOP=6;
+function two(n){return (n<10?'0':'')+n}
+function localClock(now){
+  var kick=S.kickMs||0;
+  if(!kick)return null;
+  var el=(now||Date.now())-kick;
+  if(el<0)return {phase:'pre'};
+  var secs=Math.floor(el/1000)%60;
+  if(el<LHF){
+    var m=Math.floor(el/60000)+1;
+    return {phase:'live',half:1,minute:m,secs:secs,text:m+':'+two(secs)};
+  }
+  if(el<LHF+LFHSTOP*60000){
+    /* the first half running out is stoppage, printed as 45+1 and never as 46 */
+    var st=Math.floor((el-LHF)/60000)+1;
+    return {phase:'live',half:1,minute:45,stoppage:st,secs:secs,text:'45+'+st+':'+two(secs)};
+  }
+  if(el<LHF+LBREAK)return {phase:'ht',half:'ht',text:'استراحة'};
+  var e2=el-(LHF+LBREAK);            /* the second half kicks off an hour after kickoff */
+  if(e2<0)e2=0;
+  if(e2<LHF){
+    var m2=Math.floor(e2/60000)+46;
+    return {phase:'live',half:2,minute:m2,secs:secs,text:m2+':'+two(secs)};
+  }
+  if(e2<LHF+LSHSTOP*60000){
+    var s2=Math.floor((e2-LHF)/60000)+1;
+    return {phase:'live',half:2,minute:90,stoppage:s2,secs:secs,text:'90+'+s2+':'+two(secs)};
+  }
+  /* past the last minute of stoppage the clock holds: it never ticks on into a match that
+     is not being played any more */
+  return {phase:'live',half:2,minute:90,stoppage:LSHSTOP,secs:0,held:true,text:'90+'+LSHSTOP};
+}
 function clockText(){
   /* one rule for this header and for the card, from data/live.json: the source's minute, the
      source's phase words, and stoppage printed as stoppage. Halftime is never inferred from
@@ -339,23 +378,25 @@ function clockText(){
     if(r){
       if(r.finished)return 'انتهت';
       if(r.half==='ht')return 'استراحة';
-      if(!r.live)return '';
-      if(r.stoppage)return r.text;
-      return r.text+':'+(r.secs<10?'0':'')+r.secs;
+      if(r.live){
+        if(r.stoppage)return r.text;
+        return r.text+':'+(r.secs<10?'0':'')+r.secs;
+      }
+      /* a record that carries no clock yet is not a reason to show no clock: it falls through
+         to the one counted from kickoff below */
     }
   }
   if(S.phase==='ht'||/شوطين/.test(S.livePhase||''))return 'استراحة';
   if(S.phase==='ft')return 'انتهت';
-  if(S.phase!=='live')return '';
-  /* no file record for this match: the source page's own minute is still the truth */
-  var k=S.kickMs||0;
-  if(!k){var a=CK.anchor;if(!a)return '';k=a.at-(a.base||0)*60000;}
-  var el=Math.floor((Date.now()-k)/60000);
-  if(el<0)return '';
-  if(el<45)return (el+1)+"'";
-  if(el<60)return '45+'+Math.min(el-44,9);
-  if(el<105)return (el-14)+"'";
-  return '90+'+Math.min(el-104,12);
+  /* no usable record from either source: the minute and the seconds are counted on the phone
+     from the kickoff instant, so the clock moves between polls instead of sitting still */
+  var lc=localClock();
+  if(lc){
+    if(lc.phase==='ht')return 'استراحة';
+    if(lc.phase==='live')return lc.text;
+    return '';
+  }
+  return '';
 }
 function paintClock(){var c=document.getElementById('clock');if(!c)return;var t=clockText();if(t&&c.textContent!==t)c.textContent=t}
 
@@ -739,14 +780,17 @@ function headHTML(){
   var sc=String(S.score||'').split('-'), hs=(sc[0]||'').trim(), as_=(sc[1]||'').trim();
   var startedNow=(S.phase==='live'||S.phase==='ht'||S.phase==='ft');
   var mid='';
-  if(startedNow&&hs&&as_){
+  if(startedNow){
+    /* a score the source has not printed yet is a dash, never a made-up 0: the clock still
+       belongs on the screen the moment the whistle goes */
     var clockInner=(S.phase==='live')?('<div class="cclock" id="clock">'+esc(clockText())+'</div>')
       :(S.phase==='ht'?'<div class="cclock">استراحة</div>'
       :'<div class="cclock ft">انتهت</div>');
-    mid='<div class="scline"><span class="snum">'+esc(hs)+'</span>'+clockInner+'<span class="snum">'+esc(as_)+'</span></div>';
+    mid='<div class="scline"><span class="snum">'+esc(hs||'–')+'</span>'+clockInner+'<span class="snum">'+esc(as_||'–')+'</span></div>';
     if(S.phase==='live'){
       var ph2='';
       if(window.ZSC_CLOCK&&ZSC_CLOCK.read){var rr=ZSC_CLOCK.read(S.mid)||ZSC_CLOCK.read(S.mid,S.liveRec);if(rr)ph2=rr.phase||''}
+      if(!ph2){var _lc=localClock();if(_lc&&_lc.phase==='live')ph2=(_lc.half===2?'الشوط الثاني':'الشوط الأول')}
       mid+='<div class="phase">'+esc(ph2||S.livePhase||'الشوط الأول')+'</div>';
     }
     else if(S.phase==='ht')mid+='<div class="phase">استراحة</div>';
@@ -1192,21 +1236,25 @@ function applyLsStats(){
       var d=JSON.parse(t), st=(d&&d.Stat)||[];
       if(st.length<2)throw new Error('no stats');
       var a=st[0], b=st[1], rows={};
-      function put(label,ka,kb,unit){
-        var x=a[ka], y=b[kb];
-        if(x==null&&y==null)return;
-        rows[label]=[(x==null?'-':x)+(unit||''),(y==null?'-':y)+(unit||'')];
+      /* every number the source prints, not a list chosen here: a stat it starts publishing
+         during the match appears on the next poll instead of needing this file changed.
+         The label map only names the keys we know; anything else shows under the source's
+         own key, which is better than dropping a stat it published. */
+      var LAB={Pss:'الاستحواذ',PssA:'تمريرات صحيحة',PssP:'دقة التمرير',Shon:'على المرمى',
+        Shof:'خارج المرمى',Ths:'التسديدات',Crs:'الركنيات',Fls:'الأخطاء',Ofs:'التسلل',
+        Ycs:'البطاقات الصفراء',Rcs:'البطاقات الحمراء',Xg:'xG',Xga:'xG ضد',Sv:'تصديات',
+        Blk:'اعتراضات',Tck:'تدخلات',Sht:'تسديدات داخل المنطقة',Off:'تسلل'};
+      var SKIP={Id:1,ID:1,Nm:1,NmEn:1,Img:1,Abr:1,Logo:1,Url:1};
+      var keys=[];
+      [a,b].forEach(function(o){for(var k in o){if(!SKIP[k]&&keys.indexOf(k)<0)keys.push(k)}});
+      for(var ki=0;ki<keys.length;ki++){
+        var kk=keys[ki], x=a[kk], y=b[kk];
+        if(x==null&&y==null)continue;
+        if(typeof x==='object'||typeof y==='object')continue;
+        var unit=(kk==='Pss')?'%':'';
+        rows[LAB[kk]||kk]=[(x==null?'-':x)+unit,(y==null?'-':y)+unit];
       }
-      put('الاستحواذ','Pss','Pss','%');
-      put('التسديدات','Ths','Ths');
-      put('على المرمى','Shon','Shon');
-      put('خارج المرمى','Shof','Shof');
-      put('الركنيات','Crs','Crs');
-      put('الأخطاء','Fls','Fls');
-      put('التسلل','Ofs','Ofs');
-      put('البطاقات الصفراء','Ycs','Ycs');
-      put('البطاقات الحمراء','Rcs','Rcs');
-      put('xG','Xg','Xg');
+      if(!Object.keys(rows).length)throw new Error('no stats rows');
       LSSTAT={eid:pair.eid,at:Date.now(),rows:rows};
       S.stats=rows;
       return true;
@@ -1655,6 +1703,12 @@ boot();
 (function(){
   setInterval(function(){
     try{
+      /* the whistle: the clock is counted from kickoff, so the live screen opens on time even
+         when the first poll after kickoff is late. A finished match is never reopened. */
+      if(S.phase==='pre'){
+        var lc=localClock();
+        if(lc&&(lc.phase==='live'||lc.phase==='ht')){S.phase='live';S.liveState='live';try{render()}catch(e){}}
+      }
       if(S.phase==='live'||S.phase==='ht')paintClock();
     }catch(e){}
   },1000);
