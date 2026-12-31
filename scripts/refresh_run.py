@@ -95,6 +95,11 @@ def main():
     if cards.returncode != 0:
         print('livescore player cards failed (exit %d); keeping the previous ones' % cards.returncode)
 
+    # the last word on club names: a refresh can bring a Latin name back from the source
+    nm = subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'fix_names.py')], cwd=ROOT)
+    if nm.returncode != 0:
+        print('club name fix failed (exit %d); names left as the builders wrote them' % nm.returncode)
+
     changed = subprocess.run(['git', 'status', '--porcelain', '--', 'data'],
                              cwd=ROOT, capture_output=True, text=True).stdout.strip()
     if not changed:
