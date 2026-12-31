@@ -937,18 +937,44 @@ function stadiumPhoto(){
   return '';
 }
 function row(k,v){return v?'<div class="kv"><span class="k">'+esc(k)+'</span><span class="v">'+esc(v)+'</span></div>':''}
+/* the stats card always carries the same rows, whatever the source happens to send this
+   minute: possession, shots, shots on target, corners, fouls, cards, offsides. A row fills the
+   moment a source sends its number and keeps the last number it sent; a row with no number yet
+   shows a dash and says so, never a zero and never an estimate. Anything else a source sends
+   is shown under its own name after these, so no published number is lost. */
+var STAT_ROWS=[
+  ['الاستحواذ',['الاستحواذ']],
+  ['التسديدات',['التسديدات']],
+  ['على المرمى',['على المرمى']],
+  ['الركنيات',['الركنيات']],
+  ['الأخطاء',['الأخطاء','أخطاء']],
+  ['البطاقات',['البطاقات الصفراء','البطاقات']],
+  ['التسلل',['التسلل','التسللات']]
+];
+function statAlias(k){
+  for(var i=0;i<STAT_ROWS.length;i++)if(STAT_ROWS[i][1].indexOf(k)>=0)return true;
+  return false;
+}
+function statVal(st,al){
+  for(var i=0;i<al.length;i++){var v=st[al[i]];if(v&&(v[0]||v[1]))return v}
+  return null;
+}
 function statsHTML(){
-  var st=S.stats||{}, keys=Object.keys(st);
-  if(!keys.length)return '<div class="card"><h2>إحصائيات الماتش</h2><div class="note" style="margin:0">المصدر ما نشرش إحصائيات الماتش ده لسه.</div></div>';
+  var st=S.stats||{};
   var h='<div class="card"><h2>إحصائيات الماتش</h2>';
-  for(var i=0;i<keys.length;i++){
-    var v=st[keys[i]]||[];
-    h+='<div style="display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--stroke)">'
-      +'<span style="width:44px;font-weight:800;font-variant-numeric:tabular-nums">'+esc(v[0]||'')+'</span>'
-      +'<span style="flex:1;text-align:center;font-size:12px;color:var(--muted)">'+esc(keys[i])+'</span>'
-      +'<span style="width:44px;text-align:left;font-weight:800;font-variant-numeric:tabular-nums">'+esc(v[1]||'')+'</span></div>';
+  var missing=0;
+  function line(label,v){
+    var a=v?(v[0]||'—'):'—', b=v?(v[1]||'—'):'—';
+    if(!v)missing++;
+    return '<div style="display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--stroke)">'
+      +'<span style="width:44px;font-weight:800;font-variant-numeric:tabular-nums'+(v?'':';color:var(--muted)')+'">'+esc(a)+'</span>'
+      +'<span style="flex:1;text-align:center;font-size:12px;color:var(--muted)">'+esc(label)+'</span>'
+      +'<span style="width:44px;text-align:left;font-weight:800;font-variant-numeric:tabular-nums'+(v?'':';color:var(--muted)')+'">'+esc(b)+'</span></div>';
   }
-  h+='<div class="note" style="margin:8px 0 0">اليمين '+esc(H)+' · الشمال '+esc(A)+'</div></div>';
+  for(var i=0;i<STAT_ROWS.length;i++)h+=line(STAT_ROWS[i][0],statVal(st,STAT_ROWS[i][1]));
+  for(var k in st)if(!statAlias(k))h+=line(k,st[k]);
+  h+='<div class="note" style="margin:8px 0 0">اليمين '+esc(H)+' · الشمال '+esc(A)
+    +(missing?' · الشرطة معناها إن المصدر ما نزّلش الرقم ده لسه':'')+'</div></div>';
   return h;
 }
 function detailsHTML(){
