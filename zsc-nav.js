@@ -9,7 +9,7 @@
     ['matches.html','المباريات','M4 5h16M4 12h16M4 19h10'],
     ['news.html','الأخبار','M4 5h13v14H4zm13 4h3v8a2 2 0 0 1-3 2M7 9h7M7 12h7M7 15h4'],
     ['standings.html','الترتيب','M4 20h4V10H4zm6 0h4V4h-4zm6 0h4v-7h-4z'],
-    ['chat.html','المساعد','M12 3a8 8 0 0 0-6.9 12L4 21l6-1.9A8 8 0 1 0 12 3z']
+    ['chat.html','Castle AI','M12 3a8 8 0 0 0-6.9 12L4 21l6-1.9A8 8 0 1 0 12 3z']
   ];
   var SEARCH='M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm5 12 4 4';
   var here=(location.pathname.split('/').pop()||'index.html');
