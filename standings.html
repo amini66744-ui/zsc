@@ -187,10 +187,14 @@ function loadLs(){
   if(LSBUSY)return;
   LSBUSY=true;
   var done=function(){LSBUSY=false};
+  /* a read that neither lands nor fails leaves the tab on a loading line for good, so the
+     stored table takes over after a few seconds whatever the network does */
+  var late=setTimeout(function(){if(!LS){LSBUSY=false;lsFile()}},6000);
+  var stop=function(){clearTimeout(late)};
   if(window.ZSC_LS&&window.ZSC_LS.load){
-    window.ZSC_LS.load().then(function(d){LS=d;done();if(cur==='e'||cur==='l'||cur==='i'||cur==='v'||cur==='s')render()})
-      .catch(function(){done();lsFile()});
-  }else{lsFile().then(done,done)}
+    window.ZSC_LS.load().then(function(d){stop();LS=d;done();if(cur==='e'||cur==='l'||cur==='i'||cur==='v'||cur==='s')render()})
+      .catch(function(){stop();done();lsFile()});
+  }else{stop();lsFile().then(done,done)}
 }
 function lsHTML(key){
   key=key||'e';
