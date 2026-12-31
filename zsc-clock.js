@@ -234,25 +234,19 @@
     /* the second half continues from 45: a source that numbers its minutes from one again
        still has its clock read as 46, 47 and on, never back at the start */
     if(r.half==='2'&&base&&base<45)base+=45;
-    if(!base)return '';                        /* no minute printed yet: nothing to continue from */
-    var total=(base+(r.stoppage||0))*60+age;   /* seconds of match time */
-    var m=Math.floor(total/60), sec=total%60;
-    var first=(r.half!=='2');
-    /* the source printed the added minutes itself: the clock counts on through them, seconds
-       and all, until the source says the half is over - it is not capped at the number it
-       printed, because the half keeps being played past it */
-    if(r.stoppage){
-      var add=r.stoppage+Math.floor(age/60);
-      return (first?('45+'+add):('90+'+add))+':'+two(sec);
-    }
-    if(first&&m>=45){
-      var st=Math.floor((total-45*60)/60)+1;
-      return st>4?'45+4':('45+'+st+':'+two(sec));
-    }
-    if(!first&&m>=90){
-      var st2=Math.floor((total-90*60)/60)+1;
-      return st2>6?'90+6':('90+'+st2+':'+two(sec));
-    }
+    if(!base)return '';
+    var first=(r.half!=='2'), endMin=first?45:90, pre=first?'45+':'90+';
+    var two=function(n){return (n<10?'0':'')+n};
+    /* the base minute stays where the half ends and the added time sits beside it, in seconds.
+       The added minutes are the referee's announced figure (the source prints it, or its own
+       minute past the end of the half says it); once those minutes are used up the clock holds
+       at their last second until the source blows for the break. */
+    var add=0,secs=0;
+    if(r.stoppage){add=r.stoppage;secs=Math.min(age,59)}
+    else if(base>endMin){add=base-endMin;secs=Math.min(age,59)}
+    else if(base===endMin&&age>=60){add=1;secs=Math.min(age-60,59)}
+    if(add)return pre+add+':'+two(secs);
+    var m=Math.floor((base*60+age)/60), sec=(base*60+age)%60;
     return m+':'+two(sec);
   }
 
