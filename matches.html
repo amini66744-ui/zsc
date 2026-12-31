@@ -567,11 +567,47 @@ function loadCl(){
     .then(function(r){return r.json()}).then(function(d){return clRows(d)})
     .catch(function(){return []});
 }
+/* the same fixture reaches this list twice: the app's own match file carries it with the
+   source's match id, and the Champions League file carries it with the livescore id, so the
+   ids differ and an id check keeps both. The club pair and the day decide instead, the way the
+   competition page already does it, and the row already in the list wins. */
+function clKey(n){
+  var s=String(n||'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')
+    .replace(/[^\w\u0600-\u06FF ]/g,' ').replace(/\s+/g,' ').trim();
+  var drop={'بوروسيا':1,'نادي':1,'نادى':1,'اف':1,'إف':1,'سي':1,'كلوب':1,'fc':1,'club':1,'sc':1,'ac':1};
+  var t=s.split(' '),out=[],i,w;
+  for(i=0;i<t.length;i++){w=t[i];if(!w||drop[w])continue;if(w.length>3&&w.indexOf('ال')===0)w=w.slice(2);if(w)out.push(w)}
+  return out.join(' ');
+}
+function clSame(a,b){
+  var x=clKey(a),y=clKey(b);
+  if(!x||!y)return false;
+  if(x===y||x.indexOf(y)>=0||y.indexOf(x)>=0)return true;
+  var ta={},tb={},ax=x.split(' '),ay=y.split(' '),i;
+  for(i=0;i<ax.length;i++)if(ax[i].length>=3)ta[ax[i]]=1;
+  for(i=0;i<ay.length;i++)if(ay[i].length>=3)tb[ay[i]]=1;
+  for(var k in ta)if(tb[k])return true;
+  return false;
+}
+function fixtureKey(h,a,day){
+  var x=clKey(h),y=clKey(a);
+  return (x<y?x+'|'+y:y+'|'+x)+'@'+String(day||'').replace(/[^\d]/g,'').slice(0,8);
+}
 function mergeCl(rows){
   return loadCl().then(function(cl){
     if(!cl.length)return rows;
-    var seen={};rows.forEach(function(e){seen[String(e.x.id)]=1});
-    cl.forEach(function(e){if(!seen[String(e.x.id)]){rows.push(e);seen[String(e.x.id)]=1}});
+    var seen={},seenKey={};
+    rows.forEach(function(e){
+      seen[String(e.x.id)]=1;
+      /* the pair alone is the key here: a pair meets once in the league stage, and the two
+         sources can put the same fixture on either side of midnight in Cairo */
+      seenKey[fixtureKey(e.x.home,e.x.away,'')]=1;
+    });
+    cl.forEach(function(e){
+      var k=fixtureKey(e.x.home,e.x.away,'');
+      if(seen[String(e.x.id)]||seenKey[k])return;
+      rows.push(e);seen[String(e.x.id)]=1;seenKey[k]=1;
+    });
     return rows;
   });
 }
