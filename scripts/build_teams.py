@@ -104,6 +104,7 @@ def main():
     crests = load('crests.json', {}) or {}
     standings = load('standings.json', {}) or {}
     news = (load('news.json', {}) or {}).get('items') or []
+    club_news = load('club_news.json', {}) or {}
 
     # the English Premier League lives in its own file, so its clubs come from there and
     # never touch the Egyptian feed
@@ -322,6 +323,10 @@ def main():
                 items.append({'t': title, 'u': it.get('u') or ''})
             if len(items) >= 12:
                 break
+        if not items:
+            # the club's own feed: asked by name, so a club the global feed never mentions still
+            # has headlines about itself rather than an empty tab
+            items = (club_news.get(name) or [])[:12]
         t['news'] = items
         fname = key(name) + '.json'
         json.dump(t, io.open(os.path.join(OUTDIR, fname), 'w', encoding='utf-8'),
