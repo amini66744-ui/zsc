@@ -1,8 +1,252 @@
 {
 "name": "الشباب",
-"crest": "https://imgs.ysscores.com/teams/128/4261690298871.png",
-"upcoming": [],
-"finished": [],
+"srcId": "101916",
+"crest": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"country": "السعودية",
+"upcoming": [
+{
+"id": "5970234",
+"home": "الدرعية",
+"away": "الشباب",
+"hi": "https://imgs.ysscores.com/teams/64/17835195657588.png",
+"ai": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"date": "2027-01-02",
+"round": "الجولة 17",
+"comp": "saudi",
+"time": "16:55",
+"ts": "2027-01-02T16:55:00+02:00",
+"venue": "الأول بارك"
+},
+{
+"id": "5970249",
+"home": "القادسية",
+"away": "الشباب",
+"hi": "https://imgs.ysscores.com/teams/64/6611724280721.png",
+"ai": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"date": "2027-01-09",
+"round": "الجولة 18",
+"comp": "saudi",
+"time": "18:30",
+"ts": "2027-01-09T18:30:00+02:00",
+"venue": "استاد أرامكو"
+},
+{
+"id": "5970257",
+"home": "الشباب",
+"away": "الخليج",
+"hi": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"ai": "https://imgs.ysscores.com/teams/64/7451690299071.png",
+"date": "2027-01-14",
+"round": "الجولة 19",
+"comp": "saudi",
+"time": "17:05",
+"ts": "2027-01-14T17:05:00+02:00",
+"venue": "اس اتش جي ارينا"
+},
+{
+"id": "5970268",
+"home": "الرياض",
+"away": "الشباب",
+"hi": "https://imgs.ysscores.com/teams/64/7341730889148.png",
+"ai": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"date": "2027-01-23",
+"round": "الجولة 20",
+"comp": "saudi",
+"time": "17:10",
+"ts": "2027-01-23T17:10:00+02:00",
+"venue": "استاد الأمير فيصل بن فهد (الملز)"
+},
+{
+"id": "5970275",
+"home": "الشباب",
+"away": "الحزم",
+"hi": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"ai": "https://imgs.ysscores.com/teams/64/111690298803.png",
+"date": "2027-01-29",
+"round": "الجولة 21",
+"comp": "saudi",
+"time": "17:15",
+"ts": "2027-01-29T17:15:00+02:00",
+"venue": "اس اتش جي ارينا"
+},
+{
+"id": "5970281",
+"home": "الهلال السعودي",
+"away": "الشباب",
+"hi": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"ai": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"date": "2027-03-11",
+"round": "الجولة 22",
+"comp": "saudi",
+"time": "20:00",
+"ts": "2027-03-11T20:00:00+02:00",
+"venue": "استاد الأمير فيصل بن فهد (الملز)"
+},
+{
+"id": "5970293",
+"home": "الشباب",
+"away": "الخلود",
+"hi": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"ai": "https://imgs.ysscores.com/teams/64/17877785272858.png",
+"date": "2027-03-18",
+"round": "الجولة 23",
+"comp": "saudi",
+"time": "20:00",
+"ts": "2027-03-18T20:00:00+02:00",
+"venue": "اس اتش جي ارينا"
+},
+{
+"id": "5970299",
+"home": "الفيحاء",
+"away": "الشباب",
+"hi": "https://imgs.ysscores.com/teams/64/9981690292497.png",
+"ai": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"date": "2027-04-02",
+"round": "الجولة 24",
+"comp": "saudi",
+"time": "20:00",
+"ts": "2027-04-02T20:00:00+02:00",
+"venue": "استاد مدينة المجمعة الرياضية"
+},
+{
+"id": "5970312",
+"home": "التعاون",
+"away": "الشباب",
+"hi": "https://imgs.ysscores.com/teams/64/9971724321815.png",
+"ai": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"date": "2027-04-08",
+"round": "الجولة 25",
+"comp": "saudi",
+"time": "20:00",
+"ts": "2027-04-08T20:00:00+02:00",
+"venue": "ملعب نادي التعاون"
+},
+{
+"id": "5970321",
+"home": "الشباب",
+"away": "اتحاد جدة",
+"hi": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"ai": "https://imgs.ysscores.com/teams/64/2231690298782.png",
+"date": "2027-04-15",
+"round": "الجولة 26",
+"comp": "saudi",
+"time": "20:00",
+"ts": "2027-04-15T20:00:00+02:00",
+"venue": "اس اتش جي ارينا"
+}
+],
+"finished": [
+{
+"id": "5970157",
+"home": "اتحاد جدة",
+"away": "الشباب",
+"hi": "https://imgs.ysscores.com/teams/64/2231690298782.png",
+"ai": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"date": "2026-12-21",
+"round": "الجولة 9",
+"comp": "saudi",
+"score": "4 - 4"
+},
+{
+"id": "5970231",
+"home": "الشباب",
+"away": "نيوم",
+"hi": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"ai": "https://imgs.ysscores.com/teams/64/9361751106662.png",
+"date": "2026-12-16",
+"round": "الجولة 16",
+"comp": "saudi",
+"score": "4 - 2"
+},
+{
+"id": "5970221",
+"home": "النصر السعودي",
+"away": "الشباب",
+"hi": "https://imgs.ysscores.com/teams/64/17936673963456.png",
+"ai": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"date": "2026-12-12",
+"round": "الجولة 15",
+"comp": "saudi",
+"score": "2 - 1"
+},
+{
+"id": "5970212",
+"home": "الشباب",
+"away": "الاتفاق",
+"hi": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"ai": "https://imgs.ysscores.com/teams/64/1151690298845.png",
+"date": "2026-12-03",
+"round": "الجولة 14",
+"comp": "saudi",
+"score": "1 - 0"
+},
+{
+"id": "5970197",
+"home": "أبها",
+"away": "الشباب",
+"hi": "https://imgs.ysscores.com/teams/64/9091690299913.png",
+"ai": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"date": "2026-11-26",
+"round": "الجولة 13",
+"comp": "saudi",
+"score": "0 - 1"
+},
+{
+"id": "5970195",
+"home": "الشباب",
+"away": "الأهلي السعودي",
+"hi": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"ai": "https://imgs.ysscores.com/teams/64/9091751485160.png",
+"date": "2026-10-30",
+"round": "الجولة 12",
+"comp": "saudi",
+"score": "6 - 1"
+},
+{
+"id": "5970173",
+"home": "الفتح",
+"away": "الشباب",
+"hi": "https://imgs.ysscores.com/teams/64/4171690300306.png",
+"ai": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"date": "2026-10-22",
+"round": "الجولة 11",
+"comp": "saudi",
+"score": "1 - 3"
+},
+{
+"id": "5970169",
+"home": "الشباب",
+"away": "الفيصلي",
+"hi": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"ai": "https://imgs.ysscores.com/teams/64/5731692998559.png",
+"date": "2026-10-19",
+"round": "الجولة 10",
+"comp": "saudi",
+"score": "2 - 2"
+},
+{
+"id": "5970152",
+"home": "الشباب",
+"away": "التعاون",
+"hi": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"ai": "https://imgs.ysscores.com/teams/64/9971724321815.png",
+"date": "2026-10-11",
+"round": "الجولة 8",
+"comp": "saudi",
+"score": "3 - 0"
+},
+{
+"id": "5970141",
+"home": "الشباب",
+"away": "الفيحاء",
+"hi": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"ai": "https://imgs.ysscores.com/teams/64/9981690292497.png",
+"date": "2026-09-12",
+"round": "الجولة 7",
+"comp": "saudi",
+"score": "0 - 0"
+}
+],
 "squad": [
 {
 "id": "466436",
@@ -11,7 +255,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/9051690285489.png",
 "nat": "السنغال",
-"age": "33",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/466436/Mory-Diaw"
 },
@@ -22,7 +265,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/17957787495132.png",
 "nat": "السعودية",
-"age": "24",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/1434701/Abdulaziz-Al-Owairdhi"
 },
@@ -33,7 +275,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/1081721909717.png",
 "nat": "السعودية",
-"age": "29",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/1131316/Mohammed-Al-Mahasneh"
 },
@@ -44,7 +285,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/17866332034824.png",
 "nat": "السعودية",
-"age": "28",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1531114/Mohammed-Al-Shwirekh"
 },
@@ -55,7 +295,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/17957787858096.png",
 "nat": "السنغال",
-"age": "21",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1640990/Mamadou-Thierno-Barry"
 },
@@ -66,7 +305,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/6451695289867.png",
 "nat": "كرواتيا",
-"age": "31",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/427062/Tin-Jedvaj"
 },
@@ -77,7 +315,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/17866330043154.png",
 "nat": "السعودية",
-"age": "27",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1406084/Ali-Makki"
 },
@@ -88,7 +325,6 @@
 "pos": "الظهير الأيسر",
 "img": "https://imgs.ysscores.com/player/48/17866333271285.png",
 "nat": "السعودية",
-"age": "23",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/6848865806/Sultan-Al-Anazi"
 },
@@ -99,7 +335,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/17963754359422.png",
 "nat": "صربيا",
-"age": "21",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1579478/Lazar-Stojanovic"
 },
@@ -110,7 +345,6 @@
 "pos": "الظهير الأيمن",
 "img": "https://imgs.ysscores.com/player/48/4791691832156.png",
 "nat": "السعودية",
-"age": "29",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1780374/Mohamed-Al-Thani"
 },
@@ -121,7 +355,6 @@
 "pos": "الظهير الأيسر",
 "img": "https://imgs.ysscores.com/player/48/17963756598476.png",
 "nat": "السعودية",
-"age": "26",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1368083/Dhari-Al-Enezi"
 },
@@ -132,7 +365,6 @@
 "pos": "الظهير الأيمن",
 "img": "https://imgs.ysscores.com/player/48/17963757034560.png",
 "nat": "السعودية",
-"age": "30",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1287476/Abdullah-Al-Hawsawi"
 },
@@ -143,7 +375,6 @@
 "pos": "الظهير الأيمن",
 "img": "https://imgs.ysscores.com/player/48/17866331652213.png",
 "nat": "السعودية",
-"age": "23",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/4076355557/Mohammed-Harbush"
 },
@@ -154,7 +385,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/17963758769400.png",
 "nat": "السعودية",
-"age": "37",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/670885/Ali-Al-Bulayhi"
 },
@@ -165,7 +395,6 @@
 "pos": "خط وسط مدافع",
 "img": "https://imgs.ysscores.com/player/48/17866330211805.png",
 "nat": "السعودية",
-"age": "24",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/1174961/Awad-Al-Nashri"
 },
@@ -176,7 +405,6 @@
 "pos": "خط وسط",
 "img": "https://imgs.ysscores.com/player/48/2571690117317.png",
 "nat": "إنجلترا",
-"age": "31",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/494597/Josh-Brownhill"
 },
@@ -187,7 +415,6 @@
 "pos": "خط وسط مدافع",
 "img": "https://imgs.ysscores.com/player/48/17963763084100.png",
 "nat": "غانا",
-"age": "33",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/434325/Thomas-Partey"
 },
@@ -198,7 +425,6 @@
 "pos": "خط وسط مدافع",
 "img": "https://imgs.ysscores.com/player/48/17963763972095.png",
 "nat": "فرنسا",
-"age": "26",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/846002/Yacine-Adli"
 },
@@ -209,7 +435,6 @@
 "pos": "خط وسط مهاجم",
 "img": "https://imgs.ysscores.com/player/48/17957788068058.png",
 "nat": "اليمن",
-"age": "18",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/1052355806/Adel-Abbas-Qasem"
 },
@@ -220,7 +445,6 @@
 "pos": "خط وسط مدافع",
 "img": "https://imgs.ysscores.com/player/48/7041690969798.png",
 "nat": "السعودية",
-"age": "29",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/848608/Ali-Al-Asmari"
 },
@@ -231,7 +455,6 @@
 "pos": "خط وسط مهاجم",
 "img": "https://imgs.ysscores.com/player/48/17866332273428.png",
 "nat": "السعودية",
-"age": "21",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/1725397/Abdulaziz-Al-Hadhood"
 },
@@ -242,7 +465,6 @@
 "pos": "قلب الهجوم",
 "img": "https://imgs.ysscores.com/player/48/3611715579167.png",
 "nat": "كولومبيا",
-"age": "32",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/479026/Roger-Martínez"
 },
@@ -253,7 +475,6 @@
 "pos": "الجناح الأيسر",
 "img": "https://imgs.ysscores.com/player/48/261690253741.png",
 "nat": "بلجيكا",
-"age": "33",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/354467/Yannick-Carrasco"
 },
@@ -264,7 +485,6 @@
 "pos": "الجناح الأيسر",
 "img": "https://imgs.ysscores.com/player/48/2271690117377.png",
 "nat": "البرتغال",
-"age": "31",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/524435/Daniel-Podence"
 },
@@ -275,7 +495,6 @@
 "pos": "الجناح الأيمن",
 "img": "https://imgs.ysscores.com/player/48/17866331158472.png",
 "nat": "السعودية",
-"age": "22",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1633691/Hammam-Al-Hammami"
 },
@@ -286,7 +505,6 @@
 "pos": "الجناح الأيمن",
 "img": "https://imgs.ysscores.com/player/48/17963768886644.png",
 "nat": "السعودية",
-"age": "31",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/824687/Abdulrahman-Al-Oboud"
 },
@@ -297,7 +515,6 @@
 "pos": "الجناح الأيسر",
 "img": "https://imgs.ysscores.com/player/48/17866332416765.png",
 "nat": "السعودية",
-"age": "23",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/472057046/Abdullah-Matuq"
 },
@@ -308,7 +525,6 @@
 "pos": "قلب الهجوم",
 "img": "https://imgs.ysscores.com/player/48/7231722799635.png",
 "nat": "البرازيل",
-"age": "20",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1666534/Ricardo-Mathias"
 },
@@ -319,56 +535,33 @@
 "pos": "قلب الهجوم",
 "img": "https://imgs.ysscores.com/player/48/6211721829006.png",
 "nat": "السعودية",
-"age": "23",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1524214/Murad-Khadhari"
 }
 ],
-"country": "",
 "stats": {
-"p": 0,
-"w": 0,
-"d": 0,
-"l": 0,
-"gf": 0,
-"ga": 0,
-"pts": 0
+"p": "16",
+"w": "6",
+"d": "6",
+"l": "4",
+"gf": "",
+"ga": "",
+"gd": "8",
+"pts": "24"
 },
 "table": null,
-"news": [
+"news": [],
+"scorers": [
 {
-"t": "مصادر لـ«الشرق الأوسط»: الشباب يتفق مع محرز... و«الرابطة» تعطل التوقيع - الشرق الأوسط",
-"u": "https://news.google.com/rss/articles/CBMiiAVBVV95cUxORGdSTXYwY0hrSjZ5bG93LTNZMWpZTV9JVHBKMGxqUm1ic2NDS3I1THczZF9JelhXYjdXc2xObkhUalJuUC12aWluZXlrVjczV1AzM2Q5NFpQUHpEc3VoTFc1eWwwbGtEcS0xSHVTRzZqMlJ3b1NIYm1sTGNjYm5sQndKUURHWXVUUmZpUXhJY3dxa2VmM3FFYWFraHVaTHBCNi1ZeTFvTUI0V1V3a0xwQkFLM0hiOGR1Y3FTWDNtYTdRSWRUNDkyRkxETkhFUm5DOTd2TVhhMVVPdHlNMm1sZHYwVTJQZmV2UXFIVnQwZzJwMExMaGxRZEhKclNQRjhHQjRqdXdsNmVpVXczeUY3UlJkWmRXMDltSUh4eUlfTjd3RklpenZBNEpsTmNhSWNDMmJ0TzRuUTN1NkpKSzZyLVMzdmFNOXRVRlpJMlk3ZDhMVFo2MG5Md1ZGUmJTekRWX0hyWk9zejhKejU3eTRNQmtuY3QwamQwWDA5U0FjX1JQeXFBSGdQdU9DRWVsYXJvR3VJWThtZWh1dFlPVkZnNlNFNl8yOE1ONWd4Q01YTXVSYzJ0MFlCbURBU3RkcXNNVGJ6YWpTajAtbWk3Wm9jc3JOSDV6VEIwN3dnbHhENEFacjY1UVNrNldjOUNMNURqR0hVTUNyaXIxQzVEeEx0UThYOFhqc3lqRVhLS3I5S3lrQktDajNZY083dUNUYTlmdThYejFQXzNidEVsa1hTUmZvOGZ6OWQ5dEtTbS1ERGotZldNZklNX2hNS0FadS1tQjYtT0o5dUJ2SEZKQ05MODI2Wmx1UGJyRjZCTVFiY1NRNVJkbjNrYmdJbURsaWlPYmZuUnpfSEY?oc=5",
-"d": "30 ديسمبر 2026"
-},
-{
-"t": "ليس توني أو سيماكان.. مانشستر يونايتد يبدأ ثورته بصفقة من الدوري السعودي - Kooora",
-"u": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxQUWUxSDBFM0tzZlBuYkVMUlpBNTdMRHVZRzRCOFdUazhkZk9FYXhkWUl3c284Y3B5TW16ZjRqVFFUZWx2WXdjUTNjU1FPM19uTHdQMkRMcFRQZWZVRFBiU2o4WFpEQUdBamZ0VmZYRXVkamZiUmlBbXFEOG9KUE9QZjM3c1V3WWdsZFgzTmJWZnNhVDNoNF9JU21tMXlYcWdPc3JLek5tUkJRN1VPMEUzbEpUTG5NSnVPQkZFVEdDcjhUNUhfZ2Q3YXF3ZUdCZnh3TEpoSnp2d29leElFQlhZemlNSzN6SmNndFV3OFV4alRpSl9TQzhSOE1zSVJ6aGFGTExVczdxNzgtTkxLVWxJdE9FWldkSXdyOWV1ZlNGb1hwb01NdVVxMXZhemtqT0NidUx6WjJjMThnUXBqdGhRam1EWHlQMGI4elAyZzdELW0tZnltcEVvVFE0RVA1Rk9vc21GQ2xkQkxGTy1BS3E3TUtWYW12dDA4akZaUWxmemt0RUZWb2VVWXgzNmxyWmdYMTRicHNUV0k5dUN2QXAxOHRDU3hGNVhSaUc3WnZxUXBYb3M4bXAxeS1TZU9fTndKdVdrSW5LVldYZmhVVDJDclFCZkg3LUQ0OHZraUF5bXdneGFjb3dRN3B3MlYxZ01nNjhxUkctN1l4Y2ZPd0NtNXFLWkZmNE1ueHpzNlVIUS1aUmxwNzByTWZiakhFSmNSempqYThRVkU4d05VVTB6MXllSFU0cmdqZXBkMTQzNUxCYW9WaUZfbWlxNGYxcmptU0ZfSGNDOE9CUGc3VXRBRVR3c2x3ZHpDLXlrVS1qbnZ6eDNOY05WUXZjMUUtTHlDU09Qc0hvM1FVSF94aThTUmRwS3Rvb0F4VDA5TEVDZXREcUYtejlXWTFR?oc=5",
-"d": "30 ديسمبر 2026"
-},
-{
-"t": "الأهلي يتحرك لضم خوان بيزيرا من شباب الأهلي في يناير - اليوم السابع",
-"u": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPb3hqd2FGTG44alFkc2xmREx4LU43bkk2V3ZPNHhtNENVVmd6QllLUS1XcE5veW4wanVMQkN1ZjZvNElfRzEyNWNRTkxqNWIxeVJPRzAzejdEYnpyVTltVDgyQnV0QWw4NkRpd1VlRUExU0s5aGdxczQ1eG9vaW5RcWVoaU1vR1pzN0JwcHFiNlRVOW83RGN5R2FhTUFidWMxSjZQQWxKb3BYNzFuTkhmOTBFajk4VWg3VF82dHRsaVhpUkp0dTQtYTFrSXN5RlZJX0VwbkxadndFTmc2RGRicHJSOEJ4MFVYX0JCX1FHaWlnLWZsVzk4MUgxdzhON3U4ckxKWmN6VDlYbHU0c2ZBR3lPOUlXT2VSUjZYeXNzc01iZjU2Ulh6TUY1ZVBkR0ZYUWRmUVZlNnRSZV9YOU55ZkFSTE9NQzBPTWlIZ19zdXpIVHBvaTZ6UFlzc0k3UVRHanZfOGdaQlJrSkMzVnBwam5Da2dBUzJrSzUxWDJ5ZGNhdE9JUERTNEc5ZEw1RFVrZEIzVHRuN3p5RUU4Z1hPVnpTR2UxVjZIckZDZ1BzMDNWV2Y0Q1FWNGJmWE5zLVXSAboDQVVfeXFMTThKeDVheUNpalc5ZE1IOThHby1fUTc2WG04ekdpbF95NmJncGNDSl9JY0xKcElyS0xRSHFUTWhCNmJ5a3lXYXNaZEVPa0NyejdoWGZ0QW5QZC1GVHJxZlpvV2JVM0FJZXEybzd2Wm9RVVFVUjlkNEcwZmdTUzJpZlVPVVRhNHlnbGVZMWxRYXFEdlRXZnpMNk55d1Z3a3J1aXRpb1ZHbnBZYlNGV1lLMVhFZTh3Tm1aWENDS3c2ZzZEZ0tIMVdneHh4cHJ1T21zRGRmd0tCSVItN2NGR1dLMmgyVWwzeW5BcXRPNXQzaURrX08wMlNfM20yWE5iLU5BUzZadFVMTzlPdGF3YTlEZ2VET3hLTG5QcXFrT3BpNnRwX0Z0TFVPbHR3b01mbHZPd3UyNUZFOVpKSDBjWXRuLVNGdDROREpwOGUxOTViaWRudGZzYk9TUHhSeVhtMFBaMmJlbWpfcXd0Y0lDWmtrOXU2NDhqM0xTODZWMnpCVElaYnNsYVl3SEdNRWJlV1JheUVNR25laEFWcmdMejhFX0lGZVdIRWJLdEFFaDBQamgxakR5ekg2ckMzZw?oc=5",
-"d": "29 ديسمبر 2026"
-},
-{
-"t": "الشباب يعزز طاقمه الفني بالمدرب اللياقي أوليفر بارتليت - الشرق الأوسط",
-"u": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxPbGRLZl9uSEFMdm43N1F1N2tsWEZZRW8yQXk2Z3liTVEwT3RDeGtCdHB1bkxpUW8wZWhFRTR4Y2RfbmlBSEJlU3FxdDVyUENkcGpPZDR6bEJ2VW5DaDgzcmNqV3RCOUxQY0J1YWlGN3RrZDkwdEFySW9kS281NG1aLWFmWmlyVXpxQjJuTzNBWmtmWkF4M3kyNndIUmNqQ2JseXRQdFhqQ2ozX01rLXlPYzJuSWFsVjJFV3FQYS01S1hoSndkMzM1TzlTNmY2TmFXZlpqa0tGdXZVZnRoZWl5a2kwb3p3OVg3aDZZdU5NbFFPbzJMaEJtZ3o0ci1PWlNwOUg5S1Jwd2xETG5Vd1NvWlZtV0ZBQy1vd3R4VmcxNFVCZUh0UDEzNVl0SU9LTEQ3emo1VE1jOER3ODF1c2FpSGU0TmdrbEQ2ZUJJSU9mTWRzdDZ1cFJsRlpRMUdVNUYtNnZHRHhVWHpUYUxidENubWc3U0JUYmwyWkJPMjZZbGZ3dy00V09WNldXUUpMd3Z0dW0tSmNhSVNjVlZZc0VSYzVWUlpnSnFmT0RSNG5vekNWU3lzcllHME51cVg2MURzbms1ZGwwb0VUQ1hZQXBicm1MaFB3dG1sV3UtdlNEWDJRejY4X0NqX1hsU18ySkpUbDNndXBCdVI1X2d2SWtDSVdRZVZUcWo0NXJtMTR5aTlMNnZDS2x5Z1ZPVENuMENvNGVsRmx0RFgzR0RDSjg4MFdnX21wZ3dtRG1rdEhXazJNLS03Z29taERQdHFpRzhOb0dkZzVn?oc=5",
-"d": "30 ديسمبر 2026"
-},
-{
-"t": "أشعل سباق ميركاتو الشتاء بين الغريمين.. الهلال والنصر يتنافسان في نجم \"خليجي 27\" - الجزيرة نت",
-"u": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNVjMweks0RTNINm43U29vRG1QaWd4N0pkMzZodGFVYWp3MDNXb2ZFLUtjSm5nQUlJRXNOTUVpUTRnUGl0MUFEM184MkhQdmM5b2FHTG9tWmI2alFiRmVXSjdtRlRhanlTRFZ6TlpxV2c1MmpOb1JqYkdpb3BZMk5VbTRDeklYOHQ5ZTB0d3l5aE9fWDgyTkV5LXZ4eHo1UTd6NDJzT2NsX0RFblZqbFc3RUtYTU05UDkxRjdEWU1lYW9COTVHV2dPSDQ4NnlWSWNfMFJQcVl0end2ZzJpTVE0SWpTWHdJUEhhWkY5dEJpbl9JbUw5MkhjeE5leThseUJ4UDhiZDhydVBtQnRRRllNNjNnLUFmYUVQNEI4ajZIYnQxMjhuUlcyWnpzUW4wYlRJUWREdkpEUmhrZGs?oc=5",
-"d": "28 ديسمبر 2026"
-},
-{
-"t": "خطة السوبر ومفاضلة الوسط.. النصر يختتم استعداداته لديربي الشباب بدون نجميه - يلاكورة",
-"u": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxNQ1hLcFBLeTN4cjhWczdKSVF6dUJ5Wmo1NXZMVEZDMjVhVjVBbk5OZURrRnFWRGd3Nm9yazlSZ3ZUVnFyZGNIa0NQVm1IMHA5V3UtZ0tzVWVrQ05FNlZYcGxpSmRaOXJaZDVLRjFRZkNyMWRTd2diLVBpdDJzbGdQX21uWjlXMGpkaXNMT3RBUUdqXzJhY1BaMlYzZ2s5bkU3VHdsMWE5SVZMR2UwNHN3d2VZbWdNZktZV2JEZ05WVEVDblpqanJlZWFkWnZPc0xMSk83bG5hekgzMzlpbHNsTnZESVp3MmxrV3JZWERnSk1MZjdHTldodWNVVWFEQW1ncElYSXNJQkFXUTlqOGpXRjM5MjNwcUtYQ3ZodUVXY1JQZVdnU1kyZnJ1NmotU0RRdVE5LUVWQ2RZYXh4RW9nRXN2SzNFRERVRGRERmtyaHptNFVzTXBNbmZiOTJIcWZEYVdCVTRwV0tSeTh3ekRFLVFORWpzVHVZZnFUZDgzcnQ0QXhxdzJ2OWtWcUs5M05FSVVHSExXYWdEaGxnMEZGaW9lY192SW1pOWtuMWlGY1RESHlHeWxYVVFYSWlMM3B3bUdxellTNWU1VEh1MjZuV3BkNzVQVlhKajBPZHYtS3RyMWxYOWkwVlB2SmlabjBBb0ZGcW5ZMlpyNEd4amZteGtVU2V3QjAzaXhGR3M3MUE1YXNwRFBiTVFHRy1mTlJ6T0dZNlB1RXk3dlpqaDRxZl92eUxya3RDZUp6NHFlQUNaaXV4bmtUbW1xeEVlVjdGamlXbGMxcmtwZjNXVTZEd0ZR0gHnBEFVX3lxTE5ITHJ1X1F3QXNnZVJVdUp1Y01IanhwbGtVUlNEMExOcXptQkJraHRsM0lZZ29DUDZBcUFoOFcxUVBCQ0VDa1BKVFN3b1Z5SWxmZ3hwWVJPMVZrMVJybDRUeEl2UllySmhTZmpCUUV0OEpfWEtwU1l2bFdFVjFFTGNDUWtaQllCVDVaSS1mc1JHa05WZzhCbWk4bWl5bGcxeDFZd1ZuQk9qWldHejllV0hWMXBPRXFyMmNiN0NhclRDNi16TTZHOWFxYXdGeUV4VDJxLWE2bEk2eExjTGJabEhXbmJ6QXdTOGQ1MjVKRGNrX3BiWk9hdV80Sjl5dE9yaUFHQ3VoVkdsYnpxRHY5SEQ1TG5MZE00eEJQN0VqMXZKT05KbXU2NUlzb2lOYjJCNzFiMU1QYklLd083V3VhTzB0LU5CVEp2cjNkZWxaanR0WFdFeHZRQWMtUnZNZ2lmRkNzTkg2OFg2V0xiSWVDWkZWUkxwLTFUTHZXampwalBYNTBLdnoyTnlmcXVINDQ5MEY4VERZblhjZlF3UHlSMmZzSFVDNUo0QlpaY1JhZy1Od3EzMUZsdm5nbU1kNWRlSDAyT2FiSGJYSUtRZXdXX0c3Z01KMjFUTk9iekpHODR4SVVFQmk2bzVpUTU1VzdpbTNwdG42UnFEeFY1RnA5a2xSa1h3R1RzT3JMQVRjanc4YTFHbHRXQkJlVEdBeGZCemdmbGhRMm5hQ1ZuMjNzVzVGZS1tTW5Ga19vRTFmM01wVUc1QUp4UDhxaHhLSk5BUDBlcHc3Y2d1VFZveUo2cWpqQXJHS3RUZw?oc=5",
-"d": "11 ديسمبر 2026"
+"player": "يانك كاراسكو",
+"club": "الشباب",
+"goals": "10",
+"img": "https://imgs.ysscores.com/player/48/261690253741.png",
+"id": "",
+"crest": "https://imgs.ysscores.com/teams/64/4261690298871.png"
 }
 ],
-"squadAt": "2027-01-01T00:14:46+02:00",
-"srcId": "101916",
+"tableRank": "7",
 "coach": {
 "name": "توماس ليتش",
 "img": "https://imgs.ysscores.com/coach/48/17805311364579.png",

@@ -1,0 +1,519 @@
+{
+"name": "الهلال السعودي",
+"srcId": "2529",
+"crest": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"country": "السعودية",
+"upcoming": [
+{
+"id": "5970239",
+"home": "النصر السعودي",
+"away": "الهلال السعودي",
+"hi": "https://imgs.ysscores.com/teams/64/17936673963456.png",
+"ai": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"date": "2027-01-01",
+"round": "الجولة 17",
+"comp": "saudi",
+"time": "18:30",
+"ts": "2027-01-01T18:30:00+02:00",
+"venue": "الأول بارك"
+},
+{
+"id": "5970243",
+"home": "الفيصلي",
+"away": "الهلال السعودي",
+"hi": "https://imgs.ysscores.com/teams/64/5731692998559.png",
+"ai": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"date": "2027-01-08",
+"round": "الجولة 18",
+"comp": "saudi",
+"time": "15:35",
+"ts": "2027-01-08T15:35:00+02:00",
+"venue": "استاد مدينة المجمعة الرياضية"
+},
+{
+"id": "5970254",
+"home": "الهلال السعودي",
+"away": "الفيحاء",
+"hi": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"ai": "https://imgs.ysscores.com/teams/64/9981690292497.png",
+"date": "2027-01-16",
+"round": "الجولة 19",
+"comp": "saudi",
+"time": "18:30",
+"ts": "2027-01-16T18:30:00+02:00",
+"venue": "المملكة أرينا"
+},
+{
+"id": "5970260",
+"home": "الأهلي السعودي",
+"away": "الهلال السعودي",
+"hi": "https://imgs.ysscores.com/teams/64/9091751485160.png",
+"ai": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"date": "2027-01-22",
+"round": "الجولة 20",
+"comp": "saudi",
+"time": "19:00",
+"ts": "2027-01-22T19:00:00+02:00",
+"venue": "ملعب الإنماء"
+},
+{
+"id": "5970273",
+"home": "الهلال السعودي",
+"away": "الخليج",
+"hi": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"ai": "https://imgs.ysscores.com/teams/64/7451690299071.png",
+"date": "2027-01-28",
+"round": "الجولة 21",
+"comp": "saudi",
+"time": "17:15",
+"ts": "2027-01-28T17:15:00+02:00",
+"venue": "المملكة أرينا"
+},
+{
+"id": "5970281",
+"home": "الهلال السعودي",
+"away": "الشباب",
+"hi": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"ai": "https://imgs.ysscores.com/teams/64/4261690298871.png",
+"date": "2027-03-11",
+"round": "الجولة 22",
+"comp": "saudi",
+"time": "20:00",
+"ts": "2027-03-11T20:00:00+02:00",
+"venue": "استاد الأمير فيصل بن فهد (الملز)"
+},
+{
+"id": "5970295",
+"home": "نيوم",
+"away": "الهلال السعودي",
+"hi": "https://imgs.ysscores.com/teams/64/9361751106662.png",
+"ai": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"date": "2027-03-18",
+"round": "الجولة 23",
+"comp": "saudi",
+"time": "20:00",
+"ts": "2027-03-18T20:00:00+02:00",
+"venue": "استاد مدينة الملك خالد الرياضية (تبوك)"
+},
+{
+"id": "5970301",
+"home": "الهلال السعودي",
+"away": "التعاون",
+"hi": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"ai": "https://imgs.ysscores.com/teams/64/9971724321815.png",
+"date": "2027-04-02",
+"round": "الجولة 24",
+"comp": "saudi",
+"time": "20:00",
+"ts": "2027-04-02T20:00:00+02:00",
+"venue": "استاد الأمير فيصل بن فهد (الملز)"
+}
+],
+"finished": [
+{
+"id": "5970160",
+"home": "الرياض",
+"away": "الهلال السعودي",
+"hi": "https://imgs.ysscores.com/teams/64/7341730889148.png",
+"ai": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"date": "2026-12-21",
+"round": "الجولة 9",
+"comp": "saudi",
+"score": "0 - 4"
+},
+{
+"id": "5970228",
+"home": "الهلال السعودي",
+"away": "أبها",
+"hi": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"ai": "https://imgs.ysscores.com/teams/64/9091690299913.png",
+"date": "2026-12-17",
+"round": "الجولة 16",
+"comp": "saudi",
+"score": "1 - 0"
+},
+{
+"id": "5970220",
+"home": "الخلود",
+"away": "الهلال السعودي",
+"hi": "https://imgs.ysscores.com/teams/64/17877785272858.png",
+"ai": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"date": "2026-12-11",
+"round": "الجولة 15",
+"comp": "saudi",
+"score": "2 - 2"
+},
+{
+"id": "5970208",
+"home": "الهلال السعودي",
+"away": "الدرعية",
+"hi": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"ai": "https://imgs.ysscores.com/teams/64/17835195657588.png",
+"date": "2026-12-03",
+"round": "الجولة 14",
+"comp": "saudi",
+"score": "3 - 0"
+},
+{
+"id": "5970199",
+"home": "الاتفاق",
+"away": "الهلال السعودي",
+"hi": "https://imgs.ysscores.com/teams/64/1151690298845.png",
+"ai": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"date": "2026-11-28",
+"round": "الجولة 13",
+"comp": "saudi",
+"score": "1 - 3"
+},
+{
+"id": "5970189",
+"home": "الهلال السعودي",
+"away": "الفتح",
+"hi": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"ai": "https://imgs.ysscores.com/teams/64/4171690300306.png",
+"date": "2026-10-31",
+"round": "الجولة 12",
+"comp": "saudi",
+"score": "2 - 0"
+},
+{
+"id": "5970167",
+"home": "الهلال السعودي",
+"away": "الحزم",
+"hi": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"ai": "https://imgs.ysscores.com/teams/64/111690298803.png",
+"date": "2026-10-19",
+"round": "الجولة 10",
+"comp": "saudi",
+"score": "1 - 0"
+}
+],
+"squad": [
+{
+"id": "848616",
+"name": "محمد اليامي",
+"num": "17",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/6941690969860.png",
+"nat": "السعودية",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/848616/Mohammed-Al-Yami"
+},
+{
+"id": "535669",
+"name": "محمد العويس",
+"num": "33",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/9271690952858.png",
+"nat": "السعودية",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/535669/Mohammed-Al-Owais"
+},
+{
+"id": "340020",
+"name": "ياسين بونو",
+"num": "37",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17722232797647.png",
+"nat": "المغرب",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/340020/Yassine-Bounou"
+},
+{
+"id": "1527135",
+"name": "محمد محزري",
+"num": "2",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17866305538398.png",
+"nat": "السعودية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1527135/Mohammed-Mahzari"
+},
+{
+"id": "210428",
+"name": "كاليدو كوليبالي",
+"num": "3",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17722229046628.png",
+"nat": "السنغال",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/210428/Kalidou-Koulibaly"
+},
+{
+"id": "1561568",
+"name": "يوسف أكتشيشيك",
+"num": "4",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17671992577155.png",
+"nat": "تركيا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1561568/Yusuf-Akçiçek"
+},
+{
+"id": "724371",
+"name": "ثيو هيرنانديز",
+"num": "19",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17722231944526.png",
+"nat": "فرنسا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/724371/Theo-Hernández"
+},
+{
+"id": "1138003",
+"name": "متعب الحربي",
+"num": "24",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17722180512461.png",
+"nat": "السعودية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1138003/Moteb-Al-Harbi"
+},
+{
+"id": "1879474",
+"name": "محمد الصرنوخ",
+"num": "73",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17866306097049.png",
+"nat": "السعودية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1879474/Mohamed-Al-Sarnukh"
+},
+{
+"id": "640284",
+"name": "علي لاجامي",
+"num": "78",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17722229838332.png",
+"nat": "السعودية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/640284/Ali-Lajami"
+},
+{
+"id": "848607",
+"name": "حسان تمبكتي",
+"num": "87",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/4841760460112.png",
+"nat": "السعودية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/848607/Hassan-Tambakti"
+},
+{
+"id": "959353",
+"name": "حمد اليامي",
+"num": "88",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/3081690953709.png",
+"nat": "السعودية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/959353/Hamad-Al-Yami"
+},
+{
+"id": "848612",
+"name": "ناصر الدوسري",
+"num": "6",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/5471690953363.png",
+"nat": "السعودية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/848612/Nasser-Al-Dawsari"
+},
+{
+"id": "534684",
+"name": "روبن نيفيز",
+"num": "8",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/17810427522588.png",
+"nat": "البرتغال",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/534684/Rúben-Neves"
+},
+{
+"id": "1668894",
+"name": "مراد الهوساوي",
+"num": "18",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/17712624009019.png",
+"nat": "السعودية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1668894/Murad-Al-Hawsawi"
+},
+{
+"id": "463301",
+"name": "سيرجي سافيتش",
+"num": "22",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/17722170163724.png",
+"nat": "صربيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/463301/Sergej-Milinković-Savić"
+},
+{
+"id": "866373",
+"name": "محمد كنو",
+"num": "28",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/17722171904479.png",
+"nat": "السعودية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/866373/Mohamed-Kanno"
+},
+{
+"id": "1487959",
+"name": "سايمون بوايبري",
+"num": "70",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/17722169306085.png",
+"nat": "فرنسا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1487959/Saïmon-Bouabré"
+},
+{
+"id": "1478975",
+"name": "صهيب الزيد",
+"num": "96",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/3601690954275.png",
+"nat": "السعودية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1478975/Suhayb-Al-Zaid"
+},
+{
+"id": "1021586",
+"name": "غابرييل مارتينيلي",
+"num": "7",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/491690117457.png",
+"nat": "البرازيل",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1021586/Gabriel-Martinelli"
+},
+{
+"id": "540088",
+"name": "أولي واتكينز",
+"num": "11",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17787999957570.png",
+"nat": "إنجلترا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/540088/Ollie-Watkins"
+},
+{
+"id": "619824",
+"name": "سلطان مندش",
+"num": "27",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17722161366949.png",
+"nat": "السعودية",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/619824/Sultan-Mandash"
+},
+{
+"id": "307753",
+"name": "سالم الدوسري",
+"num": "29",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/8921690954988.png",
+"nat": "السعودية",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/307753/Salem-Al-Dawsari"
+},
+{
+"id": "941213",
+"name": "كريسينسيو سامرفيل",
+"num": "38",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17818735903466.png",
+"nat": "هولندا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/941213/Crysencio-Summerville"
+},
+{
+"id": "9086392360",
+"name": "لؤي العبيدي",
+"num": "42",
+"pos": "مهاجم",
+"img": "https://imgs.ysscores.com/player/48/17969973513864.png",
+"nat": "السعودية",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/9086392360/Louay-Labidi"
+},
+{
+"id": "1844115",
+"name": "صبري دهل",
+"num": "72",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/3651758390622.png",
+"nat": "السعودية",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1844115/Sabri-Dahal"
+},
+{
+"id": "1693546",
+"name": "قادر ميتي",
+"num": "75",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17712692472447.png",
+"nat": "ساحل العاج",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1693546/Kader-Meïté"
+},
+{
+"id": "963730",
+"name": "نواف الحبشي",
+"num": "77",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17885409397132.png",
+"nat": "السعودية",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/963730/Nawaf-Al-Habashi"
+},
+{
+"id": "1325889",
+"name": "عبدالله العنزي",
+"num": "93",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17960259409475.png",
+"nat": "السعودية",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1325889/Abdullah-Al-Anazi"
+}
+],
+"stats": {
+"p": "16",
+"w": "14",
+"d": "1",
+"l": "1",
+"gf": "",
+"ga": "",
+"gd": "33",
+"pts": "43"
+},
+"table": null,
+"news": [],
+"scorers": [
+{
+"player": "أولي واتكينز",
+"club": "الهلال السعودي",
+"goals": "11",
+"img": "https://imgs.ysscores.com/player/48/17787999957570.png",
+"id": "",
+"crest": "https://imgs.ysscores.com/teams/64/8761690298716.png"
+},
+{
+"player": "غابرييل مارتينيلي",
+"club": "الهلال السعودي",
+"goals": "9",
+"img": "https://imgs.ysscores.com/player/48/491690117457.png",
+"id": "",
+"crest": "https://imgs.ysscores.com/teams/64/8761690298716.png"
+}
+],
+"tableRank": "1",
+"coach": {
+"name": "سيموني إنزاجي",
+"img": "https://imgs.ysscores.com/coach/48/17794060158689.png",
+"link": "https://www.ysscores.com/ar/coach/25590/Simone-Inzaghi"
+}
+}
