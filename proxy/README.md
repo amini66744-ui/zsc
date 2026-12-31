@@ -8,6 +8,10 @@ API key. This folder is the small server in front of Groq that holds the key.
 
 The page calls it: `POST {messages:[{role,content}...]}` → `{reply:"..."}`.
 
+Before answering, the Worker reads the app's own data files (top scorers, tables, Zamalek's
+fixtures and results) and hands them to the model as the only source of numbers, so the chat
+cannot invent a scorer or a score. `POST ?ctx=1` prints that block, for checking the wiring.
+
 Deployed at https://zsc-chat.amini66744.workers.dev (Worker `zsc-chat`, account
 905b0fa879f2bd270c9ab7c682a208be), with `GROQ_API_KEY` stored as a Worker secret.
 
