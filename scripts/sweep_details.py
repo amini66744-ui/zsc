@@ -32,8 +32,15 @@ def main():
     except Exception:
         pass
     todo = [k for k in keys if k not in state['checked']]
+    # one venue was wrong three times in a row and always the same way: a Cairo International
+    # Stadium default where the source names another ground. Those entries are checked first, so
+    # a systematic mistake is found in minutes rather than by sampling luck.
+    cairo = [k for k in todo if (d[k].get('v') or '') == 'استاد القاهرة الدولي']
+    rest = [k for k in todo if k not in set(cairo)]
     random.seed(5)
-    random.shuffle(todo)
+    random.shuffle(rest)
+    todo = cairo + rest
+    print('cairo-default entries to check first:', len(cairo))
     print('remaining', len(todo), 'of', len(keys))
     start = time.time()
     done = 0
