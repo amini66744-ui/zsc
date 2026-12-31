@@ -164,6 +164,9 @@ html.theme-dark .mc .csd .mono{background:#3a1f24;color:#ffc2cb}
 /* the Egyptian league's own mark is a wordmark, not a badge: a white cut of it on a dark tile
    reads as a mark instead of a second line of text sitting next to the label */
 .hchip img.mk.onTile{background:#141416;border-radius:6px;padding:2px}
+/* a crest drawn in near-black vanishes on the dark chip, so in the dark theme only it gets a
+   pale plate to sit on; in the light theme it already reads against the white chip */
+html.theme-dark .hchip img.mk.onLite{background:#f2f2f4;border-radius:6px;padding:2px}
 .hchip.on{background:var(--red);border-color:var(--red);color:#fff}
 html.theme-dark .hchip{background:var(--card,#1b1b1d);border-color:var(--stroke,#2c2c30);color:var(--text,#f2f2f3)}
 html.theme-dark .hchip.on{background:var(--red-bg,#a3122a);border-color:var(--red-bg,#a3122a);color:#fff}
@@ -1075,7 +1078,7 @@ if(window.ZSC_SRC)ZSC_SRC.onUpdate(function(){paintLive()});
   /* the Champions League mark is white on nothing, so it sits on a dark disc like it does in the
      competition header; every other chip uses the crest the source publishes */
   var SRC={cl:'data/comp_logos/9482748787.png',lge:'data/comp_logos/lge-white.png'};
-  var DARK={cl:1};var TILE={lge:1};
+  var DARK={cl:1};var TILE={lge:1,cup:1};var LITE={acl:1,conf:1};
   function draw(){
     var z=window.ZCOMPS||{},box=document.getElementById('hub');
     if(!box)return;
@@ -1084,7 +1087,7 @@ if(window.ZSC_SRC)ZSC_SRC.onUpdate(function(){paintLive()});
     ORDER.forEach(function(k){
       var c=z[k];if(!c||!c.n)return;
       var src=SRC[k]||c.c||'';
-      h+='<a class="hchip" href="comp.html?k='+k+'">'+(src?'<img class="mk'+(DARK[k]?' onDark':(TILE[k]?' onTile':''))+'" src="'+src+'" alt="" onerror="this.remove()">':'')+'<span class="tx">'+c.n+'</span></a>';
+      h+='<a class="hchip" href="comp.html?k='+k+'">'+(src?'<img class="mk'+(DARK[k]?' onDark':(TILE[k]?' onTile':''))+(LITE[k]?' onLite':'')+'" src="'+src+'" alt="" onerror="this.remove()">':'')+'<span class="tx">'+c.n+'</span></a>';
     });
     box.innerHTML=h;
   }
