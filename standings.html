@@ -195,12 +195,13 @@ function lsHTML(key){
   rows.forEach(function(r,i){r.rank=i+1});
   var h=rows.length?tableHTML(rows,''):'<div class="load">بجيب جدول '+title+'…</div>';
   if((en.scorers||[]).length){
-    h+='<div class="sect"><div class="sh">هدافي '+title+'</div><div class="wrap"><table><thead><tr><th>#</th><th style="text-align:right">اللاعب</th><th>الفريق</th><th>أهداف</th></tr></thead><tbody>';
-    en.scorers.forEach(function(g,i){
-      var gl='player.html?'+(g.id?('id='+encodeURIComponent(g.id)+'&'):'')+'n='+encodeURIComponent(g.name||'')+'&t='+encodeURIComponent(g.team||'');
-      h+='<tr onclick="location.href=\''+gl+'\'" style="cursor:pointer"><td>'+(g.rank||i+1)+'</td><td style="text-align:right;font-weight:700">'+esc(g.name||'')+'</td><td style="font-size:11px">'+esc(g.team||'')+'</td><td><b>'+esc((g.stats||{}).g||'')+'</b></td></tr>';
+    /* the same scorer card the African competitions use, face and all, instead of a bare table:
+       local crop first, then the source's own picture, then the neutral mark */
+    var lst=en.scorers.map(function(g){
+      return {player:g.name, club:g.team, goals:((g.stats||{}).g!==undefined?(g.stats||{}).g:''),
+              id:g.id, img:''};
     });
-    h+='</tbody></table></div></div>';
+    h+='<div class="sect"><div class="sh">هدافي '+title+'</div>'+scHTML(lst)+'</div>';
   }
   return h;
 }
