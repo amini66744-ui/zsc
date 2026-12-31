@@ -154,34 +154,55 @@ function liveComp(){return LS&&LS.comps&&LS.comps[LIVEK[K]]?LS.comps[LIVEK[K]]:n
 /* two sources feed this list and they spell clubs differently, so the key is the match itself:
    date, kick-off and the two clubs compared with one spelling rule. The source's own row wins. */
 function clubKey(n){
-  return String(n||'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')
+  var s=String(n||'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')
     .replace(/[^\w\u0600-\u06FF ]/g,' ').replace(/\s+/g,' ').trim();
+  /* the words that only decorate a club name are dropped, so «دورتموند» and «بوروسيا دورتموند»
+     are the same club and the same fixture cannot appear twice under two spellings */
+  var drop={'بوروسيا':1,'نادي':1,'نادى':1,'اف':1,'إف':1,'سي':1,'كلوب':1,'fc':1,'club':1,'sc':1,'ac':1};
+  var t=s.split(' ');
+  var out=[];
+  for(var i=0;i<t.length;i++){
+    var w=t[i];
+    if(!w||drop[w])continue;
+    if(w.length>3&&w.indexOf('ال')===0)w=w.slice(2);
+    if(w)out.push(w);
+  }
+  return out.join(' ');
 }
 function sameClub(a,b){
   var x=clubKey(a),y=clubKey(b);
   if(!x||!y)return false;
   if(x===y||x.indexOf(y)>=0||y.indexOf(x)>=0)return true;
   var ta={},tb={},i,ax=x.split(' '),ay=y.split(' ');
-  for(i=0;i<ax.length;i++)if(ax[i].length>=4)ta[ax[i]]=1;
-  for(i=0;i<ay.length;i++)if(ay[i].length>=4)tb[ay[i]]=1;
+  for(i=0;i<ax.length;i++)if(ax[i].length>=3)ta[ax[i]]=1;
+  for(i=0;i<ay.length;i++)if(ay[i].length>=3)tb[ay[i]]=1;
   for(var k in ta)if(tb[k])return true;
   return false;
 }
-function matchKey(m){
-  return [m.date||'',String(m.time||'').trim()].join('|');
+function srcId(id){return /^\d{7,8}$/.test(String(id||''))}
+function dayOf(m){var d=String(m.date||'').replace(/[^\d]/g,'');return d.slice(0,8)}
+function better(a,b){
+  /* which of two rows for the same fixture to keep: the one the source gave us, then the one with
+     the fuller Arabic names, then the one that carries a kickoff time */
+  var sa=srcId(a.id)?1:0, sb=srcId(b.id)?1:0;
+  if(sa!==sb)return sa>sb;
+  var la=String(a.home||'').length+String(a.away||'').length;
+  var lb=String(b.home||'').length+String(b.away||'').length;
+  if(la!==lb)return la>lb;
+  return !!(a.time)&&!b.time;
 }
 function dedupeList(rows){
   var out=[];
   rows.forEach(function(m){
+    var id=String(m.id||''), day=dayOf(m);
     for(var i=0;i<out.length;i++){
       var o=out[i];
-      if(matchKey(o)!==matchKey(m))continue;
-      var straight=sameClub(o.home,m.home)&&sameClub(o.away,m.away);
-      var crossed=sameClub(o.home,m.away)&&sameClub(o.away,m.home);
-      if(straight||crossed){
-        var srcOld=/^1[89]\d{5}$/.test(String(o.id||''));
-        var srcNew=/^1[89]\d{5}$/.test(String(m.id||''));
-        if(srcNew&&!srcOld)out[i]=m;      /* the live source's row wins */
+      var sameId=id&&String(o.id||'')===id;
+      var sameDay=day&&dayOf(o)===day;
+      var pair=sameDay&&((sameClub(o.home,m.home)&&sameClub(o.away,m.away))
+                      ||(sameClub(o.home,m.away)&&sameClub(o.away,m.home)));
+      if(sameId||pair){
+        if(better(m,o))out[i]=m;
         return;
       }
     }
