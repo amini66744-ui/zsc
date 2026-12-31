@@ -943,13 +943,13 @@ function row(k,v){return v?'<div class="kv"><span class="k">'+esc(k)+'</span><sp
    shows a dash and says so, never a zero and never an estimate. Anything else a source sends
    is shown under its own name after these, so no published number is lost. */
 var STAT_ROWS=[
-  ['الاستحواذ',['الاستحواذ']],
-  ['التسديدات',['التسديدات']],
-  ['على المرمى',['على المرمى']],
-  ['الركنيات',['الركنيات']],
+  ['الاستحواذ',['الاستحواذ','الاستحواذ على الكرة']],
+  ['التسديدات',['التسديدات','التسديد']],
+  ['على المرمى',['على المرمى','التسديد على المرمى','تسديدات على المرمى']],
+  ['الركنيات',['الركنيات','الضربات الركنية','ركنيات']],
   ['الأخطاء',['الأخطاء','أخطاء']],
-  ['البطاقات',['البطاقات الصفراء','البطاقات']],
-  ['التسلل',['التسلل','التسللات']]
+  ['البطاقات',['البطاقات الصفراء','البطاقات','بطاقات صفراء']],
+  ['التسلل',['التسلل','التسللات','تسلل']]
 ];
 function statAlias(k){
   for(var i=0;i<STAT_ROWS.length;i++)if(STAT_ROWS[i][1].indexOf(k)>=0)return true;
@@ -1330,14 +1330,21 @@ function statsMerge(rows){
   if(S.mid)statsSave(S.mid,cur);
 }
 function parseYssStats(doc){
-  var rows={},items=doc?doc.querySelectorAll('.stats-text-item'):[];
-  for(var i=0;i<items.length;i++){
-    var sp=items[i].querySelectorAll('span');
-    if(sp.length<3)continue;
-    var h=sp[0].textContent.replace(/\s+/g,'').trim();
-    var a=sp[2].textContent.replace(/\s+/g,'').trim();
-    var t=items[i].querySelector('.title');
-    var k=(t?t.textContent:sp[1].textContent).replace(/\s+/g,' ').trim();
+  /* the source prints its numbers in more than one block: the compact possession strip and the
+     attack/defence rows are marked up differently, and a stat can sit in either. Every element
+     that carries a .title between two numbers is read, whatever block it belongs to. */
+  var rows={};
+  if(!doc)return rows;
+  var titles=doc.querySelectorAll('.stats-text-item .title, .progress-state-item .title');
+  for(var i=0;i<titles.length;i++){
+    var tEl=titles[i],box=tEl.parentNode;
+    if(!box)continue;
+    var sp=box.querySelectorAll('span'),at=-1;
+    for(var j=0;j<sp.length;j++)if(sp[j]===tEl){at=j;break}
+    if(at<0)continue;
+    var k=String(tEl.textContent||'').replace(/\s+/g,' ').trim();
+    var h=at>0?String(sp[at-1].textContent||'').replace(/\s+/g,'').trim():'';
+    var a=at<sp.length-1?String(sp[at+1].textContent||'').replace(/\s+/g,'').trim():'';
     if(!k||(!h&&!a))continue;
     if(rows[k])continue;
     rows[k]=[h,a];
