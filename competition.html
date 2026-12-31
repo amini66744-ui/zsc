@@ -84,6 +84,17 @@ body{padding-top:env(safe-area-inset-top,0px)}
 </style>
 <script src="zsc-back.js?v=2"></script>
 <meta name="zsc-build" content="20261231225012">
+<style>
+/* contrast pass: the ink only, never a size, a weight or a gap.
+   Light: text black, secondary #33333a, borders #d3b7c0, round numbers #8f0b1f, table header #a80f28.
+   Dark:  text white, secondary #e2e2ea, borders #4d4d59, table header #b8122f. */
+:root{--text:#000000;--ink:#000000;--muted:#33333a;--mut:#33333a;--stroke:#d3b7c0}
+html.theme-dark{--text:#ffffff;--ink:#ffffff;--muted:#e2e2ea;--mut:#e2e2ea;--stroke:#4d4d59}
+html:not(.theme-dark) .rank:not(.r1){color:#8f0b1f}
+html.theme-dark .rank:not(.r1){color:#ffd7de}
+html:not(.theme-dark) thead th{background:#a80f28}
+html.theme-dark thead th{background:#b8122f}
+</style>
 </head>
 <body>
 <div class="head"><svg class="mk" viewBox="0 0 24 24"><path d="M8 3h8v1h3v3a4 4 0 0 1-4 4h-.4A4.6 4.6 0 0 1 13 13.6V17h3v2H8v-2h3v-3.4A4.6 4.6 0 0 1 9.4 11H9a4 4 0 0 1-4-4V4h3V3zm-1 3v1a2 2 0 0 0 1 1.7V6H7zm10 0h-1v2.7A2 2 0 0 0 17 7V6z"/></svg><h1 id="title">البطولة</h1></div>

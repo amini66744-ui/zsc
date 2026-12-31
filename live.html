@@ -95,6 +95,17 @@ body{padding-top:env(safe-area-inset-top,0px)}
 </style>
 <script src="zsc-back.js?v=2"></script>
 <meta name="zsc-build" content="20261231224904">
+<style>
+/* contrast pass: the ink only, never a size, a weight or a gap.
+   Light: text black, secondary #33333a, borders #d3b7c0, round numbers #8f0b1f, table header #a80f28.
+   Dark:  text white, secondary #e2e2ea, borders #4d4d59, table header #b8122f. */
+:root{--text:#000000;--ink:#000000;--muted:#33333a;--mut:#33333a;--stroke:#d3b7c0}
+html.theme-dark{--text:#ffffff;--ink:#ffffff;--muted:#e2e2ea;--mut:#e2e2ea;--stroke:#4d4d59}
+html:not(.theme-dark) .rank:not(.r1){color:#8f0b1f}
+html.theme-dark .rank:not(.r1){color:#ffd7de}
+html:not(.theme-dark) thead th{background:#a80f28}
+html.theme-dark thead th{background:#b8122f}
+</style>
 </head>
 <body>
 <div class="top">
