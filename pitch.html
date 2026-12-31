@@ -1540,7 +1540,7 @@ function applyLsEvents(){
   if(!_eid2)return Promise.resolve(false);
   var pair={eid:_eid2};
   if(LSEV.eid===pair.eid&&Date.now()-LSEV.at<45000){
-    if(LSEV.raw&&window.ZSCEV){try{S.items=ZSCEV.fromData(LSEV.raw);S.events=ZSCEV.listHTML(S.items)}catch(e){}}
+    if(LSEV.raw&&window.ZSCEV&&!(S.items&&S.items.length)){try{var _li=evMerge(S.mid,ZSCEV.fromData(LSEV.raw));S.items=_li;S.events=ZSCEV.listHTML(_li)}catch(e){}}
     return Promise.resolve(true);
   }
   var base='https://prod-public-api.livescore.com/v1/api/app/';
@@ -1552,7 +1552,7 @@ function applyLsEvents(){
     var raw=buildLsEvents(res[0],res[1]);
     if(!raw.length)return false;
     LSEV={eid:pair.eid,at:Date.now(),raw:raw};
-    if(window.ZSCEV){try{S.items=ZSCEV.fromData(raw);S.events=ZSCEV.listHTML(S.items)}catch(e){}}
+    if(window.ZSCEV&&!(S.items&&S.items.length)){try{var _li2=evMerge(S.mid,ZSCEV.fromData(raw));S.items=_li2;S.events=ZSCEV.listHTML(_li2)}catch(e){}}
     if(switched)render();
     return true;
   }).catch(function(){return false});
@@ -1593,7 +1593,7 @@ function refreshMatch(quiet){
     var _m=(window.ZSC_SRC&&ZSC_SRC.map)?ZSC_SRC.map():null;
     var _p=_m&&_m[String(S.mid)];
     if(_p&&_p.eid&&LSEV.eid===_p.eid&&LSEV.raw&&window.ZSCEV){
-      try{S.items=ZSCEV.fromData(LSEV.raw);S.events=ZSCEV.listHTML(S.items)}catch(e){}
+      if(!(S.items&&S.items.length)){try{var _li3=evMerge(S.mid,ZSCEV.fromData(LSEV.raw));S.items=_li3;S.events=ZSCEV.listHTML(_li3)}catch(e){}}
     }
     S.built=true;
     if(S.stadUrl&&!S.stadImg)loadStadium();
