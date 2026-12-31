@@ -31,6 +31,7 @@
     +'.zscsearch svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;'
     +'stroke-linecap:round;stroke-linejoin:round}'
     +'html.theme-dark .zscsearch{color:#a9a9b0}'
+    +'.zscsearchbar{position:fixed;top:calc(env(safe-area-inset-top,0px) + 8px);left:10px;z-index:55}'
     +'.zscsearch.on{color:#c8102e}'
     +'html.theme-dark .zscsearch.on{color:#ff5c72}';
   document.head.appendChild(css);
@@ -50,7 +51,15 @@
   function searchBtn(){
     var hosts=['.top','.thero .bar','.chero .bar','.bar'],top=null;
     for(var i=0;i<hosts.length;i++){var el=document.querySelector(hosts[i]);if(el){top=el;break}}
-    if(!top||top.querySelector('.zscsearch'))return;
+    if(!top){
+      /* a page with no header of its own still gets the button, floating at the top left */
+      if(document.querySelector('.zscsearch'))return;
+      var bar=document.createElement('div');
+      bar.className='zscsearchbar';
+      document.body.appendChild(bar);
+      top=bar;
+    }
+    if(top.querySelector('.zscsearch'))return;
     var a=document.createElement('a');
     a.className='zscsearch'+(here==='search.html'?' on':'');
     a.href='search.html';
