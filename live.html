@@ -35,13 +35,28 @@ h2{font-size:13px;margin:0 0 10px;color:var(--red);font-weight:700}
 .poss i{display:block;height:100%}
 .poss .a{background:var(--red)}.poss .b{background:#9aa0a6}
 .poss-lbl{display:flex;justify-content:space-between;font-size:11px;color:var(--mut)}
-.ev{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid #f2f2f2;font-size:13px}
+.evlist{display:flex;flex-direction:column}
+/* the minute is a fixed middle column and each event sits on its own team's side of it:
+   side a on the reading start, side b opposite, name and icon together on that side */
+.ev{display:grid;grid-template-columns:1fr 40px 1fr;align-items:center;gap:6px;padding:4px 0;border-bottom:1px solid #f2f2f2}
 .ev:last-child{border-bottom:0}
-.ev .m{min-width:34px;color:var(--mut);font-size:12px}
-.ev .t{flex:1}
-.ev .sub{font-size:11px;color:var(--mut)}
-.ev .side-a{color:var(--red)}
-.phase{text-align:center;font-size:11px;color:var(--mut);padding:6px 0}
+.ev .c{display:flex;align-items:center;gap:5px;min-width:0;max-width:100%}
+.ev .tx{flex:1;min-width:0;max-width:100%;font-size:11.5px;font-weight:700;line-height:1.25}
+.ev.sa .tx{text-align:right}
+.ev.sb .tx{text-align:left}
+.ev .tx b{display:block;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ev .tx em{display:block;font-style:normal;font-size:9.5px;font-weight:600;color:var(--mut);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ev .ic{display:flex;align-items:center;justify-content:center;flex:none}
+.ev .m{grid-column:2;text-align:center;color:var(--mut);font-size:10px;font-weight:700;font-variant-numeric:tabular-nums;direction:ltr;line-height:1.2}
+.ev .ball{width:20px;height:20px;border-radius:50%;background:rgba(34,197,94,.16);display:flex;align-items:center;justify-content:center;font-size:11px;line-height:1}
+.ev .ball.miss{background:rgba(150,150,160,.18);color:var(--mut);font-size:9px}
+.ev .card{display:block;width:9px;height:13px;border-radius:2px;padding:0;border:0;margin:0;flex:none}
+.ev .card.y{background:#f5c518}
+.ev .card.r{background:#e23b3b}
+.ev .arrows{display:flex;flex-direction:column;line-height:1;font-size:9px}
+.ev .arrows .up{color:#22c55e}
+.ev .arrows .down{color:#ef4444}
+.phase{text-align:center;font-size:10px;color:var(--mut);padding:4px 0}
 .lineups{display:flex;gap:10px}
 .lu{flex:1;min-width:0}
 .lu h3{font-size:12px;margin:0 0 4px;font-weight:700}
@@ -65,8 +80,6 @@ h2{font-size:13px;margin:0 0 10px;color:var(--red);font-weight:700}
 .mid .clock{font-size:22px;font-weight:800;color:var(--red);line-height:1.1;direction:ltr;font-variant-numeric:tabular-nums}
 .ev .bdg{width:19px;height:19px;border-radius:6px;flex:none;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:700;color:#fff;font-style:normal}
 .bdg.g{background:#1e9e4a}.bdg.y{background:#d8a800}.bdg.r{background:#d32020}.bdg.s{background:#2b7fd4}.bdg.n{background:#8e8e93}
-.ev .m{font-variant-numeric:tabular-nums;font-weight:700}
-.ev .t{font-size:12.5px}
 </style>
 <style>
 html.theme-dark{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;--bg:#0f0f10;--text:#f2f2f3;--ink:#f2f2f3;--muted:#a9a9b0;--mut:#a9a9b0;--stroke:#2c2c30;--card:#1b1b1d;--gold:#e8c463;color-scheme:dark}html.theme-dark{background:var(--bg);min-height:100%}html.theme-dark body{background:var(--bg);color:var(--text);min-height:100vh}html.theme-dark .card,html.theme-dark .m,html.theme-dark .wrap,html.theme-dark .lu,html.theme-dark .kvs,html.theme-dark .vote div,html.theme-dark .stblank,html.theme-dark .switch,html.theme-dark .fm,html.theme-dark .noimg{background:var(--card);border-color:var(--stroke)}html.theme-dark .tab,html.theme-dark .sw{background:var(--card);color:var(--red);border-color:var(--stroke)}html.theme-dark .tab.on,html.theme-dark .sw.on,html.theme-dark .btn,html.theme-dark .livebtn{background:var(--red-bg);border-color:var(--red-bg);color:#fff}html.theme-dark .live,html.theme-dark .vote div.on,html.theme-dark .logo,html.theme-dark .rank.r1,html.theme-dark .sc .item.hdr{background:var(--red-bg);border-color:var(--red-bg);color:#fff}html.theme-dark thead th{background:var(--red-bg);color:#fff}html.theme-dark tbody td{border-color:var(--stroke);color:var(--text)}html.theme-dark .note,html.theme-dark .empty,html.theme-dark .msg,html.theme-dark .load,html.theme-dark .loading,html.theme-dark .lu .fmt,html.theme-dark .sub,html.theme-dark .kv .k,html.theme-dark .m .r1,html.theme-dark .mid .d,html.theme-dark .stblank{color:var(--muted)}html.theme-dark .det,html.theme-dark .kv,html.theme-dark .pos,html.theme-dark .wk,html.theme-dark .h2h li,html.theme-dark .sc .item,html.theme-dark .tabs,html.theme-dark .top,html.theme-dark .tab,html.theme-dark .sw,html.theme-dark .card,html.theme-dark .m,html.theme-dark .wrap,html.theme-dark .kvs{border-color:var(--stroke)}html.theme-dark .back{background:var(--card);border-color:var(--stroke);color:var(--red)}html.theme-dark .kvs{background:#232326}html.theme-dark .mid .tm,html.theme-dark .side .mono,html.theme-dark .rank,html.theme-dark .sc .pos,html.theme-dark .mid .when{background:#3a1f24;color:#ffc2cb}html.theme-dark tr.zsc td,html.theme-dark .sc .item.zsc{background:#3a1f24;color:#ffc2cb}html.theme-dark .err{background:#3a1f24;border-color:#5a2b34;color:#ffc2cb}html.theme-dark .head{background:linear-gradient(90deg,#6d0c1c,#a3122a)}html.theme-dark .otherbtn{background:var(--card);color:var(--red);border-color:var(--red)}html.theme-dark .top{background:var(--red-bg)}html.theme-dark .tabs,html.theme-dark .head,html.theme-dark .switch{background:var(--card)}html.theme-dark .ev{border-color:var(--stroke)}html.theme-dark .poss{background:#2a2a2e}
@@ -81,7 +94,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
 .top{top:env(safe-area-inset-top,0px)}
 </style>
 <script src="zsc-back.js?v=1"></script>
-<meta name="zsc-build" content="20261231094202">
+<meta name="zsc-build" content="20261231114908">
 </head>
 <body>
 <div class="top">
@@ -91,7 +104,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
 <div class="wrap" id="out"><div class="card"><div class="note">بجيب بيانات المباراة…</div></div></div>
 <div class="note" id="stamp"></div>
 <a class="otherbtn" href="matches.html?tab=other" onclick="return nav(event,this)">مباريات أخرى</a>
-<script>document.write('<scr'+'ipt src="eventfeed.js?t='+Math.floor(Date.now()/3600000)+'"><\/scr'+'ipt>')</script>
+<script>document.write('<scr'+'ipt src="eventfeed.js?v=20261231114908"><\/scr'+'ipt>')</script>
 <script>
 try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/live.html"+location.search);}}catch(e){}
 function goBack(){

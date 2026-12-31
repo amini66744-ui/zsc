@@ -88,22 +88,27 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'ZSC',system-ui,
 }
 .done{background:#fff;border:1px solid var(--stroke);border-radius:14px;padding:12px;text-align:center;font-size:12px;color:var(--mut);margin-bottom:10px}
 .evlist{display:flex;flex-direction:column}
-.ev{display:grid;grid-template-columns:1fr 30px 46px;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--stroke)}
+/* the minute is a fixed middle column and each event sits on its own team's side of it:
+   side a on the reading start, side b opposite, name and icon together on that side */
+.ev{display:grid;grid-template-columns:1fr 40px 1fr;align-items:center;gap:6px;padding:4px 0;border-bottom:1px solid var(--stroke)}
 .ev:last-child{border-bottom:0}
-.ev .m{font-size:13px;font-weight:800;color:var(--muted);text-align:left;font-variant-numeric:tabular-nums;direction:ltr}
-.ev .ic{display:flex;align-items:center;justify-content:center}
-.ev .t{font-size:13px;font-weight:700;line-height:1.35;text-align:right}
-.ev .t em{display:block;font-style:normal;font-size:11px;font-weight:600;color:var(--muted);margin-top:2px}
-.ev .t b{font-weight:700}
-.ev .ball{width:27px;height:27px;border-radius:50%;background:rgba(34,197,94,.16);display:flex;align-items:center;justify-content:center;font-size:14px;line-height:1}
-.ev .ball.miss{background:rgba(150,150,160,.18);color:var(--muted);font-size:12px}
-.ev .card{display:block;width:12px;height:17px;border-radius:2px}
+.ev .c{display:flex;align-items:center;gap:5px;min-width:0;max-width:100%}
+.ev .tx{flex:1;min-width:0;max-width:100%;font-size:11.5px;font-weight:700;line-height:1.25}
+.ev.sa .tx{text-align:right}
+.ev.sb .tx{text-align:left}
+.ev .tx b{display:block;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ev .tx em{display:block;font-style:normal;font-size:9.5px;font-weight:600;color:var(--muted);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ev .ic{display:flex;align-items:center;justify-content:center;flex:none}
+.ev .m{grid-column:2;text-align:center;font-size:10px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums;direction:ltr;line-height:1.2}
+.ev .ball{width:20px;height:20px;border-radius:50%;background:rgba(34,197,94,.16);display:flex;align-items:center;justify-content:center;font-size:11px;line-height:1}
+.ev .ball.miss{background:rgba(150,150,160,.18);color:var(--muted);font-size:9px}
+.ev .card{display:block;width:9px;height:13px;border-radius:2px;padding:0;border:0;margin:0;flex:none}
 .ev .card.y{background:#f5c518}
 .ev .card.r{background:#e23b3b}
-.ev .arrows{display:flex;flex-direction:column;line-height:1;font-size:12px}
+.ev .arrows{display:flex;flex-direction:column;line-height:1;font-size:9px}
 .ev .arrows .up{color:#22c55e}
 .ev .arrows .down{color:#ef4444}
-.phase{text-align:center;font-size:11px;color:var(--mut);padding:6px 0}
+.phase{text-align:center;font-size:10px;color:var(--mut);padding:4px 0}
 .ev .bdg{width:19px;height:19px;border-radius:6px;flex:none;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:700;color:#fff;font-style:normal}
 .bdg.g{background:#1e9e4a}.bdg.y{background:#d8a800}.bdg.r{background:#d32020}.bdg.s{background:#2b7fd4}.bdg.n{background:#8e8e93}
 .lubar{display:flex;justify-content:center;margin:0 0 2px}
@@ -170,7 +175,7 @@ html.theme-dark .scline .kick{background:#3a1f24;color:#ffc2cb}
 <script src="zsc-clock.js?v=9"></script>
 <script src="ls-live.js?v=4"></script>
 <script src="zsc-src.js?v=8"></script>
-<meta name="zsc-build" content="20261231094202">
+<meta name="zsc-build" content="20261231114908">
 </head>
 <body>
 <div class="top">
@@ -182,7 +187,7 @@ html.theme-dark .scline .kick{background:#3a1f24;color:#ffc2cb}
 <div class="wrap" id="out"><div class="loading">بجيب بيانات الماتش…</div></div>
 <script>document.write('<scr'+'ipt src="standings_data.js?t='+Math.floor(Date.now()/3600000)+'"><\/scr'+'ipt>')</script>
 <script>document.write('<scr'+'ipt src="standings-live.js?t='+Math.floor(Date.now()/86400000)+'"><\/scr'+'ipt>')</script>
-<script>document.write('<scr'+'ipt src="eventfeed.js?t='+Math.floor(Date.now()/3600000)+'"><\/scr'+'ipt>')</script>
+<script>document.write('<scr'+'ipt src="eventfeed.js?v=20261231114908"><\/scr'+'ipt>')</script>
 <script>
 try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/pitch.html"+location.search);}}catch(e){}
 /* Back means one step back, never 'jump to the app's first screen'. The shell used to
@@ -1641,6 +1646,6 @@ boot();
   },1000);
 })();
 </script>
-<script src="ver.js?v=20261231094202"></script>
+<script src="ver.js?v=20261231114908"></script>
 </body>
 </html>

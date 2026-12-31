@@ -112,6 +112,10 @@
     }
     return out;
   }
+  /* Each event sits on its own team's side of the minute column: the home side (a) on the
+     reading start, the away side (b) opposite, with the player name and the icon on that same
+     side. The minute stays in the middle so the column of minutes never moves, and the rows are
+     kept small and tight so more of the match fits on the phone. */
   function listHTML(items){
     items = inOrder(dedupe(items||[]));
     var h = '<div class="evlist">';
@@ -128,9 +132,18 @@
       if (k === 's') second = esc(it.sub || '');
       else if (it.sub) second = 'صنع: ' + esc(it.sub);
       else if (/ملغي|عكسي|ضائع/.test(it.en)) second = esc(it.en);
-      h += '<div class="ev"><span class="t" data-p="'+esc(it.name)+'"><b>'+esc(it.name)+'</b>'
+      var nm = '<span class="tx" data-p="'+esc(it.name)+'"><b>'+esc(it.name)+'</b>'
         + (second ? '<em>'+second+'</em>' : '')
-        + '</span><span class="ic">'+ic+'</span><span class="m">'+esc(it.min)+"&#39;"+'</span></div>';
+        + '</span>';
+      var a = (it.side !== 'b');
+      /* the icon always sits against the minute column, so the icons flank it and the names
+         run out to their own team's edge on both sides */
+      var cell = a ? (nm + '<span class="ic">'+ic+'</span>') : ('<span class="ic">'+ic+'</span>' + nm);
+      h += '<div class="ev '+(a?'sa':'sb')+'">'
+        + '<span class="c">'+(a?cell:'')+'</span>'
+        + '<span class="m">'+esc(it.min)+"&#39;"+'</span>'
+        + '<span class="c">'+(a?'':cell)+'</span>'
+        + '</div>';
     }
     return h + '</div>';
   }
