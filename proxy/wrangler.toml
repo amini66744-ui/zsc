@@ -1,0 +1,9 @@
+# Cloudflare Worker that keeps the Groq key off the static site.
+name = "zsc-chat"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+# The key itself is a secret, never in this file:
+#   npx wrangler secret put GROQ_API_KEY
+[vars]
+MODEL = "openai/gpt-oss-120b"
