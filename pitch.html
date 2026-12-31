@@ -1043,12 +1043,22 @@ function pitchHTML(side){
   if(!t||!t.team||!t.team.lines.length)return '';
   var rows=t.team.lines.slice().reverse();
   var h='';
-  /* the label is the shape we draw, never a stored one: a formation that does not add up to
-     eleven men is not shown at all rather than sitting above a shape it does not describe */
+  /* a formation is only shown above a full eleven: fewer men is a hole in the source, and a
+     shape label there would describe a team that is not on the pitch */
   var counts=[], total=0;
   for(var q=0;q<rows.length;q++){counts.push(rows[q].length);total+=rows[q].length}
-  var label=counts.slice().reverse().slice(1).join('-');   /* keeper first in the drawing, so read it back to front and drop him */
-  if(total===11)h+='<div class="fmline"><span class="fm">'+esc(label)+'</span></div>';
+  /* the drawing runs front to back, so read the counts the other way and drop the keeper: the
+     label then reads the way a formation is spoken, defenders first */
+  var grp=counts.slice().reverse();
+  if(grp.length>1&&grp[0]===1)grp=grp.slice(1);
+  var label=grp.join('-');
+  /* the shape the source states wins over the shape its rows happen to draw: the source can file
+     a 4-2-3-1 as four defenders, two midfielders and four forwards, and the pill then read 4-2-4
+     for a formation the data itself calls 4-2-3-1. The drawn shape is only the fallback for a
+     lineup the source sent without a formation. */
+  var stated=String(t.fm||'').replace(/\s+/g,'');
+  if(!/^\d+(-\d+)+$/.test(stated))stated='';
+  if(total===11)h+='<div class="fmline"><span class="fm">'+esc(stated||label)+'</span></div>';
   /* fewer than eleven is a hole in the source, not a shape: said plainly whether the list is the
      expected XI or the last known one, so it can never be read as a full lineup */
   else h+='<div class="fmline"><span class="fm" style="background:none;border:0;color:var(--muted);font-weight:400">'+(t.expected?'التشكيلة المتوقعة ناقصة':'التشكيلة ناقصة')+'، المصدر نزّل '+total+' لاعبين</span></div>';
