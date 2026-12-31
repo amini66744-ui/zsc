@@ -980,9 +980,11 @@ function plinkFor(p,side){
     +(tn?('&t='+encodeURIComponent(tn)):'')+(cr?('&cr='+encodeURIComponent(cr)):'');
 }
 function playerCell(p,side){
-  /* the photo comes from the confirmed Wikipedia lookup when we have one; the source's own
-     player picture when it has one; otherwise the neutral mark, never a broken image */
-  var pu=photoOf(p.name)||p.img||'';
+  /* the source's own picture for this player comes first: it is tied to the player's own row,
+     while the name-keyed lookup is shared by every player with that short name and was putting
+     another player's face on the pitch. The lookup still fills a player the source has no
+     picture for; with neither, the neutral mark, never a broken image. */
+  var pu=p.img||photoOf(p.name)||'';
   var img=pu?'<img src="'+esc(pu)+'" loading="lazy" onerror="this.style.display=\'none\';this.nextElementSibling&&(this.nextElementSibling.style.display=\'flex\')">'
                 +'<span class="noimg" style="display:none">'+esc(p.n||initials(p.name))+'</span>'
               :'<span class="noimg">'+esc(p.n||initials(p.name))+'</span>';
@@ -1030,7 +1032,7 @@ function benchHTML(side){
     var p=arr[i];
     var _ugb=plinkFor(p,side);
     var gb=(' data-ph="'+_ugb.replace(/"/g,'&quot;')+'" onclick="location.href=\''+_ugb+'\'"');
-    var bu=photoOf(p.name)||p.img||'';
+    var bu=p.img||photoOf(p.name)||'';
     h+='<div class="abs"'+gb+'>'+(bu?'<img src="'+esc(bu)+'" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="noimg">'+esc(initials(p.name))+'</span>')
       +'<span><b>'+esc(p.name)+'</b><em>'+esc((p.n?p.n+' · ':'')+(p.pos||''))+'</em></span>'
       +(p.on?'<span class="ty">دخل</span>':'')+'</div>';
