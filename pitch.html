@@ -236,7 +236,7 @@ function sameNm(a,b){return nmKey(a)===nmKey(b)&&nmKey(a)!==''}
 function buildArEn(){for(var k in AR2EN){AR2EN_N[nmKey(k)]=AR2EN[k]}}
 var S={mid:MID||'',kickMs:0,kickText:'',phase:(qs('fin')==='1'?'ft':'pre'),score:'',info:[],venue:'',
   events:'',lu:null,luConf:false,luNote:'',fallback:false,side:'home',tab:'',err:'',
-  stadImg:'',stadUrl:'',poll:null,lpoll:null,tick:null,built:false,league:null,leagueTried:false,groups:null,groupsKey:'',groupsTried:''};
+  stadImg:'',stadUrl:'',lsVenue:null,poll:null,lpoll:null,tick:null,built:false,league:null,leagueTried:false,groups:null,groupsKey:'',groupsTried:''};
 var DATA={home:null,away:null};
 var CK={anchor:null};
 var PST=qs('st'),PRF=qs('rf'),PKT=qs('kt');
@@ -757,7 +757,55 @@ function headHTML(){
     +'</div>'
     +(S.venue?'<div class="venue">'+esc(S.venue)+'</div>':'');
 }
+
+/* a Champions League fixture carries the source's own match id, so it needs no pairing: the id
+   in the URL is the id the source reads. */
+function eidOf(){
+  if(!S.mid)return '';
+  var m=(window.ZSC_SRC&&ZSC_SRC.map)?ZSC_SRC.map():null;
+  var pair=m&&m[String(S.mid)];
+  if(pair&&pair.eid)return String(pair.eid);
+  return /^1[89]\d{5}$/.test(String(S.mid))?String(S.mid):'';
+}
+/* one read of the source's scoreboard for any match we have an id for: it carries the venue,
+   the crests and the score, and it is the only place the venue picture comes from */
+function loadLsBoard(){
+  var eid=eidOf();
+  if(!eid||S.boardTried)return Promise.resolve(false);
+  S.boardTried=true;
+  return lsText('https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/'+eid+'?locale=ar')
+    .then(function(t){
+      if(!t)return false;
+      var d=JSON.parse(t);if(!d||!d.Eid)return false;
+      var v=d.Venue||null;
+      if(v&&v.Vnm){
+        S.lsVenue={name:v.Vnm,city:v.Vcy||'',
+          img:v.VImg?('https://storage.lsmedia1.com/images/venue/high/'+v.VImg):''};
+        if(!S.venue)S.venue=v.Vnm+(v.Vcy?(' · '+v.Vcy):'');
+      }
+      var t1=(d.T1||[])[0]||{},t2=(d.T2||[])[0]||{};
+      if(t1.Nm&&!H)H=t1.Nm;
+      if(t2.Nm&&!A)A=t2.Nm;
+      if(t1.Img&&!CH)CH='https://storage.lsmedia1.com/images/team/high/'+t1.Img;
+      if(t2.Img&&!CA)CA='https://storage.lsmedia1.com/images/team/high/'+t2.Img;
+      if(d.Tr1!=null&&d.Tr2!=null&&!S.score)S.score=d.Tr1+' - '+d.Tr2;
+      render();
+      return true;
+    }).catch(function(){return false});
+}
+var VENUES={};
+function loadVenues(){
+  if(window.__venP)return window.__venP;
+  window.__venP=fetch('data/venues.json?t='+Math.floor(Date.now()/3600000)).then(function(r){return r.json()})
+    .then(function(d){VENUES=d||{};try{render()}catch(e){};return true}).catch(function(){return false});
+  return window.__venP;
+}
 function stadiumPhoto(){
+  /* the source's venue picture, when it has one: a ground with no picture keeps no block at all
+     rather than an empty frame, and a different ground is never substituted */
+  var _v=VENUES[eidOf()];
+  if(_v&&_v.img)return '<img class="stphoto" src="'+esc(_v.img)+'" onerror="this.parentNode.style.display=\'none\'">';
+  if(S.lsVenue&&S.lsVenue.img)return '<img class="stphoto" src="'+esc(S.lsVenue.img)+'" onerror="this.parentNode.style.display=\'none\'">';
   if(S.stadImg)return '<img class="stphoto" src="'+esc(S.stadImg)+'" onerror="this.style.display=\'none\'">';
   var f=VEN[S.venue]||VEN[String(S.venue||'').replace(/^استاد /,'ستاد ')]||VEN[String(S.venue||'').replace(/^ستاد /,'استاد ')]||VEN[String(S.venue||'').replace(/^ملعب /,'ستاد ')];
   if(f)return '<img class="stphoto" src="stadiums/'+esc(f)+'" onerror="this.style.display=\'none\'">';
@@ -1059,9 +1107,9 @@ function applyLivescore(){
    again for the same numbers. */
 var LSSTAT={eid:'',at:0,rows:null};
 function applyLsStats(){
-  var m=(window.ZSC_SRC&&ZSC_SRC.map)?ZSC_SRC.map():null;
-  var pair=m&&m[String(S.mid)];
-  if(!pair||!pair.eid)return Promise.resolve(false);
+  var _eid=eidOf();
+  if(!_eid)return Promise.resolve(false);
+  var pair={eid:_eid};
   if(LSSTAT.eid===pair.eid&&Date.now()-LSSTAT.at<30000){
     if(LSSTAT.rows)S.stats=LSSTAT.rows;
     return Promise.resolve(true);
@@ -1215,9 +1263,9 @@ function buildLsEvents(inc,lu){
   return raw;
 }
 function applyLsEvents(){
-  var m=(window.ZSC_SRC&&ZSC_SRC.map)?ZSC_SRC.map():null;
-  var pair=m&&m[String(S.mid)];
-  if(!pair||!pair.eid)return Promise.resolve(false);
+  var _eid2=eidOf();
+  if(!_eid2)return Promise.resolve(false);
+  var pair={eid:_eid2};
   if(LSEV.eid===pair.eid&&Date.now()-LSEV.at<45000){
     if(LSEV.raw&&window.ZSCEV){try{S.items=ZSCEV.fromData(LSEV.raw);S.events=ZSCEV.listHTML(S.items)}catch(e){}}
     return Promise.resolve(true);
@@ -1407,14 +1455,20 @@ function boot2(){
     if(ok){ S.built=true; render(); return; }
     /* a match the live file has no record for (the Champions League fixtures we now carry) is
        painted from the source's own scoreboard, so the page never opens empty */
-    var m=(window.ZSC_SRC&&ZSC_SRC.map)?ZSC_SRC.map():null;
-    var pair=m&&m[String(S.mid)];
-    if(!pair||!pair.eid)return;
+    var _eid3=eidOf();
+    if(!_eid3)return;
+    var pair={eid:_eid3};
     lsText('https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/'+pair.eid+'?locale=ar')
       .then(function(t){
         if(!t)return;
         var d=JSON.parse(t);if(!d||!d.Eid)return;
         var t1=(d.T1||[])[0]||{},t2=(d.T2||[])[0]||{};
+        var _v=d.Venue||null;
+        if(_v&&_v.Vnm){
+          S.lsVenue={name:_v.Vnm,city:_v.Vcy||'',
+            img:_v.VImg?('https://storage.lsmedia1.com/images/venue/high/'+_v.VImg):''};
+          if(!S.venue)S.venue=_v.Vnm+(_v.Vcy?(' · '+_v.Vcy):'');
+        }
         if(t1.Nm&&!H)H=t1.Nm; if(t2.Nm&&!A)A=t2.Nm;
         if(t1.Img&&!CH)CH='https://storage.lsmedia1.com/images/team/high/'+t1.Img;
         if(t2.Img&&!CA)CA='https://storage.lsmedia1.com/images/team/high/'+t2.Img;
@@ -1428,6 +1482,8 @@ function boot2(){
   }).catch(function(){});
   /* the poll runs on its own timer, not after the fetch chain: a chain that stalls waiting on
      the source used to mean the page never polled again and kept its first paint forever */
+  loadVenues();
+  loadLsBoard();
   if(!S.pollTimer)S.pollTimer=setInterval(function(){try{tickLive()}catch(e){}},20000);
   /* an unplayed match has no lineup in the source: fall back to the club's last known XI so the
      tab is never a dead end, and label it as expected */
