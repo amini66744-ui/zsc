@@ -276,8 +276,12 @@ function boot(){
   var s=document.createElement('script');s.src='data/teams.js';
   var s3=document.createElement('script');s3.src='data/ls_tables.js';document.head.appendChild(s3);
   var s2=document.createElement('script');s2.src='data/team_crest.js';document.head.appendChild(s2);
+  var s4=document.createElement('script');s4.src='data/team_alias.js';document.head.appendChild(s4);
   s.onload=function(){
     var idx=window.ZTEAMS||{},f='';
+    /* the competitions name clubs their own way: a known alias resolves to our page */
+    var AL=window.ZALIAS||{};
+    if(T&&AL[T]&&idx[AL[T]])T=AL[T];
     if(T&&idx[T])f=idx[T].f;
     if(!f&&TID&&idx[TID])f=idx[TID].f;
     if(!f&&TID&&window.ZLSNAME&&window.ZLSNAME[TID]){T=window.ZLSNAME[TID];if(idx[T])f=idx[T].f;head()}
