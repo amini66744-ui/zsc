@@ -102,6 +102,10 @@ body{padding-top:env(safe-area-inset-top,0px)}
 /* the match card: crest over name on each side, the score in the middle, and while the match
    is live the minute in a small circle with the last event marked above it */
 .m.lv{background:var(--card);border-color:var(--stroke)}
+/* a card that is both in play and the club's keeps the club plate: the live class alone must
+   not paint it white under white text in the light theme */
+.m.z.lv{background:var(--red);border-color:var(--red);color:#fff}
+html.theme-dark .m.z.lv{background:var(--red-bg);border-color:var(--red-bg)}
 .mc{display:flex;align-items:flex-start;justify-content:space-between;gap:6px;padding:7px 2px 6px}
 .mc .csd{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:3px}
 .mc .csd img{width:32px;height:32px;object-fit:contain}
