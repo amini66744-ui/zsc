@@ -27,6 +27,8 @@ LEAGUES = {
                'badge': 'https://imgs.ysscores.com/championship/150/8641690196626.png'},
     'cl': {'cid': '12048', 'slug': 'UEFA-Champions-League', 'name': 'دوري أبطال أوروبا',
            'badge': ''},
+    'saudi': {'cid': '7167', 'slug': 'Saudi-Pro-League', 'name': 'الدوري السعودي للمحترفين',
+              'badge': 'https://imgs.ysscores.com/championship/150/3421703719071.png'},
 }
 
 OUTDIR = os.path.join(ROOT, 'data', 'comps')

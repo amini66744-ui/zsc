@@ -739,6 +739,22 @@ def player_profile(pid):
         v = re.search(r'<span>(\d+)</span>', blk)
         if v and title:
             per.setdefault(lg, {})[title] = v.group(1)
+    # the start and substitute split, and the club's matches in that competition
+    split = {}
+    for mm in re.finditer(r'data-percentage="(\d+)"(.{0,1200}?)<b>(\d+)</b>\s*<span>(أساسي|بديل)</span>', h, re.S):
+        pct, count, label = mm.group(1), mm.group(3), mm.group(4)
+        ids = re.findall(r'class="tab-content-item\s*(\d+)', h[:mm.start()])
+        lg = ids[-1] if ids else ''
+        sp = split.setdefault(lg, {})
+        if label == 'أساسي':
+            sp['starts'], sp['startsPct'] = count, pct
+        else:
+            sp['subs'], sp['subsPct'] = count, pct
+    for mm in re.finditer(r'إجمالي مباريات الفريق</span>(.{0,400}?)<b>(\d+)</b>', h, re.S):
+        ids = re.findall(r'class="tab-content-item\s*(\d+)', h[:mm.start()])
+        lg = ids[-1] if ids else ''
+        split.setdefault(lg, {})['teamMatches'] = mm.group(2)
+
     pens = {}
     for mm in re.finditer(r'penalties-info(.*?)(?:</div>\s*</div>\s*</div>|$)', h, re.S):
         blk = mm.group(1)
@@ -756,6 +772,8 @@ def player_profile(pid):
         row = {'name': t['name'], 'crest': t['crest'], 'stats': d}
         if pens.get(t['id']):
             row['pens'] = pens[t['id']]
+        if split.get(t['id']):
+            row['split'] = split[t['id']]
         if d or row.get('pens'):
             comps.append(row)
     if comps:

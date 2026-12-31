@@ -56,6 +56,7 @@
   .sh{font-size:13px;font-weight:700;color:var(--red);margin:0 2px 9px;padding-right:2px}
   .sect .wrap{margin:0}
   html.theme-dark .sh{color:var(--red)}
+.nm small img.scl{width:12px;height:12px;object-fit:contain;vertical-align:-2px;margin-inline-end:4px}
 </style>
 <style>
 html.theme-dark{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;--bg:#0f0f10;--text:#f2f2f3;--ink:#f2f2f3;--muted:#a9a9b0;--mut:#a9a9b0;--stroke:#2c2c30;--card:#1b1b1d;--gold:#e8c463;color-scheme:dark}html.theme-dark{background:var(--bg);min-height:100%}html.theme-dark body{background:var(--bg);color:var(--text);min-height:100vh}html.theme-dark .card,html.theme-dark .m,html.theme-dark .wrap,html.theme-dark .lu,html.theme-dark .kvs,html.theme-dark .vote div,html.theme-dark .stblank,html.theme-dark .switch,html.theme-dark .fm,html.theme-dark .noimg{background:var(--card);border-color:var(--stroke)}html.theme-dark .tab,html.theme-dark .sw{background:var(--card);color:var(--red);border-color:var(--stroke)}html.theme-dark .tab.on,html.theme-dark .sw.on,html.theme-dark .btn,html.theme-dark .livebtn{background:var(--red-bg);border-color:var(--red-bg);color:#fff}html.theme-dark .live,html.theme-dark .vote div.on,html.theme-dark .logo,html.theme-dark .rank.r1,html.theme-dark .sc .item.hdr{background:var(--red-bg);border-color:var(--red-bg);color:#fff}html.theme-dark thead th{background:var(--red-bg);color:#fff}html.theme-dark tbody td{border-color:var(--stroke);color:var(--text)}html.theme-dark .note,html.theme-dark .empty,html.theme-dark .msg,html.theme-dark .load,html.theme-dark .loading,html.theme-dark .lu .fmt,html.theme-dark .sub,html.theme-dark .kv .k,html.theme-dark .m .r1,html.theme-dark .mid .d,html.theme-dark .stblank{color:var(--muted)}html.theme-dark .det,html.theme-dark .kv,html.theme-dark .pos,html.theme-dark .wk,html.theme-dark .h2h li,html.theme-dark .sc .item,html.theme-dark .tabs,html.theme-dark .top,html.theme-dark .tab,html.theme-dark .sw,html.theme-dark .card,html.theme-dark .m,html.theme-dark .wrap,html.theme-dark .kvs{border-color:var(--stroke)}html.theme-dark .back{background:var(--card);border-color:var(--stroke);color:var(--red)}html.theme-dark .kvs{background:#232326}html.theme-dark .mid .tm,html.theme-dark .side .mono,html.theme-dark .rank,html.theme-dark .sc .pos,html.theme-dark .mid .when{background:#3a1f24;color:#ffc2cb}html.theme-dark tr.zsc td,html.theme-dark .sc .item.zsc{background:#3a1f24;color:#ffc2cb}html.theme-dark .err{background:#3a1f24;border-color:#5a2b34;color:#ffc2cb}html.theme-dark .head{background:linear-gradient(90deg,#6d0c1c,#a3122a)}html.theme-dark .otherbtn{background:var(--card);color:var(--red);border-color:var(--red)}html.theme-dark .top,html.theme-dark .tabs,html.theme-dark .wrap{background:var(--card)}html.theme-dark .sc .av,html.theme-dark td.team .mono2{background:#2a2a2e;color:#ff9aa8}
@@ -92,6 +93,7 @@ html.theme-dark thead th{background:#b8122f}
   <div class="tab" id="tabL" onclick="show('l')">أبطال أوروبا</div>
   <div class="tab" id="tabI" onclick="show('i')">الإيطالي</div>
   <div class="tab" id="tabV" onclick="show('v')">الإسباني</div>
+  <div class="tab" id="tabSA" onclick="show('sa')">السعودي</div>
 </div>
 <div id="out"><div class="load">جاري التحميل…</div></div>
 <script src="zsc-net.js?v=1"></script>
@@ -112,7 +114,7 @@ var PL={'Mahmoud Mamdouh':'محمود ممدوح','Salah Mohsen':'صلاح مح�
 var D={standings:[],scorers:[],africa:null,cafscorers:[],updated:''},cur='s',LST=null;
 var C={},LOADING={};
 function tr(t){return CLUB[t]||t}
-function show(w){if(w==='g')w='s';/* the scorers live under the table now, so an old link lands there */cur=w;['s','g','a','k','e','l','i','v'].forEach(function(k){var e=document.getElementById('tab'+k.toUpperCase());if(e)e.className='tab'+(k===w?' on':'');});if(w==='a')loadComp('acl');if(w==='k')loadComp('conf');if(w==='e'||w==='l'||w==='i'||w==='v'||w==='s')loadLs();render();}
+function show(w){if(w==='g')w='s';/* the scorers live under the table now, so an old link lands there */cur=w;['s','g','a','k','e','l','i','v','sa'].forEach(function(k){var e=document.getElementById('tab'+k.toUpperCase());if(e)e.className='tab'+(k===w?' on':'');});if(w==='a')loadComp('acl');if(w==='k')loadComp('conf');if(w==='e'||w==='l'||w==='i'||w==='v'||w==='s')loadLs();if(w==='sa')loadSaudi();render();}
 function nrm(s){return String(s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[\s\-_.·()]/g,'').replace(/^نادي/,'').replace(/^ال/,'')}
 var CI={},PI={};
 function buildIdx(){var k;for(k in (window.ZCREST||{})){CI[nrm(k)]=window.ZCREST[k]}for(k in (window.ZPHOTO||{})){PI[nrm(k)]=window.ZPHOTO[k]}}
@@ -149,7 +151,7 @@ function scHTML(list){
     var cru=look(CI,club);
     var plink='player.html?'+(pid?('id='+encodeURIComponent(pid)+'&'):'')+'n='+encodeURIComponent(pn)
       +'&t='+encodeURIComponent(club)+(cru?('&cr='+encodeURIComponent(cru)):'');
-    h+='<div class="item'+(isZ?' zsc':'')+'" onclick="location.href=\''+plink+'\'"><div class="pos">'+(i+1)+'</div>'+avHTML(pn,s.img)+'<div class="nm">'+pn+'<small>'+club+'</small></div><div class="g">'+s.goals+'</div></div>';
+    h+='<div class="item'+(isZ?' zsc':'')+'" onclick="location.href=\''+plink+'\'"><div class="pos">'+(i+1)+'</div>'+avHTML(pn,s.img)+'<div class="nm">'+pn+'<small>'+(cru?'<img class="scl" src="'+cru+'" alt="" loading="lazy">':'')+club+'</small></div><div class="g">'+s.goals+'</div></div>';
   });
   return h+'</div>';
 }
@@ -231,6 +233,24 @@ function lsHTML(key){
   }
   return h;
 }
+/* the Saudi league keeps its own competition file, table and scorers included, so this tab
+   reads that file rather than the livescore feed the European tabs use */
+var SAD=null,SADBUSY=false;
+function loadSaudi(){
+  if(SADBUSY)return;
+  SADBUSY=true;
+  fetch('data/comps/saudi.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
+    .then(function(r){return r.json()}).then(function(d){SAD=d;SADBUSY=false;if(cur==='sa')render()})
+    .catch(function(){SADBUSY=false;if(cur==='sa')render()});
+}
+function saudiHTML(){
+  var d=SAD;
+  if(!d)return '<div class="load">بجيب جدول الدوري السعودي…</div>';
+  var rows=((d.table&&d.table.rows)||[]).map(function(r){return {rank:r.rank,team:r.team,img:r.img||'',p:r.p,w:r.w,d:r.d,l:r.l,gf:'',ga:'',gd:r.gd,pts:r.pts}});
+  var h=rows.length?tableHTML(rows,''):'<div class="load">مفيش جدول محفوظ للدوري السعودي دلوقتي.</div>';
+  if((d.scorers||[]).length)h+='<div class="sect"><div class="sh">هدافو الدوري السعودي</div>'+scHTML(d.scorers)+'</div>';
+  return h;
+}
 function render(){
   var o=document.getElementById('out');
   if(cur==='e') o.innerHTML=LS?lsHTML('e'):'<div class="load">بجيب جدول الدوري الإنجليزي…</div>';
@@ -250,6 +270,7 @@ function render(){
     o.innerHTML=h;
   }
 
+  else if(cur==='sa') o.innerHTML=saudiHTML();
   else if(cur==='a') o.innerHTML=compHTML('acl');
   else o.innerHTML=compHTML('conf');
 }

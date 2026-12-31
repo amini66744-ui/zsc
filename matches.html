@@ -524,7 +524,18 @@ function ensureFinDay(k){
   });
 }
 function afterFin(rows){
-  rows=(rows||[]).filter(finOk);
+  rows=rows||[];
+  var seen=compSeen(rows);
+  COMPX.fin.forEach(function(e){
+    var id=(e.x&&e.x.id)?String(e.x.id):'';
+    var pk=fixtureKey(e.x.home,e.x.away,e.key);
+    if(id&&seen.ids[id])return;
+    if(seen.pairs[pk])return;
+    if(id)seen.ids[id]=1;
+    seen.pairs[pk]=1;
+    rows.push(e);
+  });
+  rows=rows.filter(finOk);
   FIDXERR=(!rows||!rows.length)?1:0;
   FIDX=rows||[];
   var seen={};FDAYS=[];
@@ -719,7 +730,63 @@ function mergeConf(rows){
     rows.push({x:{id:'',home:c.h,away:c.a,hi:CR[c.h]||'',ai:CR[c.a]||'',time:c.t||'',win:c.win||'',venue:c.st||'',ref:c.ref||'',fixed:true},
       comp:'conf',name:'كأس الكونفدرالية',d:d,key:ymd(d),date:c.d,round:''});
   });
+  var seen=compSeen(rows);
+  COMPX.up.forEach(function(e){
+    var id=(e.x&&e.x.id)?String(e.x.id):'';
+    var pk=fixtureKey(e.x.home,e.x.away,e.key);
+    if(id&&seen.ids[id])return;
+    if(seen.pairs[pk])return;
+    if(id)seen.ids[id]=1;
+    seen.pairs[pk]=1;
+    rows.push(e);
+  });
   return rows;
+}
+/* ---- every competition the app carries, in the day list ----
+   Each competition page already holds that competition's whole season, upcoming and finished,
+   with the real score on the finished ones. This reads those files into the same day index the
+   Egyptian fixtures use, so any day he pages to shows every competition that plays that day,
+   under its own header, and not only the ones the live feed happened to list. */
+var COMPX={up:[],fin:[]};
+function compRowOf(m,k,cname,fin){
+  var p=String(m.date||'').split('-');
+  if(p.length!==3)return null;
+  var d=new Date(+p[0],+p[1]-1,+p[2]);
+  if(!d||isNaN(d.getTime()))return null;
+  var x={id:String(m.id||''),home:m.home||'',away:m.away||'',hi:m.hi||'',ai:m.ai||'',
+         time:m.time||'',venue:m.venue||'',channel:m.channel||'',fixed:true};
+  if(fin){var sc=String(m.score||'').split('-');x.hs=(sc[0]||'').trim();x.as=(sc[1]||'').trim()}
+  return {x:x,comp:k,name:cname||((window.ZCOMPS||{})[k]||{}).n||nameOf(k),
+          d:d,key:ymd(d),date:m.date,round:m.round||''};
+}
+function loadComps(){
+  var z=window.ZCOMPS||{},jobs=[];
+  Object.keys(z).forEach(function(k){
+    var f=(z[k]||{}).f;if(!f)return;
+    jobs.push(fetch('data/comps/'+f+'?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
+      .then(function(r){return r.json()}).then(function(d){
+        var up=[],fin=[],nm=(d&&d.name)||'';
+        ((d&&d.upcoming)||[]).forEach(function(m){var r=compRowOf(m,k,nm,false);if(r)up.push(r)});
+        ((d&&d.finished)||[]).forEach(function(m){var r=compRowOf(m,k,nm,true);if(r)fin.push(r)});
+        return {k:k,up:up,fin:fin};
+      }).catch(function(){return null}));
+  });
+  return Promise.all(jobs).then(function(list){
+    var up=[],fin=[];
+    list.forEach(function(o){if(!o)return;up=up.concat(o.up);fin=fin.concat(o.fin)});
+    COMPX.up=up;COMPX.fin=fin;
+    buildDays();render();
+    return COMPX;
+  });
+}
+function compSeen(rows){
+  var ids={},pairs={};
+  (rows||[]).forEach(function(e){
+    var id=(e.x&&e.x.id)?String(e.x.id):'';
+    if(id)ids[id]=1;
+    if(e.x)pairs[fixtureKey(e.x.home,e.x.away,e.key)]=1;
+  });
+  return {ids:ids,pairs:pairs};
 }
 function nmKey(s){return String(s||'').replace(/[أإآ]/g,'ا').replace(/[ىي]/g,'ي').replace(/ة/g,'ه').replace(/[كق]/g,'ك').replace(/[^\u0621-\u064A]/g,'')}
 /* the list as last read from the source, used when the reader refuses every request
@@ -995,7 +1062,7 @@ function boot(){
      follows only refreshes what is already on screen */
   var cached=idxCacheGet();
   if(cached&&cached.length){IDX=mergeConf(cached);IDXERR=0;buildDays()}
-  render();loadIndex();loadFin();setTimeout(refresh,600);
+  render();loadIndex();loadFin();loadComps();setTimeout(refresh,600);
 }
 boot();
 </script>

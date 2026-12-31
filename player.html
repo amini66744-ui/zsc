@@ -91,6 +91,9 @@ html.theme-dark{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;
 .tile .tl{font-size:9px;line-height:1.25;color:#cbb9be}
 .ic-card{display:inline-block;width:9px;height:13px;border-radius:2px;background:#e8c463}
 .ic-card.r{background:#d32020}
+.split{display:flex;gap:10px;flex-wrap:wrap;margin:8px 2px 0;font-size:11px;color:var(--muted)}
+.split span{background:var(--card);border:1px solid var(--stroke);border-radius:9px;padding:4px 8px}
+.split b{color:var(--text)}
 .pens{margin-top:14px;border-top:1px dashed #3a2429;padding-top:12px}
 .pens .pl{font-size:12.5px;color:#cbb9be;text-align:center;margin-bottom:6px}
 .pens .pv{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:#fff}
@@ -237,7 +240,8 @@ var TILE={
   'بطاقة حمراء':{k:'بطاقة حمراء',ic:'<span class="ic-card r"></span>'},
   'هدف ملغي':{k:'أهداف ملغية',ic:'<svg viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path stroke="currentColor" stroke-width="1.8" d="M6 18L18 6"/></svg>'},
   'رجل المباراة':{k:'رجل المباراة',ic:'<svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z"/></svg>'},
-  'ضربة جزاء ضائعة':{k:'ضربة جزاء ضائعة',ic:'<svg viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path stroke="currentColor" stroke-width="1.8" d="M7 17L17 7"/></svg>'}
+  'ضربة جزاء ضائعة':{k:'ضربة جزاء ضائعة',ic:'<svg viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path stroke="currentColor" stroke-width="1.8" d="M7 17L17 7"/></svg>'},
+  'ضربة جزاء':{k:'ضربة جزاء',ic:'<svg viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="currentColor" d="M12 8.4l2.4 1.8-.9 2.8h-3l-.9-2.8z"/></svg>'}
 };
 function tilesHTML(c){
   var st=(c&&c.stats)||{}, out='';
@@ -290,9 +294,20 @@ function pickTab(i){
   var b=document.getElementById('stbody');
   if(b)b.innerHTML=bodyFor(i);
 }
+/* the split the source prints under a competition's numbers: how many of the club's matches he
+   started, how many he came on in, and each one's share of the total */
+function splitHTML(c){
+  var sp=c&&c.split; if(!sp)return '';
+  var a=[];
+  if(sp.starts!==undefined)a.push('<span><b>'+esc0(sp.starts)+'</b> أساسي'+(sp.startsPct!==undefined?' · '+esc0(sp.startsPct)+'%':'')+'</span>');
+  if(sp.subs!==undefined)a.push('<span><b>'+esc0(sp.subs)+'</b> بديل'+(sp.subsPct!==undefined?' · '+esc0(sp.subsPct)+'%':'')+'</span>');
+  if(sp.teamMatches!==undefined)a.push('<span>مباريات الفريق <b>'+esc0(sp.teamMatches)+'</b></span>');
+  if(!a.length)return '';
+  return '<div class="split">'+a.join('')+'</div>';
+}
 function bodyFor(i){
   var p=window.__ZP||{}, comps=p.comps||[], c=comps[i];
-  return tilesHTML(c)+pensHTML(c);
+  return tilesHTML(c)+splitHTML(c)+pensHTML(c);
 }
 function fullHTML(p){
   window.__ZP=p;

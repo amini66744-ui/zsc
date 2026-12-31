@@ -59,7 +59,8 @@ table.tb2 img{width:18px;height:18px;object-fit:contain}
 .srow .noimg{width:34px;height:34px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;color:var(--red);font-weight:700;font-size:11px}
 .srow .nm{flex:1;min-width:0}
 .srow .nm b{display:block;font-size:12.5px}
-.srow .nm span{font-size:10.5px;color:var(--muted)}
+.srow .nm span{font-size:10.5px;color:var(--muted);display:flex;align-items:center;gap:4px}
+.srow .nm span img.scl{width:13px;height:13px;min-width:13px;border-radius:0;object-fit:contain;background:transparent}
 .srow .g{font-weight:700;color:var(--red);font-size:13px}
 .news a{display:block;padding:9px 2px;border-bottom:1px solid var(--stroke);color:inherit;text-decoration:none;font-size:12px;line-height:1.6}
 .news a:last-child{border-bottom:0}
@@ -380,12 +381,13 @@ function render(){
     var lc2=liveComp(),own=(D&&(D.scorers||[]).length)?D.scorers:[];
     var sc=own.length?own:((lc2&&(lc2.scorers||[]).length)?lc2.scorers.map(function(p){return {id:p.id,player:p.name,club:p.team,img:p.img,goals:(p.stats||{}).g}}):[]);
     if(!sc.length){b.innerHTML=empty('المصدر مش ناشر قائمة هدافين للبطولة دي.');return}
+    var crestOf={};((D&&D.table&&D.table.rows)||[]).forEach(function(r){if(r.team&&r.img)crestOf[r.team]=r.img});
     var h='<div class="card"><h3>الهدافون</h3>';
     sc.forEach(function(s){
       var pu=photoOf(s.player)||s.img||'';
       h+='<a class="srow" href="player.html?'+(s.id?('id='+encodeURIComponent(s.id)+'&'):'')+'n='+encodeURIComponent(s.player||'')+'&t='+encodeURIComponent(s.club||'')+'">'
         +(pu?'<img src="'+esc(pu)+'" alt="" loading="lazy" onerror="this.onerror=null;this.replaceWith(Object.assign(document.createElement(\'span\'),{className:\'noimg\',textContent:\''+esc((s.player||'').slice(0,2))+'\'}))">':'<span class="noimg">'+esc((s.player||'').slice(0,2))+'</span>')
-        +'<span class="nm"><b>'+esc(s.player||'')+'</b><span>'+esc(s.club||'')+'</span></span><span class="g">'+esc(s.goals||'')+'</span></a>';
+        +'<span class="nm"><b>'+esc(s.player||'')+'</b><span>'+(crestOf[s.club]?'<img class="scl" src="'+esc(crestOf[s.club])+'" alt="" loading="lazy">':'')+esc(s.club||'')+'</span></span><span class="g">'+esc(s.goals||'')+'</span></a>';
     });
     b.innerHTML=h+'</div>';return;
   }
