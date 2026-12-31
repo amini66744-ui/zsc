@@ -238,6 +238,13 @@
     var total=(base+(r.stoppage||0))*60+age;   /* seconds of match time */
     var m=Math.floor(total/60), sec=total%60;
     var first=(r.half!=='2');
+    /* the source printed the added minutes itself: the clock counts on through them, seconds
+       and all, until the source says the half is over - it is not capped at the number it
+       printed, because the half keeps being played past it */
+    if(r.stoppage){
+      var add=r.stoppage+Math.floor(age/60);
+      return (first?('45+'+add):('90+'+add))+':'+two(sec);
+    }
     if(first&&m>=45){
       var st=Math.floor((total-45*60)/60)+1;
       return st>4?'45+4':('45+'+st+':'+two(sec));
