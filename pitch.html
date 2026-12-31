@@ -1175,6 +1175,7 @@ function staticDetails(){
       try{S.items=ZSCEV.fromData(e.events);S.events=ZSCEV.listHTML(S.items);}catch(x){}
     }
     if(!Object.keys(S.stats||{}).length){var _ss=statsLoad(S.mid);if(_ss)S.stats=_ss}
+    if(!S.events&&S.mid&&window.ZSCEV){try{var _ee=evLoad(S.mid);if(_ee.length){S.items=_ee;S.events=ZSCEV.listHTML(_ee)}}catch(e){}}
     S.built=true;
     render();
     return true;
@@ -1317,15 +1318,40 @@ function parseYssStats(doc){
   }
   return rows;
 }
+/* The incidents accumulate the same way the stats do: an event that has appeared stays on the
+   card, and a poll that comes back with fewer events (or none) never removes one. Kept per
+   match on the device. */
+function evKey(id){return 'zsc_events_'+id}
+function evLoad(id){try{var d=JSON.parse(localStorage.getItem(evKey(id))||'[]');return Array.isArray(d)?d:[]}catch(e){return []}}
+function evSave(id,a){try{localStorage.setItem(evKey(id),JSON.stringify(a))}catch(e){}}
+function evMerge(id,fresh){
+  var seen={},out=[];
+  (fresh||[]).forEach(function(it){if(it&&it.key&&!seen[it.key]){seen[it.key]=1;out.push(it)}});
+  evLoad(id).forEach(function(it){if(it&&it.key&&!seen[it.key]){seen[it.key]=1;out.push(it)}});
+  evSave(id,out);
+  return out;
+}
 function applyYssStats(){
   if(!S.mid)return Promise.resolve(false);
-  if(YSST.mid===S.mid&&Date.now()-YSST.at<30000)return Promise.resolve(!!Object.keys(S.stats||{}).length);
+  if(YSST.mid===S.mid&&Date.now()-YSST.at<15000)return Promise.resolve(!!Object.keys(S.stats||{}).length);
   return get(J+'https://www.ysscores.com/ar/match/'+S.mid+'/x',true).then(function(h){
     if(!h)return false;
-    var rows=parseYssStats(parse(h));
-    if(!Object.keys(rows).length)return false;
+    var doc=parse(h);
+    var rows=parseYssStats(doc);
     YSST={mid:S.mid,at:Date.now()};
-    statsMerge(rows);
+    if(Object.keys(rows).length)statsMerge(rows);
+    /* the same page carries the incidents, in the block the page's own parser already reads;
+       livescore's incident endpoint is empty for these cup matches, which is why the card sat
+       on "waiting for the first event" while the match had a penalty in it */
+    if(window.ZSCEV){
+      try{
+        var fresh=ZSCEV.parse(doc);
+        if(fresh&&fresh.length){
+          var merged=evMerge(S.mid,fresh);
+          if(merged.length){S.items=merged;S.events=ZSCEV.listHTML(merged)}
+        }
+      }catch(e){}
+    }
     return true;
   }).catch(function(){return false});
 }
