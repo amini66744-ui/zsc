@@ -767,6 +767,58 @@ function eidOf(){
   if(pair&&pair.eid)return String(pair.eid);
   return /^1[89]\d{5}$/.test(String(S.mid))?String(S.mid):'';
 }
+/* the source's own stage name, in Arabic: the round row is read from it, never guessed */
+function lsStageAr(x){
+  var m={'league stage':'مرحلة الدوري','round of 16':'دور الـ 16','quarter-finals':'دور الـ 8',
+    'quarterfinals':'دور الـ 8','semi-finals':'نصف النهائي','final':'النهائي','play-offs':'الملحق',
+    'playoffs':'الملحق','group stage':'دور المجموعات','knockout stage':'خروج المغلوب',
+    'qualification':'التصفيات','third place':'تحديد المركز الثالث','round of 32':'دور الـ 32'};
+  return m[String(x||'').trim().toLowerCase()]||'';
+}
+/* kickoff comes as YYYYMMDDHHMMSS in UTC; the page always speaks Cairo */
+function lsKick(esd){
+  var v=String(esd||''); if(v.length<14)return null;
+  var t=Date.UTC(+v.slice(0,4),+v.slice(4,6)-1,+v.slice(6,8),+v.slice(8,10),+v.slice(10,12),+v.slice(12,14));
+  if(isNaN(t)||t<1e12)return null;
+  return {ms:t,text:new Date(t).toLocaleString('ar-EG',{timeZone:'Africa/Cairo',weekday:'long',day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit'})};
+}
+/* everything one scoreboard read gives the details card: the venue and its picture, the crests,
+   the score, the kickoff time, the competition, the round. A row the source does not publish is
+   said plainly instead of being left out, the way the Egyptian matches already read. */
+function applyLsBoard(d){
+  if(!d||!d.Eid)return false;
+  var v=d.Venue||null;
+  if(v&&v.Vnm){
+    S.lsVenue={name:v.Vnm,city:v.Vcy||'',
+      img:v.VImg?('https://storage.lsmedia1.com/images/venue/high/'+v.VImg):''};
+    if(!S.venue)S.venue=v.Vnm+(v.Vcy?(' · '+v.Vcy):'');
+  }
+  var t1=(d.T1||[])[0]||{},t2=(d.T2||[])[0]||{};
+  if(t1.Nm&&!H)H=t1.Nm;
+  if(t2.Nm&&!A)A=t2.Nm;
+  if(t1.Img&&!CH)CH='https://storage.lsmedia1.com/images/team/high/'+t1.Img;
+  if(t2.Img&&!CA)CA='https://storage.lsmedia1.com/images/team/high/'+t2.Img;
+  if(d.Tr1!=null&&d.Tr2!=null&&!S.score)S.score=d.Tr1+' - '+d.Tr2;
+  var eps=String(d.Eps||'').toUpperCase();
+  if(eps==='FT'&&S.phase!=='ft'){S.phase='ft';S.liveState='finished'}
+  else if(eps==='HT'&&S.phase!=='ht'){S.phase='ht'}
+  else if(/^\d/.test(eps)&&S.phase!=='live'){S.phase='live'}
+  if(!S.kickMs){var k=lsKick(d.Esd); if(k){S.kickMs=k.ms;S.kickText=k.text;}}
+  var st=d.Stg||{};
+  if(!S.info)S.info=[];
+  var put=function(k,v){
+    if(!v)return;
+    for(var i=0;i<S.info.length;i++){if(S.info[i].k===k){S.info[i].v=v;return;}}
+    S.info.push({k:k,v:v});
+  };
+  var comp=st.CompN||st.Snm||'';
+  put('البطولة',comp);
+  var rnd=lsStageAr(st.Sdn||st.Sds);
+  if(rnd&&rnd!==comp)put('الجولة',rnd);
+  else if(!rnd)put('الجولة','مش منشورة عند المصدر');
+  put('ملعب المباراة',v&&v.Vnm?(v.Vnm+(v.Vcy?(' · '+v.Vcy):'')):'مش منشور عند المصدر');
+  return true;
+}
 /* one read of the source's scoreboard for any match we have an id for: it carries the venue,
    the crests and the score, and it is the only place the venue picture comes from */
 function loadLsBoard(){
@@ -776,19 +828,7 @@ function loadLsBoard(){
   return lsText('https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/'+eid+'?locale=ar')
     .then(function(t){
       if(!t)return false;
-      var d=JSON.parse(t);if(!d||!d.Eid)return false;
-      var v=d.Venue||null;
-      if(v&&v.Vnm){
-        S.lsVenue={name:v.Vnm,city:v.Vcy||'',
-          img:v.VImg?('https://storage.lsmedia1.com/images/venue/high/'+v.VImg):''};
-        if(!S.venue)S.venue=v.Vnm+(v.Vcy?(' · '+v.Vcy):'');
-      }
-      var t1=(d.T1||[])[0]||{},t2=(d.T2||[])[0]||{};
-      if(t1.Nm&&!H)H=t1.Nm;
-      if(t2.Nm&&!A)A=t2.Nm;
-      if(t1.Img&&!CH)CH='https://storage.lsmedia1.com/images/team/high/'+t1.Img;
-      if(t2.Img&&!CA)CA='https://storage.lsmedia1.com/images/team/high/'+t2.Img;
-      if(d.Tr1!=null&&d.Tr2!=null&&!S.score)S.score=d.Tr1+' - '+d.Tr2;
+      if(!applyLsBoard(JSON.parse(t)))return false;
       render();
       return true;
     }).catch(function(){return false});
@@ -1461,22 +1501,7 @@ function boot2(){
     lsText('https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/'+pair.eid+'?locale=ar')
       .then(function(t){
         if(!t)return;
-        var d=JSON.parse(t);if(!d||!d.Eid)return;
-        var t1=(d.T1||[])[0]||{},t2=(d.T2||[])[0]||{};
-        var _v=d.Venue||null;
-        if(_v&&_v.Vnm){
-          S.lsVenue={name:_v.Vnm,city:_v.Vcy||'',
-            img:_v.VImg?('https://storage.lsmedia1.com/images/venue/high/'+_v.VImg):''};
-          if(!S.venue)S.venue=_v.Vnm+(_v.Vcy?(' · '+_v.Vcy):'');
-        }
-        if(t1.Nm&&!H)H=t1.Nm; if(t2.Nm&&!A)A=t2.Nm;
-        if(t1.Img&&!CH)CH='https://storage.lsmedia1.com/images/team/high/'+t1.Img;
-        if(t2.Img&&!CA)CA='https://storage.lsmedia1.com/images/team/high/'+t2.Img;
-        if(d.Tr1!=null&&d.Tr2!=null)S.score=d.Tr1+' - '+d.Tr2;
-        var eps=String(d.Eps||'').toUpperCase();
-        if(eps==='FT'){S.phase='ft';S.liveState='finished'}
-        else if(eps==='HT'){S.phase='ht'}
-        else if(/^\d/.test(eps)){S.phase='live'}
+        if(!applyLsBoard(JSON.parse(t)))return;
         S.built=true;render();
       }).catch(function(){});
   }).catch(function(){});
