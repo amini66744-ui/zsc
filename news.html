@@ -42,6 +42,8 @@
   .logo img{width:34px;height:34px;object-fit:contain;display:block;border-radius:0}
   .logo.has-img{background:none;border:0;border-radius:0}
   .ttl{font-size:14px;font-weight:700}
+  /* the app's name stays Latin: no Arabic shaping, no bidi reordering of the words */
+  .ttl[lang="en"]{unicode-bidi:isolate;direction:ltr;text-align:right;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
   .sub{font-size:10.5px;color:var(--muted);margin-top:2px}
   .list{padding:12px 14px 24px}
   .card{background:#fff;border:1px solid var(--stroke);border-radius:16px;padding:12px;margin-bottom:9px}
@@ -71,7 +73,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
 <meta name="zsc-build" content="20261231113100">
 </head>
 <body>
-<div class="top"><div class="logo has-img"><img src="brand.png?v=20261231113100" alt="وايت كاسل"></div><div><div class="ttl">وايت كاسل</div><div class="sub" id="sub">أخبار الزمالك · بيتحدث لوحده من النت</div></div></div>
+<div class="top"><div class="logo has-img"><img src="brand.png?v=20261231113100" alt="وايت كاسل"></div><div><div class="ttl" dir="ltr" lang="en">White Castle</div><div class="sub" id="sub">أخبار الزمالك · بيتحدث لوحده من النت</div></div></div>
 <div class="list" id="out"><div class="msg">جاري التحميل…</div></div>
 <script>
 try{if(location.protocol==='file:'&&navigator.onLine){location.replace('https://amini66744-ui.github.io/zsc/news.html');}}catch(e){}
