@@ -50,6 +50,8 @@
   .card .d{font-size:10px;color:var(--muted);margin-top:8px}
   .msg{padding:30px 20px;text-align:center;color:var(--muted);font-size:12px;line-height:1.8}
   .btn{display:inline-block;margin-top:14px;background:var(--red);color:#fff;border-radius:12px;padding:9px 18px;font-size:12px;font-weight:700}
+.card.new{animation:pop .45s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 </style>
 <style>
 html.theme-dark{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;--bg:#0f0f10;--text:#f2f2f3;--ink:#f2f2f3;--muted:#a9a9b0;--mut:#a9a9b0;--stroke:#2c2c30;--card:#1b1b1d;--gold:#e8c463;color-scheme:dark}html.theme-dark{background:var(--bg);min-height:100%}html.theme-dark body{background:var(--bg);color:var(--text);min-height:100vh}html.theme-dark .card,html.theme-dark .m,html.theme-dark .wrap,html.theme-dark .lu,html.theme-dark .kvs,html.theme-dark .vote div,html.theme-dark .stblank,html.theme-dark .switch,html.theme-dark .fm,html.theme-dark .noimg{background:var(--card);border-color:var(--stroke)}html.theme-dark .tab,html.theme-dark .sw{background:var(--card);color:var(--red);border-color:var(--stroke)}html.theme-dark .tab.on,html.theme-dark .sw.on,html.theme-dark .btn,html.theme-dark .livebtn{background:var(--red-bg);border-color:var(--red-bg);color:#fff}html.theme-dark .live,html.theme-dark .vote div.on,html.theme-dark .rank.r1,html.theme-dark .sc .item.hdr{background:var(--red-bg);border-color:var(--red-bg);color:#fff}html.theme-dark thead th{background:var(--red-bg);color:#fff}html.theme-dark tbody td{border-color:var(--stroke);color:var(--text)}html.theme-dark .note,html.theme-dark .empty,html.theme-dark .msg,html.theme-dark .load,html.theme-dark .loading,html.theme-dark .lu .fmt,html.theme-dark .sub,html.theme-dark .kv .k,html.theme-dark .m .r1,html.theme-dark .mid .d,html.theme-dark .stblank{color:var(--muted)}html.theme-dark .det,html.theme-dark .kv,html.theme-dark .pos,html.theme-dark .wk,html.theme-dark .h2h li,html.theme-dark .sc .item,html.theme-dark .tabs,html.theme-dark .top,html.theme-dark .tab,html.theme-dark .sw,html.theme-dark .card,html.theme-dark .m,html.theme-dark .wrap,html.theme-dark .kvs{border-color:var(--stroke)}html.theme-dark .back{background:var(--card);border-color:var(--stroke);color:var(--red)}html.theme-dark .kvs{background:#232326}html.theme-dark .mid .tm,html.theme-dark .side .mono,html.theme-dark .rank,html.theme-dark .sc .pos,html.theme-dark .mid .when{background:#3a1f24;color:#ffc2cb}html.theme-dark tr.zsc td,html.theme-dark .sc .item.zsc{background:#3a1f24;color:#ffc2cb}html.theme-dark .err{background:#3a1f24;border-color:#5a2b34;color:#ffc2cb}html.theme-dark .head{background:linear-gradient(90deg,#6d0c1c,#a3122a)}html.theme-dark .otherbtn{background:var(--card);color:var(--red);border-color:var(--red)}html.theme-dark .top{background:var(--card)}
@@ -79,7 +81,7 @@ var FEED='https://news.google.com/rss/search?q=%D9%86%D8%A7%D8%AF%D9%8A+%D8%A7%D
    «آخر تحديث» line plus each card's age are recomputed every half minute so nothing on screen
    looks frozen. Both timers stop when the page is hidden and the list is re-read as soon as it
    comes back, so a phone left in a pocket costs nothing. */
-var REFRESH_MS=180000, TICK_MS=30000;
+var REFRESH_MS=60000, TICK_MS=20000;
 var lastLoad=0, sig='', refreshTimer=null, tickTimer=null, busy=false;
 
 function two(n){return (n<10?'0':'')+n}
@@ -125,20 +127,43 @@ function tick(){
     if(cards[i].textContent!==txt)cards[i].textContent=txt;
   }
 }
-function render(items){
-  var h='';
-  items.forEach(function(x,i){
-    var parts=x.t.split(' - ');
-    var src=(parts.length>1?parts.pop():'').trim();
-    var title=parts.join(' - ');
-    h+='<div class="card" onclick="open_('+i+')"><div class="src">'+src+'</div><div class="t">'+title+'</div>'
-      +((x.ts||x.d)?('<div class="d"'+(x.ts?(' data-ts="'+x.ts+'"'):'')+' data-day="'+(x.dayOnly?'1':'0')+'" data-date="'+(x.d||'')+'">'+((x.dayOnly?dayAge(x.ts):age(x.ts))||x.d||'')+'</div>'):'')
-      +'</div>';
-  });
+function cardHTML(x){
+  var parts=x.t.split(' - ');
+  var src=(parts.length>1?parts.pop():'').trim();
+  var title=parts.join(' - ');
+  var ageTxt=x.dayOnly?dayAge(x.ts):age(x.ts);
+  return '<div class="card" data-u="'+(x.u||'').replace(/"/g,'&quot;')+'"><div class="src">'+src+'</div><div class="t">'+title+'</div>'
+    +((x.ts||x.d)?('<div class="d"'+(x.ts?(' data-ts="'+x.ts+'"'):'')+' data-day="'+(x.dayOnly?'1':'0')+'" data-date="'+(x.d||'')+'">'+(ageTxt||x.d||'')+'</div>'):'')
+    +'</div>';
+}
+/* New stories are put in at the top of what is already on screen: the cards below are left
+   exactly as they are, and if the reader has scrolled down the scroll position is corrected so
+   the page does not jump under the finger. */
+function applyItems(items){
   var out=document.getElementById('out');
-  var keep=out.scrollTop;
-  out.innerHTML=h;
-  out.scrollTop=keep;
+  var oldH=out.scrollHeight, oldTop=out.scrollTop;
+  var shown={};
+  var cards=out.querySelectorAll('.card');
+  for(var i=0;i<cards.length;i++){
+    var u=cards[i].getAttribute('data-u');
+    if(u)shown[u]=1;
+  }
+  var fresh=[];
+  for(var j=items.length-1;j>=0;j--){
+    var u2=items[j].u||'';
+    if(u2&&!shown[u2])fresh.push(items[j]);
+  }
+  if(!cards.length){
+    out.innerHTML=items.map(cardHTML).join('');
+  }else if(fresh.length){
+    var frag=document.createElement('div');
+    frag.innerHTML=fresh.map(function(x){return cardHTML(x).replace('class="card"','class="card new"')}).join('');
+    var first=out.firstChild;
+    while(frag.firstChild)out.insertBefore(frag.firstChild,first);
+    if(oldTop>0)out.scrollTop=oldTop+(out.scrollHeight-oldH);
+  }
+  window.ITEMS=items;
+  tick();
 }
 function load(silent){
   if(busy)return; busy=true;
@@ -163,13 +188,16 @@ function load(silent){
     busy=false;
     if(!items.length){ if(!window.ITEMS)fail(); return; }
     lastLoad=Date.now();
-    window.ITEMS=items;
-    var s2=items.length+'|'+(items[0]||{}).t+'|'+(items[0]||{}).ts;
-    if(s2!==sig){ sig=s2; render(items); }
-    tick();
+    applyItems(items);
   }).catch(function(){ busy=false; if(!window.ITEMS)fail(); else subLine(); });
 }
 function open_(i){var x=(window.ITEMS||[])[i];if(x)location.href=x.u;}
+document.addEventListener('click',function(e){
+  var c=e.target.closest?e.target.closest('#out .card'):null;
+  if(!c)return;
+  var u=c.getAttribute('data-u');
+  if(u)location.href=u;
+});
 function fail(){
   document.getElementById('out').innerHTML='<div class="msg">مش قادر أجيب الأخبار دلوقتي. اتأكد من النت وجرب تاني.<div><span class="btn" onclick="load()">جرب تاني</span></div></div>';
 }
