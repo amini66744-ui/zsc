@@ -319,7 +319,26 @@ function loadFin(){
     afterFin(rows);
   }).catch(function(){afterFin([])});
 }
+/* A finished row is only worth showing when it belongs to a competition we carry, when its
+   label is a competition and not the source's match id, and when both club names are Arabic.
+   The finished feed is the source's global one, so without this an Australian or Jamaican tie
+   turned up in the list, one of them filed under the English league, with Latin club names and
+   a three-letter stub where a name should be. */
+function finOk(e){
+  if(!e||!e.x)return false;
+  var k=String(e.comp||''), nm=String(e.name||'');
+  if(!k||/^ls\d+$/i.test(k))return false;
+  var zc=(window.ZCOMPS||{})[k];
+  if(!zc)return false;
+  var a=String(e.x.home||''), b=String(e.x.away||'');
+  if(!a||!b)return false;
+  if(/[A-Za-z]/.test(a)||/[A-Za-z]/.test(b))return false;
+  if(a.replace(/\s/g,'').length<3||b.replace(/\s/g,'').length<3)return false;
+  if(!nm||nm===k){if(zc.n)e.name=zc.n;else return false}
+  return true;
+}
 function afterFin(rows){
+  rows=(rows||[]).filter(finOk);
   FIDXERR=(!rows||!rows.length)?1:0;
   FIDX=rows||[];
   var seen={};FDAYS=[];
