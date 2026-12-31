@@ -208,18 +208,6 @@ var M=[];
 var CHS=[['lge','الدوري المصري'],['acl','دوري أبطال أفريقيا'],['conf','كأس الكونفدرالية'],['cup','كأس مصر'],['lc','كأس الرابطة']];
 var IDX=null,DAYS=[],dayKey='',IDXERR=0;
 var FIDX=null,FDAYS=[],FIDXERR=0,FINSEEN={};
-/* every request this page makes on its own behalf is capped: a line that never answers must
-   come back as a failure so the page can fall back to what it already has, instead of sitting
-   on a loading line forever. The reader proxy is the one that used to hang. */
-function tfetch(url,ms,opts){
-  ms=ms||7000;
-  var c=(typeof AbortController!=='undefined')?new AbortController():null;
-  var o=opts||{};o.cache='no-store';
-  if(c)o.signal=c.signal;
-  var t=c?setTimeout(function(){try{c.abort()}catch(e){}},ms):null;
-  return fetch(url,o).then(function(r){if(t)clearTimeout(t);return r},
-                           function(e){if(t)clearTimeout(t);throw e});
-}
 function pdate(s){var y=(s.match(/\d{4}/)||['2026'])[0];var m=s.toLowerCase().match(/[a-z]+/g)||[];var mo=1;for(var i=0;i<m.length;i++){if(MON[m[i]]){mo=MON[m[i]];break;}}var d=(s.match(/\d{1,2}/)||['1'])[0];return new Date(+y,mo-1,+d);}
 function tf(t){if(!t)return '';var p=t.split(':');var h=+p[0];var ap=h<12?'ص':'م';var hh=h%12;if(hh===0)hh=12;return hh+':'+p[1]+' '+ap;}
 function fmt(x){var d=x._d;return WD[d.getDay()]+' '+d.getDate()+' '+AR[d.getMonth()]+' '+d.getFullYear();}
@@ -375,7 +363,7 @@ function lsDayFetch(key){
   var p=String(key||'').split('-');
   if(p.length!==3)return Promise.resolve([]);
   var url=LSAPI+'date/soccer/'+p[0]+p[1]+p[2]+'/0?locale=ar';
-  return tfetch(LSPROXY+url,8000,{headers:{'X-Return-Format':'text'}}).then(function(r){
+  return fetch(LSPROXY+url,{headers:{'X-Return-Format':'text'},cache:'no-store'}).then(function(r){
     if(!r.ok)throw new Error('http '+r.status);return r.text();
   }).then(function(t){
     var d=JSON.parse(t),out=[];
@@ -411,11 +399,10 @@ function loadFin(){
      empty. It merges three things: what the live feed saw finish, the results file, and the
      fixture list that holds the team names. The live feed wins, because it saw the last goal. */
   Promise.all([
-    tfetch('data/live.json?t='+Math.floor(Date.now()/60000),7000).then(function(r){return r.json()}).catch(function(){return {}}),
-    tfetch('data/results.json?t='+Math.floor(Date.now()/300000),7000).then(function(r){return r.json()}).catch(function(){return {}}),
-    tfetch('data/matches.json?t='+Math.floor(Date.now()/300000),7000).then(function(r){return r.json()}).catch(function(){return {}}),
-    Promise.race([lsDayFetchHere(lsDayKey()).then(function(a){return a||[]}).catch(function(){return []}),
-                  new Promise(function(res){setTimeout(function(){res([])},8000)})])
+    fetch('data/live.json?t='+Math.floor(Date.now()/60000),{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return {}}),
+    fetch('data/results.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).catch(function(){return {}}),
+    fetch('data/matches.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).catch(function(){return {}}),
+    lsDayFetchHere(lsDayKey()).then(function(a){return a||[]})
   ]).then(function(res){
     var rows=[], seen={};
     function add(f,hs,as_){
@@ -747,7 +734,7 @@ function clRows(d){
   return out;
 }
 function loadCl(){
-  return tfetch('data/cl_fixtures.json?t='+Math.floor(Date.now()/300000),7000)
+  return fetch('data/cl_fixtures.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
     .then(function(r){return r.json()}).then(function(d){return clRows(d)})
     .catch(function(){return []});
 }
@@ -797,15 +784,13 @@ function mergeCl(rows){
 }
 /* the list is read from the repo's own data files: no request ever leaves the phone */
 function loadIndex(){
-  tfetch('data/matches.json?t='+Math.floor(Date.now()/300000),7000).then(function(r){return r.json()}).then(function(d){
+  fetch('data/matches.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(d){
     /* one source per competition: the Champions League list comes from cl_fixtures.json alone,
        so the app's own match file must not carry a second copy of the same fixture under a
        different id. That double row is what he saw on 19 January. */
     var rows=(d.matches||[]).map(rowFromData).filter(function(e){return e&&e.comp!=='cl'});
     if(!rows.length)throw new Error('empty');
-    /* returned, so a failure further down the chain lands in the catch below instead of
-       disappearing into a promise nobody is listening to */
-    return mergeCl(rows).then(function(rr){
+    mergeCl(rows).then(function(rr){
       IDX=mergeConf(rr);IDXERR=0;buildDays();
       render();
     });
@@ -982,20 +967,7 @@ function boot(){
      follows only refreshes what is already on screen */
   var cached=idxCacheGet();
   if(cached&&cached.length){IDX=mergeConf(cached);IDXERR=0;buildDays()}
-  else{
-    /* nothing cached yet: the fixture list the repo already ships paints instead, because
-       opening the page must never depend on a request coming back */
-    var pre=staticIndex();
-    if(pre.length){IDX=mergeConf(pre);IDXERR=0;buildDays()}
-  }
   render();loadIndex();loadFin();setTimeout(refresh,600);
-  /* the last word on the loading line: if the network has still not answered, show what the
-     page already knows rather than keep waiting */
-  setTimeout(function(){
-    if(IDX===null){var f=staticIndex();IDX=f.length?mergeConf(f):[];IDXERR=f.length?0:1}
-    if(FIDX===null){FIDX=[];FIDXERR=1}
-    buildDays();render();
-  },7000);
 }
 boot();
 </script>

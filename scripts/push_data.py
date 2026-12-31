@@ -48,20 +48,6 @@ def main():
         json.dump({'v': stamp}, open(bpath, 'w', encoding='utf-8'), ensure_ascii=False)
         if 'data/build.json' not in paths:
             paths = list(paths) + ['data/build.json']
-        # the pages carry the same stamp in their head: when it matches the build stamp the page
-        # is the current one and does not reload itself, so a fresh open is a single load
-        import re
-        for rel in paths:
-            if not rel.lower().endswith('.html'):
-                continue
-            fp = os.path.join(ROOT, rel)
-            if not os.path.isfile(fp):
-                continue
-            src = open(fp, encoding='utf-8').read()
-            out = re.sub(r'(<meta name="zsc-build" content=")[^"]*(")',
-                         lambda m: m.group(1) + stamp + m.group(2), src, count=1)
-            if out != src:
-                open(fp, 'w', encoding='utf-8').write(out)
     except Exception as e:
         print('build stamp failed: %s' % e)
 
