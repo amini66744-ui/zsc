@@ -101,7 +101,7 @@ html.theme-dark thead th{background:#b8122f}
 <script>document.write('<scr'+'ipt src="standings-live.js?t='+Math.floor(Date.now()/900000)+'"><\/scr'+'ipt>')</script>
 <script>document.write('<scr'+'ipt src="ls-live.js?v=4"><\/scr'+'ipt>')</script>
 <script src="data/player_index.js"></script>
-<script src="media-map.js?v=1"></script>
+<script src="media-map.js?v=2"></script>
 <script>try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/standings.html"+location.search);}}catch(e){}
 function goBack(){
   /* the standings tab: hand control back to the app so he lands on the main tab home
@@ -124,7 +124,7 @@ function initials(nm){var w=String(nm||'').replace(/^(ال|نادي )/,'').split
 function crestHTML(nm,src){var u=src||look(CI,nm);var at=' data-team="'+String(nm).replace(/"/g,'&quot;')+'" data-crest="'+String(u||'').replace(/"/g,'&quot;')+'"';if(u)return '<img class="cr" src="'+u+'"'+at+' alt="" loading="lazy" onerror="this.style.display=\'none\'">';return '<span class="mono2"'+at+'>'+nm.replace(/^(ال|نادي )/,'').slice(0,2)+'</span>'}
 function photoURL(nm){var u=look(PI,nm);if(u)return u;var en=(window.ZEN||{})[nm];return en?look(PI,en):''}
 var NEUTRAL='data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" fill="#f3e6e8"/><circle cx="20" cy="14.5" r="6.4" fill="#c9a4ac"/><path d="M20 23.5c-6.9 0-11.6 4.2-11.6 9.1V40h23.2v-7.4c0-4.9-4.7-9.1-11.6-9.1z" fill="#c9a4ac"/></svg>');
-function avHTML(nm,src){var u=photoOf(nm)||src||'';/* a club crest is not a face: if the only picture on the row is a crest, the row gets the
+function avHTML(nm,src,srcFirst){var u=(srcFirst&&src)?src:(photoOf(nm)||src||'');/* a club crest is not a face: if the only picture on the row is a crest, the row gets the
    neutral mark rather than a wrong face */
 if(u&&(/\/team\/high\//.test(u)||/\/crests?\//.test(u)||/imgs\.ysscores\.com\/teams\//.test(u)))u='';if(!u)return '<span class="av"><img src="'+NEUTRAL+'" alt=""></span>';return '<span class="av"><img src="'+u+'" alt="" loading="lazy" onerror="this.onerror=null;this.src=NEUTRAL"></span>'}
 function tableHTML(rows,note){
@@ -148,10 +148,10 @@ function scHTML(list){
     var pn=PL[s.player]||s.player;
     var isZ=/زمالك/.test(club);
     var pid=s.id||((window.PIDX||{})[nrm(pn)]||'');
-    var cru=look(CI,club);
+    var cru=(s&&s.crest)||look(CI,club);
     var plink='player.html?'+(pid?('id='+encodeURIComponent(pid)+'&'):'')+'n='+encodeURIComponent(pn)
       +'&t='+encodeURIComponent(club)+(cru?('&cr='+encodeURIComponent(cru)):'');
-    h+='<div class="item'+(isZ?' zsc':'')+'" onclick="location.href=\''+plink+'\'"><div class="pos">'+(i+1)+'</div>'+avHTML(pn,s.img)+'<div class="nm">'+pn+'<small>'+(cru?'<img class="scl" src="'+cru+'" alt="" loading="lazy">':'')+club+'</small></div><div class="g">'+s.goals+'</div></div>';
+    h+='<div class="item'+(isZ?' zsc':'')+'" onclick="location.href=\''+plink+'\'"><div class="pos">'+(i+1)+'</div>'+avHTML(pn,s.img,1)+'<div class="nm">'+pn+'<small>'+(cru?'<img class="scl" src="'+cru+'" alt="" loading="lazy">':'')+club+'</small></div><div class="g">'+s.goals+'</div></div>';
   });
   return h+'</div>';
 }
