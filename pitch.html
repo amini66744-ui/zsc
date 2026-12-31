@@ -1095,7 +1095,7 @@ function applyLsStats(){
    Substitutions are not in that endpoint at all; they come from the lineups call, where IT 5
    is the player coming on and IT 4 the one going off, linked by IDo. */
 var LSEV={eid:'',at:0,raw:null};
-var PH={};
+var PH={},XIPH={};
 /* "اف سي بورتو" and "بورتو" are the same club: one name containing the other counts */
 function sameTeam(a,b){
   var x=nk(a),y=nk(b);
@@ -1109,7 +1109,8 @@ function sameTeam(a,b){
   return false;
 }
 function phKey(x){return String(x||'').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^\w\u0600-\u06FF ]/g,' ').replace(/\s+/g,' ').trim()}
-function photoOf(n){return PH[phKey(n)]||''}
+var XIPH={};
+function photoOf(n){return PH[phKey(n)]||XIPH[phKey(n)]||''}
 function lsLabel(t){
   if(t===36)return 'هدف';
   if(t===37)return 'ضربة جزاء';
@@ -1343,7 +1344,8 @@ function boot(){
   });
 }
 function loadPhotos(){
-  return fetch('data/player_photos.json?t='+Math.floor(Date.now()/3600000))
+  return fetch('data/xi_photos.json?t='+Math.floor(Date.now()/3600000)).then(function(r){return r.json()}).then(function(d){XIPH=d||{}}).catch(function(){});
+fetch('data/player_photos.json?t='+Math.floor(Date.now()/3600000))
     .then(function(r){return r.json()}).then(function(d){PH=d||{};try{render()}catch(e){}}).catch(function(){});
 }
 function boot2(){
