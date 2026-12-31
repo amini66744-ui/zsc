@@ -358,292 +358,562 @@
 ],
 "squad": [
 {
-"id": "772168",
-"name": "جوسيب مارتينيز",
+"id": "ls-28463",
+"name": "مارتينيز، جوزيب",
 "num": "1",
-"pos": "حارس المرمى",
-"img": "https://imgs.ysscores.com/player/48/4081690283304.png",
-"nat": "إسبانيا",
-"age": "28",
-"inj": "",
-"grp": "G",
-"link": "https://www.ysscores.com/ar/player/772168/Josep-Martínez"
+"pos": "حارس مرمى",
+"img": "",
+"nat": "",
+"value": ""
 },
 {
-"id": "417743",
-"name": "رافاييل دي جينارو",
-"num": "12",
-"pos": "حارس المرمى",
-"img": "https://imgs.ysscores.com/player/48/2761690699099.png",
-"nat": "إيطاليا",
-"age": "33",
-"inj": "",
-"grp": "G",
-"link": "https://www.ysscores.com/ar/player/417743/Raffaele-Di-Gennaro"
+"id": "ls-56881",
+"name": "ستانكوفيتش، الكسندر",
+"num": "5",
+"pos": "لاعب خط وسط",
+"img": "",
+"nat": "",
+"value": ""
 },
 {
-"id": "364822",
-"name": "إيفان بروفيديل",
-"num": "49",
-"pos": "حارس المرمى",
-"img": "https://imgs.ysscores.com/player/48/4141690283160.png",
-"nat": "إيطاليا",
-"age": "32",
-"inj": "",
-"grp": "G",
-"link": "https://www.ysscores.com/ar/player/364822/Ivan-Provedel"
-},
-{
-"id": "263653",
+"id": "ls-3245",
 "name": "جون ستونز",
 "num": "6",
+"pos": "مدافع",
+"img": "data/photos/e6b7a7658ebbedbe.jpg",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-16571",
+"name": "پيوتر زيلينسكي",
+"num": "7",
+"pos": "لاعب خط وسط",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-51007",
+"name": "سوتشيك، بيتار",
+"num": "8",
+"pos": "لاعب خط وسط",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-13831",
+"name": "ماركوس ثورام",
+"num": "9",
+"pos": "إلى الأمام",
+"img": "data/photos/aedd8628fe2f2ce8.jpg",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-16025",
+"name": "وتارو مارتينيز",
+"num": "10",
+"pos": "إلى الأمام",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-2036",
+"name": "هينريك توماز دي ليما",
+"num": "11",
+"pos": "إلى الأمام",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/Lens_-_Marseille_%2803-02-2021%29_15.jpg?width=420",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-16958",
+"name": "رافاييلي ديجينارو",
+"num": "12",
+"pos": "حارس مرمى",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-15826",
+"name": "يوان بوني",
+"num": "14",
+"pos": "إلى الأمام",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-2586",
+"name": "ضيوف، آندي",
+"num": "17",
+"pos": "لاعب خط وسط",
+"img": "data/photos/f5df80f84449ca15.jpg",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-16015",
+"name": "هالكانوجلو هاكان",
+"num": "20",
+"pos": "لاعب خط وسط",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-31502",
+"name": "كورتيس جونز",
+"num": "21",
+"pos": "لاعب خط وسط",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/Curtis_Jones_in_2022.jpg?width=420",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-16192",
+"name": "هنريخ مخيتاريان",
+"num": "22",
+"pos": "لاعب خط وسط",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/Henrikh_Mkhitaryan_2017.jpg?width=420",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-16021",
+"name": "نيكولو باريلا",
+"num": "23",
+"pos": "لاعب خط وسط",
+"img": "data/photos/df16a874dae45fe7.jpg",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-15415",
+"name": "مانويل أكانجي",
+"num": "25",
+"pos": "مدافع",
+"img": "data/photos/2a1f196c9f363d3c.jpg",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-15385",
+"name": "بنجامين بافار",
+"num": "28",
+"pos": "مدافع",
+"img": "data/photos/43169e13020c107d.jpg",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-17007",
+"name": "كارلوس أوغوستو",
+"num": "30",
+"pos": "مدافع",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/FC_Salzburg_gegen_Inter_Mailand_%28UEFA_Championsleague_2023-11-08%29_15.jpg?width=420",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-1217",
+"name": "يان بيسيك",
+"num": "31",
+"pos": "مدافع",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-16019",
+"name": "فيديريكو دي ماركو",
+"num": "32",
+"pos": "مدافع",
+"img": "data/photos/d8ae7fcd3394fbfc.jpg",
+"nat": "",
+"value": ""
+},
+{
+"id": "1720485",
+"name": "تاهو",
+"num": "40",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/64/3301740250763.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-108788",
+"name": "بوفو، ليوناردو",
+"num": "44",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/2000391611.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-92403",
+"name": "Stante",
+"num": "45",
+"pos": "مدافع",
+"img": "https://storage.lsmedia1.com/images/player/2000098013.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-104659",
+"name": "Leonardo Noah Bovio",
+"num": "46",
+"pos": "مدافع",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-104642",
+"name": "موسكوني، ماتيا",
+"num": "48",
+"pos": "إلى الأمام",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-17148",
+"name": "إيڢان پروڢيديل",
+"num": "49",
+"pos": "حارس مرمى",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "1645683",
+"name": "جاكيروفيتش",
+"num": "51",
 "pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/48/17836961885187.png",
-"nat": "إنجلترا",
-"age": "32",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/263653/John-Stones"
+"img": "https://imgs.ysscores.com/player/64/411738178065.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-102830",
+"name": "لافيلي، ماثيو",
+"num": "53",
+"pos": "إلى الأمام",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "1825690",
+"name": "ماريلو",
+"num": "54",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/64/17888697154651.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-9525",
+"name": "إسبوزيتو، فرانشيسكو بيو",
+"num": "94",
+"pos": "إلى الأمام",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/Francesco_Pio_Esposito_a_La_Spezia_%28cropped%29.jpg?width=420",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-16026",
+"name": "اليساندرو باستوني",
+"num": "95",
+"pos": "مدافع",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/Norway_Italy_-_June_2025_A_36_%28cropped%29.jpg?width=420",
+"nat": "",
+"value": ""
 },
 {
 "id": "521318",
-"name": "مانويل أكانجي",
-"num": "25",
+"name": "أكانجي",
+"num": "",
 "pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/48/3511692245377.png",
-"nat": "سويسرا",
-"age": "31",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/521318/Manuel-Akanji"
-},
-{
-"id": "611223",
-"name": "بنيامين بافارد",
-"num": "28",
-"pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/48/2291690289075.png",
-"nat": "فرنسا",
-"age": "30",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/611223/Benjamin-Pavard"
+"img": "https://imgs.ysscores.com/player/64/3511692245377.png",
+"nat": "",
+"value": ""
 },
 {
 "id": "940829",
-"name": "كارلوس أوغوستو",
-"num": "30",
+"name": "أوغوستو",
+"num": "",
 "pos": "الظهير الأيسر",
-"img": "https://imgs.ysscores.com/player/48/6901690283034.png",
-"nat": "البرازيل",
-"age": "27",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/940829/Carlos-Augusto"
-},
-{
-"id": "889535",
-"name": "يان أوريل بيسيك",
-"num": "31",
-"pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/48/381690699507.png",
-"nat": "ألمانيا",
-"age": "26",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/889535/Yann-Bisseck"
-},
-{
-"id": "605224",
-"name": "فيديريكو ديماركو",
-"num": "32",
-"pos": "الظهير الأيسر",
-"img": "https://imgs.ysscores.com/player/48/17888693972336.png",
-"nat": "إيطاليا",
-"age": "29",
-"inj": "إصابة في الفخذ",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/605224/Federico-Dimarco"
-},
-{
-"id": "805451",
-"name": "أليساندرو باستوني",
-"num": "95",
-"pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/48/4741690283202.png",
-"nat": "إيطاليا",
-"age": "27",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/805451/Alessandro-Bastoni"
-},
-{
-"id": "894803",
-"name": "جد سبينس",
-"num": "99",
-"pos": "الظهير الأيمن",
-"img": "https://imgs.ysscores.com/player/48/17888693555910.png",
-"nat": "إنجلترا",
-"age": "26",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/894803/Djed-Spence"
-},
-{
-"id": "1410437",
-"name": "ألكسندر ستانكوفيتش",
-"num": "5",
-"pos": "خط وسط مدافع",
-"img": "https://imgs.ysscores.com/player/48/3621690699042.png",
-"nat": "صربيا",
-"age": "21",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/1410437/Aleksandar-Stanković"
-},
-{
-"id": "362212",
-"name": "بيوتر زيلينسكي",
-"num": "7",
-"pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/48/8021690283245.png",
-"nat": "بولندا",
-"age": "32",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/362212/Piotr-Zielinski"
-},
-{
-"id": "1382000",
-"name": "بيتار سوتشيتش",
-"num": "8",
-"pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/48/17689408099040.png",
-"nat": "كرواتيا",
-"age": "23",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/1382000/Petar-Sučić"
-},
-{
-"id": "1114635",
-"name": "لويس هنريكي",
-"num": "11",
-"pos": "خط الوسط الأيسر",
-"img": "https://imgs.ysscores.com/player/48/17888694712529.png",
-"nat": "البرازيل",
-"age": "25",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/1114635/Luis-Henrique"
-},
-{
-"id": "1254297",
-"name": "أندي ضيوف",
-"num": "17",
-"pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/48/1951755954458.png",
-"nat": "فرنسا",
-"age": "23",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/1254297/Andy-Diouf"
-},
-{
-"id": "304733",
-"name": "هاكان تشالهان أوغلو",
-"num": "20",
-"pos": "خط وسط مدافع",
-"img": "https://imgs.ysscores.com/player/48/3841719427542.png",
-"nat": "تركيا",
-"age": "32",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/304733/Hakan-Çalhanoğlu"
-},
-{
-"id": "933768",
-"name": "كورتيس جونز",
-"num": "21",
-"pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/48/17888693729752.png",
-"nat": "إنجلترا",
-"age": "25",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/933768/Curtis-Jones"
-},
-{
-"id": "73167",
-"name": "هنريخ مخيتاريان",
-"num": "22",
-"pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/48/141690283198.png",
-"nat": "أرمينيا",
-"age": "37",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/73167/Henrikh-Mkhitaryan"
-},
-{
-"id": "541820",
-"name": "نيكولو باريلا",
-"num": "23",
-"pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/48/2041690283200.png",
-"nat": "إيطاليا",
-"age": "29",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/541820/Nicolò-Barella"
-},
-{
-"id": "621562",
-"name": "ماركوس تورام",
-"num": "9",
-"pos": "قلب الهجوم",
-"img": "https://imgs.ysscores.com/player/48/4531690283201.png",
-"nat": "فرنسا",
-"age": "29",
-"inj": "",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/621562/Marcus-Thuram"
-},
-{
-"id": "690230",
-"name": "لاوتارو مارتينيز",
-"num": "10",
-"pos": "قلب الهجوم",
-"img": "https://imgs.ysscores.com/player/48/17826019333594.png",
-"nat": "الأرجنتين",
-"age": "29",
-"inj": "",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/690230/Lautaro-Martínez"
-},
-{
-"id": "1199383",
-"name": "أنجي يوان بوني",
-"num": "14",
-"pos": "قلب الهجوم",
-"img": "https://imgs.ysscores.com/player/48/17888694852904.png",
-"nat": "ساحل العاج",
-"age": "23",
-"inj": "",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/1199383/Ange-Yoan-Bonny"
+"img": "https://imgs.ysscores.com/player/64/6901690283034.png",
+"nat": "",
+"value": ""
 },
 {
 "id": "1367618",
-"name": "فرانشيسكو بيو إسبوزيتو",
-"num": "94",
+"name": "إسبوزيتو",
+"num": "",
 "pos": "قلب الهجوم",
-"img": "https://imgs.ysscores.com/player/48/17888696584499.png",
-"nat": "إيطاليا",
-"age": "21",
-"inj": "",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/1367618/Pio-Esposito"
+"img": "https://imgs.ysscores.com/player/64/17888696584499.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "541820",
+"name": "باريلا",
+"num": "",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/64/2041690283200.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "805451",
+"name": "باستوني",
+"num": "",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/64/4741690283202.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "611223",
+"name": "بافارد",
+"num": "",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/64/2291690289075.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "364822",
+"name": "بروفيديل",
+"num": "",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/64/4141690283160.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1661191",
+"name": "بوفو",
+"num": "",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/64/2711755027132.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1830575",
+"name": "بوفيو",
+"num": "",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/64/17888697263195.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1199383",
+"name": "بوني",
+"num": "",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/64/17888694852904.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "889535",
+"name": "بيسيك",
+"num": "",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/64/381690699507.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "621562",
+"name": "تورام",
+"num": "",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/64/4531690283201.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-1618",
+"name": "جاد سبينس",
+"num": "99",
+"pos": "مدافع",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/Djed_Spence_England_v_Ghana_23_June_2026-022.jpg?width=420",
+"nat": "",
+"value": ""
+},
+{
+"id": "772168",
+"name": "جوسيب",
+"num": "",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/64/4081690283304.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "933768",
+"name": "جونز",
+"num": "",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/64/17888693729752.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "417743",
+"name": "دي جينارو",
+"num": "",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/64/2761690699099.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "605224",
+"name": "ديماركو",
+"num": "",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/64/17888693972336.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "362212",
+"name": "زيلينسكي",
+"num": "",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/64/8021690283245.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "894803",
+"name": "سبينس",
+"num": "",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/64/17888693555910.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1413923",
+"name": "ستانتي",
+"num": "",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/64/6561721233393.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1410437",
+"name": "ستانكوفيتش",
+"num": "",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/64/3621690699042.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "263653",
+"name": "ستونز",
+"num": "",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/64/17836961885187.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1382000",
+"name": "سوتشيتش",
+"num": "",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/64/17689408099040.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1254297",
+"name": "ضيوف",
+"num": "",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/64/1951755954458.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-100716",
+"name": "كريستيان تشيفو",
+"num": "",
+"pos": "Coach",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "1682320",
+"name": "لافيلي",
+"num": "",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/64/17888696854020.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "690230",
+"name": "لاوتارو",
+"num": "",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/64/17826019333594.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "73167",
+"name": "مخيتاريان",
+"num": "",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/64/141690283198.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1646520",
+"name": "موسكوني",
+"num": "",
+"pos": "مهاجم ثاني",
+"img": "https://imgs.ysscores.com/player/64/17888696779547.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "304733",
+"name": "هاكان",
+"num": "",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/64/3841719427542.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1114635",
+"name": "هنريكي",
+"num": "",
+"pos": "خط الوسط الأيسر",
+"img": "https://imgs.ysscores.com/player/64/17888694712529.png",
+"nat": "",
+"value": ""
 }
 ],
 "country": "",
@@ -913,12 +1183,5 @@
 "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzdG5PT2tLWEtna0hFVkZZQ3FmOHh4bFBiU3dHY3Y1NDVoay1NOG9WekZ5UVc4c3VFa19rOVVUZk51SWdBRV9EeHRGLXpfdHlBNDhsYlVQWnpwdmxwT3Zz?oc=5",
 "d": "14 ديسمبر 2026"
 }
-],
-"squadAt": "2026-12-31T23:28:41+02:00",
-"srcId": "8636",
-"coach": {
-"name": "كريستيان كيفو",
-"img": "https://imgs.ysscores.com/coach/48/17794876276698.png",
-"link": "https://www.ysscores.com/ar/coach/27692/Cristian-Chivu"
-}
+]
 }

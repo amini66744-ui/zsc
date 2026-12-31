@@ -399,376 +399,508 @@
 ],
 "squad": [
 {
-"id": "319784",
-"name": "أليسون بيكر",
+"id": "ls-31488",
+"name": "أليسون",
 "num": "1",
-"pos": "حارس المرمى",
-"img": "https://imgs.ysscores.com/player/48/6831724626059.png",
-"nat": "البرازيل",
-"age": "34",
-"inj": "",
-"grp": "G",
-"link": "https://www.ysscores.com/ar/player/319784/Alisson"
+"pos": "حارس مرمى",
+"img": "data/photos/2ca7586a3aba509d.jpg",
+"nat": "",
+"value": ""
 },
 {
-"id": "948800",
-"name": "جيورجي مامارداشفيلي",
-"num": "25",
-"pos": "حارس المرمى",
-"img": "https://imgs.ysscores.com/player/48/8571724785655.png",
-"nat": "‫جورجيا",
-"age": "26",
-"inj": "",
-"grp": "G",
-"link": "https://www.ysscores.com/ar/player/948800/Giorgi-Mamardashvili"
-},
-{
-"id": "582276",
-"name": "فريدري ودمان",
-"num": "28",
-"pos": "حارس المرمى",
-"img": "https://imgs.ysscores.com/player/48/7301695436398.png",
-"nat": "إنجلترا",
-"age": "29",
-"inj": "إصابة غير معروفة",
-"grp": "G",
-"link": "https://www.ysscores.com/ar/player/582276/Freddie-Woodman"
-},
-{
-"id": "1068920",
-"name": "فيتسلاف جاروس",
-"num": "56",
-"pos": "حارس المرمى",
-"img": "https://imgs.ysscores.com/player/48/8371695311481.png",
-"nat": "التشيك",
-"age": "25",
-"inj": "تمزق الرباط الصليبي",
-"grp": "G",
-"link": "https://www.ysscores.com/ar/player/1068920/Vítězslav-Jaroš"
-},
-{
-"id": "1236818",
-"name": "هارفي ديفيز",
-"num": "95",
-"pos": "حارس المرمى",
-"img": "https://imgs.ysscores.com/player/48/9731719580073.png",
-"nat": "إنجلترا",
-"age": "23",
-"inj": "",
-"grp": "G",
-"link": "https://www.ysscores.com/ar/player/1236818/Harvey-Davies"
-},
-{
-"id": "568571",
+"id": "ls-31490",
 "name": "جو غوميز",
 "num": "2",
-"pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/48/2721690212193.png",
-"nat": "إنجلترا",
-"age": "29",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/568571/Joe-Gomez"
-},
-{
-"id": "209405",
-"name": "فيرجيل فان دايك",
-"num": "4",
-"pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/48/17818733663716.png",
-"nat": "هولندا",
-"age": "35",
-"inj": "إصابة الركبة",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/209405/Virgil-van-Dijk"
-},
-{
-"id": "1473534",
-"name": "جيريمي جاكيه",
-"num": "5",
-"pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/48/17874948673788.png",
-"nat": "فرنسا",
-"age": "21",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/1473534/Jérémy-Jacquet"
-},
-{
-"id": "1195281",
-"name": "ميلوس كيركيز",
-"num": "6",
-"pos": "الظهير الأيسر",
-"img": "https://imgs.ysscores.com/player/48/2051724700546.png",
-"nat": "هنجاريا",
-"age": "23",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/1195281/Milos-Kerkez"
-},
-{
-"id": "1113690",
-"name": "كونور برادلي",
-"num": "12",
-"pos": "الظهير الأيمن",
-"img": "https://imgs.ysscores.com/player/48/2931701380333.png",
-"nat": "أيرلندا الشمالية",
-"age": "23",
-"inj": "إصابة الركبة",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/1113690/Conor-Bradley"
-},
-{
-"id": "1609209",
-"name": "جيوفاني ليوني",
-"num": "15",
-"pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/48/3561725129722.png",
-"nat": "إيطاليا",
-"age": "20",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/1609209/Giovanni-Leoni"
-},
-{
-"id": "671529",
-"name": "كونستانتينوس تسيميكاس",
-"num": "21",
-"pos": "الظهير الأيسر",
-"img": "https://imgs.ysscores.com/player/48/4441724685779.png",
-"nat": "اليونان",
-"age": "30",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/671529/Konstantinos-Tsimikas"
-},
-{
-"id": "966018",
-"name": "جيريمي فريمبونغ",
-"num": "30",
-"pos": "الظهير الأيمن",
-"img": "https://imgs.ysscores.com/player/48/1211690491393.png",
-"nat": "هولندا",
-"age": "26",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/966018/Jeremie-Frimpong"
-},
-{
-"id": "921253",
-"name": "رونالد أراوخو",
-"num": "33",
-"pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/48/17894823104996.png",
-"nat": "أوروغواي",
-"age": "27",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/921253/Ronald-Araújo"
-},
-{
-"id": "1249634",
-"name": "لوك شامبرز",
-"num": "44",
-"pos": "الظهير الأيسر",
-"img": "https://imgs.ysscores.com/player/48/4371695839659.png",
-"nat": "إنجلترا",
-"age": "22",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/1249634/Luke-Chambers"
+"pos": "مدافع",
+"img": "https://imgs.ysscores.com/player/64/9021693973237.png",
+"nat": "",
+"value": ""
 },
 {
 "id": "202643",
 "name": "واتارو إندو",
 "num": "3",
 "pos": "خط وسط مدافع",
-"img": "https://imgs.ysscores.com/player/48/721692360084.png",
-"nat": "اليابان",
-"age": "33",
-"inj": "إصابة عضلية",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/202643/Wataru-Endo"
+"img": "https://imgs.ysscores.com/player/64/721692360084.png",
+"nat": "",
+"value": ""
 },
 {
-"id": "1152455",
-"name": "فلوريان فيرتز",
+"id": "ls-31481",
+"name": "فان ديك",
+"num": "4",
+"pos": "مدافع",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-66819",
+"name": "سترة، جيريمي",
+"num": "5",
+"pos": "مدافع",
+"img": "data/photos/d3e4eef1c55c7f12.jpg",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-20002",
+"name": "كيركيز، ميلوس",
+"num": "6",
+"pos": "مدافع",
+"img": "data/photos/13a492736f270585.jpg",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-15610",
+"name": "فيرتز، فلوريان",
 "num": "7",
-"pos": "خط وسط مهاجم",
-"img": "https://imgs.ysscores.com/player/48/17986675655273.png",
-"nat": "ألمانيا",
-"age": "23",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/1152455/Florian-Wirtz"
+"pos": "لاعب خط وسط",
+"img": "",
+"nat": "",
+"value": ""
 },
 {
-"id": "846005",
-"name": "دومينيك سوبوسلاي",
+"id": "ls-28464",
+"name": "زوبوسزلاي، دومينيك",
 "num": "8",
-"pos": "خط وسط مهاجم",
-"img": "https://imgs.ysscores.com/player/48/2901756650982.png",
-"nat": "هنجاريا",
-"age": "26",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/846005/Dominik-Szoboszlai"
+"pos": "لاعب خط وسط",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dominik_Szoboszlai_04012026_%281%29.jpg?width=420",
+"nat": "",
+"value": ""
 },
 {
-"id": "831489",
-"name": "ألكسيس ماك اليستير",
-"num": "10",
-"pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/48/3971726577248.png",
-"nat": "الأرجنتين",
-"age": "28",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/831489/Alexis-Mac-Allister"
-},
-{
-"id": "956683",
-"name": "ريان جرافنبيرخ",
-"num": "38",
-"pos": "خط وسط مدافع",
-"img": "https://imgs.ysscores.com/player/48/17818733887995.png",
-"nat": "هولندا",
-"age": "24",
-"inj": "إصابة الكعب",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/956683/Ryan-Gravenberch"
-},
-{
-"id": "1436258",
-"name": "تري نيوني",
-"num": "42",
-"pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/48/8431704644064.png",
-"nat": "إنجلترا",
-"age": "19",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/1436258/Trey-Nyoni"
-},
-{
-"id": "1231075",
-"name": "جيمس ماكونيل",
-"num": "53",
-"pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/48/5181692623684.png",
-"nat": "إنجلترا",
-"age": "22",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/1231075/James-McConnell"
-},
-{
-"id": "690107",
-"name": "ألكسندر إيساك",
+"id": "ls-18647",
+"name": "ألكسندر إيزاك",
 "num": "9",
-"pos": "قلب الهجوم",
-"img": "https://imgs.ysscores.com/player/48/17819362723867.png",
-"nat": "السويد",
-"age": "27",
-"inj": "",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/690107/Alexander-Isak"
+"pos": "إلى الأمام",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander_Isak_France_v_Sweden_6.30.26-043.jpg?width=420",
+"nat": "",
+"value": ""
 },
 {
-"id": "784510",
+"id": "ls-21185",
+"name": "ماك أليستر",
+"num": "10",
+"pos": "لاعب خط وسط",
+"img": "data/photos/bf5c0b9c3d25c6c4.jpg",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-15708",
 "name": "فيديريكو كييزا",
 "num": "14",
-"pos": "الجناح الأيمن",
-"img": "https://imgs.ysscores.com/player/48/5491718476679.png",
-"nat": "إيطاليا",
-"age": "29",
-"inj": "",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/784510/Federico-Chiesa"
+"pos": "لاعب خط وسط",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/Federico_Chiesa_vs_Zenit_2021-10-20_%28cropped2%29.jpg?width=420",
+"nat": "",
+"value": ""
 },
 {
-"id": "806552",
+"id": "ls-63461",
+"name": "ليوني، جيوفاني",
+"num": "15",
+"pos": "مدافع",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-20054",
 "name": "كودي جاكبو",
 "num": "18",
-"pos": "الجناح الأيسر",
-"img": "https://imgs.ysscores.com/player/48/17818736292653.png",
-"nat": "هولندا",
-"age": "27",
-"inj": "",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/806552/Cody-Gakpo"
+"pos": "إلى الأمام",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/Cody_Gakpo_Liverpool_FC_20261103_%281%29_%28cropped%29.JPG?width=420",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-31492",
+"name": "كونستانتينوس تسيميكاس",
+"num": "21",
+"pos": "مدافع",
+"img": "data/photos/d408bcb12642f3e8.jpg",
+"nat": "",
+"value": ""
 },
 {
 "id": "1197030",
 "name": "هوجو إيكيتيكي",
 "num": "22",
 "pos": "قلب الهجوم",
-"img": "https://imgs.ysscores.com/player/48/1491740696880.png",
-"nat": "فرنسا",
-"age": "24",
-"inj": "إصابة وتر أخيل",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/1197030/Hugo-Ekitiké"
+"img": "https://imgs.ysscores.com/player/64/1491740696880.png",
+"nat": "",
+"value": ""
 },
 {
-"id": "1553105",
+"id": "ls-97696",
 "name": "فيكتور مونيوز",
 "num": "23",
-"pos": "الجناح الأيسر",
-"img": "https://imgs.ysscores.com/player/48/17818086724960.png",
-"nat": "إسبانيا",
-"age": "23",
-"inj": "",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/1553105/Víctor-Muñoz"
+"pos": "إلى الأمام",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-18734",
+"name": "مامارداشفيلي، جيورجي",
+"num": "25",
+"pos": "حارس مرمى",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-38099",
+"name": "وودمان",
+"num": "28",
+"pos": "حارس مرمى",
+"img": "https://storage.lsmedia1.com/images/player/28091347.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-2313",
+"name": "باركولا ، برادلي",
+"num": "29",
+"pos": "إلى الأمام",
+"img": "data/photos/16d680c569aa3dda.jpg",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-15605",
+"name": "جيريمي فريمبونغ",
+"num": "30",
+"pos": "مدافع",
+"img": "https://imgs.ysscores.com/player/64/1211690491393.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-18455",
+"name": "رونالد اروجو",
+"num": "33",
+"pos": "مدافع",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-20089",
+"name": "جرافينبيرش، ريان",
+"num": "38",
+"pos": "لاعب خط وسط",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3342_by_Stepro_%28cropped%29.jpg?width=420",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-78323",
+"name": "نيوني، تري",
+"num": "42",
+"pos": "لاعب خط وسط",
+"img": "data/photos/429653656a050620.jpg",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-48382",
+"name": "تشامبرز، لوك",
+"num": "44",
+"pos": "مدافع",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/LukeChambersIpsNor.jpg?width=420",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-72921",
+"name": "ماكونيل، جيمس",
+"num": "53",
+"pos": "لاعب خط وسط",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "1068920",
+"name": "فيتسلاف جاروس",
+"num": "56",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/64/8371695311481.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-72923",
+"name": "كوماس، لويس",
+"num": "67",
+"pos": "إلى الأمام",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-97873",
+"name": "ريو نجوموها",
+"num": "73",
+"pos": "إلى الأمام",
+"img": "data/photos/54bbec99e518a811.jpg",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-83199",
+"name": "دانس، جايدن",
+"num": "76",
+"pos": "إلى الأمام",
+"img": "https://storage.lsmedia1.com/images/player/2000191846.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-99880",
+"name": "Will Wright",
+"num": "79",
+"pos": "إلى الأمام",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-112579",
+"name": "أومورويي، العافية محظوظ",
+"num": "92",
+"pos": "مدافع",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-112580",
+"name": "لافي، مايكل",
+"num": "94",
+"pos": "لاعب خط وسط",
+"img": "https://storage.lsmedia1.com/images/player/2000191792.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "921253",
+"name": "أراوخو",
+"num": "",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/64/17894823104996.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-18467",
+"name": "أندوني إيراولا",
+"num": "",
+"pos": "Coach",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "690107",
+"name": "إيساك",
+"num": "",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/64/17819362723867.png",
+"nat": "",
+"value": ""
 },
 {
 "id": "1297165",
-"name": "برادلي باركولا",
-"num": "29",
+"name": "باركولا",
+"num": "",
 "pos": "الجناح الأيسر",
-"img": "https://imgs.ysscores.com/player/48/17810469797846.png",
-"nat": "فرنسا",
-"age": "24",
-"inj": "إصابة في الساق",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/1297165/Bradley-Barcola"
+"img": "https://imgs.ysscores.com/player/64/17810469797846.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "671529",
+"name": "تسيميكاس",
+"num": "",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/64/4441724685779.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1473534",
+"name": "جاكيه",
+"num": "",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/64/17874948673788.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "956683",
+"name": "ريان جرافنبيرخ",
+"num": "",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/64/17818733887995.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "846005",
+"name": "سوبوسلاي",
+"num": "",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/64/2901756650982.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1249634",
+"name": "شامبرز",
+"num": "",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/64/4371695839659.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "568571",
+"name": "غوميز",
+"num": "",
+"pos": "مدافع",
+"img": "https://imgs.ysscores.com/player/64/2721690212193.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "582276",
+"name": "فريدري ودمان",
+"num": "",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/64/7301695436398.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "966018",
+"name": "فريمبونغ",
+"num": "",
+"pos": "مدافع",
+"img": "https://imgs.ysscores.com/player/64/1211690491393.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1152455",
+"name": "فيرتز",
+"num": "",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/64/3591726755622.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "209405",
+"name": "فيرجيل فان دايك",
+"num": "",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/64/17818733663716.png",
+"nat": "",
+"value": ""
 },
 {
 "id": "1364042",
-"name": "لويس كوماس",
-"num": "67",
+"name": "كوماس",
+"num": "",
 "pos": "قلب الهجوم",
-"img": "https://imgs.ysscores.com/player/48/17929609844202.png",
-"nat": "ويلز",
-"age": "21",
-"inj": "",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/1364042/Lewis-Koumas"
+"img": "https://imgs.ysscores.com/player/64/17929609844202.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1113690",
+"name": "كونور برادلي",
+"num": "",
+"pos": "إلى الأمام",
+"img": "https://imgs.ysscores.com/player/64/2931701380333.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "784510",
+"name": "كييزا",
+"num": "",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/64/5491718476679.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1609209",
+"name": "ليوني",
+"num": "",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/64/3561725129722.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "831489",
+"name": "ماك اليستير",
+"num": "",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/64/3971726577248.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1231075",
+"name": "ماكونيل",
+"num": "",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/64/5181692623684.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "948800",
+"name": "مامارداشفيلي",
+"num": "",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/64/8571724785655.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1195281",
+"name": "ميلوس كيركيز",
+"num": "",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/64/2051724700546.png",
+"nat": "",
+"value": ""
 },
 {
 "id": "1597668",
-"name": "ريو نغوموها",
-"num": "73",
+"name": "نغوموها",
+"num": "",
 "pos": "الجناح الأيسر",
-"img": "https://imgs.ysscores.com/player/48/17788001785961.png",
-"nat": "إنجلترا",
-"age": "18",
-"inj": "",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/1597668/Rio-Ngumoha"
+"img": "https://imgs.ysscores.com/player/64/17788001785961.png",
+"nat": "",
+"value": ""
 },
 {
-"id": "1416696",
-"name": "جايدن دانز",
-"num": "76",
-"pos": "قلب الهجوم",
-"img": "https://imgs.ysscores.com/player/48/1281708550343.png",
-"nat": "إنجلترا",
-"age": "20",
-"inj": "",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/1416696/Jayden-Danns"
+"id": "1436258",
+"name": "نيوني",
+"num": "",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/64/8431704644064.png",
+"nat": "",
+"value": ""
 }
 ],
 "country": "",
@@ -1038,12 +1170,5 @@
 "u": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOYXVzeEg1aHQ0SS1VN2dNYWdUZHNINV9ySl9xY3UxWmZwb09uaVpSaHFyRnJCQm1CU1dCcURmdnQxZk41QnBpV0lrQWNIVnVUU05KQ3pqZHdzb3hVekc4d3c0ald4R0lGSGFUZ1MyNVRZZEZGZ1lEQi1wSXE2UkhjUlJWZ3FMck1CTlJZSnJnckl4VUtTUUlDTEVuQk05b3p1Z294dkhsaTNla0FRQ1R1WFFFN3drcHFsbjFweUJnamFvSm1Qd0h2YzRqanNiOHZqemEwX0NLUWQwVkd0dHFqZmFtNHBPckRYN2w0YkxITkk0RmlzQndtSG9yUEZ2c1EtQWJRVjBhQXYydkJXTENQclFXd1VRSXdpS3B6SjlkTXJ6SnhpZnl4MEVIdlRzd3UyWDB2QVZHVHR4WlIwbjFZUGkzdnJZQmJkTDNwWg?oc=5",
 "d": "30 ديسمبر 2026"
 }
-],
-"squadAt": "2026-12-31T23:28:40+02:00",
-"srcId": "8650",
-"coach": {
-"name": "أندوني إيراولا",
-"img": "https://imgs.ysscores.com/coach/48/17761729131125.png",
-"link": "https://www.ysscores.com/ar/coach/33025/Andoni-Iraola"
-}
+]
 }

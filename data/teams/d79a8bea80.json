@@ -442,316 +442,454 @@
 ],
 "squad": [
 {
-"id": "999171",
-"name": "ألفارو فاييس",
+"id": "ls-39873",
+"name": "فاليس، ألفارو",
 "num": "1",
-"pos": "حارس المرمى",
-"img": "https://imgs.ysscores.com/player/48/6281690357261.png",
-"nat": "إسبانيا",
-"age": "29",
-"inj": "",
-"grp": "G",
-"link": "https://www.ysscores.com/ar/player/999171/Álvaro-Valles"
+"pos": "حارس مرمى",
+"img": "",
+"nat": "",
+"value": ""
 },
 {
-"id": "1022354",
-"name": "دييغو كوندي",
-"num": "13",
-"pos": "حارس المرمى",
-"img": "https://imgs.ysscores.com/player/48/5191722968501.png",
-"nat": "إسبانيا",
-"age": "28",
-"inj": "",
-"grp": "G",
-"link": "https://www.ysscores.com/ar/player/1022354/Diego-Conde"
-},
-{
-"id": "1674892",
-"name": "مانو غونزاليس",
-"num": "31",
-"pos": "حارس المرمى",
-"img": "https://imgs.ysscores.com/player/48/5541724603067.png",
-"nat": "إسبانيا",
-"age": "19",
-"inj": "",
-"grp": "G",
-"link": "https://www.ysscores.com/ar/player/1674892/Manu-González"
-},
-{
-"id": "427438",
-"name": "هيكتور بيليرين",
+"id": "ls-18410",
+"name": "بيليرين هيكتور",
 "num": "2",
-"pos": "الظهير الأيمن",
-"img": "https://imgs.ysscores.com/player/48/17978884716096.png",
-"nat": "إسبانيا",
-"age": "31",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/427438/Héctor-Bellerín"
+"pos": "مدافع",
+"img": "",
+"nat": "",
+"value": ""
 },
 {
-"id": "420568",
-"name": "دييغو يورينتي",
+"id": "ls-27023",
+"name": "دييغو لورينتي",
 "num": "3",
-"pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/48/6411690283213.png",
-"nat": "إسبانيا",
-"age": "33",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/420568/Diego-Llorente"
+"pos": "مدافع",
+"img": "data/photos/fe7cd127eb9fcdbf.jpg",
+"nat": "",
+"value": ""
 },
 {
-"id": "1188375",
+"id": "ls-6067",
 "name": "ناتان",
 "num": "4",
-"pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/48/8401691688114.png",
-"nat": "البرازيل",
-"age": "25",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/1188375/Natan"
+"pos": "مدافع",
+"img": "",
+"nat": "",
+"value": ""
 },
 {
-"id": "195305",
-"name": "مارك بارترا",
+"id": "ls-18404",
+"name": "مارك بارتا",
 "num": "5",
-"pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/48/1651694299272.png",
-"nat": "إسبانيا",
-"age": "35",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/195305/Marc-Bartra"
+"pos": "مدافع",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/Marc_Bartra%2C_durante_un_encuentro_con_el_Real_Betis_Balompi%C3%A9_%28cropped%29.jpg?width=420",
+"nat": "",
+"value": ""
 },
 {
-"id": "750028",
-"name": "فران غارسيا",
-"num": "11",
-"pos": "الظهير الأيسر",
-"img": "https://imgs.ysscores.com/player/48/17868233454067.png",
-"nat": "إسبانيا",
-"age": "27",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/750028/Fran-García"
-},
-{
-"id": "1580522",
-"name": "أنخيل أورتيز",
-"num": "12",
-"pos": "الظهير الأيمن",
-"img": "https://imgs.ysscores.com/player/48/8011731006349.png",
-"nat": "إسبانيا",
-"age": "22",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/1580522/Ángel-Ortiz"
-},
-{
-"id": "1338016",
-"name": "فالنتين غوميز",
-"num": "16",
-"pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/48/8051718606947.png",
-"nat": "الأرجنتين",
-"age": "23",
-"inj": "إصابة الظهر",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/1338016/Valentín-Gómez"
-},
-{
-"id": "743192",
-"name": "جونيور فيربو",
-"num": "23",
-"pos": "الظهير الأيسر",
-"img": "https://imgs.ysscores.com/player/48/8491695350288.png",
-"nat": "جمهورية الدومينيكان",
-"age": "30",
-"inj": "",
-"grp": "D",
-"link": "https://www.ysscores.com/ar/player/743192/Junior-Firpo"
-},
-{
-"id": "1436133",
-"name": "فاكوندو بيرنال",
+"id": "ls-25137",
+"name": "برنال، فاكوندو",
 "num": "6",
-"pos": "خط وسط مدافع",
-"img": "https://imgs.ysscores.com/player/48/9511729633916.webp",
-"nat": "أوروغواي",
-"age": "23",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/1436133/Facundo-Bernal"
+"pos": "لاعب خط وسط",
+"img": "",
+"nat": "",
+"value": ""
 },
 {
-"id": "683450",
+"id": "ls-20095",
+"name": "أنتوني سانتوس",
+"num": "7",
+"pos": "إلى الأمام",
+"img": "https://imgs.ysscores.com/player/64/9421690117347.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-29268",
 "name": "بابلو فورنالس",
 "num": "8",
-"pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/48/1871690117406.png",
-"nat": "إسبانيا",
-"age": "30",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/683450/Pablo-Fornals"
+"pos": "لاعب خط وسط",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/Pablo_Fornals.jpg?width=420",
+"nat": "",
+"value": ""
 },
 {
-"id": "895954",
-"name": "ألفارو فيدالجو",
+"id": "ls-11609",
+"name": "خوان كاميلو هرنانديز",
+"num": "9",
+"pos": "إلى الأمام",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-18463",
+"name": "عزالزولي ، عبد الصمد",
+"num": "10",
+"pos": "إلى الأمام",
+"img": "data/photos/73853cea12ee8764.jpg",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-18485",
+"name": "جارسيا ، فرانسيسكو",
+"num": "11",
+"pos": "مدافع",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-96972",
+"name": "أنخل اورتيز",
+"num": "12",
+"pos": "إلى الأمام",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-19235",
+"name": "كوندي ، دييغو",
+"num": "13",
+"pos": "حارس مرمى",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego_Conde.jpg?width=420",
+"nat": "",
+"value": ""
+},
+{
+"id": "1082930",
+"name": "لوسادا",
+"num": "14",
+"pos": "مهاجم ثاني",
+"img": "https://imgs.ysscores.com/player/64/6281722035870.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-5047",
+"name": "ألفارو فرنانديز فيدالجو",
 "num": "15",
-"pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/48/17810392614256.png",
-"nat": "المكسيك",
-"age": "29",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/895954/Álvaro-Fidalgo"
+"pos": "لاعب خط وسط",
+"img": "",
+"nat": "",
+"value": ""
 },
 {
-"id": "1315711",
-"name": "نيلسون ديوسا",
+"id": "ls-24557",
+"name": "غوميز، دييغو",
+"num": "16",
+"pos": "مدافع",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-27816",
+"name": "رودريغو ريكيلمي",
+"num": "17",
+"pos": "إلى الأمام",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/Rodrigo_Riquelme.JPG?width=420",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-24454",
+"name": "ديوسا، نيلسون",
 "num": "18",
-"pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/48/17868234373205.png",
-"nat": "كولومبيا",
-"age": "26",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/1315711/Nelson-Deossa"
+"pos": "لاعب خط وسط",
+"img": "",
+"nat": "",
+"value": ""
 },
 {
-"id": "604126",
-"name": "جيوفاني لو سيلسو",
+"id": "ls-9377",
+"name": "تروي باروت",
+"num": "19",
+"pos": "إلى الأمام",
+"img": "data/photos/1daa41e31daf10ae.jpg",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-18515",
+"name": "لو سيلسو",
 "num": "20",
-"pos": "خط وسط مهاجم",
-"img": "https://imgs.ysscores.com/player/48/1011690117365.png",
-"nat": "الأرجنتين",
-"age": "30",
-"inj": "إصابة الرباط",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/604126/Giovani-Lo-Celso"
+"pos": "لاعب خط وسط",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovani_Lo_Celso_Argentina_v_Egypt_7_July_2026-038.jpg?width=420",
+"nat": "",
+"value": ""
 },
 {
-"id": "640220",
+"id": "ls-15388",
 "name": "مارك روكا",
 "num": "21",
-"pos": "خط وسط مدافع",
-"img": "https://imgs.ysscores.com/player/48/1671690196878.png",
-"nat": "إسبانيا",
-"age": "30",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/640220/Marc-Roca"
+"pos": "لاعب خط وسط",
+"img": "",
+"nat": "",
+"value": ""
 },
 {
-"id": "191315",
+"id": "ls-18762",
 "name": "إيسكو",
 "num": "22",
-"pos": "خط وسط مهاجم",
-"img": "https://imgs.ysscores.com/player/48/5841692013154.png",
-"nat": "إسبانيا",
-"age": "34",
-"inj": "",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/191315/Isco"
+"pos": "لاعب خط وسط",
+"img": "data/photos/d9b5e8e0eb816a85.jpg",
+"nat": "",
+"value": ""
 },
 {
-"id": "531629",
-"name": "داني سيبايوس",
+"id": "ls-27031",
+"name": "جونيور فيربو",
+"num": "23",
+"pos": "مدافع",
+"img": "https://commons.wikimedia.org/wiki/Special:FilePath/Junior_Firpo_2021_%28cropped%29.jpg?width=420",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-18421",
+"name": "رويبال ، آيتور",
+"num": "24",
+"pos": "إلى الأمام",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-18770",
+"name": "داني سيبالوس",
 "num": "25",
-"pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/48/801690250982.png",
-"nat": "إسبانيا",
-"age": "30",
-"inj": "إصابة عضلية",
-"grp": "M",
-"link": "https://www.ysscores.com/ar/player/531629/Dani-Ceballos"
+"pos": "لاعب خط وسط",
+"img": "data/photos/d8064b6567b9dfc9.jpg",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-115539",
+"name": "مورانتي، خوسيه أنطونيو",
+"num": "27",
+"pos": "إلى الأمام",
+"img": "",
+"nat": "",
+"value": ""
+},
+{
+"id": "ls-88178",
+"name": "غونزاليس، مانو",
+"num": "31",
+"pos": "حارس مرمى",
+"img": "",
+"nat": "",
+"value": ""
 },
 {
 "id": "967622",
 "name": "أنتوني",
-"num": "7",
+"num": "",
 "pos": "الجناح الأيمن",
-"img": "https://imgs.ysscores.com/player/48/2011690117553.png",
-"nat": "البرازيل",
-"age": "26",
-"inj": "إصابة أوتار المأبض",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/967622/Antony"
+"img": "https://imgs.ysscores.com/player/64/2011690117553.png",
+"nat": "",
+"value": ""
 },
 {
-"id": "852071",
-"name": "كوتشو هيرنانديز",
-"num": "9",
-"pos": "قلب الهجوم",
-"img": "https://imgs.ysscores.com/player/48/17810439622532.png",
-"nat": "كولومبيا",
-"age": "27",
-"inj": "",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/852071/Cucho-Hernández"
+"id": "1580522",
+"name": "أورتيز",
+"num": "",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/64/8011731006349.png",
+"nat": "",
+"value": ""
 },
 {
 "id": "1209399",
-"name": "عبد الصمد الزلزولي",
-"num": "10",
+"name": "الزلزولي",
+"num": "",
 "pos": "الجناح الأيسر",
-"img": "https://imgs.ysscores.com/player/48/4431690251584.png",
-"nat": "المغرب",
-"age": "25",
-"inj": "",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/1209399/Abde-Ezzalzouli"
+"img": "https://imgs.ysscores.com/player/64/4431690251584.png",
+"nat": "",
+"value": ""
 },
 {
-"id": "1082930",
-"name": "إيكر لوسادا",
-"num": "14",
-"pos": "مهاجم ثاني",
-"img": "https://imgs.ysscores.com/player/48/6281722035870.png",
-"nat": "إسبانيا",
-"age": "25",
-"inj": "",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/1082930/Iker-Losada"
-},
-{
-"id": "1072200",
-"name": "رودريغو ريكيلمي",
-"num": "17",
-"pos": "الجناح الأيسر",
-"img": "https://imgs.ysscores.com/player/48/5851690196951.png",
-"nat": "إسبانيا",
-"age": "26",
-"inj": "",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/1072200/Rodrigo-Riquelme"
+"id": "195305",
+"name": "بارترا",
+"num": "",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/64/1651694299272.png",
+"nat": "",
+"value": ""
 },
 {
 "id": "942365",
-"name": "تروي باروت",
-"num": "19",
+"name": "باروت",
+"num": "",
 "pos": "قلب الهجوم",
-"img": "https://imgs.ysscores.com/player/48/4391694852245.png",
-"nat": "أيرلندا",
-"age": "24",
-"inj": "",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/942365/Troy-Parrott"
+"img": "https://imgs.ysscores.com/player/64/4391694852245.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1436133",
+"name": "بيرنال",
+"num": "",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/64/9511729633916.webp",
+"nat": "",
+"value": ""
+},
+{
+"id": "427438",
+"name": "بيليرين",
+"num": "",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/64/17978884716096.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1315711",
+"name": "ديوسا",
+"num": "",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/64/17868234373205.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1072200",
+"name": "رودريغو",
+"num": "",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/64/5851690196951.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "640220",
+"name": "روكا",
+"num": "",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/64/1671690196878.png",
+"nat": "",
+"value": ""
 },
 {
 "id": "676533",
-"name": "آيتور رويبال",
-"num": "24",
+"name": "رويبال",
+"num": "",
 "pos": "الجناح الأيمن",
-"img": "https://imgs.ysscores.com/player/48/4691690196879.png",
-"nat": "إسبانيا",
-"age": "30",
-"inj": "",
-"grp": "F",
-"link": "https://www.ysscores.com/ar/player/676533/Aitor-Ruibal"
+"img": "https://imgs.ysscores.com/player/64/4691690196879.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "531629",
+"name": "سيبايوس",
+"num": "",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/64/801690250982.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "750028",
+"name": "غارسيا",
+"num": "",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/64/17868233454067.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1338016",
+"name": "غوميز",
+"num": "",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/64/8051718606947.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1674892",
+"name": "غونزاليس",
+"num": "",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/64/5541724603067.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "999171",
+"name": "فاييس",
+"num": "",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/64/6281690357261.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "683450",
+"name": "فورنالس",
+"num": "",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/64/1871690117406.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "895954",
+"name": "فيدالجو",
+"num": "",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/64/17810392614256.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "743192",
+"name": "فيربو",
+"num": "",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/64/8491695350288.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "852071",
+"name": "كوتشو",
+"num": "",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/64/17810439622532.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1022354",
+"name": "كوندي",
+"num": "",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/64/5191722968501.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "1793845",
+"name": "مورانتي",
+"num": "",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/64/2491758738728.png",
+"nat": "",
+"value": ""
+},
+{
+"id": "420568",
+"name": "يورينتي",
+"num": "",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/64/6411690283213.png",
+"nat": "",
+"value": ""
 }
 ],
 "country": "",
@@ -1021,12 +1159,5 @@
 "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yNi0yMmNIeUM5ZGNYOVMzcEZTM3otNVFYRm80RWVFS2lYN2V0YzE2Zk9ad29OQjVKMk0xTnExV1VubVZ5X29LT3pMMzRzNkU?oc=5",
 "d": "26 ديسمبر 2026"
 }
-],
-"squadAt": "2026-12-31T23:28:44+02:00",
-"srcId": "8603",
-"coach": {
-"name": "مانويل بليغريني",
-"img": "https://imgs.ysscores.com/coach/48/17797313832012.png",
-"link": "https://www.ysscores.com/ar/coach/78591/Manuel-Pellegrini"
-}
+]
 }
