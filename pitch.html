@@ -817,8 +817,7 @@ function headHTML(){
       if(!ph2){var _lc=localClock();if(_lc&&_lc.phase==='live')ph2=(_lc.half===2?'الشوط الثاني':'الشوط الأول')}
       mid+='<div class="phase">'+esc(ph2||S.livePhase||'الشوط الأول')+'</div>';
       /* the referee's added minutes sit under the clock, beside the minute that keeps rolling */
-      var _add=0;
-      try{var _rr=ZSC_CLOCK.read(S.mid)||ZSC_CLOCK.read(S.mid,S.liveRec);if(_rr)_add=ZSC_CLOCK.added?ZSC_CLOCK.added(_rr):(_rr.stoppage||0)}catch(e){}
+      var _add=S.addedAnnounced||0;
       if(_add)mid+='<div class="phase" style="color:var(--red);font-weight:700">وقت بدل ضايع: '+esc(String(_add))+'</div>';
     }
     else if(S.phase==='ht')mid+='<div class="phase">استراحة</div>';
@@ -1419,9 +1418,10 @@ function applyYssStats(tries){
     var doc=parse(h);
     var rows=parseYssStats(doc);
     /* the announcement, when the source carries one, is stamped on the record the header reads */
+    /* the announced figure is kept on the page's own state: the clock record is rebuilt on every
+       read, so a value stamped on it would be gone by the next paint */
     var add=parseAdded(doc);
-    S.addedAnnounced=add||0;
-    try{var _r=ZSC_CLOCK.read(S.mid);if(_r)_r.addedAnnounced=S.addedAnnounced}catch(e){}
+    if(add)S.addedAnnounced=add;
     YSST={mid:S.mid,at:Date.now()};
     if(Object.keys(rows).length)statsMerge(rows);
     /* the same page carries the incidents, in the block the page's own parser already reads;
