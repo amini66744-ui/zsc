@@ -74,14 +74,22 @@ def dedupe_squad(rows):
     for p in sorted(rows, key=score, reverse=True):
         pid = str(p.get('id') or '')
         nm = _nk(p.get('name'))
+        num = ''.join(ch for ch in str(p.get('num') or '') if ch.isdigit())
         if pid and pid in by_id:
             continue
         if nm and nm in by_name:
-            continue
+            # a name alone is not enough to merge two rows: the source lists the same man under
+            # two ids with the same number, but two players can share a short name. Only merge when
+            # the numbers agree or one of them has no number at all.
+            other = by_name[nm]
+            if num and other and num != other:
+                pass
+            else:
+                continue
         if pid:
             by_id[pid] = 1
         if nm:
-            by_name[nm] = 1
+            by_name[nm] = num or (by_name.get(nm) or '')
         out.append(p)
     # a shirt number belongs to one player: the better row keeps it, the other loses the number
     seen = {}
