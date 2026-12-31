@@ -120,7 +120,7 @@ function goBack(){
   if(window.ZSC_GO_BACK){window.ZSC_GO_BACK();return}
 try{if(window.ZSC_BACK){window.ZSC_BACK();return}}catch(e){}try{if(history.length>1){history.back();return}}catch(e){}location.href='matches.html'}
 function shareT(){var n=T||'',u=location.href;if(navigator.share){try{navigator.share({title:n,text:n,url:u});return}catch(e){}}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u);}}
-var T=q('t'),CR=q('cr'),D=null,CUR='m',SUB='next';
+var T=q('t'),CR=q('cr'),D=null,CUR=q('tab')||'m',SUB='next';
 /* a raw source id must never be printed as a club name: if the link carried only an id we
    show the crest and no name until the stored file gives us a real one */
 function isRawId(s){return /^\s*\d{5,}\s*$/.test(String(s||''))}
