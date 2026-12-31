@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T04:01:54",
+"updated": "2026-12-31T04:03:58+02:00",
 "source": "https://prod-public-api.livescore.com/v1/api/app/live/soccer/0?locale=ar&MD=1",
 "date_source": "https://prod-public-api.livescore.com/v1/api/app/date/soccer/YYYYMMDD/0?locale=ar&MD=1",
 "sids": [
@@ -1625,6 +1625,2736 @@
 "confidence": 1.0,
 "ls_score": "1 - 2",
 "ls_eps": "FT"
+},
+"5795610": {
+"eid": "1793685",
+"sid": "",
+"home": "إيبسويتش",
+"away": "كوفنتري",
+"swap": false,
+"confidence": 0.77,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795619": {
+"eid": "1793737",
+"sid": "",
+"home": "كوفنتري",
+"away": "إيفرتون",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795634": {
+"eid": "1793772",
+"sid": "",
+"home": "سندرلاند",
+"away": "كوفنتري",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795639": {
+"eid": "1793786",
+"sid": "",
+"home": "كوفنتري",
+"away": "ليدز يونايتد",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795647": {
+"eid": "1793749",
+"sid": "",
+"home": "كريستال بالاس",
+"away": "كوفنتري",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795656": {
+"eid": "1793768",
+"sid": "",
+"home": "كوفنتري",
+"away": "ليفربول",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795667": {
+"eid": "1793820",
+"sid": "",
+"home": "برينتفورد",
+"away": "كوفنتري",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795576": {
+"eid": "1793703",
+"sid": "",
+"home": "كوفنتري",
+"away": "تشيلسي",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "1 - 3",
+"ls_eps": "FT"
+},
+"5795565": {
+"eid": "1793719",
+"sid": "",
+"home": "بورنموث",
+"away": "كوفنتري",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5795557": {
+"eid": "1793639",
+"sid": "",
+"home": "كوفنتري",
+"away": "أستون فيلا",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "0 - 6",
+"ls_eps": "FT"
+},
+"5795551": {
+"eid": "1793645",
+"sid": "",
+"home": "مان يونايتد",
+"away": "كوفنتري",
+"swap": false,
+"confidence": 0.8,
+"ls_score": "3 - 1",
+"ls_eps": "FT"
+},
+"5795539": {
+"eid": "1793661",
+"sid": "",
+"home": "كوفنتري",
+"away": "إيبسويتش",
+"swap": false,
+"confidence": 0.77,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
+},
+"5795531": {
+"eid": "1793677",
+"sid": "",
+"home": "ليدز يونايتد",
+"away": "كوفنتري",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "3 - 0",
+"ls_eps": "FT"
+},
+"5795519": {
+"eid": "1793638",
+"sid": "",
+"home": "كوفنتري",
+"away": "كريستال بالاس",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "3 - 2",
+"ls_eps": "FT"
+},
+"5795508": {
+"eid": "1793600",
+"sid": "",
+"home": "إيفرتون",
+"away": "كوفنتري",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "3 - 1",
+"ls_eps": "FT"
+},
+"5795499": {
+"eid": "1793612",
+"sid": "",
+"home": "كوفنتري",
+"away": "سندرلاند",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "3 - 1",
+"ls_eps": "FT"
+},
+"5795488": {
+"eid": "1793621",
+"sid": "",
+"home": "كوفنتري",
+"away": "فولهام",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "0 - 1",
+"ls_eps": "FT"
+},
+"5795605": {
+"eid": "1793681",
+"sid": "",
+"home": "أرسنال",
+"away": "برينتفورد",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795617": {
+"eid": "1793735",
+"sid": "",
+"home": "برينتفورد",
+"away": "برايتون",
+"swap": false,
+"confidence": 0.74,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795628": {
+"eid": "1793756",
+"sid": "",
+"home": "إيفرتون",
+"away": "برينتفورد",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795637": {
+"eid": "1793788",
+"sid": "",
+"home": "برينتفورد",
+"away": "مان يونايتد",
+"swap": false,
+"confidence": 0.91,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795653": {
+"eid": "1793761",
+"sid": "",
+"home": "نوتينغهام",
+"away": "برينتفورد",
+"swap": false,
+"confidence": 0.79,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795657": {
+"eid": "1793770",
+"sid": "",
+"home": "كريستال بالاس",
+"away": "برينتفورد",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795581": {
+"eid": "1793715",
+"sid": "",
+"home": "إيبسويتش",
+"away": "برينتفورد",
+"swap": false,
+"confidence": 0.88,
+"ls_score": "0 - 0",
+"ls_eps": "FT"
+},
+"5795567": {
+"eid": "1793725",
+"sid": "",
+"home": "برينتفورد",
+"away": "نيوكاسل",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "1 - 4",
+"ls_eps": "FT"
+},
+"5795559": {
+"eid": "1793644",
+"sid": "",
+"home": "فولهام",
+"away": "برينتفورد",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "0 - 2",
+"ls_eps": "FT"
+},
+"5795547": {
+"eid": "1793631",
+"sid": "",
+"home": "برينتفورد",
+"away": "مان سيتي",
+"swap": false,
+"confidence": 0.9,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5795537": {
+"eid": "1793660",
+"sid": "",
+"home": "برينتفورد",
+"away": "أرسنال",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5795532": {
+"eid": "1793675",
+"sid": "",
+"home": "مان يونايتد",
+"away": "برينتفورد",
+"swap": false,
+"confidence": 0.91,
+"ls_score": "0 - 4",
+"ls_eps": "FT"
+},
+"5795517": {
+"eid": "1793635",
+"sid": "",
+"home": "برينتفورد",
+"away": "إيفرتون",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "4 - 0",
+"ls_eps": "FT"
+},
+"5795506": {
+"eid": "1793599",
+"sid": "",
+"home": "برايتون",
+"away": "برينتفورد",
+"swap": false,
+"confidence": 0.74,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
+},
+"5795497": {
+"eid": "1793606",
+"sid": "",
+"home": "برينتفورد",
+"away": "نوتينغهام",
+"swap": false,
+"confidence": 0.79,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
+},
+"5795607": {
+"eid": "1793683",
+"sid": "",
+"home": "كريستال بالاس",
+"away": "تشيلسي",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795621": {
+"eid": "1793740",
+"sid": "",
+"home": "ليفربول",
+"away": "كريستال بالاس",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795627": {
+"eid": "1793752",
+"sid": "",
+"home": "كريستال بالاس",
+"away": "توتنهام",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795640": {
+"eid": "1793789",
+"sid": "",
+"home": "هال سيتي",
+"away": "كريستال بالاس",
+"swap": false,
+"confidence": 0.97,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795577": {
+"eid": "1793711",
+"sid": "",
+"home": "كريستال بالاس",
+"away": "أرسنال",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5795574": {
+"eid": "1793729",
+"sid": "",
+"home": "سندرلاند",
+"away": "كريستال بالاس",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "2 - 2",
+"ls_eps": "FT"
+},
+"5795558": {
+"eid": "1793642",
+"sid": "",
+"home": "كريستال بالاس",
+"away": "مان يونايتد",
+"swap": false,
+"confidence": 0.91,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
+},
+"5795546": {
+"eid": "1793637",
+"sid": "",
+"home": "أستون فيلا",
+"away": "كريستال بالاس",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "3 - 3",
+"ls_eps": "FT"
+},
+"5795538": {
+"eid": "1793664",
+"sid": "",
+"home": "تشيلسي",
+"away": "كريستال بالاس",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
+},
+"5795527": {
+"eid": "1793671",
+"sid": "",
+"home": "كريستال بالاس",
+"away": "هال سيتي",
+"swap": false,
+"confidence": 0.97,
+"ls_score": "2 - 3",
+"ls_eps": "FT"
+},
+"5795504": {
+"eid": "1793616",
+"sid": "",
+"home": "توتنهام",
+"away": "كريستال بالاس",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
+},
+"5795606": {
+"eid": "1793682",
+"sid": "",
+"home": "برايتون",
+"away": "بورنموث",
+"swap": false,
+"confidence": 0.74,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795615": {
+"eid": "1793732",
+"sid": "",
+"home": "بورنموث",
+"away": "إيبسويتش",
+"swap": false,
+"confidence": 0.88,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795633": {
+"eid": "1793769",
+"sid": "",
+"home": "نوتينغهام",
+"away": "بورنموث",
+"swap": false,
+"confidence": 0.79,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795635": {
+"eid": "1793782",
+"sid": "",
+"home": "بورنموث",
+"away": "فولهام",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795651": {
+"eid": "1793757",
+"sid": "",
+"home": "ليدز يونايتد",
+"away": "بورنموث",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795584": {
+"eid": "1793718",
+"sid": "",
+"home": "توتنهام",
+"away": "بورنموث",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
+},
+"5795555": {
+"eid": "1793632",
+"sid": "",
+"home": "أرسنال",
+"away": "بورنموث",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "4 - 1",
+"ls_eps": "FT"
+},
+"5795545": {
+"eid": "1793630",
+"sid": "",
+"home": "بورنموث",
+"away": "هال سيتي",
+"swap": false,
+"confidence": 0.97,
+"ls_score": "0 - 2",
+"ls_eps": "FT"
+},
+"5795535": {
+"eid": "1793659",
+"sid": "",
+"home": "بورنموث",
+"away": "برايتون",
+"swap": false,
+"confidence": 0.74,
+"ls_score": "0 - 0",
+"ls_eps": "FT"
+},
+"5795529": {
+"eid": "1793673",
+"sid": "",
+"home": "فولهام",
+"away": "بورنموث",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 2",
+"ls_eps": "FT"
+},
+"5795515": {
+"eid": "1793629",
+"sid": "",
+"home": "بورنموث",
+"away": "نوتينغهام",
+"swap": false,
+"confidence": 0.79,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
+},
+"5795510": {
+"eid": "1793603",
+"sid": "",
+"home": "إيبسويتش",
+"away": "بورنموث",
+"swap": false,
+"confidence": 0.88,
+"ls_score": "1 - 2",
+"ls_eps": "FT"
+},
+"5795495": {
+"eid": "1793607",
+"sid": "",
+"home": "بورنموث",
+"away": "ليدز يونايتد",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
+},
+"5795609": {
+"eid": "1793684",
+"sid": "",
+"home": "فولهام",
+"away": "توتنهام",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795623": {
+"eid": "1793743",
+"sid": "",
+"home": "نيوكاسل",
+"away": "فولهام",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795629": {
+"eid": "1793758",
+"sid": "",
+"home": "فولهام",
+"away": "أستون فيلا",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795649": {
+"eid": "1793754",
+"sid": "",
+"home": "فولهام",
+"away": "مان سيتي",
+"swap": false,
+"confidence": 0.9,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795659": {
+"eid": "1793773",
+"sid": "",
+"home": "فولهام",
+"away": "نوتينغهام",
+"swap": false,
+"confidence": 0.79,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795666": {
+"eid": "1793819",
+"sid": "",
+"home": "أرسنال",
+"away": "فولهام",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795679": {
+"eid": "1793813",
+"sid": "",
+"home": "فولهام",
+"away": "ليدز يونايتد",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795579": {
+"eid": "1793713",
+"sid": "",
+"home": "فولهام",
+"away": "برايتون",
+"swap": false,
+"confidence": 0.74,
+"ls_score": "0 - 4",
+"ls_eps": "FT"
+},
+"5795570": {
+"eid": "1793724",
+"sid": "",
+"home": "ليدز يونايتد",
+"away": "فولهام",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "3 - 0",
+"ls_eps": "FT"
+},
+"5795549": {
+"eid": "1793641",
+"sid": "",
+"home": "إيفرتون",
+"away": "فولهام",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "2 - 2",
+"ls_eps": "FT"
+},
+"5795544": {
+"eid": "1793668",
+"sid": "",
+"home": "توتنهام",
+"away": "فولهام",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5795522": {
+"eid": "1793651",
+"sid": "",
+"home": "مان سيتي",
+"away": "فولهام",
+"swap": false,
+"confidence": 0.9,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5795509": {
+"eid": "1793613",
+"sid": "",
+"home": "فولهام",
+"away": "نيوكاسل",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5795496": {
+"eid": "1793610",
+"sid": "",
+"home": "أستون فيلا",
+"away": "فولهام",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5795620": {
+"eid": "1793739",
+"sid": "",
+"home": "هال سيتي",
+"away": "أرسنال",
+"swap": false,
+"confidence": 0.97,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795625": {
+"eid": "1793750",
+"sid": "",
+"home": "أرسنال",
+"away": "نيوكاسل",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795642": {
+"eid": "1793792",
+"sid": "",
+"home": "مان سيتي",
+"away": "أرسنال",
+"swap": false,
+"confidence": 0.9,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795645": {
+"eid": "1793744",
+"sid": "",
+"home": "أرسنال",
+"away": "ليفربول",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795661": {
+"eid": "1793777",
+"sid": "",
+"home": "إيبسويتش",
+"away": "أرسنال",
+"swap": false,
+"confidence": 0.88,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795566": {
+"eid": "1793720",
+"sid": "",
+"home": "أرسنال",
+"away": "مان يونايتد",
+"swap": false,
+"confidence": 0.91,
+"ls_score": "3 - 2",
+"ls_eps": "FT"
+},
+"6106258": {
+"eid": "1882754",
+"sid": "",
+"home": "أرسنال",
+"away": "ريال مدريد",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "2 - 4",
+"ls_eps": "FT"
+},
+"5795554": {
+"eid": "1793658",
+"sid": "",
+"home": "توتنهام",
+"away": "أرسنال",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5795525": {
+"eid": "1793669",
+"sid": "",
+"home": "أرسنال",
+"away": "مان سيتي",
+"swap": false,
+"confidence": 0.9,
+"ls_score": "2 - 2",
+"ls_eps": "FT"
+},
+"6106259": {
+"eid": "1882758",
+"sid": "",
+"home": "أرسنال",
+"away": "دورتموند",
+"swap": false,
+"confidence": 0.83,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5795523": {
+"eid": "1793654",
+"sid": "",
+"home": "نيوكاسل",
+"away": "أرسنال",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "2 - 2",
+"ls_eps": "FT"
+},
+"5795505": {
+"eid": "1793601",
+"sid": "",
+"home": "أرسنال",
+"away": "هال سيتي",
+"swap": false,
+"confidence": 0.97,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
+},
+"5795612": {
+"eid": "1793689",
+"sid": "",
+"home": "مان يونايتد",
+"away": "نيوكاسل",
+"swap": false,
+"confidence": 0.73,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795616": {
+"eid": "1793733",
+"sid": "",
+"home": "أستون فيلا",
+"away": "مان يونايتد",
+"swap": false,
+"confidence": 0.91,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"6106290": {
+"eid": "1882790",
+"sid": "",
+"home": "مان يونايتد",
+"away": "بايرن ميونخ",
+"swap": false,
+"confidence": 0.8,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795632": {
+"eid": "1793765",
+"sid": "",
+"home": "مان يونايتد",
+"away": "ليفربول",
+"swap": false,
+"confidence": 0.91,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"6106327": {
+"eid": "1882829",
+"sid": "",
+"home": "فياريال",
+"away": "مان يونايتد",
+"swap": false,
+"confidence": 0.91,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795652": {
+"eid": "1793759",
+"sid": "",
+"home": "مان يونايتد",
+"away": "تشيلسي",
+"swap": false,
+"confidence": 0.91,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795662": {
+"eid": "1793779",
+"sid": "",
+"home": "مان يونايتد",
+"away": "برايتون",
+"swap": false,
+"confidence": 0.65,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795673": {
+"eid": "1793827",
+"sid": "",
+"home": "نوتينغهام",
+"away": "مان يونايتد",
+"swap": false,
+"confidence": 0.7,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795582": {
+"eid": "1793716",
+"sid": "",
+"home": "مان يونايتد",
+"away": "نوتينغهام",
+"swap": false,
+"confidence": 0.7,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
+},
+"6106292": {
+"eid": "1882791",
+"sid": "",
+"home": "مان يونايتد",
+"away": "لايبزيج",
+"swap": false,
+"confidence": 0.71,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5795543": {
+"eid": "1793667",
+"sid": "",
+"home": "نيوكاسل",
+"away": "مان يونايتد",
+"swap": false,
+"confidence": 0.73,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
+},
+"6106279": {
+"eid": "1882780",
+"sid": "",
+"home": "سبورتينغ لشبونة",
+"away": "مان يونايتد",
+"swap": false,
+"confidence": 0.86,
+"ls_score": "2 - 2",
+"ls_eps": "FT"
+},
+"5795521": {
+"eid": "1793647",
+"sid": "",
+"home": "ليفربول",
+"away": "مان يونايتد",
+"swap": false,
+"confidence": 0.91,
+"ls_score": "4 - 0",
+"ls_eps": "FT"
+},
+"5795512": {
+"eid": "1793609",
+"sid": "",
+"home": "مان يونايتد",
+"away": "أستون فيلا",
+"swap": false,
+"confidence": 0.91,
+"ls_score": "4 - 4",
+"ls_eps": "FT"
+},
+"5795498": {
+"eid": "1793608",
+"sid": "",
+"home": "تشيلسي",
+"away": "مان يونايتد",
+"swap": false,
+"confidence": 0.91,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
+},
+"5795614": {
+"eid": "1793686",
+"sid": "",
+"home": "سندرلاند",
+"away": "ليفربول",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795618": {
+"eid": "1793736",
+"sid": "",
+"home": "تشيلسي",
+"away": "سندرلاند",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795644": {
+"eid": "1793795",
+"sid": "",
+"home": "توتنهام",
+"away": "سندرلاند",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795654": {
+"eid": "1793762",
+"sid": "",
+"home": "سندرلاند",
+"away": "أستون فيلا",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795660": {
+"eid": "1793774",
+"sid": "",
+"home": "هال سيتي",
+"away": "سندرلاند",
+"swap": false,
+"confidence": 0.97,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795578": {
+"eid": "1793712",
+"sid": "",
+"home": "إيفرتون",
+"away": "سندرلاند",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "0 - 2",
+"ls_eps": "FT"
+},
+"5795564": {
+"eid": "1793656",
+"sid": "",
+"home": "سندرلاند",
+"away": "نوتينغهام",
+"swap": false,
+"confidence": 0.79,
+"ls_score": "2 - 2",
+"ls_eps": "FT"
+},
+"5795552": {
+"eid": "1793650",
+"sid": "",
+"home": "نيوكاسل",
+"away": "سندرلاند",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "0 - 1",
+"ls_eps": "FT"
+},
+"5795541": {
+"eid": "1793666",
+"sid": "",
+"home": "ليفربول",
+"away": "سندرلاند",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
+},
+"5795534": {
+"eid": "1793678",
+"sid": "",
+"home": "سندرلاند",
+"away": "توتنهام",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "0 - 2",
+"ls_eps": "FT"
+},
+"5795516": {
+"eid": "1793636",
+"sid": "",
+"home": "أستون فيلا",
+"away": "سندرلاند",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "0 - 0",
+"ls_eps": "FT"
+},
+"5795514": {
+"eid": "1793604",
+"sid": "",
+"home": "سندرلاند",
+"away": "تشيلسي",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
+},
+"5795648": {
+"eid": "1793753",
+"sid": "",
+"home": "إيفرتون",
+"away": "نيوكاسل",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795663": {
+"eid": "1793778",
+"sid": "",
+"home": "نيوكاسل",
+"away": "تشيلسي",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795672": {
+"eid": "1793826",
+"sid": "",
+"home": "مان سيتي",
+"away": "نيوكاسل",
+"swap": false,
+"confidence": 0.72,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795583": {
+"eid": "1793717",
+"sid": "",
+"home": "نيوكاسل",
+"away": "مان سيتي",
+"swap": false,
+"confidence": 0.72,
+"ls_score": "1 - 2",
+"ls_eps": "FT"
+},
+"5795561": {
+"eid": "1793648",
+"sid": "",
+"home": "إيبسويتش",
+"away": "نيوكاسل",
+"swap": false,
+"confidence": 0.7,
+"ls_score": "0 - 3",
+"ls_eps": "FT"
+},
+"5795503": {
+"eid": "1793617",
+"sid": "",
+"home": "نيوكاسل",
+"away": "إيفرتون",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "0 - 1",
+"ls_eps": "FT"
+},
+"5795613": {
+"eid": "1793693",
+"sid": "",
+"home": "نوتينغهام",
+"away": "هال سيتي",
+"swap": false,
+"confidence": 0.76,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795622": {
+"eid": "1793742",
+"sid": "",
+"home": "مان سيتي",
+"away": "نوتينغهام",
+"swap": false,
+"confidence": 0.69,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795638": {
+"eid": "1793784",
+"sid": "",
+"home": "تشيلسي",
+"away": "نوتينغهام",
+"swap": false,
+"confidence": 0.79,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795573": {
+"eid": "1793727",
+"sid": "",
+"home": "نوتينغهام",
+"away": "إيفرتون",
+"swap": false,
+"confidence": 0.79,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
+},
+"5795540": {
+"eid": "1793665",
+"sid": "",
+"home": "هال سيتي",
+"away": "نوتينغهام",
+"swap": false,
+"confidence": 0.76,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5795533": {
+"eid": "1793676",
+"sid": "",
+"home": "نوتينغهام",
+"away": "تشيلسي",
+"swap": false,
+"confidence": 0.79,
+"ls_score": "3 - 2",
+"ls_eps": "FT"
+},
+"5795513": {
+"eid": "1793605",
+"sid": "",
+"home": "نوتينغهام",
+"away": "مان سيتي",
+"swap": false,
+"confidence": 0.69,
+"ls_score": "3 - 1",
+"ls_eps": "FT"
+},
+"5795491": {
+"eid": "1793625",
+"sid": "",
+"home": "إيبسويتش",
+"away": "نوتينغهام",
+"swap": false,
+"confidence": 0.67,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5795608": {
+"eid": "1793679",
+"sid": "",
+"home": "إيفرتون",
+"away": "أستون فيلا",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795636": {
+"eid": "1793783",
+"sid": "",
+"home": "أستون فيلا",
+"away": "إيبسويتش",
+"swap": false,
+"confidence": 0.88,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795670": {
+"eid": "1793825",
+"sid": "",
+"home": "ليدز يونايتد",
+"away": "أستون فيلا",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795575": {
+"eid": "1793708",
+"sid": "",
+"home": "أستون فيلا",
+"away": "ليدز يونايتد",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
+},
+"5795569": {
+"eid": "1793722",
+"sid": "",
+"home": "تشيلسي",
+"away": "أستون فيلا",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "0 - 2",
+"ls_eps": "FT"
+},
+"6106282": {
+"eid": "1882782",
+"sid": "",
+"home": "أستون فيلا",
+"away": "باريس",
+"swap": false,
+"confidence": 0.74,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5795536": {
+"eid": "1793662",
+"sid": "",
+"home": "أستون فيلا",
+"away": "إيفرتون",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
+},
+"5795530": {
+"eid": "1793674",
+"sid": "",
+"home": "إيبسويتش",
+"away": "أستون فيلا",
+"swap": false,
+"confidence": 0.88,
+"ls_score": "2 - 2",
+"ls_eps": "FT"
+},
+"6106339": {
+"eid": "1882839",
+"sid": "",
+"home": "غلطة سراي",
+"away": "أستون فيلا",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
+},
+"6106249": {
+"eid": "1882751",
+"sid": "",
+"home": "ليفربول",
+"away": "لانس",
+"swap": false,
+"confidence": 0.64,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795641": {
+"eid": "1793791",
+"sid": "",
+"home": "ليفربول",
+"away": "إيفرتون",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795671": {
+"eid": "1793824",
+"sid": "",
+"home": "ليفربول",
+"away": "هال سيتي",
+"swap": false,
+"confidence": 0.97,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795684": {
+"eid": "1793821",
+"sid": "",
+"home": "توتنهام",
+"away": "ليفربول",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795580": {
+"eid": "1793714",
+"sid": "",
+"home": "هال سيتي",
+"away": "ليفربول",
+"swap": false,
+"confidence": 0.97,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5795571": {
+"eid": "1793726",
+"sid": "",
+"home": "ليفربول",
+"away": "توتنهام",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
+},
+"5795562": {
+"eid": "1793653",
+"sid": "",
+"home": "ليفربول",
+"away": "ليدز يونايتد",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "0 - 0",
+"ls_eps": "FT"
+},
+"6106247": {
+"eid": "1882745",
+"sid": "",
+"home": "ليفربول",
+"away": "بورتو",
+"swap": false,
+"confidence": 0.81,
+"ls_score": "1 - 2",
+"ls_eps": "FT"
+},
+"5795548": {
+"eid": "1793640",
+"sid": "",
+"home": "تشيلسي",
+"away": "ليفربول",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "3 - 0",
+"ls_eps": "FT"
+},
+"5795528": {
+"eid": "1793672",
+"sid": "",
+"home": "إيفرتون",
+"away": "ليفربول",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"6106294": {
+"eid": "1882795",
+"sid": "",
+"home": "كلوب بروج",
+"away": "ليفربول",
+"swap": false,
+"confidence": 0.79,
+"ls_score": "0 - 3",
+"ls_eps": "FT"
+},
+"5795630": {
+"eid": "1793760",
+"sid": "",
+"home": "إيبسويتش",
+"away": "هال سيتي",
+"swap": false,
+"confidence": 0.85,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795650": {
+"eid": "1793755",
+"sid": "",
+"home": "إيبسويتش",
+"away": "توتنهام",
+"swap": false,
+"confidence": 0.7,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795669": {
+"eid": "1793823",
+"sid": "",
+"home": "تشيلسي",
+"away": "إيبسويتش",
+"swap": false,
+"confidence": 0.88,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795681": {
+"eid": "1793817",
+"sid": "",
+"home": "إيبسويتش",
+"away": "برايتون",
+"swap": false,
+"confidence": 0.62,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795568": {
+"eid": "1793721",
+"sid": "",
+"home": "برايتون",
+"away": "إيبسويتش",
+"swap": false,
+"confidence": 0.62,
+"ls_score": "4 - 0",
+"ls_eps": "FT"
+},
+"5795550": {
+"eid": "1793643",
+"sid": "",
+"home": "ليدز يونايتد",
+"away": "إيبسويتش",
+"swap": false,
+"confidence": 0.88,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
+},
+"5795524": {
+"eid": "1793655",
+"sid": "",
+"home": "توتنهام",
+"away": "إيبسويتش",
+"swap": false,
+"confidence": 0.7,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
+},
+"5795500": {
+"eid": "1793614",
+"sid": "",
+"home": "هال سيتي",
+"away": "إيبسويتش",
+"swap": false,
+"confidence": 0.85,
+"ls_score": "2 - 2",
+"ls_eps": "FT"
+},
+"5795631": {
+"eid": "1793763",
+"sid": "",
+"home": "ليدز يونايتد",
+"away": "تشيلسي",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795563": {
+"eid": "1793657",
+"sid": "",
+"home": "مان سيتي",
+"away": "تشيلسي",
+"swap": false,
+"confidence": 0.9,
+"ls_score": "3 - 3",
+"ls_eps": "FT"
+},
+"5795518": {
+"eid": "1793633",
+"sid": "",
+"home": "تشيلسي",
+"away": "ليدز يونايتد",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 4",
+"ls_eps": "FT"
+},
+"5996812": {
+"eid": "1857600",
+"sid": "",
+"home": "بيراميدز",
+"away": "المقاولون العرب",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996828": {
+"eid": "1857611",
+"sid": "",
+"home": "القناة",
+"away": "بيراميدز",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996837": {
+"eid": "1857627",
+"sid": "",
+"home": "بيراميدز",
+"away": "الإتحاد",
+"swap": false,
+"confidence": 0.79,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996854": {
+"eid": "1857647",
+"sid": "",
+"home": "بيراميدز",
+"away": "بترول أسيوط",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996807": {
+"eid": "1857599",
+"sid": "",
+"home": "بيراميدز",
+"away": "الزمالك",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
+},
+"5996797": {
+"eid": "1857578",
+"sid": "",
+"home": "سموحة",
+"away": "بيراميدز",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "0 - 0",
+"ls_eps": "FT"
+},
+"5996783": {
+"eid": "1857568",
+"sid": "",
+"home": "بيراميدز",
+"away": "البنك الأهلي",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
+},
+"5996776": {
+"eid": "1857570",
+"sid": "",
+"home": "السويس بتروجيت",
+"away": "بيراميدز",
+"swap": false,
+"confidence": 0.83,
+"ls_score": "0 - 2",
+"ls_eps": "FT"
+},
+"5996763": {
+"eid": "1857551",
+"sid": "",
+"home": "الأهلي",
+"away": "بيراميدز",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "0 - 2",
+"ls_eps": "FT"
+},
+"5996755": {
+"eid": "1857542",
+"sid": "",
+"home": "بيراميدز",
+"away": "وادي دجلة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
+},
+"5996747": {
+"eid": "1857539",
+"sid": "",
+"home": "طلائع الجيش",
+"away": "بيراميدز",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 4",
+"ls_eps": "FT"
+},
+"5996821": {
+"eid": "1857609",
+"sid": "",
+"home": "البنك الأهلي",
+"away": "الإتحاد",
+"swap": false,
+"confidence": 0.68,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996830": {
+"eid": "1857624",
+"sid": "",
+"home": "المقاولون العرب",
+"away": "البنك الأهلي",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996841": {
+"eid": "1857619",
+"sid": "",
+"home": "البنك الأهلي",
+"away": "الأهلي",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996866": {
+"eid": "1857642",
+"sid": "",
+"home": "السويس بتروجيت",
+"away": "البنك الأهلي",
+"swap": false,
+"confidence": 0.72,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996803": {
+"eid": "1857588",
+"sid": "",
+"home": "الشرقية إنبي",
+"away": "البنك الأهلي",
+"swap": false,
+"confidence": 0.64,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
+},
+"5996795": {
+"eid": "1857591",
+"sid": "",
+"home": "البنك الأهلي",
+"away": "القناة",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "2 - 2",
+"ls_eps": "FT"
+},
+"5996773": {
+"eid": "1857577",
+"sid": "",
+"home": "البنك الأهلي",
+"away": "الجونة",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "3 - 0",
+"ls_eps": "FT"
+},
+"5996764": {
+"eid": "1857552",
+"sid": "",
+"home": "سموحة",
+"away": "البنك الأهلي",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5996752": {
+"eid": "1857533",
+"sid": "",
+"home": "البنك الأهلي",
+"away": "المصري",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5996746": {
+"eid": "1857526",
+"sid": "",
+"home": "وادي دجلة",
+"away": "البنك الأهلي",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5996739": {
+"eid": "1857530",
+"sid": "",
+"home": "البنك الأهلي",
+"away": "طلائع الجيش",
+"swap": false,
+"confidence": 0.89,
+"ls_score": "3 - 0",
+"ls_eps": "FT"
+},
+"5996814": {
+"eid": "1857607",
+"sid": "",
+"home": "الزمالك",
+"away": "وادي دجلة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996846": {
+"eid": "1857653",
+"sid": "",
+"home": "سيراميكا",
+"away": "الزمالك",
+"swap": false,
+"confidence": 0.81,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996858": {
+"eid": "1857635",
+"sid": "",
+"home": "الزمالك",
+"away": "الشرقية إنبي",
+"swap": false,
+"confidence": 0.75,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996862": {
+"eid": "1857645",
+"sid": "",
+"home": "القناة",
+"away": "الزمالك",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996798": {
+"eid": "1857582",
+"sid": "",
+"home": "الزمالك",
+"away": "طلائع الجيش",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
+},
+"5996782": {
+"eid": "1857566",
+"sid": "",
+"home": "سموحة",
+"away": "الزمالك",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
+},
+"5996778": {
+"eid": "1857572",
+"sid": "",
+"home": "الزمالك",
+"away": "المصري",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5996762": {
+"eid": "1857550",
+"sid": "",
+"home": "الجونة",
+"away": "الزمالك",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 2",
+"ls_eps": "FT"
+},
+"5996753": {
+"eid": "1857540",
+"sid": "",
+"home": "الزمالك",
+"away": "المقاولون العرب",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
+},
+"5996827": {
+"eid": "1857613",
+"sid": "",
+"home": "الشرقية إنبي",
+"away": "المصري",
+"swap": false,
+"confidence": 0.75,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996834": {
+"eid": "1857615",
+"sid": "",
+"home": "الجونة",
+"away": "الشرقية إنبي",
+"swap": false,
+"confidence": 0.75,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996842": {
+"eid": "1857634",
+"sid": "",
+"home": "الشرقية إنبي",
+"away": "سموحة",
+"swap": false,
+"confidence": 0.75,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996793": {
+"eid": "1857574",
+"sid": "",
+"home": "بترول أسيوط",
+"away": "الشرقية إنبي",
+"swap": false,
+"confidence": 0.75,
+"ls_score": "1 - 2",
+"ls_eps": "FT"
+},
+"5996791": {
+"eid": "1857569",
+"sid": "",
+"home": "الشرقية إنبي",
+"away": "طلائع الجيش",
+"swap": false,
+"confidence": 0.75,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
+},
+"5996758": {
+"eid": "1857535",
+"sid": "",
+"home": "القناة",
+"away": "الشرقية إنبي",
+"swap": false,
+"confidence": 0.75,
+"ls_score": "1 - 3",
+"ls_eps": "FT"
+},
+"5996744": {
+"eid": "1857547",
+"sid": "",
+"home": "الشرقية إنبي",
+"away": "المقاولون العرب",
+"swap": false,
+"confidence": 0.75,
+"ls_score": "0 - 3",
+"ls_eps": "FT"
+},
+"5996815": {
+"eid": "1857612",
+"sid": "",
+"home": "الجونة",
+"away": "الأهلي",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996831": {
+"eid": "1857614",
+"sid": "",
+"home": "الأهلي",
+"away": "السويس بتروجيت",
+"swap": false,
+"confidence": 0.83,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996850": {
+"eid": "1857649",
+"sid": "",
+"home": "الأهلي",
+"away": "المصري",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996859": {
+"eid": "1857640",
+"sid": "",
+"home": "الأهلي",
+"away": "طلائع الجيش",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996867": {
+"eid": "1857644",
+"sid": "",
+"home": "وادي دجلة",
+"away": "الأهلي",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996810": {
+"eid": "1857598",
+"sid": "",
+"home": "الأهلي",
+"away": "الإتحاد",
+"swap": false,
+"confidence": 0.79,
+"ls_score": "3 - 0",
+"ls_eps": "FT"
+},
+"5996800": {
+"eid": "1857584",
+"sid": "",
+"home": "سيراميكا",
+"away": "الأهلي",
+"swap": false,
+"confidence": 0.81,
+"ls_score": "2 - 2",
+"ls_eps": "FT"
+},
+"5996785": {
+"eid": "1857560",
+"sid": "",
+"home": "الأهلي",
+"away": "بترول أسيوط",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "4 - 1",
+"ls_eps": "FT"
+},
+"5996781": {
+"eid": "1857564",
+"sid": "",
+"home": "غزل المحلة",
+"away": "الأهلي",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 2",
+"ls_eps": "FT"
+},
+"5996750": {
+"eid": "1857525",
+"sid": "",
+"home": "الأهلي",
+"away": "القناة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "3 - 3",
+"ls_eps": "FT"
+},
+"5996839": {
+"eid": "1857620",
+"sid": "",
+"home": "السويس بتروجيت",
+"away": "المقاولون العرب",
+"swap": false,
+"confidence": 0.83,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996844": {
+"eid": "1857655",
+"sid": "",
+"home": "الإتحاد",
+"away": "السويس بتروجيت",
+"swap": false,
+"confidence": 0.62,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996855": {
+"eid": "1857632",
+"sid": "",
+"home": "أبو قير",
+"away": "السويس بتروجيت",
+"swap": false,
+"confidence": 0.65,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996808": {
+"eid": "1857593",
+"sid": "",
+"home": "القناة",
+"away": "السويس بتروجيت",
+"swap": false,
+"confidence": 0.83,
+"ls_score": "0 - 0",
+"ls_eps": "FT"
+},
+"5996771": {
+"eid": "1857558",
+"sid": "",
+"home": "غزل المحلة",
+"away": "السويس بتروجيت",
+"swap": false,
+"confidence": 0.83,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
+},
+"5996761": {
+"eid": "1857546",
+"sid": "",
+"home": "السويس بتروجيت",
+"away": "سموحة",
+"swap": false,
+"confidence": 0.83,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5996751": {
+"eid": "1857529",
+"sid": "",
+"home": "سيراميكا",
+"away": "السويس بتروجيت",
+"swap": false,
+"confidence": 0.64,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
+},
+"5795611": {
+"eid": "1793680",
+"sid": "",
+"home": "ليدز يونايتد",
+"away": "مان سيتي",
+"swap": false,
+"confidence": 0.9,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795624": {
+"eid": "1793747",
+"sid": "",
+"home": "توتنهام",
+"away": "ليدز يونايتد",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795658": {
+"eid": "1793775",
+"sid": "",
+"home": "إيفرتون",
+"away": "ليدز يونايتد",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795590": {
+"eid": "1793700",
+"sid": "",
+"home": "هال سيتي",
+"away": "ليدز يونايتد",
+"swap": false,
+"confidence": 0.97,
+"ls_score": "0 - 5",
+"ls_eps": "FT"
+},
+"5795542": {
+"eid": "1793663",
+"sid": "",
+"home": "مان سيتي",
+"away": "ليدز يونايتد",
+"swap": false,
+"confidence": 0.9,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
+},
+"5795511": {
+"eid": "1793611",
+"sid": "",
+"home": "ليدز يونايتد",
+"away": "توتنهام",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
+},
+"5795588": {
+"eid": "1793696",
+"sid": "",
+"home": "إيفرتون",
+"away": "مان سيتي",
+"swap": false,
+"confidence": 0.9,
+"ls_score": "0 - 0",
+"ls_eps": "FT"
+},
+"5795556": {
+"eid": "1793634",
+"sid": "",
+"home": "برايتون",
+"away": "إيفرتون",
+"swap": false,
+"confidence": 0.74,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
+},
+"5795626": {
+"eid": "1793751",
+"sid": "",
+"home": "برايتون",
+"away": "مان سيتي",
+"swap": false,
+"confidence": 0.64,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795646": {
+"eid": "1793746",
+"sid": "",
+"home": "برايتون",
+"away": "هال سيتي",
+"swap": false,
+"confidence": 0.71,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795520": {
+"eid": "1793646",
+"sid": "",
+"home": "هال سيتي",
+"away": "برايتون",
+"swap": false,
+"confidence": 0.71,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
+},
+"5795680": {
+"eid": "1793815",
+"sid": "",
+"home": "هال سيتي",
+"away": "مان سيتي",
+"swap": false,
+"confidence": 0.87,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5795572": {
+"eid": "1793730",
+"sid": "",
+"home": "مان سيتي",
+"away": "هال سيتي",
+"swap": false,
+"confidence": 0.87,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
+},
+"5795560": {
+"eid": "1793649",
+"sid": "",
+"home": "هال سيتي",
+"away": "توتنهام",
+"swap": false,
+"confidence": 0.78,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
+},
+"5795664": {
+"eid": "1793781",
+"sid": "",
+"home": "توتنهام",
+"away": "مان سيتي",
+"swap": false,
+"confidence": 0.72,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"6106262": {
+"eid": "1882761",
+"sid": "",
+"home": "برشلونة",
+"away": "مان سيتي",
+"swap": false,
+"confidence": 0.9,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
+},
+"6106256": {
+"eid": "1882756",
+"sid": "",
+"home": "مان سيتي",
+"away": "نابولي",
+"swap": false,
+"confidence": 0.75,
+"ls_score": "2 - 2",
+"ls_eps": "FT"
+},
+"5996849": {
+"eid": "1857654",
+"sid": "",
+"home": "المقاولون العرب",
+"away": "بترول أسيوط",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996860": {
+"eid": "1857641",
+"sid": "",
+"home": "الإتحاد",
+"away": "المقاولون العرب",
+"swap": false,
+"confidence": 0.79,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996868": {
+"eid": "1857657",
+"sid": "",
+"home": "المقاولون العرب",
+"away": "سموحة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996805": {
+"eid": "1857596",
+"sid": "",
+"home": "المقاولون العرب",
+"away": "أبو قير",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
+},
+"5996794": {
+"eid": "1857592",
+"sid": "",
+"home": "غزل المحلة",
+"away": "المقاولون العرب",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5996775": {
+"eid": "1857581",
+"sid": "",
+"home": "سيراميكا",
+"away": "المقاولون العرب",
+"swap": false,
+"confidence": 0.81,
+"ls_score": "0 - 0",
+"ls_eps": "FT"
+},
+"5996768": {
+"eid": "1857557",
+"sid": "",
+"home": "المقاولون العرب",
+"away": "القناة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
+},
+"5996824": {
+"eid": "1857625",
+"sid": "",
+"home": "الإتحاد",
+"away": "سموحة",
+"swap": false,
+"confidence": 0.79,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996832": {
+"eid": "1857628",
+"sid": "",
+"home": "سموحة",
+"away": "وادي دجلة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996857": {
+"eid": "1857631",
+"sid": "",
+"home": "سموحة",
+"away": "القناة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996780": {
+"eid": "1857587",
+"sid": "",
+"home": "أبو قير",
+"away": "سموحة",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
+},
+"5996742": {
+"eid": "1857521",
+"sid": "",
+"home": "الجونة",
+"away": "سموحة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "0 - 2",
+"ls_eps": "FT"
+},
+"5996737": {
+"eid": "1857522",
+"sid": "",
+"home": "سموحة",
+"away": "غزل المحلة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 0",
+"ls_eps": "FT"
+},
+"5996825": {
+"eid": "1857623",
+"sid": "",
+"home": "وادي دجلة",
+"away": "غزل المحلة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996845": {
+"eid": "1857636",
+"sid": "",
+"home": "وادي دجلة",
+"away": "الجونة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996861": {
+"eid": "1857639",
+"sid": "",
+"home": "المصري",
+"away": "وادي دجلة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996809": {
+"eid": "1857594",
+"sid": "",
+"home": "وادي دجلة",
+"away": "بترول أسيوط",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5996792": {
+"eid": "1857575",
+"sid": "",
+"home": "أبو قير",
+"away": "وادي دجلة",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "0 - 0",
+"ls_eps": "FT"
+},
+"5996788": {
+"eid": "1857562",
+"sid": "",
+"home": "وادي دجلة",
+"away": "سيراميكا",
+"swap": false,
+"confidence": 0.81,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5996772": {
+"eid": "1857576",
+"sid": "",
+"home": "طلائع الجيش",
+"away": "وادي دجلة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5996767": {
+"eid": "1857559",
+"sid": "",
+"home": "وادي دجلة",
+"away": "الإتحاد",
+"swap": false,
+"confidence": 0.79,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5996826": {
+"eid": "1857610",
+"sid": "",
+"home": "طلائع الجيش",
+"away": "الجونة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996865": {
+"eid": "1857643",
+"sid": "",
+"home": "سيراميكا",
+"away": "الجونة",
+"swap": false,
+"confidence": 0.81,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996802": {
+"eid": "1857590",
+"sid": "",
+"home": "الجونة",
+"away": "غزل المحلة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "0 - 1",
+"ls_eps": "FT"
+},
+"5996796": {
+"eid": "1857579",
+"sid": "",
+"home": "المصري",
+"away": "الجونة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "5 - 2",
+"ls_eps": "FT"
+},
+"5996786": {
+"eid": "1857561",
+"sid": "",
+"home": "الجونة",
+"away": "أبو قير",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5996756": {
+"eid": "1857534",
+"sid": "",
+"home": "بترول أسيوط",
+"away": "الجونة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5996840": {
+"eid": "1857618",
+"sid": "",
+"home": "غزل المحلة",
+"away": "طلائع الجيش",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996848": {
+"eid": "1857648",
+"sid": "",
+"home": "القناة",
+"away": "غزل المحلة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996856": {
+"eid": "1857630",
+"sid": "",
+"home": "غزل المحلة",
+"away": "سيراميكا",
+"swap": false,
+"confidence": 0.81,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996863": {
+"eid": "1857651",
+"sid": "",
+"home": "بترول أسيوط",
+"away": "غزل المحلة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996790": {
+"eid": "1857567",
+"sid": "",
+"home": "المصري",
+"away": "غزل المحلة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "2 - 2",
+"ls_eps": "FT"
+},
+"5996759": {
+"eid": "1857545",
+"sid": "",
+"home": "أبو قير",
+"away": "غزل المحلة",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "0 - 1",
+"ls_eps": "FT"
+},
+"5996748": {
+"eid": "1857544",
+"sid": "",
+"home": "غزل المحلة",
+"away": "الإتحاد",
+"swap": false,
+"confidence": 0.79,
+"ls_score": "2 - 1",
+"ls_eps": "FT"
+},
+"5996818": {
+"eid": "1857606",
+"sid": "",
+"home": "أبو قير",
+"away": "القناة",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996833": {
+"eid": "1857629",
+"sid": "",
+"home": "أبو قير",
+"away": "سيراميكا",
+"swap": false,
+"confidence": 0.63,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996851": {
+"eid": "1857650",
+"sid": "",
+"home": "طلائع الجيش",
+"away": "أبو قير",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996743": {
+"eid": "1857523",
+"sid": "",
+"home": "المصري",
+"away": "أبو قير",
+"swap": false,
+"confidence": 0.82,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5996838": {
+"eid": "1857617",
+"sid": "",
+"home": "بترول أسيوط",
+"away": "القناة",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996787": {
+"eid": "1857573",
+"sid": "",
+"home": "القناة",
+"away": "الإتحاد",
+"swap": false,
+"confidence": 0.79,
+"ls_score": "0 - 2",
+"ls_eps": "FT"
+},
+"5996819": {
+"eid": "1857603",
+"sid": "",
+"home": "بترول أسيوط",
+"away": "طلائع الجيش",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996822": {
+"eid": "1857621",
+"sid": "",
+"home": "سيراميكا",
+"away": "بترول أسيوط",
+"swap": false,
+"confidence": 0.81,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996766": {
+"eid": "1857554",
+"sid": "",
+"home": "المصري",
+"away": "بترول أسيوط",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "2 - 0",
+"ls_eps": "FT"
+},
+"5996869": {
+"eid": "1857659",
+"sid": "",
+"home": "طلائع الجيش",
+"away": "المصري",
+"swap": false,
+"confidence": 1.0,
+"ls_score": "None - None",
+"ls_eps": "NS"
+},
+"5996811": {
+"eid": "1857595",
+"sid": "",
+"home": "طلائع الجيش",
+"away": "سيراميكا",
+"swap": false,
+"confidence": 0.81,
+"ls_score": "1 - 1",
+"ls_eps": "FT"
+},
+"5996757": {
+"eid": "1857543",
+"sid": "",
+"home": "الإتحاد",
+"away": "طلائع الجيش",
+"swap": false,
+"confidence": 0.79,
+"ls_score": "0 - 0",
+"ls_eps": "FT"
+},
+"5996820": {
+"eid": "1857608",
+"sid": "",
+"home": "المصري",
+"away": "سيراميكا",
+"swap": false,
+"confidence": 0.81,
+"ls_score": "None - None",
+"ls_eps": "NS"
 }
 },
 "unmatched": [
