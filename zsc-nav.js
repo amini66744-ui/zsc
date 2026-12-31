@@ -52,12 +52,11 @@
     var hosts=['.top','.thero .bar','.chero .bar','.bar'],top=null;
     for(var i=0;i<hosts.length;i++){var el=document.querySelector(hosts[i]);if(el){top=el;break}}
     if(!top){
-      /* a page with no header of its own still gets the button, floating at the top left */
-      if(document.querySelector('.zscsearch'))return;
-      var bar=document.createElement('div');
-      bar.className='zscsearchbar';
-      document.body.appendChild(bar);
-      top=bar;
+      /* a page with no header of its own gets no button: it used to float at the top left,
+         which is exactly where the chips row sits on the standings and competition pages.
+         Those pages carry the app's own search, and a floating icon over the chips reads as
+         a stray control on top of them. */
+      return;
     }
     if(top.querySelector('.zscsearch'))return;
     var a=document.createElement('a');

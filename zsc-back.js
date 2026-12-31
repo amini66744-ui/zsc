@@ -1,45 +1,54 @@
-/* The back control walks real history.
-   The app's arrow used to jump to a fixed page (and the Android WebView sends no referrer,
-   so the referrer check never matched): from المباريات it always landed on matches.html
-   instead of the page the user came from. Every page now records how deep it sits in this
-   tab's history, so back pops the actual previous page however many levels deep, and only
-   falls back to a sensible root when there is nothing behind. */
+/* The back control walks the app's own trail of screens, and it never leaves the app on its way.
+   It used to call the shell's ZSC.close() first, which shut the app down: tapping the arrow on
+   the standings page took him out of the app instead of back a screen. Now every page records
+   itself on a short in-app stack, and back pops that stack with location.replace, so the arrow
+   can only ever land on a page of this site. The shell is asked to close the app in exactly one
+   case: the home screen itself, with nothing at all behind it. */
 (function(){
-  var DEPTH='zsc-depth', PATH='zsc-path';
-  function get(k){try{return sessionStorage.getItem(k)}catch(e){return null}}
-  function set(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}
-  var here=location.pathname+location.search;
-  var st=null; try{st=history.state}catch(e){}
-  var d;
-  if(st&&st.zscDepth){ d=st.zscDepth; }
-  else {
-    var pd=parseInt(get(DEPTH)||'0',10)||0, pp=get(PATH)||'';
-    d=(pp&&pp!==here)?pd+1:(pd||1);
-    try{history.replaceState({zscDepth:d},'')}catch(e){}
+  var SKEY='zsc-stack', MAX=30;
+  function stack(){
+    try{var a=JSON.parse(sessionStorage.getItem(SKEY)||'[]');
+      return Object.prototype.toString.call(a)==='[object Array]'?a:[]}catch(e){return []}
   }
-  set(DEPTH,String(d)); set(PATH,here);
-  window.addEventListener('popstate',function(e){
-    var s=e.state&&e.state.zscDepth;
-    if(s){ set(DEPTH,String(s)); set(PATH,location.pathname+location.search); }
-  });
+  function save(a){try{sessionStorage.setItem(SKEY,JSON.stringify(a.slice(-MAX)))}catch(e){}}
+  function here(){return location.pathname+location.search}
+  function key(u){return String(u||'').split('#')[0].split('?')[0]}
+  function file(){return (location.pathname.split('/').pop()||'')}
   var ROOT={'matches.html':'news.html','live.html':'matches.html','standings.html':'matches.html',
             'news.html':'news.html','index.html':'news.html','competition.html':'matches.html',
             'pitch.html':'matches.html','player.html':'matches.html','team.html':'matches.html',
-            'comp.html':'matches.html','match.html':'matches.html'};
+            'comp.html':'matches.html','match.html':'matches.html','search.html':'matches.html'};
+
+  /* record this screen; a page opened twice in a row keeps one entry */
+  var cur=here(), k=key(cur), st=stack();
+  while(st.length&&key(st[st.length-1])===k) st.pop();
+  st.push(cur); save(st);
+
+  /* a gesture or hardware back moves the trail too, so the next tap is not one screen behind */
+  window.addEventListener('popstate',function(){
+    var kk=key(here()), a=stack();
+    while(a.length&&key(a[a.length-1])===kk) a.pop();
+    if(key(here())!==kk) a.push(here());
+    save(a);
+  });
+
+  /* nothing behind, and this is the home screen: the only place the app itself may close */
   function rootFallback(){
-    var f=window.ZSC_BACK_FALLBACK||ROOT[(location.pathname.split('/').pop()||'')]||'matches.html';
+    var f=window.ZSC_BACK_FALLBACK||ROOT[file()]||'matches.html';
+    if(f===file()){try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}}
     location.replace(f);
   }
+  window.ZSC_ROOT_BACK=rootFallback;
+
   window.ZSC_GO_BACK=function(ownFallback){
-    var depth=parseInt(get(DEPTH)||'0',10)||0;
-    if(depth>1){
-      var before=location.href;
-      try{history.back()}catch(e){}
-      setTimeout(function(){
-        if(location.href===before){ set(DEPTH,String(depth)); (ownFallback||rootFallback)(); }
-      },700);
+    var a=stack(), kk=key(here());
+    while(a.length&&key(a[a.length-1])===kk) a.pop();
+    if(a.length){
+      var prev=a.pop(); save(a);
+      location.replace(prev);
       return true;
     }
+    save(a);
     (ownFallback||rootFallback)();
     return false;
   };

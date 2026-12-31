@@ -141,9 +141,9 @@ html.theme-dark .mc .csd .mono{background:#3a1f24;color:#ffc2cb}
 /* the switch is gone too: the date row is the only header, and one day holds what is still to
    come and what has finished, so the day you go back to is the day you see */
 </style>
-<script src="zsc-back.js?v=1"></script>
+<script src="zsc-back.js?v=2"></script>
 <script src="zsc-clock.js?v=16"></script>
-<meta name="zsc-build" content="20261231224534">
+<meta name="zsc-build" content="20261231224904">
 
 <style>
 /* the home screen carries what the app's old side menu used to: the team, the competitions and
@@ -191,14 +191,9 @@ html.theme-dark .hchip.on{background:var(--red-bg,#a3122a);border-color:var(--re
 /* Back means one step back, never 'jump to the app's first screen'. The shell used to
    take over here through ZSC.close(), which is why the arrow landed on the news list. */
 function goBack(){
-  /* the matches tab: hand control back to the app so he lands on the main tab home
-     with the bottom bar, not on a filtered news feed. */
-  try{if(window.ZSC&&ZSC.close){ZSC.close();return}}catch(e){}
+  /* back to the screen he came from, inside the app */
   if(window.ZSC_GO_BACK){window.ZSC_GO_BACK();return}
-
-  var r=document.referrer||'',h=location.host;
-  if(r&&r.indexOf(h)>=0&&history.length>1){history.back();return}
-  location.href='matches.html';
+  location.replace('matches.html');
 }
 window.ZSC_BACK=goBack;   /* the shell can call this for its own toolbar arrow */
 function nav(e,a){try{e.preventDefault();e.stopPropagation()}catch(x){}location.href=a.getAttribute('href');return false}
@@ -1099,7 +1094,7 @@ setInterval(function(){markVisible();sweepVisible()},12000);
 if(window.ZSC_SRC)ZSC_SRC.onUpdate(function(){paintLive()});
 </script>
 <script src="ver.js?v=20261231131500"></script>
-<script src="zsc-nav.js?v=11"></script>
+<script src="zsc-nav.js?v=12"></script>
 
 <script>
 /* the home entries: the team, the competitions with their scorers, and the news */
