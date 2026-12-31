@@ -8,6 +8,9 @@ API key. This folder is the small server in front of Groq that holds the key.
 
 The page calls it: `POST {messages:[{role,content}...]}` → `{reply:"..."}`.
 
+Deployed at https://zsc-chat.amini66744.workers.dev (Worker `zsc-chat`, account
+905b0fa879f2bd270c9ab7c682a208be), with `GROQ_API_KEY` stored as a Worker secret.
+
 ## Deploy (Cloudflare, free plan, no card)
 
 ```bash

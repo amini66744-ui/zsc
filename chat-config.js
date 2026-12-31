@@ -4,6 +4,6 @@
    deployed proxy URL and the page works with no other change.
    model: only a hint for the proxy (it decides), kept here so the two agree. */
 window.ZSC_CHAT = {
-  endpoint: '',
+  endpoint: 'https://zsc-chat.amini66744.workers.dev',
   model: 'openai/gpt-oss-120b'
 };
