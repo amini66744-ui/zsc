@@ -943,8 +943,17 @@ def main():
             return False
         return any(t & e for e in _EN)
 
+    # a pair that is not two English clubs is a European tie the source lists on the English
+    # page; its own match page says which competition it belongs to, and that is the label it
+    # carries. An unreadable page falls back to the Champions League as before.
+    EU_COMP = {'دوري أبطال أوروبا': 'cl', 'الدوري الأوروبي': 'uel',
+               'دوري المؤتمر الأوروبي': 'uecl', 'دوري الكونفرنس': 'uecl'}
     for m in (epl.get('upcoming') or []):
-        _comp = 'epl' if (_is_en(m.get('home')) and _is_en(m.get('away'))) else 'cl'
+        if _is_en(m.get('home')) and _is_en(m.get('away')):
+            _comp = 'epl'
+        else:
+            _det = details(str(m.get('id') or '')) or {}
+            _comp = EU_COMP.get(str(_det.get('competition') or '').strip(), 'cl')
         fixtures.append({'id': m.get('id'), 'comp': _comp, 'round': m.get('round') or '',
                          'date': m.get('date') or '', 'time': m.get('time') or '',
                          'home': m.get('home') or '', 'away': m.get('away') or '',

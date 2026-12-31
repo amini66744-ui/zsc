@@ -5,6 +5,7 @@ The competition badge is the source's own championship crest, collected from the
 (it prints the crest of every competition a player has numbers in). A competition the source
 publishes no badge for keeps whatever marker the app already draws.
 """
+import datetime
 import glob
 import io
 import json
@@ -105,6 +106,17 @@ def main():
             prev_news = []
         if len(items) < len(prev_news):
             items = prev_news
+        # a club's page hands back its whole run, last season included; a round group that
+        # carries a 2025 result next to a 2026 fixture is wrong, so the season decides
+        now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=2)))
+        if key in ('acl', 'conf'):
+            start = '%d-07-01' % (now.year if now.month >= 7 else now.year - 1)
+            before = len(up) + len(fin)
+            up = [m for m in up if str(m.get('date') or '') >= start]
+            fin = [m for m in fin if str(m.get('date') or '') >= start]
+            dropped = before - len(up) - len(fin)
+            if dropped:
+                print('  %s: %d rows from an earlier season dropped' % (key, dropped))
         payload = {'key': key, 'name': name, 'crest': crest,
                    'upcoming': up, 'finished': fin, 'table': table,
                    'scorers': [{'player': s.get('player') or '', 'club': s.get('club') or '',
