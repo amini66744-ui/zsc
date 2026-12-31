@@ -25,6 +25,8 @@ LEAGUES = {
                'badge': 'https://imgs.ysscores.com/championship/150/6281692568873.png'},
     'laliga': {'cid': '1933', 'slug': 'LaLiga', 'name': 'الدوري الإسباني',
                'badge': 'https://imgs.ysscores.com/championship/150/8641690196626.png'},
+    'cl': {'cid': '12048', 'slug': 'UEFA-Champions-League', 'name': 'دوري أبطال أوروبا',
+           'badge': ''},
 }
 
 OUTDIR = os.path.join(ROOT, 'data', 'comps')
@@ -128,6 +130,11 @@ def build(key):
     tbl = table(cid, slug, crests, name)
     badge = badge_from(h, cfg['badge'])
 
+    # a knockout competition prints a status chip inside the name cell ("تأهل رسمياً"),
+    # which is not part of the club's name
+    for r in (tbl or []):
+        r['team'] = re.sub(r'\s*(تأهل رسمياً|تأهل|وداع|خرج من البطولة|متأهل)\s*$', '', r.get('team') or '')
+
     payload = {'key': key, 'name': name, 'crest': badge,
                'upcoming': up, 'finished': fin,
                'table': ({'name': name, 'rows': tbl, 'highlight': ''} if tbl else None),
@@ -156,7 +163,7 @@ def build(key):
     if tbl:
         print('  table top:', tbl[0]['rank'], tbl[0]['team'], tbl[0]['pts'])
     if sc:
-        print('  top scorer:', sc[0].get('name'), sc[0].get('goals'))
+        print('  top scorer:', sc[0].get('player'), sc[0].get('goals'))
     return 0
 
 
