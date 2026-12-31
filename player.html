@@ -75,9 +75,14 @@ html.theme-dark{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;
 .stab img{width:15px;height:15px;object-fit:contain}
 .stab.on{background:#7d0e1e;border-color:#c8102e;color:#fff}
 /* a white plate under the competition logo keeps it legible in both themes */
-.stab.haslogo{flex:0 0 auto;padding:5px 9px}
+.stab.haslogo{flex:0 0 auto;padding:5px 9px;white-space:nowrap;max-width:100%}
+/* the name shrinks a step before it is allowed to wrap, so the pill stays one line */
+.stab .cname{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;font-size:9.5px}
+.stab.haslogo .cname{font-size:9px}
+@media (max-width:400px){.stab .cname{font-size:8.6px}}
 .stab .clogo{display:flex;align-items:center;justify-content:center;background:#fff;border-radius:9px;padding:4px 8px;min-height:26px;flex:1 1 auto;box-shadow:0 1px 3px rgba(0,0,0,.25)}
-.stab .clogo img{height:20px;max-width:78px;width:auto;object-fit:contain;display:block}
+.stab .clogo img{height:17px;max-width:56px;width:auto;object-fit:contain;display:block}
+.stab .clogo{flex:none}
 .tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px}
 .tile{background:#241a1d;border:1px solid #3a2429;border-radius:11px;padding:8px 3px;text-align:center}
 .tile .tn{font-size:17px;font-weight:800;color:#fff;line-height:1.15}
@@ -245,12 +250,13 @@ function pensHTML(c){
 function logoOf(c){
   var e=(window.ZCLOGO&&window.ZCLOGO[c.name])||null;
   var u=e&&e.u||'';
-  if(!u)return '<span>'+esc0(c.name)+'</span>';
+  if(!u)return '<span class="cname">'+esc0(c.name)+'</span>';
   /* the plate takes the opposite tone of the artwork, so a white badge and a black badge both read */
   var bg=e.bg||'#ffffff';
-  return '<span class="clogo" style="background:'+bg+'" title="'+esc0(c.name)+'" aria-label="'+esc0(c.name)+'">'
-    +'<img src="'+esc0(u)+'" alt="'+esc0(c.name)+'" loading="lazy" '
-    +'onerror="this.parentNode.className=\'\';this.parentNode.innerHTML=\'\'+this.alt"></span>';
+  return '<span class="clogo" style="background:'+bg+'">'
+    +'<img src="'+esc0(u)+'" alt="" loading="lazy" '
+    +'onerror="this.parentNode.style.display=\'none\'"></span>'
+    +'<span class="cname">'+esc0(c.name)+'</span>';
 }
 function statsCard(p){
   var comps=p.comps||[];

@@ -157,6 +157,26 @@ function head(){
   document.getElementById('tabs').innerHTML=h;
 }
 function pick(k){CUR=k;head();render()}
+/* a player the source has no page for still answers the tap: a small sheet with what we do know
+   and one plain line about the numbers, so a row is never a dead tap */
+function openSheet(i){
+  var p=((D&&D.squad)||[])[i];if(!p)return;
+  var old=document.getElementById('sheet');if(old)old.remove();
+  var ph=p.img?'<img src="'+esc(p.img)+'" alt="" onerror="this.style.display=\'none\'">':'';
+  var d=document.createElement('div');
+  d.id='sheet';
+  d.setAttribute('onclick','if(event.target===this)this.remove()');
+  d.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:9999;display:flex;align-items:flex-end';
+  d.innerHTML='<div style="background:var(--card);color:var(--text);width:100%;border-radius:18px 18px 0 0;padding:16px 16px 22px;box-shadow:0 -8px 24px rgba(0,0,0,.35)">'
+    +'<div style="display:flex;align-items:center;gap:12px">'
+    +'<span class="noimg" style="width:54px;height:54px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#efe3e6">'+ph+'</span>'
+    +'<div><b style="font-size:15px">'+esc(p.name||'')+'</b>'
+    +'<div style="font-size:11.5px;color:var(--muted);margin-top:2px">'+esc([p.num?('رقم '+p.num):'',p.pos||'',D&&D.name||''].filter(Boolean).join(' · '))+'</div></div>'
+    +'<button onclick="document.getElementById(\'sheet\').remove()" style="margin-inline-start:auto;background:transparent;border:0;color:var(--muted);font-size:20px;cursor:pointer">×</button></div>'
+    +'<div style="margin-top:12px;font-size:12px;line-height:1.7;color:var(--muted)">المصدر لسه ما نزّلش أرقام الموسم للاعب ده. بياناته الأساسية فوق، وأول ما تنزل هتظهر هنا.</div>'
+    +'</div>';
+  document.body.appendChild(d);
+}
 function empty(msg){return '<div class="card"><div class="note">'+msg+'</div></div>'}
 function matchRow(m,finished){
   var home=m.home,away=m.away,mid;
@@ -202,15 +222,20 @@ function render(){
     if(!sq.length){b.innerHTML=empty('قائمة اللاعبين لسه ما نزلتش من المصدر للنادي ده.');return}
     var h='<div class="card"><h3>اللاعبين ('+sq.length+')</h3>';
     var _seen={};      /* one photo file for two players in a squad is a mapping failure */
-    sq.forEach(function(p){
+    sq.forEach(function(p,i){
       if(p.img&&_seen[p.img])p.img='';
       if(p.img)_seen[p.img]=1;
-      h+='<a class="prow2" href="player.html?id='+encodeURIComponent(p.id)+'&n='+encodeURIComponent(p.name||'')
-        +'&t='+encodeURIComponent(D.name||'')+(D.crest?('&cr='+encodeURIComponent(D.crest)):'')+'">'
+      var _has=!!(p.id&&String(p.id).length>1);
+      var _attrs=_has
+        ? ' href="player.html?id='+encodeURIComponent(p.id)+'&n='+encodeURIComponent(p.name||'')
+          +'&t='+encodeURIComponent(D.name||'')+(D.crest?('&cr='+encodeURIComponent(D.crest)):'')
+          +'&num='+encodeURIComponent(p.num||'')+'&pos='+encodeURIComponent(p.pos||'')+'"'
+        : ' role="button" onclick="openSheet('+i+')"';
+      h+='<'+( _has?'a':'div')+' class="prow2"'+_attrs+'>'
         +(p.img?'<img src="'+esc(p.img)+'" alt="" loading="lazy" onerror="this.style.display=\'none\';this.nextElementSibling&&(this.nextElementSibling.style.display=\'flex\')">':'')
         +'<span class="noimg" style="display:'+(p.img?'none':'block')+';background-image:url(\''+SIL+'\');background-size:cover"></span>'
         +'<span class="nm"><b>'+esc(p.name||'')+'</b><span>'+esc(p.pos||'')+'</span></span>'
-        +'<span class="n">'+(p.num?esc(p.num):'')+'</span></a>';
+        +'<span class="n">'+(p.num?esc(p.num):'')+'</span></'+(_has?'a':'div')+'>';
     });
     b.innerHTML=h+'</div>';return;
   }
