@@ -366,11 +366,14 @@ function render(){
     b.innerHTML=tableHTML(D&&D.table);return;
   }
   if(CUR==='s'){
-    var lc2=liveComp(),sc=(lc2&&(lc2.scorers||[]).length)?lc2.scorers.map(function(p){return {id:p.id,player:p.name,club:p.team,img:p.img,goals:(p.stats||{}).g}}):((D&&D.scorers)||[]);
+    /* the competition file carries the source's own scorer list with each man's picture; the
+       livescore list is the fallback for a competition whose file has no scorers */
+    var lc2=liveComp(),own=(D&&(D.scorers||[]).length)?D.scorers:[];
+    var sc=own.length?own:((lc2&&(lc2.scorers||[]).length)?lc2.scorers.map(function(p){return {id:p.id,player:p.name,club:p.team,img:p.img,goals:(p.stats||{}).g}}):[]);
     if(!sc.length){b.innerHTML=empty('المصدر مش ناشر قائمة هدافين للبطولة دي.');return}
     var h='<div class="card"><h3>الهدافون</h3>';
     sc.forEach(function(s){
-      var pu=photoOf(s.player);
+      var pu=photoOf(s.player)||s.img||'';
       h+='<a class="srow" href="player.html?'+(s.id?('id='+encodeURIComponent(s.id)+'&'):'')+'n='+encodeURIComponent(s.player||'')+'&t='+encodeURIComponent(s.club||'')+'">'
         +(pu?'<img src="'+esc(pu)+'" alt="" loading="lazy" onerror="this.onerror=null;this.replaceWith(Object.assign(document.createElement(\'span\'),{className:\'noimg\',textContent:\''+esc((s.player||'').slice(0,2))+'\'}))">':'<span class="noimg">'+esc((s.player||'').slice(0,2))+'</span>')
         +'<span class="nm"><b>'+esc(s.player||'')+'</b><span>'+esc(s.club||'')+'</span></span><span class="g">'+esc(s.goals||'')+'</span></a>';
