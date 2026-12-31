@@ -87,6 +87,50 @@ async function context() {
   return CTX.text;
 }
 
+/* ---- who is talking -------------------------------------------------------
+   The page signs in with Google Identity Services and sends the ID token as a bearer.
+   Nothing here trusts the client: the token's signature is checked against Google's own
+   published keys, then its audience, issuer and expiry. The Groq key never leaves the Worker,
+   and a signed-in user only ever gets a chat completion. */
+let JWKS = { at: 0, keys: [] };
+
+function b64urlToBytes(str) {
+  const pad = str.replace(/-/g, '+').replace(/_/g, '/');
+  const bin = atob(pad + '==='.slice((pad.length + 3) % 4));
+  const out = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+  return out;
+}
+
+async function googleKeys() {
+  if (JWKS.keys.length && Date.now() - JWKS.at < 3600000) return JWKS.keys;
+  const r = await fetch('https://www.googleapis.com/oauth2/v3/certs', { cf: { cacheTtl: 3600 } });
+  const j = await r.json();
+  JWKS = { at: Date.now(), keys: (j && j.keys) || [] };
+  return JWKS.keys;
+}
+
+async function verifyIdToken(token, clientId) {
+  const parts = String(token || '').split('.');
+  if (parts.length !== 3) throw new Error('shape');
+  const header = JSON.parse(new TextDecoder().decode(b64urlToBytes(parts[0])));
+  const payload = JSON.parse(new TextDecoder().decode(b64urlToBytes(parts[1])));
+  if (header.alg !== 'RS256') throw new Error('alg');
+  const keys = await googleKeys();
+  const jwk = keys.filter(function (k) { return k.kid === header.kid; })[0] || keys[0];
+  if (!jwk) throw new Error('no key');
+  const key = await crypto.subtle.importKey('jwk', jwk,
+    { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['verify']);
+  const ok = await crypto.subtle.verify('RSASSA-PKCS1-v1_5', key, b64urlToBytes(parts[2]),
+    new TextEncoder().encode(parts[0] + '.' + parts[1]));
+  if (!ok) throw new Error('sig');
+  const now = Math.floor(Date.now() / 1000);
+  if (!payload.exp || payload.exp < now) throw new Error('expired');
+  if (payload.aud !== clientId) throw new Error('aud');
+  if (payload.iss !== 'https://accounts.google.com' && payload.iss !== 'accounts.google.com') throw new Error('iss');
+  return payload;
+}
+
 const ORIGINS = [
   'https://amini66744-ui.github.io',
   'null' // the app shell / a page opened from a file
@@ -113,6 +157,19 @@ export default {
     if (new URL(req.url).searchParams.get('ctx')) {
       const t = await context().catch(function (e) { return 'ERR ' + e; });
       return json({ length: String(t || '').length, text: String(t || '').slice(0, 1200) }, 200, h);
+    }
+
+    /* the gate: once the client id is configured, a call without a valid Google ID token is
+       refused before anything reaches the model */
+    let user = null;
+    if (env.GOOGLE_CLIENT_ID) {
+      const tok = (req.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
+      if (!tok) return json({ error: 'signin required' }, 401, h);
+      try {
+        user = await verifyIdToken(tok, env.GOOGLE_CLIENT_ID);
+      } catch (e) {
+        return json({ error: 'signin invalid' }, 401, h);
+      }
     }
 
     let body;
@@ -157,7 +214,7 @@ export default {
     const reply = data && data.choices && data.choices[0] && data.choices[0].message
       ? data.choices[0].message.content : '';
     if (!reply) return json({ error: 'empty reply' }, 502, h);
-    return json({ reply: reply }, 200, h);
+    return json(user ? { reply: reply, email: user.email || '' } : { reply: reply }, 200, h);
   }
 };
 
