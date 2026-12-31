@@ -2,8 +2,8 @@
 "id": "1318400",
 "name": "كيفن",
 "num": "11",
-"position": "لاعب خط وسط",
-"img": "https://imgs.ysscores.com/player/64/8011692874433.png",
+"position": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/8011692874433.png",
 "team": "فولهام",
 "link": "https://www.ysscores.com/ar/player/1318400/Kevin",
 "stats": {
@@ -13,29 +13,61 @@
 },
 "height": "176 سم",
 "dob": "2003-01-04",
-"age": "23 سنة",
-"flag": "https://storage.lsmedia1.com/images/flag/brazil.jpg",
+"age": "23",
+"flag": "https://www.ysscores.com/images/flags/br.png",
 "clubs": [
-"فولهام",
 "شاختار دونيتسك",
-"بالمييراس إس بي"
+"فولهام",
+"بالميراس",
+"بالميراس U20",
+"ديبورتيفو برازيل U20"
 ],
 "ls": "5587",
 "comps": [
 {
-"name": "الدوري",
+"name": "الدوري الإنجليزي الممتاز",
+"crest": "https://imgs.ysscores.com/championship/128/3411694791422.png",
 "stats": {
 "المشاركات": "9",
 "عدد الأهداف": "0",
+"بطاقة صفراء": "0",
+"بطاقة حمراء": "0",
 "تمريرات حاسمة": "0"
+},
+"pens": {
+"scored": "0",
+"missed": "0"
+}
+},
+{
+"name": "كأس الرابطة الإنجليزية",
+"crest": "https://imgs.ysscores.com/championship/128/4131693315629.png",
+"stats": {
+"المشاركات": "3",
+"عدد الأهداف": "0",
+"بطاقة صفراء": "0",
+"بطاقة حمراء": "0",
+"تمريرات حاسمة": "0"
+},
+"pens": {
+"scored": "0",
+"missed": "0"
 }
 }
 ],
 "totals": {
-"المشاركات": "9",
+"المشاركات": "12",
 "عدد الأهداف": "0",
+"بطاقة صفراء": "0",
+"بطاقة حمراء": "0",
 "تمريرات حاسمة": "0"
 },
 "statsSrc": "https://www.livescore.com/ar/season-stats/x/5587/",
-"fetched": "2026-12-31T01:49:58+02:00"
+"fetched": "2026-12-31T23:27:45+02:00",
+"sub": "لاعب كرة قدم من دولة البرازيل يلعب لنادي فولهام",
+"crest": "https://imgs.ysscores.com/teams/64/4711690118927.png",
+"nat": "البرازيل",
+"foot": "اليمنى",
+"value": "€ 20M",
+"statsAt": "2026-12-31T23:27:45+02:00"
 }

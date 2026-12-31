@@ -1,11 +1,11 @@
 {
 "id": "654096",
-"name": "رايس",
+"name": "ديكلان رايس",
 "num": "41",
-"position": "لاعب خط وسط",
-"img": "https://imgs.ysscores.com/player/64/17800885898965.png",
+"position": "خط وسط",
+"img": "https://imgs.ysscores.com/player/original/17800885898965.png",
 "team": "أرسنال",
-"link": "https://www.ysscores.com/ar/player/654096/Declan-Rice",
+"link": "https://www.ysscores.com/ar/player/654096/x",
 "stats": {
 "المشاركات": "17",
 "عدد الأهداف": "0",
@@ -13,28 +13,78 @@
 },
 "height": "188 سم",
 "dob": "1999-01-14",
-"age": "27 سنة",
-"flag": "https://storage.lsmedia1.com/images/flag/england.jpg",
+"age": "27 عام",
+"flag": "https://www.ysscores.com/images/flags/gb.png",
 "clubs": [
+"وست هام",
 "أرسنال",
-"وست هام يونايتد"
+"وست هام U23",
+"وست هام يونايتد U18",
+"أكاديمية وست هام",
+"أكاديمية تشيلسي"
 ],
 "ls": "29269",
 "comps": [
 {
-"name": "الدوري",
+"name": "الدوري الإنجليزي الممتاز",
+"crest": "https://imgs.ysscores.com/championship/128/3411694791422.png",
 "stats": {
 "المشاركات": "17",
 "عدد الأهداف": "0",
+"بطاقة صفراء": "2",
+"بطاقة حمراء": "0",
 "تمريرات حاسمة": "6"
+},
+"pens": {
+"scored": "0",
+"missed": "0"
+}
+},
+{
+"name": "دوري أبطال أوروبا",
+"crest": "https://imgs.ysscores.com/championship/128/5171696546919.png",
+"stats": {
+"المشاركات": "6",
+"عدد الأهداف": "1",
+"بطاقة صفراء": "1",
+"بطاقة حمراء": "0",
+"تمريرات حاسمة": "1"
+},
+"pens": {
+"scored": "0",
+"missed": "0"
+}
+},
+{
+"name": "دوري الأمم الأوروبية",
+"crest": "https://imgs.ysscores.com/championship/128/9861719588148.png",
+"stats": {
+"المشاركات": "2",
+"عدد الأهداف": "0",
+"بطاقة صفراء": "1",
+"بطاقة حمراء": "0",
+"تمريرات حاسمة": "1"
+},
+"pens": {
+"scored": "0",
+"missed": "0"
 }
 }
 ],
 "totals": {
-"المشاركات": "17",
-"عدد الأهداف": "0",
-"تمريرات حاسمة": "6"
+"المشاركات": "25",
+"عدد الأهداف": "1",
+"بطاقة صفراء": "4",
+"بطاقة حمراء": "0",
+"تمريرات حاسمة": "8"
 },
 "statsSrc": "https://www.livescore.com/ar/season-stats/x/29269/",
-"fetched": "2026-12-31T01:50:29+02:00"
+"fetched": "2026-12-31T23:30:02+02:00",
+"nat": "إنجلترا",
+"sub": "لاعب كرة قدم من دولة إنجلترا يلعب لنادي أرسنال",
+"crest": "https://imgs.ysscores.com/teams/64/1701690118820.png",
+"weight": "76 كغم",
+"foot": "اليمنى",
+"value": "€ 120M",
+"statsAt": "2026-12-31T23:30:02+02:00"
 }

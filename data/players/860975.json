@@ -1,11 +1,11 @@
 {
 "id": "860975",
-"name": "ويلوك",
+"name": "جوزيف ويلوك",
 "num": "28",
-"position": "لاعب خط وسط",
-"img": "https://imgs.ysscores.com/player/64/17707545378908.png",
+"position": "خط وسط",
+"img": "https://imgs.ysscores.com/player/150/17707545378908.png",
 "team": "نيوكاسل",
-"link": "https://www.ysscores.com/ar/player/860975/Joe-Willock",
+"link": "https://www.ysscores.com/ar/player/860975/x",
 "stats": {
 "المشاركات": "17",
 "عدد الأهداف": "2",
@@ -13,28 +13,64 @@
 },
 "height": "179 سم",
 "dob": "1999-08-20",
-"age": "27 سنة",
-"flag": "https://storage.lsmedia1.com/images/flag/england.jpg",
+"age": "27 عام",
+"flag": "https://www.ysscores.com/images/flags/gb.png",
 "clubs": [
-"نيوكاسل يونايتد",
-"أرسنال"
+"أرسنال",
+"نيوكاسل",
+"أرسنال U21",
+"أرسنال U18",
+"أكاديمية أرسنال"
 ],
 "ls": "30275",
 "comps": [
 {
-"name": "الدوري",
+"name": "الدوري الإنجليزي الممتاز",
+"crest": "https://imgs.ysscores.com/championship/128/3411694791422.png",
 "stats": {
 "المشاركات": "17",
 "عدد الأهداف": "2",
+"هدف ملغي": "1",
+"بطاقة صفراء": "0",
+"بطاقة حمراء": "0",
 "تمريرات حاسمة": "1"
+},
+"pens": {
+"scored": "0",
+"missed": "0"
+}
+},
+{
+"name": "كأس الرابطة الإنجليزية",
+"crest": "https://imgs.ysscores.com/championship/128/4131693315629.png",
+"stats": {
+"المشاركات": "3",
+"عدد الأهداف": "1",
+"بطاقة صفراء": "0",
+"بطاقة حمراء": "0",
+"تمريرات حاسمة": "1"
+},
+"pens": {
+"scored": "0",
+"missed": "0"
 }
 }
 ],
 "totals": {
-"المشاركات": "17",
-"عدد الأهداف": "2",
-"تمريرات حاسمة": "1"
+"المشاركات": "20",
+"عدد الأهداف": "3",
+"هدف ملغي": "1",
+"بطاقة صفراء": "0",
+"بطاقة حمراء": "0",
+"تمريرات حاسمة": "2"
 },
 "statsSrc": "https://www.livescore.com/ar/season-stats/x/30275/",
-"fetched": "2026-12-31T01:50:43+02:00"
+"fetched": "2026-12-31T23:30:41+02:00",
+"nat": "إنجلترا",
+"sub": "لاعب كرة قدم من دولة إنجلترا يلعب لنادي نيوكاسل",
+"crest": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"weight": "71 كغم",
+"foot": "اليمنى",
+"value": "€ 20M",
+"statsAt": "2026-12-31T23:30:41+02:00"
 }
