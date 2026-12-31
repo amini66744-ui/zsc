@@ -1,0 +1,2215 @@
+{
+"info": {
+"home_team": 9888,
+"away_team": 10233,
+"home_coach": {
+"id": 5615,
+"title": "أوزيبيو دي فرانشيسكو",
+"image": "https://imgs.ysscores.com/coach/48/17791501794198.png",
+"link": "https://www.ysscores.com/ar/coach/5615/Eusebio-Di-Francesco"
+},
+"away_coach": {
+"id": 30682,
+"title": "دانييلي دي روسي",
+"image": "https://imgs.ysscores.com/coach/48/17794964451491.png",
+"link": "https://www.ysscores.com/ar/coach/30682/Daniele-De-Rossi"
+},
+"home_r_coach": 6.5,
+"away_r_coach": 6.9,
+"home_formation": "4-3-3",
+"away_formation": "3-5-2",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"9888": {
+"G": {
+"1": {
+"team_id": 9888,
+"player": {
+"row_id": 362200,
+"title": "فالكوني",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/6711690283280.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/362200/Wladimiro-Falcone",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.2",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"4": {
+"team_id": 9888,
+"player": {
+"row_id": 1306664,
+"title": "فيجا",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/6171723160724.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1306664/Danilo-Veiga",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 9888,
+"player": {
+"row_id": 879065,
+"title": "غالو",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17888668533271.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/879065/Antonino-Gallo",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9888,
+"player": {
+"row_id": 1574492,
+"title": "غابرييل",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/17888671151985.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1574492/Tiago-Gabriel",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9888,
+"player": {
+"row_id": 1185260,
+"title": "سيبرت",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/251721129074.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1185260/Jamil-Siebert",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"2": {
+"team_id": 9888,
+"player": {
+"row_id": 1332538,
+"title": "نغوم",
+"player_number": 79,
+"image": "https://imgs.ysscores.com/player/64/17888670984542.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1332538/Oumar-Ngom",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9888,
+"player": {
+"row_id": 1414124,
+"title": "غورتر",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/1421755965711.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1414124/Olaf-Gorter",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 9888,
+"player": {
+"row_id": 789243,
+"title": "مالح",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17888668424270.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/789243/Youssef-Maleh",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"2": {
+"team_id": 9888,
+"player": {
+"row_id": 1178314,
+"title": "شتوليتش",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888670127626.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1178314/Nikola-Stulic",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9888,
+"player": {
+"row_id": 1027594,
+"title": "ندري",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/3291696037413.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1027594/Konan-N’Dri",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 9888,
+"player": {
+"row_id": 1187691,
+"title": "مونتيرو",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/9681695076469.png",
+"age": 27,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/1187691/Joël-Monteiro",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"10233": {
+"G": {
+"1": {
+"team_id": 10233,
+"player": {
+"row_id": 721533,
+"title": "بيلو",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/8861690996024.png",
+"age": 28,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/721533/Justin-Bijlow",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"5": {
+"team_id": 10233,
+"player": {
+"row_id": 942193,
+"title": "إليرتسون",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17888616475385.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/942193/Mikael-Egill-Ellertsson",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 5,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10233,
+"player": {
+"row_id": 1003368,
+"title": "ميسياس",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/7801690641953.png",
+"age": 35,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1003368/Junior-Messias",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "8.7",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10233,
+"player": {
+"row_id": 875672,
+"title": "تراوري",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17888613328479.png",
+"age": 26,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/875672/Hamed-Traoré",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10233,
+"player": {
+"row_id": 1902062,
+"title": "ويافي",
+"player_number": 71,
+"image": "https://imgs.ysscores.com/player/64/17888619372828.png",
+"age": 18,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1902062/Samuel-Wiafe",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10233,
+"player": {
+"row_id": 921543,
+"title": "فريندروب",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/6281690283305.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/921543/Morten-Frendrup",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"3": {
+"team_id": 10233,
+"player": {
+"row_id": 1436436,
+"title": "ماركاندالي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17888617939827.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1436436/Alessandro-Marcandalli",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10233,
+"player": {
+"row_id": 914103,
+"title": "فاسكيز",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17888614402386.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/914103/Johan-Vásquez",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.7",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10233,
+"player": {
+"row_id": 740944,
+"title": "أوستيجارد",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/1971690640307.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/740944/Leo-Østigård",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 10233,
+"player": {
+"row_id": 936603,
+"title": "أوسماييتش",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17888616376658.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/936603/Milutin-Osmajic",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10233,
+"player": {
+"row_id": 161328,
+"title": "الشعراوي",
+"player_number": 92,
+"image": "https://imgs.ysscores.com/player/64/17888613792343.png",
+"age": 34,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/161328/Stephan-El-Shaarawy",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"9888": {
+"sub": [
+{
+"team_id": 9888,
+"player": {
+"row_id": 506322,
+"title": "بليفي",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17888672777048.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/506322/Marco-Bleve",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1103196,
+"title": "بوربي",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17888669437530.png",
+"age": 23,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1103196/Alexandru-Borbei",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1429871,
+"title": "علي",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17888670233813.png",
+"age": 22,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1429871/Ali-Dembélé",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 75,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1178314,
+"title": "شتوليتش",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888670127626.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1178314/Nikola-Stulic",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+}
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1041508,
+"title": "ندابا",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888670698701.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1041508/Corrie-Ndaba",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1311977,
+"title": "عمار",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17888673011598.png",
+"age": 22,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1311977/Amar-Fatah",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 59,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1187691,
+"title": "مونتيرو",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/9681695076469.png",
+"age": 27,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/1187691/Joël-Monteiro",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+}
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1202114,
+"title": "غاندلمان",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/2301696124877.png",
+"age": 26,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1202114/Omri-Gandelman",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 75,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 789243,
+"title": "مالح",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17888668424270.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/789243/Youssef-Maleh",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+}
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1285732,
+"title": "فوفانا",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17888669113353.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1285732/Sadik-Fofana",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1388474,
+"title": "جان",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17888671802805.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1388474/Gaby-Jean",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1417101,
+"title": "إستيبان",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17888672878715.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1417101/Paco-Esteban",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 75,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1027594,
+"title": "ندري",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/3291696037413.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1027594/Konan-N’Dri",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+}
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1666206,
+"title": "سكوت",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17888672094514.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1666206/Elijah-Scott",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1299869,
+"title": "كابا",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17888669604974.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1299869/Mohamed-Kaba",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "5.8",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 56,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1414124,
+"title": "غورتر",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/1421755965711.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1414124/Olaf-Gorter",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+}
+}
+]
+},
+"10233": {
+"sub": [
+{
+"team_id": 10233,
+"player": {
+"row_id": 577914,
+"title": "سوماريفا",
+"player_number": 39,
+"image": "https://imgs.ysscores.com/player/64/5011690764924.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/577914/Daniele-Sommariva",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 951238,
+"title": "ستولز",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/17888618149541.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/951238/Franz-Stolz",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1184458,
+"title": "ميتاي",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17722254797445.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1184458/Mario-Mitaj",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 586474,
+"title": "إهيزيبو",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888613665645.png",
+"age": 31,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/586474/Kingsley-Ehizibue",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 60,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1902062,
+"title": "ويافي",
+"player_number": 71,
+"image": "https://imgs.ysscores.com/player/64/17888619372828.png",
+"age": 18,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1902062/Samuel-Wiafe",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+}
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1469120,
+"title": "أموريم",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17888616023409.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1469120/Amorim",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1200591,
+"title": "بالدانزي",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/1761690775750.png",
+"age": 23,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1200591/Tommaso-Baldanzi",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1215057,
+"title": "فيتينيها",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/541690607354.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1215057/Vitinha",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 60,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 161328,
+"title": "الشعراوي",
+"player_number": 92,
+"image": "https://imgs.ysscores.com/player/64/17888613792343.png",
+"age": 34,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/161328/Stephan-El-Shaarawy",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+}
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1677025,
+"title": "مايشتري",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17888618456176.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1677025/Franz-Ethan-Meichtry",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 86,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1003368,
+"title": "ميسياس",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/7801690641953.png",
+"age": 35,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1003368/Junior-Messias",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+}
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1959202,
+"title": "كليشيس",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17759895934966.png",
+"age": 19,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1959202/Lukas-Klišys",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 962046,
+"title": "درامي",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17888616119453.png",
+"age": 25,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/962046/Cody-Drameh",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 364104,
+"title": "سابيلي",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17888614169563.png",
+"age": 33,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/364104/Stefano-Sabelli",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1050163,
+"title": "كولومبو",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/3381690283178.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1050163/Lorenzo-Colombo",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 86,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 936603,
+"title": "أوسماييتش",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17888616376658.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/936603/Milutin-Osmajic",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+}
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1405996,
+"title": "بوتشكا",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17888618644640.png",
+"age": 21,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1405996/David-Puczka",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1404077,
+"title": "أوتوا",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/17888616584561.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1404077/Sebastian-Otoa",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 707970,
+"title": "سو",
+"player_number": 97,
+"image": "https://imgs.ysscores.com/player/64/17888615897588.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/707970/Djibril-Sow",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 80,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 875672,
+"title": "تراوري",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17888613328479.png",
+"age": 26,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/875672/Hamed-Traoré",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"9888": [
+{
+"team_id": 9888,
+"player": {
+"row_id": 1206806,
+"title": "جاسبار",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17888669715261.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1206806/Gaspar",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1395728,
+"title": "ميدون بيريشا",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17888668773935.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1395728/Medon-Berisha",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "20/11/2026"
+}
+]
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 883824,
+"title": "ويليم جيوبلز",
+"player_number": 69,
+"image": "https://imgs.ysscores.com/player/64/9121720894039.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/883824/Willem-Geubbels",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1039403,
+"title": "سانتياغو بيروتي",
+"player_number": 50,
+"image": "https://imgs.ysscores.com/player/64/17888671063523.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1039403/Santiago-Pierotti",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 664587,
+"title": "لاسانا كوليبالي",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17888668247151.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/664587/Lassana-Coulibaly",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "07/11/2026"
+}
+]
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1036182,
+"title": "إيفان إليتش",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/5361690729774.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1036182/Ivan-Ilić",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+}
+],
+"10233": [
+{
+"team_id": 10233,
+"player": {
+"row_id": 1231904,
+"title": "إلياس هافيل",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/6571695287183.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1231904/Elias-Havel",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1707510,
+"title": "لورينزو فينتورينو",
+"player_number": 76,
+"image": "https://imgs.ysscores.com/player/64/17888618242461.png",
+"age": 20,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1707510/Lorenzo-Venturino",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "08/11/2026"
+}
+]
+}
+]
+}
+}

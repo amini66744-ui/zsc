@@ -1,0 +1,2002 @@
+{
+"info": {
+"home_team": 9866,
+"away_team": 9783,
+"home_coach": {
+"id": 78725,
+"title": "كيكي فلوريس",
+"image": "https://imgs.ysscores.com/coach/48/17729982593626.png",
+"link": "https://www.ysscores.com/ar/coach/78725/Quique-Sánchez-Flores"
+},
+"away_coach": {
+"id": 33832,
+"title": "أنطونيو هيدالغو",
+"image": "https://imgs.ysscores.com/coach/48/17795587383935.png",
+"link": "https://www.ysscores.com/ar/coach/33832/Antonio-Hidalgo"
+},
+"home_r_coach": 6.8,
+"away_r_coach": 6.4,
+"home_formation": "4-4-2",
+"away_formation": "4-4-2",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"9866": {
+"G": {
+"1": {
+"team_id": 9866,
+"player": {
+"row_id": 530468,
+"title": "سيفيرا",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/4141690196937.png",
+"age": 30,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/530468/Antonio-Sivera",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 9866,
+"player": {
+"row_id": 1200941,
+"title": "رباش",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/9101690349874.png",
+"age": 28,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1200941/Abde-Rebbach",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9866,
+"player": {
+"row_id": 1056461,
+"title": "فيل",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17868247229621.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1056461/Ville-Koski",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9866,
+"player": {
+"row_id": 860314,
+"title": "تيناغليا",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17868247122240.png",
+"age": 30,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/860314/Nahuel-Tenaglia",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "5.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": 1,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 9866,
+"player": {
+"row_id": 360918,
+"title": "أوتو",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/8601690219666.png",
+"age": 32,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/360918/Jonny-Otto",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 9866,
+"player": {
+"row_id": 282281,
+"title": "سواريز",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/5611690196972.png",
+"age": 32,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/282281/Denis-Suárez",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "8.2",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9866,
+"player": {
+"row_id": 1238154,
+"title": "إيبانيز",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/1421690196845.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1238154/Pablo-Ibáñez",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9866,
+"player": {
+"row_id": 845998,
+"title": "بلانكو",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/2441690196888.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/845998/Antonio-Blanco",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.4",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 9866,
+"player": {
+"row_id": 1563022,
+"title": "بيريز",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/8881761688314.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1563022/Ángel-Pérez",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "8.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 9866,
+"player": {
+"row_id": 640123,
+"title": "مارتينيز",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/2721691517304.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/640123/Toni-Martínez",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9866,
+"player": {
+"row_id": 561164,
+"title": "بوي",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/4251694458351.png",
+"age": 30,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/561164/Lucas-Boyé",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"9783": {
+"G": {
+"1": {
+"team_id": 9783,
+"player": {
+"row_id": 1187702,
+"title": "رومان",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/6101723745737.png",
+"age": 26,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1187702/Leo-Román",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 9783,
+"player": {
+"row_id": 1077977,
+"title": "كوالياتا",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17977972541125.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1077977/Giacomo-Quagliata",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9783,
+"player": {
+"row_id": 1332025,
+"title": "نوبي",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/1521696039172.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1332025/Lucas-Noubi",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "5.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9783,
+"player": {
+"row_id": 800891,
+"title": "لوريرو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/8801721940878.png",
+"age": 30,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/800891/Miguel-Loureiro",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 9783,
+"player": {
+"row_id": 260659,
+"title": "نافارو",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17658742546103.png",
+"age": 36,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/260659/Ximo-Navarro",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "5.9",
+"captain": 1,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 9783,
+"player": {
+"row_id": 1204447,
+"title": "كروز",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/1141698099305.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1204447/Luismi-Cruz",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9783,
+"player": {
+"row_id": 1384883,
+"title": "كاسادو",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/5451724682889.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1384883/Marc-Casadó",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9783,
+"player": {
+"row_id": 970566,
+"title": "ريكي",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17659735944490.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/970566/Riki-Rodríguez",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 9783,
+"player": {
+"row_id": 1050828,
+"title": "سوريانو",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/6371720887859.png",
+"age": 24,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1050828/Mario-Soriano",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 9783,
+"player": {
+"row_id": 150565,
+"title": "أوباميانغ",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17977975217097.png",
+"age": 37,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/150565/Pierre-Emerick-Aubameyang",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9783,
+"player": {
+"row_id": 1319204,
+"title": "هيرنانديز",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17658742991182.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1319204/Yeremay-Hernández",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"9866": {
+"sub": [
+{
+"team_id": 9866,
+"player": {
+"row_id": 1136937,
+"title": "رودريغيز",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/1161692190798.png",
+"age": 26,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1136937/Adrián-Rodríguez",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9866,
+"player": {
+"row_id": 799914,
+"title": "بروتيسوني",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17868245947406.png",
+"age": 28,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/799914/Carlos-Protesoni",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9866,
+"player": {
+"row_id": 1175969,
+"title": "نوفوا",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17868246987627.png",
+"age": 23,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1175969/Hugo-Novoa",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": 68,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1563022,
+"title": "بيريز",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/8881761688314.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1563022/Ángel-Pérez",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+}
+},
+{
+"team_id": 9866,
+"player": {
+"row_id": 1721181,
+"title": "أولايز",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17660031635074.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1721181/Xanet-Oláiz",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 80,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1175969,
+"title": "نوفوا",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17868246987627.png",
+"age": 23,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1175969/Hugo-Novoa",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+}
+},
+{
+"team_id": 9866,
+"player": {
+"row_id": 1249665,
+"title": "فالنتيني",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/1561711526239.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1249665/Nicolás-Valentini",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9866,
+"player": {
+"row_id": 1403692,
+"title": "إنريكيز",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17868247588597.png",
+"age": 21,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1403692/Youssef-Enríquez",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 67,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1200941,
+"title": "رباش",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/9101690349874.png",
+"age": 28,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1200941/Abde-Rebbach",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+}
+},
+{
+"team_id": 9866,
+"player": {
+"row_id": 1184663,
+"title": "ميغيل",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17868246789974.png",
+"age": 23,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1184663/Miguel-Rodríguez",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9866,
+"player": {
+"row_id": 637756,
+"title": "ألينيا",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/9201690196795.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/637756/Carles-Aleñá",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9866,
+"player": {
+"row_id": 1431307,
+"title": "ديالو",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/7171692068730.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1431307/Selu-Diallo",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9866,
+"player": {
+"row_id": 873827,
+"title": "غيفارا",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/1011690196939.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/873827/Ander-Guevara",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 76,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1238154,
+"title": "إيبانيز",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/1421690196845.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1238154/Pablo-Ibáñez",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+}
+},
+{
+"team_id": 9866,
+"player": {
+"row_id": 1553663,
+"title": "ماناس",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17650313579734.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1553663/Aitor-Mañas",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9866,
+"player": {
+"row_id": 518525,
+"title": "دياز",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17868247353936.png",
+"age": 33,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/518525/Mariano-Díaz",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 76,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 640123,
+"title": "مارتينيز",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/2721691517304.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/640123/Toni-Martínez",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+}
+}
+]
+},
+"9783": {
+"sub": [
+{
+"team_id": 9783,
+"player": {
+"row_id": 796781,
+"title": "فيرلو",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/3851723740611.png",
+"age": 28,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/796781/Álvaro-Ferllo",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9783,
+"player": {
+"row_id": 416409,
+"title": "بارينيو",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17658741643787.png",
+"age": 33,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/416409/Germán-Parreño",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9783,
+"player": {
+"row_id": 474589,
+"title": "خيمينيز",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/8571742596559.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/474589/José-María-Giménez",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 970566,
+"title": "ريكي",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17659735944490.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/970566/Riki-Rodríguez",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+}
+},
+{
+"team_id": 9783,
+"player": {
+"row_id": 1256478,
+"title": "ألتيميرا",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/3461692628190.png",
+"age": 25,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1256478/Adrià-Altimira",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9783,
+"player": {
+"row_id": 1368655,
+"title": "ميلا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/5831705579200.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1368655/David-Mella",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9783,
+"player": {
+"row_id": 603537,
+"title": "أنخيلينيو",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/4991690289135.png",
+"age": 29,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/603537/Angeliño",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9783,
+"player": {
+"row_id": 988178,
+"title": "فيلاريس",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17977971872977.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/988178/Diego-Villares",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9783,
+"player": {
+"row_id": 1821442,
+"title": "كاريلو",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/17865593481861.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1821442/Noé-Carrillo",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9783,
+"player": {
+"row_id": 1425989,
+"title": "أماتوتشي",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/7631694330184.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1425989/Lorenzo-Amatucci",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 60,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1050828,
+"title": "سوريانو",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/6371720887859.png",
+"age": 24,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1050828/Mario-Soriano",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+}
+},
+{
+"team_id": 9783,
+"player": {
+"row_id": 493647,
+"title": "تراوري",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/2081724505052.png",
+"age": 30,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/493647/Adama-Traoré",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 260659,
+"title": "نافارو",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17658742546103.png",
+"age": 36,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/260659/Ximo-Navarro",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+}
+},
+{
+"team_id": 9783,
+"player": {
+"row_id": 1621150,
+"title": "جنسن",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/8081715528848.png",
+"age": 20,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1621150/Jonathan-Asp-Jensen",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 66,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1204447,
+"title": "كروز",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/1141698099305.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1204447/Luismi-Cruz",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+}
+},
+{
+"team_id": 9783,
+"player": {
+"row_id": 1690831,
+"title": "نسونجو",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17977968735950.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1690831/Bil-Nsongo",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 66,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1319204,
+"title": "هيرنانديز",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17658742991182.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1319204/Yeremay-Hernández",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"9866": [
+{
+"team_id": 9866,
+"player": {
+"row_id": 1426189,
+"title": "ميكيل رودريغيز",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/8441753894465.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1426189/Mikel-Rodriguez",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "01/05/2027"
+}
+]
+},
+{
+"team_id": 9866,
+"player": {
+"row_id": 845067,
+"title": "فاكوندو غارسيس",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/8561736596899.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/845067/Facundo-Garcés",
+"team": {
+"row_id": 9866,
+"title": "ألافيس",
+"short_title": "ألافيس",
+"full_title": "ديبورتيفو ألافيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"link": "https://www.ysscores.com/ar/team/9866/Deportivo-Alavés"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "08/03/2027"
+}
+]
+}
+],
+"9783": [
+{
+"team_id": 9783,
+"player": {
+"row_id": 1711969,
+"title": "برايت إدي",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17865574228816.png",
+"age": 19,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1711969/Bright-Ede",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 9783,
+"player": {
+"row_id": 1029029,
+"title": "زكريا الدهشوري",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/3481754504906.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1029029/Zakaria-Eddahchouri",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+}
+]
+}
+}

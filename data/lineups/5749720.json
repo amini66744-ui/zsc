@@ -1,0 +1,2319 @@
+{
+"info": {
+"home_team": 8564,
+"away_team": 9857,
+"home_coach": {
+"id": 11754,
+"title": "روبن أموريم",
+"image": "https://imgs.ysscores.com/coach/48/17793108152357.png",
+"link": "https://www.ysscores.com/ar/coach/11754/Rúben-Amorim"
+},
+"away_coach": {
+"id": 41413,
+"title": "رافايلي بالادينو",
+"image": "https://imgs.ysscores.com/coach/48/17796712808350.png",
+"link": "https://www.ysscores.com/ar/coach/41413/Raffaele-Palladino"
+},
+"home_r_coach": 6.4,
+"away_r_coach": 6.9,
+"home_formation": "4-2-3-1",
+"away_formation": "3-4-3",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"8564": {
+"G": {
+"1": {
+"team_id": 8564,
+"player": {
+"row_id": 466439,
+"title": "ماينان",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/6381690283173.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/466439/Mike-Maignan",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.0",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 8564,
+"player": {
+"row_id": 688278,
+"title": "إستوبينان",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/2981690117521.png",
+"age": 28,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/688278/Pervis-Estupiñán",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8564,
+"player": {
+"row_id": 1048023,
+"title": "بافلوفيتش",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17888704875764.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1048023/Strahinja-Pavlović",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8564,
+"player": {
+"row_id": 1200630,
+"title": "دي فينتر",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17888704561637.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1200630/Koni-De-Winter",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8564,
+"player": {
+"row_id": 749662,
+"title": "توموري",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/7651690283175.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/749662/Fikayo-Tomori",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8564,
+"player": {
+"row_id": 1163219,
+"title": "جاشاري",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17888705173740.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1163219/Ardon-Jashari",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8564,
+"player": {
+"row_id": 1137272,
+"title": "موسى",
+"player_number": 80,
+"image": "https://imgs.ysscores.com/player/64/2581690196984.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1137272/Yunus-Musah",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 8564,
+"player": {
+"row_id": 1385856,
+"title": "بارتيساغي",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17888704687316.png",
+"age": 21,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1385856/Davide-Bartesaghi",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "5.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": 1,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8564,
+"player": {
+"row_id": 1445650,
+"title": "سيسي",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/17888704988149.png",
+"age": 20,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1445650/Alphadjo-Cisse",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "8.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 2,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8564,
+"player": {
+"row_id": 1215652,
+"title": "هاتشينسون",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17888705072844.png",
+"age": 23,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1215652/Omari-Hutchinson",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8564,
+"player": {
+"row_id": 940087,
+"title": "راموس",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/4501691431730.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/940087/Gonçalo-Ramos",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"9857": {
+"G": {
+"1": {
+"team_id": 9857,
+"player": {
+"row_id": 178732,
+"title": "سكوروبسكي",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/2221690761454.png",
+"age": 35,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/178732/Lukasz-Skorupski",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 9857,
+"player": {
+"row_id": 1173250,
+"title": "ثيت",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17836956195631.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1173250/Arthur-Theate",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9857,
+"player": {
+"row_id": 814398,
+"title": "كاسال",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/5291690283163.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/814398/Nicolò-Casale",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9857,
+"player": {
+"row_id": 46820,
+"title": "دارميان",
+"player_number": 36,
+"image": "https://imgs.ysscores.com/player/64/9101690283197.png",
+"age": 37,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/46820/Matteo-Darmian",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 9857,
+"player": {
+"row_id": 1333066,
+"title": "الحسن",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/3211720025166.png",
+"age": 24,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1333066/Rahim-Alhassane",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9857,
+"player": {
+"row_id": 888921,
+"title": "فيرغسون",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17888684737053.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/888921/Lewis-Ferguson",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9857,
+"player": {
+"row_id": 790732,
+"title": "بوبيجا",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/9281690643008.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/790732/Tommaso-Pobega",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 9857,
+"player": {
+"row_id": 1080669,
+"title": "زورتيا",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/4631690283111.png",
+"age": 27,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1080669/Nadir-Zortea",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 9857,
+"player": {
+"row_id": 1402900,
+"title": "مبانغولا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/8721722004923.png",
+"age": 22,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1402900/Samuel-Mbangula",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "9.5",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 3,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9857,
+"player": {
+"row_id": 689680,
+"title": "أودجارد",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17888685302896.png",
+"age": 27,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/689680/Jens-Odgaard",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9857,
+"player": {
+"row_id": 414245,
+"title": "بيرنارديسكي",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/7401694823483.png",
+"age": 32,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/414245/Federico-Bernardeschi",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"8564": {
+"sub": [
+{
+"team_id": 8564,
+"player": {
+"row_id": 2022740,
+"title": "بوييه",
+"player_number": 41,
+"image": "https://imgs.ysscores.com/player/64/17859451164902.png",
+"age": 18,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/2022740/Léo-Paul-Bouyer",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1642393,
+"title": "تورياني",
+"player_number": 96,
+"image": "https://imgs.ysscores.com/player/64/17888705376444.png",
+"age": 21,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1642393/Lorenzo-Torriani",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1844316,
+"title": "سيسي",
+"player_number": 48,
+"image": "https://imgs.ysscores.com/player/64/17929559847562.png",
+"age": 18,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1844316/El-Hadji-Malick-Cissé",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1988780,
+"title": "فلاديميروف",
+"player_number": 35,
+"image": "https://imgs.ysscores.com/player/64/17888706423991.png",
+"age": 18,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1988780/Valeri-Vladimirov",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1669433,
+"title": "دياوارا",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17888707329129.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1669433/Sankhoun-Diawara",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 58,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 688278,
+"title": "إستوبينان",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/2981690117521.png",
+"age": 28,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/688278/Pervis-Estupiñán",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+}
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1699701,
+"title": "بيريرا",
+"player_number": 47,
+"image": "https://imgs.ysscores.com/player/64/17929553086756.png",
+"age": 19,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1699701/Nirash-Perera",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1163501,
+"title": "تيراتشيانو",
+"player_number": 42,
+"image": "https://imgs.ysscores.com/player/64/5041690283261.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1163501/Filippo-Terracciano",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 31097,
+"title": "مودريتش",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/7711724179712.png",
+"age": 41,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/31097/Luka-Modrić",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 749662,
+"title": "توموري",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/7651690283175.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/749662/Fikayo-Tomori",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+}
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1689732,
+"title": "أوسولا",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/17888706518959.png",
+"age": 19,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1689732/Lorenzo-Ossola",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1787535,
+"title": "كوموتو",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17888705875291.png",
+"age": 18,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1787535/Christian-Comotto",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 87,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 940087,
+"title": "راموس",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/4501691431730.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/940087/Gonçalo-Ramos",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+}
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1334581,
+"title": "فوس",
+"player_number": 55,
+"image": "https://imgs.ysscores.com/player/64/17888704761730.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1334581/Silvano-Vos",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 688295,
+"title": "بوليسيتش",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/3291690283174.png",
+"age": 28,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/688295/Christian-Pulisic",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 58,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1215652,
+"title": "هاتشينسون",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17888705072844.png",
+"age": 23,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1215652/Omari-Hutchinson",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+}
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 2412013,
+"title": "مينون",
+"player_number": 49,
+"image": "https://imgs.ysscores.com/player/64/17929553034270.png",
+"age": 17,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/2412013/Luca-Menon",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1554575,
+"title": "كاماردا",
+"player_number": 73,
+"image": "https://imgs.ysscores.com/player/64/17888705298190.png",
+"age": 18,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1554575/Francesco-Camarda",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 63,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1385856,
+"title": "بارتيساغي",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17888704687316.png",
+"age": 21,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1385856/Davide-Bartesaghi",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+}
+}
+]
+},
+"9857": {
+"sub": [
+{
+"team_id": 9857,
+"player": {
+"row_id": 1813717,
+"title": "هابونين",
+"player_number": 72,
+"image": "https://imgs.ysscores.com/player/64/6431757873090.png",
+"age": 19,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1813717/Ukko-Happonen",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9857,
+"player": {
+"row_id": 1696050,
+"title": "بيسينا",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17888685791862.png",
+"age": 19,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1696050/Massimo-Pessina",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9857,
+"player": {
+"row_id": 873956,
+"title": "ميراندا",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/6921690196880.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/873956/Juan-Miranda",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 59,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1333066,
+"title": "الحسن",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/3211720025166.png",
+"age": 24,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1333066/Rahim-Alhassane",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+}
+},
+{
+"team_id": 9857,
+"player": {
+"row_id": 1503574,
+"title": "هيلاند",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/5991721584292.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1503574/Eivind-Helland",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 79,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 814398,
+"title": "كاسال",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/5291690283163.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/814398/Nicolò-Casale",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+}
+},
+{
+"team_id": 9857,
+"player": {
+"row_id": 1198712,
+"title": "فيتيك",
+"player_number": 41,
+"image": "https://imgs.ysscores.com/player/64/961696983049.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1198712/Martin-Vitík",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 58,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 46820,
+"title": "دارميان",
+"player_number": 36,
+"image": "https://imgs.ysscores.com/player/64/9101690283197.png",
+"age": 37,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/46820/Matteo-Darmian",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+}
+},
+{
+"team_id": 9857,
+"player": {
+"row_id": 935550,
+"title": "هيجيم",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17810490631405.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/935550/Torbjørn-Heggem",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 70,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1173250,
+"title": "ثيت",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17836956195631.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1173250/Arthur-Theate",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+}
+},
+{
+"team_id": 9857,
+"player": {
+"row_id": 641595,
+"title": "مورو",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17810466667274.png",
+"age": 28,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/641595/Nikola-Moro",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9857,
+"player": {
+"row_id": 2008804,
+"title": "ليبرا",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17807829798315.png",
+"age": 18,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/2008804/Marco-Libra",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9857,
+"player": {
+"row_id": 1661207,
+"title": "أموندارين",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17888685598968.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1661207/Mikel-Amondarain",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9857,
+"player": {
+"row_id": 1283469,
+"title": "العزوزي",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17888684914486.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1283469/Oussama-El-Azzouzi",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9857,
+"player": {
+"row_id": 1044029,
+"title": "كامبياغي",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17888684513900.png",
+"age": 26,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1044029/Nicolò-Cambiaghi",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 59,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 414245,
+"title": "بيرنارديسكي",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/7401694823483.png",
+"age": 32,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/414245/Federico-Bernardeschi",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+}
+},
+{
+"team_id": 9857,
+"player": {
+"row_id": 655696,
+"title": "دوفبيك",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/5831690820634.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/655696/Artem-Dovbyk",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9857,
+"player": {
+"row_id": 2422819,
+"title": "لو موناكو",
+"player_number": 43,
+"image": "https://imgs.ysscores.com/player/64/17932067148575.png",
+"age": 18,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/2422819/Luca-Lo-Monaco",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"8564": [
+{
+"team_id": 8564,
+"player": {
+"row_id": 281762,
+"title": "بيترو تيراتشيانو",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/8171690283145.png",
+"age": 36,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/281762/Pietro-Terracciano",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1106074,
+"title": "ماريو جيلا فوينتيس",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/951690283164.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1106074/Mario-Gila",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 352879,
+"title": "أدريان رابيو",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17888704372913.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/352879/Adrien-Rabiot",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة ربلة الساق"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1342754,
+"title": "دييغو موريرا",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17836956549711.png",
+"age": 22,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/1342754/Diego-Moreira",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الساق"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 844996,
+"title": "ماتيو غابيا",
+"player_number": 46,
+"image": "https://imgs.ysscores.com/player/64/1281690283176.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/844996/Matteo-Gabbia",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة وترية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "11/02/2027"
+}
+]
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 921341,
+"title": "أليكسيس ساليمايكيرس",
+"player_number": 56,
+"image": "https://imgs.ysscores.com/player/64/7351690283177.png",
+"age": 27,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/921341/Alexis-Saelemaekers",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "29/03/2027"
+}
+]
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 604982,
+"title": "روبن لوفتوس تشيك",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/3091690643069.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/604982/Ruben-Loftus-Cheek",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "أسبوعان"
+}
+]
+}
+],
+"9857": [
+{
+"team_id": 9857,
+"player": {
+"row_id": 1017401,
+"title": "روبرتو بيكولي",
+"player_number": 91,
+"image": "https://imgs.ysscores.com/player/64/9111690283109.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1017401/Roberto-Piccoli",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "07/11/2026"
+}
+]
+},
+{
+"team_id": 9857,
+"player": {
+"row_id": 661761,
+"title": "ريكاردو أورسوليني",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/9311690283235.png",
+"age": 29,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/661761/Riccardo-Orsolini",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "3 أسابيع"
+}
+]
+},
+{
+"team_id": 9857,
+"player": {
+"row_id": 1014630,
+"title": "إميل هولم",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/6381694331482.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1014630/Emil-Holm",
+"team": {
+"row_id": 9857,
+"title": "بولونيا",
+"short_title": "بولونيا",
+"full_title": "بولونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4281690283003.png",
+"link": "https://www.ysscores.com/ar/team/9857/Bologna-FC-1909"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "28/02/2027"
+}
+]
+}
+]
+}
+}

@@ -641,8 +641,17 @@ def build_lastxi():
             if not name or not lines or name not in want:
                 continue
             prev = best.get(name)
-            if prev and prev.get('d', '') >= date:
-                continue
+            if prev:
+                # a full eleven is what draws a shape: a more recent lineup that arrived with a
+                # man missing does not replace one that arrived complete
+                n_new = sum(len(x) for x in lines)
+                n_old = sum(len(x) for x in (prev.get('l') or []))
+                if n_old == 11 and n_new < 11:
+                    continue
+                if n_new < 11 and n_old < 11 and prev.get('d', '') >= date:
+                    continue
+                if n_new == n_old and prev.get('d', '') >= date:
+                    continue
             bench = []
             for x in ((subs.get(tid) or {}).get('sub') or []):
                 pl = (x or {}).get('player') or {}

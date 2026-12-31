@@ -1,0 +1,2250 @@
+{
+"info": {
+"home_team": 8529,
+"away_team": 9891,
+"home_coach": {
+"id": 41732,
+"title": "فابيو بيساكانا",
+"image": "https://imgs.ysscores.com/coach/48/17928444455704.png",
+"link": "https://www.ysscores.com/ar/coach/41732/Fabio-Pisacane"
+},
+"away_coach": {
+"id": 1188285,
+"title": "ماسيميليانو ألويني",
+"image": "https://imgs.ysscores.com/coach/48/17806130337461.png",
+"link": "https://www.ysscores.com/ar/coach/1188285/Massimiliano-Alvini"
+},
+"home_r_coach": 6.9,
+"away_r_coach": 6.7,
+"home_formation": "3-4-3",
+"away_formation": "4-2-3-1",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"8529": {
+"G": {
+"1": {
+"team_id": 8529,
+"player": {
+"row_id": 958422,
+"title": "كابريل",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/6921690773497.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/958422/Elia-Caprile",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "8.7",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"3": {
+"team_id": 8529,
+"player": {
+"row_id": 449283,
+"title": "ديولا",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17887940464260.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/449283/Alessandro-Deiola",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.2",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8529,
+"player": {
+"row_id": 1396084,
+"title": "كوفلر",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17887944543196.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1396084/Raphael-Kofler",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8529,
+"player": {
+"row_id": 1621219,
+"title": "رودريجيز",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17887944425034.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1621219/Juan-Rodríguez",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"3": {
+"team_id": 8529,
+"player": {
+"row_id": 936164,
+"title": "أدوبو",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/6441690706717.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/936164/Michel-Adopo",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8529,
+"player": {
+"row_id": 1705649,
+"title": "رومانو",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/7451736698783.png",
+"age": 20,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1705649/Alessandro-Romano",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8529,
+"player": {
+"row_id": 957107,
+"title": "بيدرو",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/2291704832573.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/957107/Zé-Pedro",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8529,
+"player": {
+"row_id": 1817272,
+"title": "غراندو",
+"player_number": 36,
+"image": "https://imgs.ysscores.com/player/64/17887945267520.png",
+"age": 20,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/1817272/Nicola-Grandu",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"3": {
+"team_id": 8529,
+"player": {
+"row_id": 1861022,
+"title": "ترابي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17887945996949.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1861022/Yael-Trepy",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8529,
+"player": {
+"row_id": 1072054,
+"title": "مالديني",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/6451690773402.png",
+"age": 25,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1072054/Daniel-Maldini",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8529,
+"player": {
+"row_id": 1902196,
+"title": "ميندي",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17887946202952.png",
+"age": 19,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1902196/Paul-Mendy",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"9891": {
+"G": {
+"1": {
+"team_id": 9891,
+"player": {
+"row_id": 1289655,
+"title": "بالميساني",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/5791694312576.png",
+"age": 22,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1289655/Lorenzo-Palmisani",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"4": {
+"team_id": 9891,
+"player": {
+"row_id": 1235421,
+"title": "أويونو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17888663517351.png",
+"age": 25,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1235421/Anthony-Oyono",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9891,
+"player": {
+"row_id": 1415326,
+"title": "كالفاني",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888665877070.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1415326/Gabriele-Calvani",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9891,
+"player": {
+"row_id": 1117058,
+"title": "مونتيريسي",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17888663406989.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1117058/Ilario-Monterisi",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 1,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 9891,
+"player": {
+"row_id": 1396091,
+"title": "براكاليا",
+"player_number": 79,
+"image": "https://imgs.ysscores.com/player/64/17888666287782.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1396091/Gabriele-Bracaglia",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 9891,
+"player": {
+"row_id": 746829,
+"title": "كالو",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/4901721139957.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/746829/Giacomo-Calò",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9891,
+"player": {
+"row_id": 1670272,
+"title": "شيكيلا",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17888666374003.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1670272/Matteo-Cichella",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"3": {
+"team_id": 9891,
+"player": {
+"row_id": 1523327,
+"title": "قدجيميس",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17888665138320.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1523327/Farès-Ghedjemis",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9891,
+"player": {
+"row_id": 749488,
+"title": "شميد",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/3851690558489.png",
+"age": 26,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/749488/Romano-Schmid",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 9891,
+"player": {
+"row_id": 1342748,
+"title": "كفيرنادزي",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17888663615624.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1342748/Giorgi-Kvernadze",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 9891,
+"player": {
+"row_id": 1135820,
+"title": "بيرليغا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17888665032803.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1135820/Daniel-Bîrligea",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"9891": {
+"sub": [
+{
+"team_id": 9891,
+"player": {
+"row_id": 415425,
+"title": "بيسيري",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17888665667199.png",
+"age": 35,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/415425/Matteo-Pisseri",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1280112,
+"title": "ديسبلانشيس",
+"player_number": 91,
+"image": "https://imgs.ysscores.com/player/64/17888665996266.png",
+"age": 23,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1280112/Sebastiano-Desplanches",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1327513,
+"title": "سيتاديني",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/1551690283036.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1327513/Giorgio-Cittadini",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1250568,
+"title": "أما",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17888666481497.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1250568/Wisdom-Amey",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 850295,
+"title": "زيربين",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17888663195451.png",
+"age": 27,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/850295/Alessio-Zerbin",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 65,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1342748,
+"title": "كفيرنادزي",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17888663615624.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1342748/Giorgi-Kvernadze",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+}
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 353519,
+"title": "أكبوجوما",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/3221690288862.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/353519/Kevin-Akpoguma",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1285119,
+"title": "العزوزي",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/17888664205416.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1285119/Anouar-El-Azzouzi",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1445163,
+"title": "فيني",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/7611690765249.png",
+"age": 20,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1445163/Seydou-Fini",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 81,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1670272,
+"title": "شيكيلا",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17888666374003.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1670272/Matteo-Cichella",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+}
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1402924,
+"title": "هاسا",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/8771691926599.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1402924/Luis-Hasa",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 65,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 749488,
+"title": "شميد",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/3851690558489.png",
+"age": 26,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/749488/Romano-Schmid",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+}
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1189223,
+"title": "ماسيني",
+"player_number": 73,
+"image": "https://imgs.ysscores.com/player/64/17888665577401.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1189223/Patrizio-Masini",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1510384,
+"title": "فايد",
+"player_number": 74,
+"image": "https://imgs.ysscores.com/player/64/17903648488450.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1510384/Omar-Fayed",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1024946,
+"title": "بوبتشيك",
+"player_number": 89,
+"image": "https://imgs.ysscores.com/player/64/8631757008102.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1024946/Tomas-Bobcek",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 71,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1235421,
+"title": "أويونو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17888663517351.png",
+"age": 25,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1235421/Anthony-Oyono",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+}
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1332850,
+"title": "تشاتو",
+"player_number": 90,
+"image": "https://imgs.ysscores.com/player/64/17952254064547.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1332850/Enzo-Tchato",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1396091,
+"title": "براكاليا",
+"player_number": 79,
+"image": "https://imgs.ysscores.com/player/64/17888666287782.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1396091/Gabriele-Bracaglia",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+}
+}
+]
+},
+"8529": {
+"sub": [
+{
+"team_id": 8529,
+"player": {
+"row_id": 1178779,
+"title": "شيري",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17887941943275.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1178779/Alen-Sherri",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8529,
+"player": {
+"row_id": 435684,
+"title": "رادونوفيتش",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/9291690283120.png",
+"age": 30,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/435684/Boris-Radunović",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8529,
+"player": {
+"row_id": 1166344,
+"title": "كارلوس",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17887942866201.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1166344/Kevin-Carlos",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 65,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1902196,
+"title": "ميندي",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17887946202952.png",
+"age": 19,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1902196/Paul-Mendy",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+}
+},
+{
+"team_id": 8529,
+"player": {
+"row_id": 1329487,
+"title": "فازيني",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17887941014348.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1329487/Jacopo-Fazzini",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 65,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1072054,
+"title": "مالديني",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/6451690773402.png",
+"age": 25,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1072054/Daniel-Maldini",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+}
+},
+{
+"team_id": 8529,
+"player": {
+"row_id": 1210653,
+"title": "تشيرفو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17887943892133.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1210653/Riccardo-Ciervo",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 78,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1705649,
+"title": "رومانو",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/7451736698783.png",
+"age": 20,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1705649/Alessandro-Romano",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+}
+},
+{
+"team_id": 8529,
+"player": {
+"row_id": 485634,
+"title": "جاليارديني",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/6721692632212.png",
+"age": 32,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/485634/Roberto-Gagliardini",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8529,
+"player": {
+"row_id": 1807301,
+"title": "ليتيتا",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17887944682467.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1807301/Joseph-Liteta",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 78,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1817272,
+"title": "غراندو",
+"player_number": 36,
+"image": "https://imgs.ysscores.com/player/64/17887945267520.png",
+"age": 20,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/1817272/Nicola-Grandu",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+}
+},
+{
+"team_id": 8529,
+"player": {
+"row_id": 924610,
+"title": "سوغاوارا",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17887941509239.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/924610/Yukinari-Sugawara",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8529,
+"player": {
+"row_id": 1724391,
+"title": "أكاراكيري",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17887946461764.png",
+"age": 19,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1724391/Demi-Akarakiri",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8529,
+"player": {
+"row_id": 1305226,
+"title": "سوليف",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17887944982402.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1305226/Ivan-Sulev",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8529,
+"player": {
+"row_id": 1382392,
+"title": "ماسولين",
+"player_number": 79,
+"image": "https://imgs.ysscores.com/player/64/17887941122730.png",
+"age": 24,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1382392/Yanis-Massolin",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8529,
+"player": {
+"row_id": 1663296,
+"title": "سوغاميلي",
+"player_number": 35,
+"image": "https://imgs.ysscores.com/player/64/17884631205931.png",
+"age": 19,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1663296/Alessandro-Sugamele",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 28,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1861022,
+"title": "ترابي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17887945996949.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1861022/Yael-Trepy",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+}
+},
+{
+"team_id": 8529,
+"player": {
+"row_id": 2444144,
+"title": "بريتنهوفر",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/17940577059089.png",
+"age": 18,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/2444144/Márton-Prettenhoffer",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"8529": [
+{
+"team_id": 8529,
+"player": {
+"row_id": 1289961,
+"title": "آدم أوبرت",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17887940601117.png",
+"age": 24,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1289961/Adam-Obert",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+},
+{
+"team_id": 8529,
+"player": {
+"row_id": 496042,
+"title": "ياري مينا",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/1521694330126.png",
+"age": 32,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/496042/Yerry-Mina",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "20/11/2026"
+}
+]
+},
+{
+"team_id": 8529,
+"player": {
+"row_id": 1159233,
+"title": "أليو فاديرا",
+"player_number": 39,
+"image": "https://imgs.ysscores.com/player/64/8581695110875.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1159233/Alieu-Fadera",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "19/11/2026"
+}
+]
+},
+{
+"team_id": 8529,
+"player": {
+"row_id": 1021302,
+"title": "ماتيا فيليسي",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17887942092239.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1021302/Mattia-Felici",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "حتى نهاية الموسم"
+}
+]
+},
+{
+"team_id": 8529,
+"player": {
+"row_id": 1668219,
+"title": "رياض الإدريسي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17887944291297.png",
+"age": 21,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1668219/Riyad-Idrissi",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "21/11/2026"
+}
+]
+},
+{
+"team_id": 8529,
+"player": {
+"row_id": 613334,
+"title": "مبالا نزولا",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17887942742338.png",
+"age": 30,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/613334/MBala-Nzola",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "18/11/2026"
+}
+]
+},
+{
+"team_id": 8529,
+"player": {
+"row_id": 1165232,
+"title": "جيوسيبي أوريليو",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17887944883778.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1165232/Giuseppe-Aurelio",
+"team": {
+"row_id": 8529,
+"title": "كالياري",
+"short_title": "كالياري",
+"full_title": "كالياري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7311690283001.png",
+"link": "https://www.ysscores.com/ar/team/8529/Cagliari-Calcio"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "18/11/2026"
+}
+]
+}
+],
+"9891": [
+{
+"team_id": 9891,
+"player": {
+"row_id": 1256534,
+"title": "أنطونيو ريموندو",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888665249185.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1256534/Antonio-Raimondo",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "3 أشهر"
+}
+]
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 617044,
+"title": "فلوريان جريليتش",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17811154323112.png",
+"age": 31,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/617044/Florian-Grillitsch",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة العضلة الضامة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "25/11/2026"
+}
+]
+}
+]
+}
+}

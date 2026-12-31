@@ -1,0 +1,2350 @@
+{
+"info": {
+"home_team": 7943,
+"away_team": 8543,
+"home_coach": {
+"id": 27694,
+"title": "ألبرتو أكويلاني",
+"image": "https://imgs.ysscores.com/coach/48/17875074525729.png",
+"link": "https://www.ysscores.com/ar/coach/27694/Alberto-Aquilani"
+},
+"away_coach": {
+"id": 30721,
+"title": "جنارو غاتوزو",
+"image": "https://imgs.ysscores.com/coach/48/17794970312165.png",
+"link": "https://www.ysscores.com/ar/coach/30721/Gennaro-Gattuso"
+},
+"home_r_coach": 6.3,
+"away_r_coach": 6.9,
+"home_formation": "4-3-3",
+"away_formation": "4-3-3",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"7943": {
+"G": {
+"1": {
+"team_id": 7943,
+"player": {
+"row_id": 869054,
+"title": "توراتي",
+"player_number": 80,
+"image": "https://imgs.ysscores.com/player/64/8831690722530.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/869054/Stefano-Turati",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "5.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 7943,
+"player": {
+"row_id": 1130330,
+"title": "دويغ",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888600905540.png",
+"age": 24,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1130330/Josh-Doig",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 7943,
+"player": {
+"row_id": 557799,
+"title": "كاليتا-كار",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17888601358915.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/557799/Duje-Caleta-Car",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "5.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 7943,
+"player": {
+"row_id": 1079501,
+"title": "اودنثال",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/17888602281394.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1079501/Cas-Odenthal",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 7943,
+"player": {
+"row_id": 1735847,
+"title": "تشينكغرانو",
+"player_number": 46,
+"image": "https://imgs.ysscores.com/player/64/17888603324628.png",
+"age": 22,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/1735847/Simone-Cinquegrano",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 7943,
+"player": {
+"row_id": 1641041,
+"title": "باكولا",
+"player_number": 50,
+"image": "https://imgs.ysscores.com/player/64/17888602496090.png",
+"age": 19,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1641041/Darryl-Bakola",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 7943,
+"player": {
+"row_id": 1369279,
+"title": "ليباني",
+"player_number": 35,
+"image": "https://imgs.ysscores.com/player/64/17888601025554.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1369279/Luca-Lipani",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "5.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 7943,
+"player": {
+"row_id": 921921,
+"title": "تورشتفت",
+"player_number": 42,
+"image": "https://imgs.ysscores.com/player/64/17888599733251.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/921921/Kristian-Thorstvedt",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": 1,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 7943,
+"player": {
+"row_id": 935769,
+"title": "لوريونت",
+"player_number": 45,
+"image": "https://imgs.ysscores.com/player/64/17888599826727.png",
+"age": 28,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/935769/Armand-Laurienté",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 7943,
+"player": {
+"row_id": 1030212,
+"title": "اسبوزيتو",
+"player_number": 94,
+"image": "https://imgs.ysscores.com/player/64/17888600607389.png",
+"age": 24,
+"position": "مهاجم ثاني",
+"link": "https://www.ysscores.com/ar/player/1030212/Sebastiano-Esposito",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 7943,
+"player": {
+"row_id": 364520,
+"title": "بيراردي",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/5411690283041.png",
+"age": 32,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/364520/Domenico-Berardi",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.0",
+"captain": 1,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"8543": {
+"G": {
+"1": {
+"team_id": 8543,
+"player": {
+"row_id": 915156,
+"title": "مانداس",
+"player_number": 35,
+"image": "https://imgs.ysscores.com/player/64/17888622258844.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/915156/Christos-Mandas",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 8543,
+"player": {
+"row_id": 957118,
+"title": "تافاريس",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/8601690117456.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/957118/Nuno-Tavares",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8543,
+"player": {
+"row_id": 824635,
+"title": "لييتي",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/1871690288834.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/824635/Diogo-Leite",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8543,
+"player": {
+"row_id": 1186228,
+"title": "سوتالو",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/9561690820311.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1186228/Josip-Sutalo",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8543,
+"player": {
+"row_id": 1307957,
+"title": "موسوليني",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17855718084125.png",
+"age": 23,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1307957/Romano-Floriani-Mussolini",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8543,
+"player": {
+"row_id": 970565,
+"title": "تايلور",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17888621857381.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/970565/Kenneth-Taylor",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8543,
+"player": {
+"row_id": 1388071,
+"title": "بلحيان",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17888621416082.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1388071/Reda-Belahyane",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8543,
+"player": {
+"row_id": 815431,
+"title": "فراتيسي",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/1341733857216.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/815431/Davide-Frattesi",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "5.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 8543,
+"player": {
+"row_id": 541555,
+"title": "زاكايني",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/7151690283161.png",
+"age": 31,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/541555/Mattia-Zaccagni",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "8.0",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": 2,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8543,
+"player": {
+"row_id": 1282285,
+"title": "نوسلين",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/6071690995872.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1282285/Tijjani-Noslin",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "8.3",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 2,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8543,
+"player": {
+"row_id": 1016093,
+"title": "ايساكسون",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17888622008096.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1016093/Gustav-Isaksen",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "8.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"7943": {
+"sub": [
+{
+"team_id": 7943,
+"player": {
+"row_id": 727654,
+"title": "ساتالينو",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17888602879580.png",
+"age": 27,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/727654/Giacomo-Satalino",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1041522,
+"title": "كاندي",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/8861690632276.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1041522/Fali-Candé",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 63,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 364520,
+"title": "بيراردي",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/5411690283041.png",
+"age": 32,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/364520/Domenico-Berardi",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+}
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 860592,
+"title": "والوكيويس",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17888600483230.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/860592/Sebastian-Walukiewicz",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 82,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 557799,
+"title": "كاليتا-كار",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17888601358915.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/557799/Duje-Caleta-Car",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+}
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 937412,
+"title": "إيدزيس",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17888601959747.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/937412/Jay-Idzes",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1082597,
+"title": "بريمت",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17888601544182.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1082597/Ignace-Van-der-Brempt",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1167529,
+"title": "أوبرادور",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17955504062012.png",
+"age": 22,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1167529/Rafa-Obrador",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 115067,
+"title": "ماتيتش",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/5601690283211.png",
+"age": 38,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/115067/Nemanja-Matić",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1055183,
+"title": "غيون",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17888603127638.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1055183/Andrea-Ghion",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 70,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 935769,
+"title": "لوريونت",
+"player_number": 45,
+"image": "https://imgs.ysscores.com/player/64/17888599826727.png",
+"age": 28,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/935769/Armand-Laurienté",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+}
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1396375,
+"title": "سليمانا",
+"player_number": 55,
+"image": "https://imgs.ysscores.com/player/64/17888600343459.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1396375/Ibrahim-Sulemana",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1641041,
+"title": "باكولا",
+"player_number": 50,
+"image": "https://imgs.ysscores.com/player/64/17888602496090.png",
+"age": 19,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1641041/Darryl-Bakola",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+}
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1308909,
+"title": "فولباتو",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17888599916561.png",
+"age": 23,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/1308909/Cristian-Volpato",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1382375,
+"title": "أدزيتش",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17888601232571.png",
+"age": 20,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1382375/Vasilije-Adžić",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1316088,
+"title": "دومينغيز",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/3191718796761.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1316088/Benja-Domínguez",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 982617,
+"title": "باوي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888602755128.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/982617/Kieron-Bowie",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 63,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1030212,
+"title": "اسبوزيتو",
+"player_number": 94,
+"image": "https://imgs.ysscores.com/player/64/17888600607389.png",
+"age": 24,
+"position": "مهاجم ثاني",
+"link": "https://www.ysscores.com/ar/player/1030212/Sebastiano-Esposito",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+}
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 760752,
+"title": "موريتش",
+"player_number": 49,
+"image": "https://imgs.ysscores.com/player/64/17888599312316.png",
+"age": 28,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/760752/Arijanet-Murić",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 720649,
+"title": "بيريني",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/9761720891309.png",
+"age": 28,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/720649/Nicholas-Pierini",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"8543": {
+"sub": [
+{
+"team_id": 8543,
+"player": {
+"row_id": 1621082,
+"title": "موتا",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/17888623299495.png",
+"age": 21,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1621082/Edoardo-Motta",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8543,
+"player": {
+"row_id": 1444195,
+"title": "رينزيتي",
+"player_number": 47,
+"image": "https://imgs.ysscores.com/player/64/17888623069838.png",
+"age": 20,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1444195/Davide-Renzetti",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8543,
+"player": {
+"row_id": 629594,
+"title": "بيدرازا",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/6901690196973.png",
+"age": 30,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/629594/Alfonso-Pedraza",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 63,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 957118,
+"title": "تافاريس",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/8601690117456.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/957118/Nuno-Tavares",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+}
+},
+{
+"team_id": 8543,
+"player": {
+"row_id": 662205,
+"title": "لاتزاري",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/3651690283162.png",
+"age": 33,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/662205/Manuel-Lazzari",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 62,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1307957,
+"title": "موسوليني",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17855718084125.png",
+"age": 23,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1307957/Romano-Floriani-Mussolini",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+}
+},
+{
+"team_id": 8543,
+"player": {
+"row_id": 724196,
+"title": "دويخي",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17888621521270.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/724196/Danilho-Doekhi",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8543,
+"player": {
+"row_id": 1333331,
+"title": "بروفستجارد",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17888622156714.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1333331/Oliver-Provstgaard",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8543,
+"player": {
+"row_id": 807148,
+"title": "بيليغريني",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/2771690283270.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/807148/Luca-Pellegrini",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8543,
+"player": {
+"row_id": 1091907,
+"title": "باشيرو",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/9101690927889.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1091907/Fisayo-Dele-Bashiru",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 970565,
+"title": "تايلور",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17888621857381.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/970565/Kenneth-Taylor",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+}
+},
+{
+"team_id": 8543,
+"player": {
+"row_id": 1435833,
+"title": "برزيبوريك",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17888624002407.png",
+"age": 19,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1435833/Adrian-Przyborek",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8543,
+"player": {
+"row_id": 362120,
+"title": "كاتالدي",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/8001690283160.png",
+"age": 32,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/362120/Danilo-Cataldi",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8543,
+"player": {
+"row_id": 1816668,
+"title": "فاركوميني",
+"player_number": 71,
+"image": "https://imgs.ysscores.com/player/64/17888623416861.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1816668/Valerio-Farcomeni",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8543,
+"player": {
+"row_id": 1711283,
+"title": "سيرا",
+"player_number": 63,
+"image": "https://imgs.ysscores.com/player/64/17888623857875.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1711283/Federico-Serra",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8543,
+"player": {
+"row_id": 750030,
+"title": "بينامونتي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/4521690722135.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/750030/Andrea-Pinamonti",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 71,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1282285,
+"title": "نوسلين",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/6071690995872.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1282285/Tijjani-Noslin",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+}
+},
+{
+"team_id": 8543,
+"player": {
+"row_id": 1146500,
+"title": "كانسيليري",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/8431690283165.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1146500/Matteo-Cancellieri",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 63,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1016093,
+"title": "ايساكسون",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17888622008096.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1016093/Gustav-Isaksen",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+}
+},
+{
+"team_id": 8543,
+"player": {
+"row_id": 2159101,
+"title": "بوردون",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17888624549118.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/2159101/Ricardo-Bordon",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"7943": [
+{
+"team_id": 7943,
+"player": {
+"row_id": 850055,
+"title": "دانيال بولوكا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17888599586104.png",
+"age": 28,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/850055/Daniel-Boloca",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الركبة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1203195,
+"title": "فيد لييسين",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17888601463410.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1203195/Fedde-Leysen",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1329505,
+"title": "يفيرسون باز",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17888600017359.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1329505/Yeferson-Paz",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "03/12/2026"
+}
+]
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1288119,
+"title": "إسماعيل كونيه",
+"player_number": 90,
+"image": "https://imgs.ysscores.com/player/64/17888601662244.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1288119/Ismaël-Koné",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كسر الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "31/10/2026"
+}
+]
+}
+],
+"8543": [
+{
+"team_id": 8543,
+"player": {
+"row_id": 1020963,
+"title": "نيكولو روفيلا",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/2131690698486.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1020963/Nicolò-Rovella",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 8543,
+"player": {
+"row_id": 478447,
+"title": "آدم ماروسيتش",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/7921697079049.png",
+"age": 34,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/478447/Adam-Marusic",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 8543,
+"player": {
+"row_id": 1050325,
+"title": "أليسيو فورلانيتو",
+"player_number": 55,
+"image": "https://imgs.ysscores.com/player/64/8121690716092.png",
+"age": 24,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1050325/Alessio-Furlanetto",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الركبة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8543,
+"player": {
+"row_id": 665188,
+"title": "ألبرت غودموندسون",
+"player_number": 80,
+"image": "https://imgs.ysscores.com/player/64/8001690283304.png",
+"age": 29,
+"position": "مهاجم ثاني",
+"link": "https://www.ysscores.com/ar/player/665188/Albert-Gudmundsson",
+"team": {
+"row_id": 8543,
+"title": "لاتسيو",
+"short_title": "لاتسيو",
+"full_title": "لاتسيو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5111690283002.png",
+"link": "https://www.ysscores.com/ar/team/8543/SS-Lazio"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الكتف"
+},
+{
+"label": "العودة المتوقعة",
+"value": "19/11/2026"
+}
+]
+}
+]
+}
+}

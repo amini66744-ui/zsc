@@ -1,0 +1,2188 @@
+{
+"info": {
+"home_team": 7943,
+"away_team": 8535,
+"home_coach": {
+"id": 27694,
+"title": "ألبرتو أكويلاني",
+"image": "https://imgs.ysscores.com/coach/48/17875074525729.png",
+"link": "https://www.ysscores.com/ar/coach/27694/Alberto-Aquilani"
+},
+"away_coach": {
+"id": 42632,
+"title": "باولو فانولي",
+"image": "https://imgs.ysscores.com/coach/48/2101721320866.png",
+"link": "https://www.ysscores.com/ar/coach/42632/Paolo-Vanoli"
+},
+"home_r_coach": 6.4,
+"away_r_coach": 6.9,
+"home_formation": "4-3-3",
+"away_formation": "4-3-3",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"7943": {
+"G": {
+"1": {
+"team_id": 7943,
+"player": {
+"row_id": 869054,
+"title": "توراتي",
+"player_number": 80,
+"image": "https://imgs.ysscores.com/player/64/8831690722530.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/869054/Stefano-Turati",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "5.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 7943,
+"player": {
+"row_id": 1130330,
+"title": "دويغ",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888600905540.png",
+"age": 24,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1130330/Josh-Doig",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 7943,
+"player": {
+"row_id": 937412,
+"title": "إيدزيس",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17888601959747.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/937412/Jay-Idzes",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 7943,
+"player": {
+"row_id": 1041522,
+"title": "كاندي",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/8861690632276.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1041522/Fali-Candé",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 7943,
+"player": {
+"row_id": 860592,
+"title": "والوكيويس",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17888600483230.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/860592/Sebastian-Walukiewicz",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 7943,
+"player": {
+"row_id": 1382375,
+"title": "أدزيتش",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17888601232571.png",
+"age": 20,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1382375/Vasilije-Adžić",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 7943,
+"player": {
+"row_id": 115067,
+"title": "ماتيتش",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/5601690283211.png",
+"age": 38,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/115067/Nemanja-Matić",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 7943,
+"player": {
+"row_id": 1396375,
+"title": "سليمانا",
+"player_number": 55,
+"image": "https://imgs.ysscores.com/player/64/17888600343459.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1396375/Ibrahim-Sulemana",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "5.7",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 7943,
+"player": {
+"row_id": 935769,
+"title": "لوريونت",
+"player_number": 45,
+"image": "https://imgs.ysscores.com/player/64/17888599826727.png",
+"age": 28,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/935769/Armand-Laurienté",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "8.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 2,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 7943,
+"player": {
+"row_id": 1030212,
+"title": "اسبوزيتو",
+"player_number": 94,
+"image": "https://imgs.ysscores.com/player/64/17888600607389.png",
+"age": 24,
+"position": "مهاجم ثاني",
+"link": "https://www.ysscores.com/ar/player/1030212/Sebastiano-Esposito",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 7943,
+"player": {
+"row_id": 364520,
+"title": "بيراردي",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/5411690283041.png",
+"age": 32,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/364520/Domenico-Berardi",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"8535": {
+"G": {
+"1": {
+"team_id": 8535,
+"player": {
+"row_id": 182917,
+"title": "دي خيا",
+"player_number": 43,
+"image": "https://imgs.ysscores.com/player/64/6941723220156.png",
+"age": 36,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/182917/David-de-Gea",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.1",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 8535,
+"player": {
+"row_id": 958421,
+"title": "ماريو",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/1031690384549.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/958421/João-Mário",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8535,
+"player": {
+"row_id": 1501917,
+"title": "فرنانديز",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17888591643194.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1501917/Viery",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8535,
+"player": {
+"row_id": 1203661,
+"title": "دراجوشين",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/4361696965169.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1203661/Radu-Drăgușin",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8535,
+"player": {
+"row_id": 1526689,
+"title": "خيمينيز",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17888591832093.png",
+"age": 21,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1526689/Álex-Jiménez",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8535,
+"player": {
+"row_id": 950596,
+"title": "بريشيانيني",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/8431690779930.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/950596/Marco-Brescianini",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8535,
+"player": {
+"row_id": 951712,
+"title": "فاجيولي",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/601726570767.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/951712/Nicolò-Fagioli",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8535,
+"player": {
+"row_id": 1246009,
+"title": "ندور",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17888591391788.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1246009/Cher-Ndour",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 8535,
+"player": {
+"row_id": 1607014,
+"title": "نجي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17888592484658.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1607014/Alieu-Njie",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.9",
+"captain": 0,
+"man_match": 1,
+"yellow": 1,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8535,
+"player": {
+"row_id": 1224237,
+"title": "بيليجرينو",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17888593108733.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1224237/Mateo-Pellegrino",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "8.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8535,
+"player": {
+"row_id": 1607566,
+"title": "ماستانتونو",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17913003321634.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1607566/Franco-Mastantuono",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "8.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"7943": {
+"sub": [
+{
+"team_id": 7943,
+"player": {
+"row_id": 760752,
+"title": "موريتش",
+"player_number": 49,
+"image": "https://imgs.ysscores.com/player/64/17888599312316.png",
+"age": 28,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/760752/Arijanet-Murić",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1641041,
+"title": "باكولا",
+"player_number": 50,
+"image": "https://imgs.ysscores.com/player/64/17888602496090.png",
+"age": 19,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1641041/Darryl-Bakola",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1396375,
+"title": "سليمانا",
+"player_number": 55,
+"image": "https://imgs.ysscores.com/player/64/17888600343459.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1396375/Ibrahim-Sulemana",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+}
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 727654,
+"title": "ساتالينو",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17888602879580.png",
+"age": 27,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/727654/Giacomo-Satalino",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 982617,
+"title": "باوي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888602755128.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/982617/Kieron-Bowie",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 59,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1382375,
+"title": "أدزيتش",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17888601232571.png",
+"age": 20,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1382375/Vasilije-Adžić",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+}
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 557799,
+"title": "كاليتا-كار",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17888601358915.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/557799/Duje-Caleta-Car",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1735847,
+"title": "تشينكغرانو",
+"player_number": 46,
+"image": "https://imgs.ysscores.com/player/64/17888603324628.png",
+"age": 22,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/1735847/Simone-Cinquegrano",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 77,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 860592,
+"title": "والوكيويس",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17888600483230.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/860592/Sebastian-Walukiewicz",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+}
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1316088,
+"title": "دومينغيز",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/3191718796761.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1316088/Benja-Domínguez",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1055183,
+"title": "غيون",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17888603127638.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1055183/Andrea-Ghion",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 2022716,
+"title": "كولا",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17888603705817.png",
+"age": 18,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/2022716/Gabriel-Kulla",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "5.9",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 89,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1030212,
+"title": "اسبوزيتو",
+"player_number": 94,
+"image": "https://imgs.ysscores.com/player/64/17888600607389.png",
+"age": 24,
+"position": "مهاجم ثاني",
+"link": "https://www.ysscores.com/ar/player/1030212/Sebastiano-Esposito",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+}
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1369279,
+"title": "ليباني",
+"player_number": 35,
+"image": "https://imgs.ysscores.com/player/64/17888601025554.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1369279/Luca-Lipani",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1167529,
+"title": "أوبرادور",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17955504062012.png",
+"age": 22,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1167529/Rafa-Obrador",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 77,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1130330,
+"title": "دويغ",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888600905540.png",
+"age": 24,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1130330/Josh-Doig",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+}
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1079501,
+"title": "اودنثال",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/17888602281394.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1079501/Cas-Odenthal",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1329405,
+"title": "بيراجنولو",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/17888601769985.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1329405/Edoardo-Pieragnolo",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 720649,
+"title": "بيريني",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/9761720891309.png",
+"age": 28,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/720649/Nicholas-Pierini",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1082597,
+"title": "بريمت",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17888601544182.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1082597/Ignace-Van-der-Brempt",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"8535": {
+"sub": [
+{
+"team_id": 8535,
+"player": {
+"row_id": 282059,
+"title": "ليزيريني",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/9361754228936.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/282059/Luca-Lezzerini",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 1079485,
+"title": "بيتو",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/4491690760619.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1079485/Beto",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 77,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1224237,
+"title": "بيليجرينو",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17888593108733.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1224237/Mateo-Pellegrino",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+}
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 806972,
+"title": "كريستنسن",
+"player_number": 53,
+"image": "https://imgs.ysscores.com/player/64/17888592001802.png",
+"age": 27,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/806972/Oliver-Christensen",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 2018923,
+"title": "كروتشي",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/17888595618721.png",
+"age": 16,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/2018923/Federico-Croci",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 750734,
+"title": "دودو",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/2251690283149.png",
+"age": 28,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/750734/Dodô",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 1107286,
+"title": "جنونتو",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17888592824802.png",
+"age": 23,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1107286/Wilfried-Gnonto",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 63,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1607014,
+"title": "نجي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17888592484658.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1607014/Alieu-Njie",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+}
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 1666494,
+"title": "أولاي",
+"player_number": 42,
+"image": "https://imgs.ysscores.com/player/64/17888593707550.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1666494/Christ-Inao-Oulaï",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 63,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 951712,
+"title": "فاجيولي",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/601726570767.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/951712/Nicolò-Fagioli",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+}
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 875133,
+"title": "جونسالفيس",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/7711690385197.png",
+"age": 28,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/875133/Pedro-Gonçalves",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 77,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 950596,
+"title": "بريشيانيني",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/8431690779930.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/950596/Marco-Brescianini",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+}
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 1712399,
+"title": "فيكتور",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17888593473757.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1712399/Víctor-Valdepeñas",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 89,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1607566,
+"title": "ماستانتونو",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17913003321634.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1607566/Franco-Mastantuono",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+}
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 2424411,
+"title": "بيلدينتي",
+"player_number": 75,
+"image": "https://imgs.ysscores.com/player/64/17936409189358.png",
+"age": 16,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/2424411/Dennis-Beldenti",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 1838594,
+"title": "تشيانشيولي",
+"player_number": 76,
+"image": "https://imgs.ysscores.com/player/64/17888595021702.png",
+"age": 18,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1838594/Salvatore-Cianciulli",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"7943": [
+{
+"team_id": 7943,
+"player": {
+"row_id": 921921,
+"title": "كريستيان تورشتفت",
+"player_number": 42,
+"image": "https://imgs.ysscores.com/player/64/17888599733251.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/921921/Kristian-Thorstvedt",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 850055,
+"title": "دانيال بولوكا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17888599586104.png",
+"age": 28,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/850055/Daniel-Boloca",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الركبة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1203195,
+"title": "فيد لييسين",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17888601463410.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1203195/Fedde-Leysen",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1288119,
+"title": "إسماعيل كونيه",
+"player_number": 90,
+"image": "https://imgs.ysscores.com/player/64/17888601662244.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1288119/Ismaël-Koné",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 7943,
+"player": {
+"row_id": 1329505,
+"title": "يفيرسون باز",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17888600017359.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1329505/Yeferson-Paz",
+"team": {
+"row_id": 7943,
+"title": "ساسولو",
+"short_title": "ساسولو",
+"full_title": "ساسولو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/731690283001.png",
+"link": "https://www.ysscores.com/ar/team/7943/US-Sassuolo"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "03/12/2026"
+}
+]
+}
+],
+"8535": [
+{
+"team_id": 8535,
+"player": {
+"row_id": 1428426,
+"title": "آرثر عطا",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17888591272739.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1428426/Arthur-Atta",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 935406,
+"title": "لوكا رانييري",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/4551690714153.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/935406/Luca-Ranieri",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 831474,
+"title": "مارين بونغراتشيتش",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/8371690283282.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/831474/Marin-Pongracic",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+]
+}
+}

@@ -1,0 +1,2094 @@
+{
+"info": {
+"home_team": 10268,
+"away_team": 8603,
+"home_coach": {
+"id": 1327712,
+"title": "مارتن أنسيلمي",
+"image": "https://imgs.ysscores.com/coach/48/17806315026415.png",
+"link": "https://www.ysscores.com/ar/coach/1327712/Martín-Anselmi"
+},
+"away_coach": {
+"id": 78591,
+"title": "مانويل بليغريني",
+"image": "https://imgs.ysscores.com/coach/48/17797313832012.png",
+"link": "https://www.ysscores.com/ar/coach/78591/Manuel-Pellegrini"
+},
+"home_r_coach": 6.5,
+"away_r_coach": 7,
+"home_formation": "4-3-3",
+"away_formation": "4-2-3-1",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"10268": {
+"G": {
+"1": {
+"team_id": 10268,
+"player": {
+"row_id": 592412,
+"title": "ديتورو",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/5491690927712.png",
+"age": 39,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/592412/Matias-Dituro",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.4",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 10268,
+"player": {
+"row_id": 1337914,
+"title": "ريفيفو",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/701720898525.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1337914/Roy-Revivo",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10268,
+"player": {
+"row_id": 1192393,
+"title": "تشوست",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/2231690196860.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1192393/Víctor-Chust",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10268,
+"player": {
+"row_id": 1277343,
+"title": "ريدوندو",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/3241709861089.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1277343/Federico-Redondo",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10268,
+"player": {
+"row_id": 1330035,
+"title": "سانشيز",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/7521721326330.png",
+"age": 25,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1330035/Rubén-Sánchez",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 10268,
+"player": {
+"row_id": 1226189,
+"title": "نيتو",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/4691692015665.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1226189/Martim-Neto",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10268,
+"player": {
+"row_id": 1732412,
+"title": "مورثيو",
+"player_number": 47,
+"image": "https://imgs.ysscores.com/player/64/17753258738331.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1732412/Javi-Morcillo",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10268,
+"player": {
+"row_id": 1670281,
+"title": "هواري",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/8641730318688.png",
+"age": 21,
+"position": "مهاجم ثاني",
+"link": "https://www.ysscores.com/ar/player/1670281/Ali-Houary",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 10268,
+"player": {
+"row_id": 1102708,
+"title": "فاليرا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/6521726423448.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1102708/Germán-Valera",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10268,
+"player": {
+"row_id": 1127224,
+"title": "نينو",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/191719660443.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1127224/Fer-Niño",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10268,
+"player": {
+"row_id": 1280756,
+"title": "سيبيدا",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/811714274730.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1280756/Lucas-Cepeda",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"8603": {
+"G": {
+"1": {
+"team_id": 8603,
+"player": {
+"row_id": 999171,
+"title": "فاييس",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/6281690357261.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/999171/Álvaro-Valles",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 8603,
+"player": {
+"row_id": 750028,
+"title": "غارسيا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17868233454067.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/750028/Fran-García",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8603,
+"player": {
+"row_id": 1188375,
+"title": "ناتان",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/8401691688114.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1188375/Natan",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8603,
+"player": {
+"row_id": 195305,
+"title": "بارترا",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/1651694299272.png",
+"age": 35,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/195305/Marc-Bartra",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "8.0",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8603,
+"player": {
+"row_id": 427438,
+"title": "بيليرين",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17978884716096.png",
+"age": 31,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/427438/Héctor-Bellerín",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8603,
+"player": {
+"row_id": 640220,
+"title": "روكا",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/1671690196878.png",
+"age": 30,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/640220/Marc-Roca",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8603,
+"player": {
+"row_id": 683450,
+"title": "فورنالس",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/1871690117406.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/683450/Pablo-Fornals",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"2": {
+"team_id": 8603,
+"player": {
+"row_id": 191315,
+"title": "إيسكو",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/5841692013154.png",
+"age": 34,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/191315/Isco",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.6",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8603,
+"player": {
+"row_id": 1209399,
+"title": "الزلزولي",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/4431690251584.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1209399/Abde-Ezzalzouli",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8603,
+"player": {
+"row_id": 967622,
+"title": "أنتوني",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/2011690117553.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/967622/Antony",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8603,
+"player": {
+"row_id": 942365,
+"title": "باروت",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/4391694852245.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/942365/Troy-Parrott",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"10268": {
+"sub": [
+{
+"team_id": 10268,
+"player": {
+"row_id": 1311126,
+"title": "إيتوربي",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/3701721780994.png",
+"age": 23,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1311126/Alejandro-Iturbe",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10268,
+"player": {
+"row_id": 884383,
+"title": "ديابي",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/261695502100.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/884383/Bambo-Diaby",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10268,
+"player": {
+"row_id": 291635,
+"title": "بيجاس",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/3251736970533.png",
+"age": 36,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/291635/Pedro-Bigas",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 77,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1337914,
+"title": "ريفيفو",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/701720898525.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1337914/Roy-Revivo",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+}
+},
+{
+"team_id": 10268,
+"player": {
+"row_id": 493216,
+"title": "بونسي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/2801695297873.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/493216/Ezequiel-Ponce",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10268,
+"player": {
+"row_id": 1336566,
+"title": "بونانوتي",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/9901690117528.png",
+"age": 22,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1336566/Facundo-Buonanotte",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 70,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1280756,
+"title": "سيبيدا",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/811714274730.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1280756/Lucas-Cepeda",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+}
+},
+{
+"team_id": 10268,
+"player": {
+"row_id": 1206583,
+"title": "لوموناكو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/8141718810540.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1206583/Kevin-Lomónaco",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10268,
+"player": {
+"row_id": 623982,
+"title": "جوسان",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/6041736970614.png",
+"age": 37,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/623982/Josan",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10268,
+"player": {
+"row_id": 654091,
+"title": "ديانجانا",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/9871695341466.png",
+"age": 28,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/654091/Grady-Diangana",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1670281,
+"title": "هواري",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/8641730318688.png",
+"age": 21,
+"position": "مهاجم ثاني",
+"link": "https://www.ysscores.com/ar/player/1670281/Ali-Houary",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+}
+},
+{
+"team_id": 10268,
+"player": {
+"row_id": 801213,
+"title": "مورينتي",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/6361724084374.png",
+"age": 30,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/801213/Tete-Morente",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 69,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1102708,
+"title": "فاليرا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/6521726423448.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1102708/Germán-Valera",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+}
+},
+{
+"team_id": 10268,
+"player": {
+"row_id": 1343195,
+"title": "أوسوريو",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/5101718608070.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1343195/Abiel-Osorio",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 69,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1127224,
+"title": "نينو",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/191719660443.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1127224/Fer-Niño",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+}
+},
+{
+"team_id": 10268,
+"player": {
+"row_id": 1670276,
+"title": "بارزيتش",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/3951755286930.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1670276/Matia-Barzic",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10268,
+"player": {
+"row_id": 1959218,
+"title": "بادييا",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17869908051615.png",
+"age": 20,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1959218/Álvaro-Padilla",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"8603": {
+"sub": [
+{
+"team_id": 8603,
+"player": {
+"row_id": 1022354,
+"title": "كوندي",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/5191722968501.png",
+"age": 28,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1022354/Diego-Conde",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8603,
+"player": {
+"row_id": 1580522,
+"title": "أورتيز",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/8011731006349.png",
+"age": 22,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1580522/Ángel-Ortiz",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8603,
+"player": {
+"row_id": 1338016,
+"title": "غوميز",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/8051718606947.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1338016/Valentín-Gómez",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8603,
+"player": {
+"row_id": 676533,
+"title": "رويبال",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/4691690196879.png",
+"age": 30,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/676533/Aitor-Ruibal",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 69,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 967622,
+"title": "أنتوني",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/2011690117553.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/967622/Antony",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+}
+},
+{
+"team_id": 8603,
+"player": {
+"row_id": 420568,
+"title": "يورينتي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/6411690283213.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/420568/Diego-Llorente",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8603,
+"player": {
+"row_id": 1793845,
+"title": "مورانتي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/2491758738728.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1793845/José-Antonio-Morante",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 78,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 942365,
+"title": "باروت",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/4391694852245.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/942365/Troy-Parrott",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+}
+},
+{
+"team_id": 8603,
+"player": {
+"row_id": 1315711,
+"title": "ديوسا",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17868234373205.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1315711/Nelson-Deossa",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 83,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 191315,
+"title": "إيسكو",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/5841692013154.png",
+"age": 34,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/191315/Isco",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+}
+},
+{
+"team_id": 8603,
+"player": {
+"row_id": 1082930,
+"title": "لوسادا",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/6281722035870.png",
+"age": 25,
+"position": "مهاجم ثاني",
+"link": "https://www.ysscores.com/ar/player/1082930/Iker-Losada",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8603,
+"player": {
+"row_id": 1072200,
+"title": "رودريغو",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/5851690196951.png",
+"age": 26,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1072200/Rodrigo-Riquelme",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 78,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1209399,
+"title": "الزلزولي",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/4431690251584.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1209399/Abde-Ezzalzouli",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+}
+},
+{
+"team_id": 8603,
+"player": {
+"row_id": 531629,
+"title": "سيبايوس",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/801690250982.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/531629/Dani-Ceballos",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 69,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 683450,
+"title": "فورنالس",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/1871690117406.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/683450/Pablo-Fornals",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+}
+},
+{
+"team_id": 8603,
+"player": {
+"row_id": 895954,
+"title": "فيدالجو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17810392614256.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/895954/Álvaro-Fidalgo",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8603,
+"player": {
+"row_id": 743192,
+"title": "فيربو",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/8491695350288.png",
+"age": 30,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/743192/Junior-Firpo",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"10268": [
+{
+"team_id": 10268,
+"player": {
+"row_id": 881773,
+"title": "غونزالو فيار",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/3421690283216.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/881773/Gonzalo-Villar",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 10268,
+"player": {
+"row_id": 1137497,
+"title": "ياغو سانتياجو",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/781706297506.png",
+"age": 23,
+"position": "مهاجم أيسر",
+"link": "https://www.ysscores.com/ar/player/1137497/Yago-Santiago",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 10268,
+"player": {
+"row_id": 468931,
+"title": "توماس ليمار",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17718277209099.png",
+"age": 31,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/468931/Thomas-Lemar",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة العضلة الضامة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "21/11/2026"
+}
+]
+},
+{
+"team_id": 10268,
+"player": {
+"row_id": 1392232,
+"title": "مارك أغوادو",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/8031755286998.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1392232/Marc-Aguado",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "التواء الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "25/11/2026"
+}
+]
+}
+],
+"8603": [
+{
+"team_id": 8603,
+"player": {
+"row_id": 1436133,
+"title": "فاكوندو بيرنال",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/9511729633916.webp",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1436133/Facundo-Bernal",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+},
+{
+"team_id": 8603,
+"player": {
+"row_id": 852071,
+"title": "كوتشو هيرنانديز",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17810439622532.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/852071/Cucho-Hernández",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة ربلة الساق"
+},
+{
+"label": "العودة المتوقعة",
+"value": "شهر"
+}
+]
+},
+{
+"team_id": 8603,
+"player": {
+"row_id": 604126,
+"title": "جيوفاني لو سيلسو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/1011690117365.png",
+"age": 30,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/604126/Giovani-Lo-Celso",
+"team": {
+"row_id": 8603,
+"title": "ريال بيتيس",
+"short_title": "ريال بيتيس",
+"full_title": "ريال بيتيس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"link": "https://www.ysscores.com/ar/team/8603/Real-Betis-Balompié"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "12/11/2026"
+}
+]
+}
+]
+}
+}

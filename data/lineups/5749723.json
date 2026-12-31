@@ -1,0 +1,2187 @@
+{
+"info": {
+"home_team": 9891,
+"away_team": 9888,
+"home_coach": {
+"id": 1188285,
+"title": "ماسيميليانو ألويني",
+"image": "https://imgs.ysscores.com/coach/48/17806130337461.png",
+"link": "https://www.ysscores.com/ar/coach/1188285/Massimiliano-Alvini"
+},
+"away_coach": {
+"id": 5615,
+"title": "أوزيبيو دي فرانشيسكو",
+"image": "https://imgs.ysscores.com/coach/48/17791501794198.png",
+"link": "https://www.ysscores.com/ar/coach/5615/Eusebio-Di-Francesco"
+},
+"home_r_coach": 7,
+"away_r_coach": 6.4,
+"home_formation": "4-2-3-1",
+"away_formation": "3-5-2",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"9891": {
+"G": {
+"1": {
+"team_id": 9891,
+"player": {
+"row_id": 1289655,
+"title": "بالميساني",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/5791694312576.png",
+"age": 22,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1289655/Lorenzo-Palmisani",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"4": {
+"team_id": 9891,
+"player": {
+"row_id": 1235421,
+"title": "أويونو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17888663517351.png",
+"age": 25,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1235421/Anthony-Oyono",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9891,
+"player": {
+"row_id": 1415326,
+"title": "كالفاني",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888665877070.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1415326/Gabriele-Calvani",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 9891,
+"player": {
+"row_id": 992025,
+"title": "تيرزيتش",
+"player_number": 71,
+"image": "https://imgs.ysscores.com/player/64/121695096707.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/992025/Aleksa-Terzić",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9891,
+"player": {
+"row_id": 1117058,
+"title": "مونتيريسي",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17888663406989.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1117058/Ilario-Monterisi",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.9",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"2": {
+"team_id": 9891,
+"player": {
+"row_id": 746829,
+"title": "كالو",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/4901721139957.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/746829/Giacomo-Calò",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "8.1",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 9891,
+"player": {
+"row_id": 1670272,
+"title": "شيكيلا",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17888666374003.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1670272/Matteo-Cichella",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"3": {
+"team_id": 9891,
+"player": {
+"row_id": 1523327,
+"title": "قدجيميس",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17888665138320.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1523327/Farès-Ghedjemis",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9891,
+"player": {
+"row_id": 749488,
+"title": "شميد",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/3851690558489.png",
+"age": 26,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/749488/Romano-Schmid",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 9891,
+"player": {
+"row_id": 1342748,
+"title": "كفيرنادزي",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17888663615624.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1342748/Giorgi-Kvernadze",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 2,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 9891,
+"player": {
+"row_id": 1256534,
+"title": "ريموندو",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888665249185.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1256534/Antonio-Raimondo",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "7.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"9888": {
+"D": {
+"3": {
+"team_id": 9888,
+"player": {
+"row_id": 1185260,
+"title": "سيبرت",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/251721129074.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1185260/Jamil-Siebert",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "5.9",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9888,
+"player": {
+"row_id": 1574492,
+"title": "غابرييل",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/17888671151985.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1574492/Tiago-Gabriel",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 9888,
+"player": {
+"row_id": 1041508,
+"title": "ندابا",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888670698701.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1041508/Corrie-Ndaba",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 9888,
+"player": {
+"row_id": 362200,
+"title": "فالكوني",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/6711690283280.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/362200/Wladimiro-Falcone",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "5.9",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"5": {
+"team_id": 9888,
+"player": {
+"row_id": 1306664,
+"title": "فيجا",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/6171723160724.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1306664/Danilo-Veiga",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 5,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 9888,
+"player": {
+"row_id": 789243,
+"title": "مالح",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17888668424270.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/789243/Youssef-Maleh",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9888,
+"player": {
+"row_id": 1332538,
+"title": "نغوم",
+"player_number": 79,
+"image": "https://imgs.ysscores.com/player/64/17888670984542.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1332538/Oumar-Ngom",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 9888,
+"player": {
+"row_id": 879065,
+"title": "غالو",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17888668533271.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/879065/Antonino-Gallo",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9888,
+"player": {
+"row_id": 1202114,
+"title": "غاندلمان",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/2301696124877.png",
+"age": 26,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1202114/Omri-Gandelman",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"2": {
+"team_id": 9888,
+"player": {
+"row_id": 1187691,
+"title": "مونتيرو",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/9681695076469.png",
+"age": 27,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/1187691/Joël-Monteiro",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 9888,
+"player": {
+"row_id": 883824,
+"title": "جيوبلز",
+"player_number": 69,
+"image": "https://imgs.ysscores.com/player/64/9121720894039.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/883824/Willem-Geubbels",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"9891": {
+"sub": [
+{
+"team_id": 9891,
+"player": {
+"row_id": 1280112,
+"title": "ديسبلانشيس",
+"player_number": 91,
+"image": "https://imgs.ysscores.com/player/64/17888665996266.png",
+"age": 23,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1280112/Sebastiano-Desplanches",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 415425,
+"title": "بيسيري",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17888665667199.png",
+"age": 35,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/415425/Matteo-Pisseri",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1327513,
+"title": "سيتاديني",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/1551690283036.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1327513/Giorgio-Cittadini",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1250568,
+"title": "أما",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17888666481497.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1250568/Wisdom-Amey",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1135820,
+"title": "بيرليغا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17888665032803.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1135820/Daniel-Bîrligea",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "8.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 2,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 70,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1256534,
+"title": "ريموندو",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888665249185.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1256534/Antonio-Raimondo",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+}
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 353519,
+"title": "أكبوجوما",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/3221690288862.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/353519/Kevin-Akpoguma",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 850295,
+"title": "زيربين",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17888663195451.png",
+"age": 27,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/850295/Alessio-Zerbin",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1445163,
+"title": "فيني",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/7611690765249.png",
+"age": 20,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1445163/Seydou-Fini",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 70,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1523327,
+"title": "قدجيميس",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/17888665138320.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1523327/Farès-Ghedjemis",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+}
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1402924,
+"title": "هاسا",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/8771691926599.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1402924/Luis-Hasa",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 77,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 749488,
+"title": "شميد",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/3851690558489.png",
+"age": 26,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/749488/Romano-Schmid",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+}
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1285119,
+"title": "العزوزي",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/17888664205416.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1285119/Anouar-El-Azzouzi",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 77,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 746829,
+"title": "كالو",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/4901721139957.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/746829/Giacomo-Calò",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+}
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1189223,
+"title": "ماسيني",
+"player_number": 73,
+"image": "https://imgs.ysscores.com/player/64/17888665577401.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1189223/Patrizio-Masini",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1510384,
+"title": "فايد",
+"player_number": 74,
+"image": "https://imgs.ysscores.com/player/64/17903648488450.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1510384/Omar-Fayed",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 80,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1415326,
+"title": "كالفاني",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888665877070.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1415326/Gabriele-Calvani",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+}
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1396091,
+"title": "براكاليا",
+"player_number": 79,
+"image": "https://imgs.ysscores.com/player/64/17888666287782.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1396091/Gabriele-Bracaglia",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1024946,
+"title": "بوبتشيك",
+"player_number": 89,
+"image": "https://imgs.ysscores.com/player/64/8631757008102.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1024946/Tomas-Bobcek",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1332850,
+"title": "تشاتو",
+"player_number": 90,
+"image": "https://imgs.ysscores.com/player/64/17952254064547.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1332850/Enzo-Tchato",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"9888": {
+"sub": [
+{
+"team_id": 9888,
+"player": {
+"row_id": 1299869,
+"title": "كابا",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17888669604974.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1299869/Mohamed-Kaba",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 83,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1187691,
+"title": "مونتيرو",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/9681695076469.png",
+"age": 27,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/1187691/Joël-Monteiro",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+}
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1027594,
+"title": "ندري",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/3291696037413.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1027594/Konan-N’Dri",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 58,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1202114,
+"title": "غاندلمان",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/2301696124877.png",
+"age": 26,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1202114/Omri-Gandelman",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+}
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1311977,
+"title": "عمار",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17888673011598.png",
+"age": 22,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1311977/Amar-Fatah",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1041508,
+"title": "ندابا",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888670698701.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1041508/Corrie-Ndaba",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+}
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 506322,
+"title": "بليفي",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17888672777048.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/506322/Marco-Bleve",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1429871,
+"title": "علي",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17888670233813.png",
+"age": 22,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1429871/Ali-Dembélé",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1388474,
+"title": "جان",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17888671802805.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1388474/Gaby-Jean",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1414124,
+"title": "غورتر",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/1421755965711.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1414124/Olaf-Gorter",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 57,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 789243,
+"title": "مالح",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17888668424270.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/789243/Youssef-Maleh",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+}
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1178314,
+"title": "شتوليتش",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888670127626.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1178314/Nikola-Stulic",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 57,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1417101,
+"title": "إستيبان",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17888672878715.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1417101/Paco-Esteban",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+}
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1417101,
+"title": "إستيبان",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17888672878715.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1417101/Paco-Esteban",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1103196,
+"title": "بوربي",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17888669437530.png",
+"age": 23,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1103196/Alexandru-Borbei",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1666206,
+"title": "سكوت",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17888672094514.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1666206/Elijah-Scott",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1285732,
+"title": "فوفانا",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17888669113353.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1285732/Sadik-Fofana",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"9891": [
+{
+"team_id": 9891,
+"player": {
+"row_id": 617044,
+"title": "فلوريان جريليتش",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17811154323112.png",
+"age": 31,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/617044/Florian-Grillitsch",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة العضلة الضامة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "25/11/2026"
+}
+]
+}
+],
+"9888": [
+{
+"team_id": 9888,
+"player": {
+"row_id": 1206806,
+"title": "جاسبار",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17888669715261.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1206806/Gaspar",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1039403,
+"title": "سانتياغو بيروتي",
+"player_number": 50,
+"image": "https://imgs.ysscores.com/player/64/17888671063523.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1039403/Santiago-Pierotti",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 664587,
+"title": "لاسانا كوليبالي",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17888668247151.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/664587/Lassana-Coulibaly",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "07/11/2026"
+}
+]
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1036182,
+"title": "إيفان إليتش",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/5361690729774.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1036182/Ivan-Ilić",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1395728,
+"title": "ميدون بيريشا",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17888668773935.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1395728/Medon-Berisha",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "20/11/2026"
+}
+]
+}
+]
+}
+}
