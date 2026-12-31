@@ -933,10 +933,14 @@ function liveIds(){
 function paintLive(){
   if(document.hidden||!window.ZSC_CLOCK)return;
   var cards=document.querySelectorAll('.m[data-mid]');
+  var need=false;
   for(var i=0;i<cards.length;i++){
     var id=cards[i].getAttribute('data-mid');
     var st=ZSC_CLOCK.state(id);
     if(!st)continue;
+    /* the match went live after this card was drawn: switch it to the live card here, the
+       second it happens, instead of waiting for the next full redraw */
+    if(st.live&&!cards[i].querySelector('.cdot')&&rowLive(id,st)){need=true;continue}
     /* the moment a poll reports the match finished the card says so, instead of waiting for
        the next full render */
     if(st.finished){
@@ -966,6 +970,7 @@ function paintLive(){
     var ph=cards[i].querySelector('.cph');
     if(ph&&st.phase&&ph.textContent!==st.phase)ph.textContent=st.phase;
   }
+  if(need&&Date.now()-(paintLive._t||0)>4000){paintLive._t=Date.now();try{render()}catch(e){}}
 }
 setInterval(paintLive,1000);
 /* only what he can see is worth a fetch: a card is swept while it sits on screen, or one
