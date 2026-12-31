@@ -231,6 +231,9 @@
     if(r.half==='ht')return 'استراحة';
     if(!r.live)return '';
     var base=r.minute||0, age=r.age||0;
+    /* the second half continues from 45: a source that numbers its minutes from one again
+       still has its clock read as 46, 47 and on, never back at the start */
+    if(r.half==='2'&&base&&base<45)base+=45;
     if(!base)return '';                        /* no minute printed yet: nothing to continue from */
     var total=(base+(r.stoppage||0))*60+age;   /* seconds of match time */
     var m=Math.floor(total/60), sec=total%60;

@@ -367,6 +367,11 @@ function localClock(now){
      is not being played any more */
   return {phase:'live',half:2,minute:90,stoppage:LSHSTOP,secs:0,held:true,text:'90+'+LSHSTOP};
 }
+/* The clock stops on the second it stopped. The last running reading is kept, and when the
+   source says the half or the match is over that reading is what stays on the card: the phase
+   words change to استراحة or انتهت, the numbers do not move again. If the source publishes the
+   added minutes only after the whistle, its own "45+3" is what is frozen. */
+function freezeClock(){return S.frozen||null}
 function clockText(){
   /* one rule for this header and for the card, from data/live.json: the source's minute, the
      source's phase words, and stoppage printed as stoppage. Halftime is never inferred from
@@ -382,13 +387,19 @@ function clockText(){
        back to the file, so the header and the list tick from the same poll */
     var r=ZSC_CLOCK.read(S.mid)||ZSC_CLOCK.read(S.mid,S.liveRec);
     if(r){
-      if(r.finished)return 'انتهت';
-      if(r.half==='ht')return 'استراحة';
+      if(r.finished){
+        if(!S.frozen)S.frozen={text:(S.lastLive||(r.stoppage?r.text:''))||'انتهت'};
+        return S.frozen.text;
+      }
+      if(r.half==='ht'){
+        if(!S.frozen)S.frozen={text:(S.lastLive||(r.stoppage?r.text:''))||'استراحة'};
+        return S.frozen.text;
+      }
       if(r.live){
         /* the source's own minute with the seconds and the minutes after it counted on from
            it: the clock keeps moving between polls and re-anchors when a new minute arrives.
            A record that has printed no minute yet falls to the clock counted from kickoff. */
-        if(window.ZSC_CLOCK&&ZSC_CLOCK.liveText){var _lt=ZSC_CLOCK.liveText(r);if(_lt)return _lt}
+        if(window.ZSC_CLOCK&&ZSC_CLOCK.liveText){var _lt=ZSC_CLOCK.liveText(r);if(_lt){S.lastLive=_lt;return _lt}}
         var _cc=localClock();
         if(_cc&&_cc.phase==='live'&&!(r.minute>0))return _cc.text;
         if(r.stoppage)return r.text;
@@ -798,9 +809,7 @@ function headHTML(){
   if(startedNow){
     /* a score the source has not printed yet is a dash, never a made-up 0: the clock still
        belongs on the screen the moment the whistle goes */
-    var clockInner=(S.phase==='live')?('<div class="cclock" id="clock">'+esc(clockText())+'</div>')
-      :(S.phase==='ht'?'<div class="cclock">استراحة</div>'
-      :'<div class="cclock ft">انتهت</div>');
+    var clockInner='<div class="cclock'+(S.phase==='ft'?' ft':'')+'" id="clock">'+esc(clockText())+'</div>';
     mid='<div class="scline"><span class="snum">'+esc(hs||'–')+'</span>'+clockInner+'<span class="snum">'+esc(as_||'–')+'</span></div>';
     if(S.phase==='live'){
       var ph2='';
@@ -1839,7 +1848,7 @@ boot();
         var lc=localClock();
         if(lc&&(lc.phase==='live'||lc.phase==='ht')){S.phase='live';S.liveState='live';try{render()}catch(e){}}
       }
-      if(S.phase==='live'||S.phase==='ht')paintClock();
+      if(S.phase==='live'||S.phase==='ht'||S.phase==='ft')paintClock();
     }catch(e){}
   },1000);
 })();
