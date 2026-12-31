@@ -175,7 +175,7 @@ html.theme-dark .scline .kick{background:#3a1f24;color:#ffc2cb}
 <script src="zsc-clock.js?v=9"></script>
 <script src="ls-live.js?v=4"></script>
 <script src="zsc-src.js?v=8"></script>
-<meta name="zsc-build" content="20261231114908">
+<meta name="zsc-build" content="20261231134454">
 </head>
 <body>
 <div class="top">
@@ -187,7 +187,7 @@ html.theme-dark .scline .kick{background:#3a1f24;color:#ffc2cb}
 <div class="wrap" id="out"><div class="loading">بجيب بيانات الماتش…</div></div>
 <script>document.write('<scr'+'ipt src="standings_data.js?t='+Math.floor(Date.now()/3600000)+'"><\/scr'+'ipt>')</script>
 <script>document.write('<scr'+'ipt src="standings-live.js?t='+Math.floor(Date.now()/86400000)+'"><\/scr'+'ipt>')</script>
-<script>document.write('<scr'+'ipt src="eventfeed.js?v=20261231114908"><\/scr'+'ipt>')</script>
+<script>document.write('<scr'+'ipt src="eventfeed.js?v=20261231134454"><\/scr'+'ipt>')</script>
 <script>
 try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/pitch.html"+location.search);}}catch(e){}
 /* Back means one step back, never 'jump to the app's first screen'. The shell used to
@@ -826,10 +826,19 @@ function applyLsBoard(d){
   };
   var comp=st.CompN||st.Snm||'';
   put('البطولة',comp);
+  var hasRow=function(k){
+    for(var i=0;i<S.info.length;i++){if(S.info[i].k===k)return true;}
+    return false;
+  };
   var rnd=lsStageAr(st.Sdn||st.Sds);
   if(rnd&&rnd!==comp)put('الجولة',rnd);
-  else if(!rnd)put('الجولة','مش منشورة عند المصدر');
-  put('ملعب المباراة',v&&v.Vnm?(v.Vnm+(v.Vcy?(' · '+v.Vcy):'')):'مش منشور عند المصدر');
+  var vname=v&&v.Vnm?(v.Vnm+(v.Vcy?(' · '+v.Vcy):'')):'';
+  if(vname)put('ملعب المباراة',vname);
+  /* The board regularly arrives with no stage and no venue, and details.json already carries
+     both for the Egyptian matches. A field the board leaves out keeps the details.json value;
+     only a field that nothing has falls back to the plain "not at the source" line. */
+  if(!hasRow('الجولة'))put('الجولة','مش منشورة عند المصدر');
+  if(!hasRow('ملعب المباراة'))put('ملعب المباراة','مش منشور عند المصدر');
   /* kept on their own as well: the Egyptian source's team page can come back empty for a
      Champions League id and reset the shared list, and these rows must survive that */
   S.lsInfoRows=S.info.slice();
@@ -934,7 +943,9 @@ function pitchHTML(side){
   for(var q=0;q<rows.length;q++){counts.push(rows[q].length);total+=rows[q].length}
   var label=counts.slice().reverse().slice(1).join('-');   /* keeper first in the drawing, so read it back to front and drop him */
   if(total===11)h+='<div class="fmline"><span class="fm">'+esc(label)+'</span></div>';
-  else if(t.expected)h+='<div class="fmline"><span class="fm" style="background:none;border:0;color:var(--muted);font-weight:400">التشكيلة المتوقعة ناقصة، المصدر نزّل '+total+' لاعبين</span></div>';
+  /* fewer than eleven is a hole in the source, not a shape: said plainly whether the list is the
+     expected XI or the last known one, so it can never be read as a full lineup */
+  else h+='<div class="fmline"><span class="fm" style="background:none;border:0;color:var(--muted);font-weight:400">'+(t.expected?'التشكيلة المتوقعة ناقصة':'التشكيلة ناقصة')+'، المصدر نزّل '+total+' لاعبين</span></div>';
   h+='<div class="pitch"><div class="box"></div><div class="box2"></div>';
   for(var i=0;i<rows.length;i++){
     h+='<div class="line">';
@@ -989,9 +1000,12 @@ function lineupPane(){
   var _t=DATA&&DATA[side];
   var hasShape=!!(_t&&_t.team&&_t.team.lines&&_t.team.lines.length);
   /* the badge describes what is drawn: a shape on screen is never labelled "not out yet" */
+  var _rows=(_t&&_t.team&&_t.team.lines)||[],_tot=0;
+  for(var _q=0;_q<_rows.length;_q++)_tot+=(_rows[_q]||[]).length;
+  var _short=(_tot>0&&_tot!==11);
   var pill=S.luConf?'<span class="st ok">التشكيلة المؤكدة</span>'
     :(!hasShape?'<span class="st">التشكيلة لسه ما نزلتش</span>'
-      :(lx?'<span class="st">تشكيلة متوقعة</span>':'<span class="st">آخر تشكيلة معروفة</span>'));
+      :(lx?'<span class="st">تشكيلة متوقعة'+(_short?' · ناقصة':'')+'</span>':'<span class="st">آخر تشكيلة معروفة'+(_short?' · ناقصة':'')+'</span>'));
   var h='<div class="lubar">'+pill+'</div>';
   h+='<div class="switch">'
     +'<div class="sw'+(side==='home'?' on':'')+'" onclick="pick(\'home\')">'+crestImg(CH,H)+esc(H)+'</div>'
@@ -1646,6 +1660,6 @@ boot();
   },1000);
 })();
 </script>
-<script src="ver.js?v=20261231114908"></script>
+<script src="ver.js?v=20261231134454"></script>
 </body>
 </html>
