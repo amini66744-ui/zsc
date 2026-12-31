@@ -73,7 +73,9 @@ def main():
         i = tid.get(club)
         if not i:
             return (club, 0, 'no source id')
-        h = get('https://www.livescore.com/en/football/team/x/%s/squad/' % i)
+        # the Arabic locale is the one that names players in Arabic, which is what the squad list
+        # prints; the English page gives Latin names the page has to drop
+        h = get('https://www.livescore.com/ar/football/team/x/%s/squad/' % i)
         m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', h, re.S)
         if not m:
             return (club, 0, 'no page')
