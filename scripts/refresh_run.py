@@ -72,11 +72,22 @@ def main():
     if comps.returncode != 0:
         print('competition pages failed (exit %d); keeping the previous ones' % comps.returncode)
 
+    # the per-competition and per-club news, so a refresh never leaves a tab empty again
+    for extra in ('build_comp_news.py', 'build_club_news.py'):
+        r = subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', extra)], cwd=ROOT)
+        if r.returncode != 0:
+            print('%s failed (exit %d); previous news kept' % (extra, r.returncode))
+
     # league tables and top scorers from livescore, so the table is never a day old
     tables = subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'build_ls_tables.py')],
                             cwd=ROOT)
     if tables.returncode != 0:
         print('livescore tables failed (exit %d); keeping the previous ones' % tables.returncode)
+
+    # a scorer's avatar is his face, taken from the local crop store, never a club badge
+    sp = subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'fill_scorer_photos.py')], cwd=ROOT)
+    if sp.returncode != 0:
+        print('scorer photos failed (exit %d); rows left as they were' % sp.returncode)
 
     # player cards for the livescore players the scorers list links to
     cards = subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'build_ls_players.py')],

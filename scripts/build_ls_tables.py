@@ -91,7 +91,9 @@ def scorers_for(path):
                          'id': ('ls-' + str(p.get('id'))) if p.get('id') else '',
                          'slug': p.get('slug') or '',
                          'team': p.get('teamName') or '',
-                         'img': (CREST + p['teamBadgeSlug']) if p.get('teamBadgeSlug') else '',
+                         # a scorer's picture is his face, never the club badge: the page looks
+                         # his photo up in the local store, and a crest here would draw a wrong face
+                         'img': '',
                          'stats': p.get('stats') or {}})
         groups[g.get('id')] = rows
     return groups.get('goals') or [], groups
