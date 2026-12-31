@@ -46,6 +46,15 @@
   .bar textarea{flex:1;border:1px solid var(--stroke);background:var(--bg);color:var(--text);border-radius:14px;
        padding:10px 12px;font:400 13px 'ZSC',system-ui,sans-serif;resize:none;max-height:110px;line-height:1.5;
        outline:none;min-height:42px}
+  .qwrap{position:relative;flex:1;display:flex;min-width:0}
+  .qwrap textarea{flex:1;min-width:0}
+  /* the hint is long for a phone field: it starts readable at the right and fades out at the end
+     instead of being cut mid-word, and it disappears as soon as the field has focus or text */
+  .ph{position:absolute;inset-inline-start:12px;top:50%;transform:translateY(-50%);max-width:calc(100% - 24px);
+      font:400 11.5px 'ZSC',system-ui,sans-serif;color:var(--muted);white-space:nowrap;overflow:hidden;
+      pointer-events:none;-webkit-mask-image:linear-gradient(to left,#000 78%,transparent 100%);
+      mask-image:linear-gradient(to left,#000 78%,transparent 100%)}
+  .ph.off{display:none}
   .send{flex:none;width:42px;height:42px;border-radius:50%;border:0;background:var(--red);color:#fff;
         display:flex;align-items:center;justify-content:center;cursor:pointer}
   .send:disabled{opacity:.45}
@@ -81,7 +90,10 @@
 </div>
 
 <div class="bar">
-  <textarea id="q" rows="1" placeholder="اكتب سؤالك…"></textarea>
+  <div class="qwrap">
+    <textarea id="q" rows="1" aria-label="سؤالك"></textarea>
+    <div class="ph" id="ph">أنا Castle AI، اسألني في أي حاجة في البرنامج أو في الكورة</div>
+  </div>
   <button class="send" id="send" aria-label="إرسال">
     <svg viewBox="0 0 24 24"><path d="M4 12l16-8-6 8 6 8z"/></svg>
   </button>
@@ -104,6 +116,14 @@
     chat.appendChild(off);
   }
 
+  function phState(){
+    var ph=document.getElementById('ph');
+    if(!ph)return;
+    ph.classList.toggle('off',!!(q.value||document.activeElement===q));
+  }
+  q.addEventListener('input',phState);
+  q.addEventListener('focus',phState);
+  q.addEventListener('blur',phState);
   function atBottom(){chat.scrollTop=chat.scrollHeight}
   function bubble(text,me){
     var r=document.createElement('div');
