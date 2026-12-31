@@ -95,14 +95,16 @@ def main():
                 items.append({'t': t, 'u': it.get('u') or ''})
             if len(items) >= 15:
                 break
-        if not items:
-            # the global feed rarely names a competition, so the headlines written for this
-            # competition by scripts/build_comp_news.py are kept rather than wiped on every refresh
-            try:
-                prev = json.load(io.open(os.path.join(OUTDIR, key + '.json'), encoding='utf-8'))
-                items = prev.get('news') or []
-            except Exception:
-                items = []
+        # the global feed rarely names a competition, and when it does it usually offers one
+        # headline. Whatever scripts/build_comp_news.py wrote for this competition is kept unless
+        # the feed produced at least as much.
+        try:
+            prev = json.load(io.open(os.path.join(OUTDIR, key + '.json'), encoding='utf-8'))
+            prev_news = prev.get('news') or []
+        except Exception:
+            prev_news = []
+        if len(items) < len(prev_news):
+            items = prev_news
         payload = {'key': key, 'name': name, 'crest': crest,
                    'upcoming': up, 'finished': fin, 'table': table,
                    'scorers': [{'player': s.get('player') or '', 'club': s.get('club') or '',
