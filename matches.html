@@ -512,6 +512,33 @@ function teamBox(name,img){
 /* every card remembers its own kickoff instant, so the clock on it can be counted from the
    whistle rather than waiting for the next poll to move the minute */
 var KICKMS={};
+/* the last reading of a match that was in play, kept on this device. A poll that comes back
+   empty, late or refused must never turn a live card back into the kickoff pill: the card
+   keeps the minute and the score it had and counts on from there until a poll answers again. */
+var LASTLIVE={};
+function stickyState(id){
+  var p=LASTLIVE[String(id)];
+  if(!p)return null;
+  var total=p.total+Math.floor((Date.now()-p.at)/1000);
+  var m=Math.floor(total/60),sec=total%60,second=/الثاني/.test(p.phase||'');
+  var txt;
+  if(!second&&m>=45){var st=Math.floor((total-45*60)/60)+1;txt=(st>4?'45+4':('45+'+st+':'+two(sec)))}
+  else if(second&&m>=90){var st2=Math.floor((total-90*60)/60)+1;txt=(st2>6?'90+6':('90+'+st2+':'+two(sec)))}
+  else txt=m+':'+two(sec);
+  return {live:true,finished:false,hs:p.hs,as:p.as,clock:txt,minute:m,secs:sec,phase:p.phase||'الشوط الأول',sticky:true};
+}
+function two(n){return (n<10?'0':'')+n}
+/* what the card should draw: the live record, the last live reading, or nothing */
+function rowState(id){
+  var st=null;
+  try{st=(window.ZSC_CLOCK&&ZSC_CLOCK.state)?ZSC_CLOCK.state(id):null}catch(e){}
+  if(st&&st.live){
+    LASTLIVE[String(id)]={hs:st.hs,as:st.as,phase:st.phase||'',total:(st.minute||0)*60+(st.secs||0),at:Date.now()};
+    return st;
+  }
+  if(st&&st.finished){delete LASTLIVE[String(id)];return st}
+  return stickyState(id)||st;
+}
 function cardCounted(id){
   var k=KICKMS[String(id)];
   if(!k||!window.ZSC_CLOCK||!ZSC_CLOCK.counted)return null;
@@ -528,6 +555,7 @@ function cardClock(id,st){
     var t=ZSC_CLOCK.liveText(r);
     if(t)return t;
   }
+  if(st&&st.sticky&&st.clock)return st.clock;
   if(st&&st.clock&&/^HT$/i.test(String(st.clock)))return 'استراحة';
   return c?(c.phase==='ht'?'استراحة':(c.phase==='live'?c.text:'')):'';
 }
@@ -540,7 +568,7 @@ function rowLive(id,st){
 }
 function dayRow(e){
   var x=e.x;
-  var st=(window.ZSC_CLOCK&&ZSC_CLOCK.state)?ZSC_CLOCK.state(x.id):null;
+  var st=rowState(x.id);
   KICKMS[String(x.id)]=kickAt(e);
   var liveNow=rowLive(String(x.id),st);
   var mid;
@@ -936,7 +964,7 @@ function paintLive(){
   var need=false;
   for(var i=0;i<cards.length;i++){
     var id=cards[i].getAttribute('data-mid');
-    var st=ZSC_CLOCK.state(id);
+    var st=rowState(id);
     if(!st)continue;
     /* the match went live after this card was drawn: switch it to the live card here, the
        second it happens, instead of waiting for the next full redraw */
@@ -1005,6 +1033,6 @@ setTimeout(function(){markVisible();sweepVisible()},1500);
 setInterval(function(){markVisible();sweepVisible()},12000);
 if(window.ZSC_SRC)ZSC_SRC.onUpdate(function(){paintLive()});
 </script>
-<script src="ver.js?v=20261231094202"></script>
+<script src="ver.js?v=20261231131500"></script>
 </body>
 </html>
