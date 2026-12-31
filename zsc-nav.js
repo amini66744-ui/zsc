@@ -61,8 +61,9 @@
   function add(){
     if(!document.body)return;
     bar();searchBtn();
-    /* some pages draw their header after the data arrives */
-    var n=0,t=setInterval(function(){searchBtn();if(++n>12)clearInterval(t)},300);
+    /* some pages draw their header after the data arrives (the player page builds its own) */
+    var n=0,t=setInterval(function(){searchBtn();if(++n>60)clearInterval(t)},500);
+    try{new MutationObserver(searchBtn).observe(document.body,{childList:true,subtree:true})}catch(e){}
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();
 })();
