@@ -177,10 +177,12 @@
     document.head.appendChild(s);
   }
 
+  /* The gate switches itself on the moment a client id is configured. Until then the assistant
+     behaves exactly as it did before the gate existed, so nothing is broken while we wait. */
   if(!EP){
     note('المساعد مش متوصل لسه.');
   }else if(!CID){
-    note('تسجيل الدخول بجوجل لسه مش متفعّل على الخدمة. لحد ما يتفعّل، المساعد مش هيشتغل.');
+    openChat();
   }else{
     var s=stored();
     if(s){me={email:s.p.email||'',name:s.p.name||'',picture:s.p.picture||''};openChat();startGoogle()}
@@ -214,8 +216,8 @@
   function ask(){
     var text=(q.value||'').trim();
     if(!text||busy)return;
-    var s=stored();
-    if(!s){drop();closeChat();note('الجلسة خلصت. سجّل دخول تاني عشان تكمل.',true);return}
+    var s=CID?stored():null;
+    if(CID&&!s){drop();closeChat();note('الجلسة خلصت. سجّل دخول تاني عشان تكمل.',true);return}
     var chips=document.getElementById('chips'); if(chips)chips.style.display='none';
     q.value='';q.style.height='auto';
     bubble(text,true);
@@ -224,13 +226,14 @@
     typing();
     fetch(EP,{
       method:'POST',
-      headers:{'content-type':'application/json','authorization':'Bearer '+s.t},
+      headers:(CID?{'content-type':'application/json','authorization':'Bearer '+s.t}
+                    :{'content-type':'application/json'}),
       body:JSON.stringify({messages:hist.slice(-10)})
     }).then(function(r){
       return r.json().then(function(j){return {status:r.status,j:j}}).catch(function(){return {status:r.status,j:{}}})
     }).then(function(o){
       stopTyping();
-      if(o.status===401){
+      if(o.status===401&&CID){
         drop();closeChat();note('لازم تسجّل دخول بجوجل الأول.',true);return;
       }
       var reply=o.j&&o.j.reply;
