@@ -100,7 +100,7 @@ html.theme-dark .mk.w{background:rgba(255,255,255,.18);border-radius:50%;padding
 </style>
 <script src="zsc-back.js?v=1"></script>
 <script src="zsc-clock.js?v=9"></script>
-<meta name="zsc-build" content="20261231093348">
+<meta name="zsc-build" content="20261231093659">
 </head>
 <body>
 <div id="app">
@@ -122,7 +122,7 @@ function goBack(){
   if(window.ZSC_GO_BACK){window.ZSC_GO_BACK();return}
 try{if(window.ZSC_BACK){window.ZSC_BACK();return}}catch(e){}try{if(history.length>1){history.back();return}}catch(e){}location.href='matches.html'}
 function shareC(){var u=location.href;if(navigator.share){try{navigator.share({title:K||'',text:K||'',url:u});return}catch(e){}}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u)}}
-var K=q('k')||q('c')||'lge',D=null,CLF=null,CUR='m',SUB='next';
+var K=q('k')||q('c')||'lge',D=null,CLF=null,CUR='m',SUB='next',LOADED=false;
 /* the competitions the app carries, with the name and the badge the list header uses */
 var REG={'lge':{'n':'الدوري المصري','c':'https://imgs.ysscores.com/championship/128/17882925978755.png','f':'lge.json'},
          'cup':{'n':'كأس مصر','c':'https://imgs.ysscores.com/championship/128/17965660112550.png','f':'cup.json'},
@@ -211,6 +211,26 @@ function dedupeList(rows){
   });
   return out;
 }
+/* the last list this competition showed, kept in the page so opening it draws at once and the
+   fetch only refreshes what is already there */
+var PRE=[];
+function preKey(){return 'zsc_comp_'+K}
+function loadPre(){
+  try{
+    var s=localStorage.getItem(preKey());if(!s)return;
+    var o=JSON.parse(s);
+    if(!o||!o.rows||!o.rows.length)return;
+    if(Date.now()-(o.at||0)>48*3600*1000)return;
+    PRE=o.rows;
+  }catch(e){}
+}
+function savePre(rows){
+  try{
+    localStorage.setItem(preKey(),JSON.stringify({at:Date.now(),rows:rows.slice(0,400).map(function(m){
+      return {id:m.id,home:m.home,away:m.away,hi:m.hi,ai:m.ai,date:m.date,time:m.time,round:m.round,score:m.score};
+    })}));
+  }catch(e){}
+}
 function fixtures(){
   var now=new Date(),out={up:[],fin:[]};
   /* every source the page has goes into one list: the competition file (whole season), the
@@ -229,7 +249,9 @@ function fixtures(){
     base.push(m);
   })}
   if(K!=='cl'&&CLF&&CLF.length)CLF.forEach(function(m){base.push(m)});
+  if(!base.length&&PRE.length)base=PRE.slice();
   MT=dedupeList(base);
+  if(base.length&&base!==PRE)savePre(MT);
   MT.forEach(function(m){
     var p=String(m.date||'').split('-');if(p.length!==3)return;
     var d=new Date(+p[0],+p[1]-1,+p[2]);if(isNaN(d.getTime()))return;
@@ -312,7 +334,8 @@ function render(){
   var b=document.getElementById('body');
   var fx0=fixtures(),lc0=liveComp();
   if(!D&&!fx0.up.length&&!fx0.fin.length&&!lc0){
-    b.innerHTML=empty('مفيش بيانات للبطولة دي دلوقتي.');return;
+    b.innerHTML=LOADED?empty('مفيش بيانات للبطولة دي دلوقتي.'):'<div class="card"><div class="note">بجيب بيانات البطولة…</div></div>';
+    return;
   }
   if(CUR==='m'){
     var fx=fixtures();
@@ -355,6 +378,7 @@ function render(){
   if(CUR==='x'){b.innerHTML=empty('مفيش بيانات انتقالات عندنا.');return}
 }
 function boot(){
+  loadPre();
   head();render();
   var f=reg().f||((window.ZCOMPS||{})[K]||{}).f||'';
   var jobs=[];
@@ -368,7 +392,7 @@ function boot(){
   if(LIVEK[K]&&window.ZSC_LS){
     jobs.push(window.ZSC_LS.load().then(function(d){LS=d}).catch(function(){}));
   }
-  Promise.all(jobs).then(function(){head();render()});
+  Promise.all(jobs).then(function(){LOADED=true;head();render()});
 }
 boot();
 </script>
@@ -376,6 +400,6 @@ boot();
 <script src="theme.js">
 if(window.ZSC_CLOCK)ZSC_CLOCK.start(function(){try{render()}catch(e){}});
 </script>
-<script src="ver.js?v=20261231093348"></script>
+<script src="ver.js?v=20261231093659"></script>
 </body>
 </html>

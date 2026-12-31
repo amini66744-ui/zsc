@@ -98,7 +98,7 @@ thead th{font-size:9.5px;font-weight:700;letter-spacing:-.2px;white-space:nowrap
 <script src="zsc-back.js?v=1"></script>
 <script src="zsc-net.js?v=1"></script>
 <script src="zsc-clock.js?v=9"></script>
-<meta name="zsc-build" content="20261231093348">
+<meta name="zsc-build" content="20261231093659">
 </head>
 <body>
 <div id="app">
@@ -277,7 +277,17 @@ function boot(){
   if(!T&&!CR){document.getElementById('body').innerHTML=empty('مفيش نادي محدد في اللينك.');return}
   /* nothing is resolved and no empty card is drawn until every index has actually loaded: a
      missing index used to look exactly like a club with no data */
-  document.getElementById('body').innerHTML='<div class="card"><div class="note">بحمّل بيانات النادي…</div></div>';
+  /* the club file this page read last time paints first; the loading note only stands when
+     there is no kept copy to draw */
+  var TK='zsc_team_'+nk(T||CR||''),kept=false;
+  try{
+    var cs=localStorage.getItem(TK);
+    if(cs){
+      var co=JSON.parse(cs);
+      if(co&&co.d&&Date.now()-(co.at||0)<48*3600*1000){D=co.d;kept=true;head();render()}
+    }
+  }catch(e){}
+  if(!kept)document.getElementById('body').innerHTML='<div class="card"><div class="note">بحمّل بيانات النادي…</div></div>';
   var loaded={};
   function loadScript(src,key){
     return new Promise(function(res){
@@ -337,7 +347,8 @@ function boot(){
       document.getElementById('body').innerHTML=empty('مش لاقي النادي ده في الفهرس. ابعت اللينك اللي فتحته وأنا أضيفه.');
       return;
     }
-    fetch('data/teams/'+f+'?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(d){D=d;head();render()})
+    fetch('data/teams/'+f+'?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(d){D=d;head();render();
+      try{localStorage.setItem('zsc_team_'+nk(T||CR||''),JSON.stringify({at:Date.now(),d:d}))}catch(e){}})
       .catch(function(){document.getElementById('body').innerHTML=empty('مش قادر أجيب ملف النادي دلوقتي. جرّب تحديث الصفحة.');});
   }).catch(function(){
     document.getElementById('body').innerHTML=empty('مش قادر أحمّل فهرس الأندية دلوقتي. جرّب تحديث الصفحة.');
@@ -349,6 +360,6 @@ boot();
 <script src="theme.js">
 if(window.ZSC_CLOCK)ZSC_CLOCK.start(function(){try{render()}catch(e){}});
 </script>
-<script src="ver.js?v=20261231093348"></script>
+<script src="ver.js?v=20261231093659"></script>
 </body>
 </html>
