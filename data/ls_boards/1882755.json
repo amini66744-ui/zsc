@@ -1,0 +1,628 @@
+{
+"Eid": "1882755",
+"Pids": {
+"1": "6106254",
+"101": "1882755",
+"102": "1882755",
+"103": "1882755",
+"104": "1882755",
+"112": "SBTE_2_1028943200",
+"28": "1221211700",
+"33": "5imykiim94uvnwx5nextzyl1w",
+"37": "2026-10-14-19-00-00-ManchesterCity-ParisSaint-Germain",
+"8": "1882755"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5imykiim94uvnwx5nextzyl1w"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT Sports 1",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"GB",
+"MX"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US"
+]
+},
+{
+"eventId": "Premier Sports 1",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "premier-sports.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "RTE 2",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "rte.png",
+"allowedCountries": [
+"IE"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "458f3732-7f22-4e2b-ba71-065c32a7c89e_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6acfd2a74849b44bc38ce644",
+"storyUrl": "https://stories.dazn.com/en-ca/6acfd2a74849b44bc38ce644.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "02c5bf7e-102d-483c-9c9a-dad04087d610_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6acfd2cd0604ea18038cf2d9",
+"storyUrl": "https://stories.canalplus.com/games/6acfd2cd0604ea18038cf2d9.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "c53fe354-8f0d-4712-8226-b7fbc154f96b_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6acfd441f02b3cc616bbe671",
+"storyUrl": "https://stories.pl.canalplus.com/games/6acfd441f02b3cc616bbe671.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"allowedCountries": [
+"DE",
+"HK",
+"BN",
+"SG",
+"GB",
+"ID",
+"IE",
+"KH",
+"US",
+"GG",
+"GI",
+"IM",
+"CH",
+"MX",
+"IT",
+"MY",
+"AT",
+"AU",
+"TH",
+"LA",
+"VN",
+"PH",
+"TL",
+"JE",
+"LI",
+"NL"
+]
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"AU",
+"ZA",
+"NG",
+"GB",
+"MX",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "2",
+"Tr2": "4",
+"Trh1": "0",
+"Trh2": "3",
+"Tr1OR": "2",
+"Tr2OR": "4",
+"T1": [
+{
+"Nm": "مانشستر سيتي",
+"NmEn": "Manchester City",
+"ID": "12633",
+"Img": "enet/8456.png",
+"NewsTag": "/team/manchester-city-2021020913320920836-104/",
+"Abr": "MCI",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"a3nyxabgsqlnqfkeg41m6tnpp"
+],
+"1": [
+"8456"
+],
+"12": [
+"SBTP_1_240"
+],
+"112": [
+"SBTP_2_1000000139"
+],
+"36": [
+"a3nyxabgsqlnqfkeg41m6tnpp"
+],
+"15": [
+"12"
+],
+"37": [
+"SportsRadar-sr:competitor:17"
+],
+"6": [
+"17"
+],
+"28": [
+"6803"
+],
+"8": [
+"12633"
+],
+"30": [
+"d3f1d6b8-4a0a-426c-ae18-5a9a3f9a61f3"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "manchester-city.png",
+"firstColor": "6CABDD",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "باريس سان جيرمان",
+"NmEn": "Paris Saint-Germain",
+"ID": "3910",
+"Img": "enet/9847.png",
+"NewsTag": "/team/paris-saint-germain-2021020913320920836-295/",
+"Abr": "PSG",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"2b3mar72yy8d6uvat1ka6tn3r"
+],
+"1": [
+"9847"
+],
+"12": [
+"SBTP_1_273"
+],
+"112": [
+"SBTP_2_1000000033"
+],
+"36": [
+"2b3mar72yy8d6uvat1ka6tn3r"
+],
+"37": [
+"Opta-149"
+],
+"6": [
+"1644"
+],
+"28": [
+"4311"
+],
+"8": [
+"3910"
+],
+"30": [
+"1feecbb8-f2a1-41f4-b2af-5bf33f1551f1"
+]
+},
+"CoNm": "فرنسا",
+"CoId": "FRA",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "004170",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "455",
+"Vnm": "Etihad Stadium",
+"Vneut": 0,
+"Vsp": 60021,
+"Vcy": "Manchester",
+"VImg": "etihad-stadium---manchester-city.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "2",
+"Ewt": 2,
+"Et": 1,
+"Esd": 20261014190000,
+"LuUT": 20261014192947,
+"Edf": 20261014205504,
+"Eds": 20261014190323,
+"Eact": 0,
+"EO": 304071549,
+"EOX": 1377813373,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 13,
+"Nm": 2,
+"Sc": [
+0,
+1
+],
+"Sor": 2981693723,
+"Incs": [
+{
+"Min": 13,
+"Nm": 2,
+"PosA": 4,
+"Aid": "2590",
+"ID": "2590",
+"Ln": "دو ، ديزاير",
+"Pnt": "desire-doue",
+"Pnum": 14,
+"Pn": "D. Doué",
+"IT": 36,
+"Sc": [
+0,
+1
+],
+"Sor": 2981693723
+},
+{
+"Min": 13,
+"Nm": 2,
+"PosA": 3,
+"Aid": "16578",
+"ID": "16578",
+"Ln": "فابيان رويز",
+"Pnt": "fabian-ruiz",
+"Pnum": 8,
+"Pn": "Fabián Ruiz",
+"IT": 63,
+"Sc": [
+0,
+1
+],
+"Sor": 2981693719
+}
+]
+},
+{
+"Min": 15,
+"Nm": 2,
+"Sc": [
+0,
+2
+],
+"Sor": 2981694271,
+"Incs": [
+{
+"Min": 15,
+"Nm": 2,
+"PosA": 4,
+"Aid": "18443",
+"ID": "18443",
+"Fn": "عثمان",
+"Ln": "ديمبيلي",
+"Pnt": "ousmane-dembele",
+"Pnum": 10,
+"Pn": "O. Dembélé",
+"IT": 36,
+"Sc": [
+0,
+2
+],
+"Sor": 2981694271
+},
+{
+"Min": 15,
+"Nm": 2,
+"PosA": 4,
+"Aid": "2590",
+"ID": "2590",
+"Ln": "دو ، ديزاير",
+"Pnt": "desire-doue",
+"Pnum": 14,
+"Pn": "D. Doué",
+"IT": 63,
+"Sc": [
+0,
+2
+],
+"Sor": 2981694269
+}
+]
+},
+{
+"Min": 32,
+"Nm": 2,
+"Sc": [
+0,
+3
+],
+"Sor": 2981701233,
+"Incs": [
+{
+"Min": 32,
+"Nm": 2,
+"PosA": 3,
+"Aid": "21246",
+"ID": "21246",
+"Ln": "فيريرا، فيتور",
+"Snm": "Vitinha",
+"Pnt": "vitinha",
+"Pnum": 17,
+"Pn": "Vitinha",
+"IT": 36,
+"Sc": [
+0,
+3
+],
+"Sor": 2981701233
+},
+{
+"Min": 32,
+"Nm": 2,
+"PosA": 3,
+"Aid": "9082",
+"ID": "9082",
+"Ln": "زائير إيمري، وارن",
+"Pnt": "warren-zaire-emery",
+"Pnum": 33,
+"Pn": "W. Zaïre-Emery",
+"IT": 63,
+"Sc": [
+0,
+3
+],
+"Sor": 2981701231
+}
+]
+}
+],
+"2": [
+{
+"Min": 53,
+"Nm": 1,
+"Sc": [
+1,
+3
+],
+"Sor": 2981712523,
+"Incs": [
+{
+"Min": 53,
+"Nm": 1,
+"PosA": 4,
+"Aid": "15419",
+"ID": "15419",
+"Fn": "إيرلينج",
+"Ln": "هالاند",
+"Pnt": "erling-haaland",
+"Pnum": 9,
+"Pn": "E. Haaland",
+"IT": 36,
+"Sc": [
+1,
+3
+],
+"Sor": 2981712523
+},
+{
+"Min": 53,
+"Nm": 1,
+"PosA": 5,
+"Aid": "1707",
+"ID": "1707",
+"Ln": "نداي، إليمان",
+"Pnt": "iliman-ndiaye",
+"Pnum": 7,
+"Pn": "I. Ndiaye",
+"IT": 63,
+"Sc": [
+1,
+3
+],
+"Sor": 2981712519
+}
+]
+},
+{
+"Min": 62,
+"Nm": 2,
+"Sc": [
+1,
+4
+],
+"Sor": 2981716769,
+"Incs": [
+{
+"Min": 62,
+"Nm": 2,
+"PosA": 4,
+"Aid": "2430",
+"ID": "2430",
+"Fn": "ماغنس",
+"Ln": "عقلك",
+"Pnt": "maghnes-akliouche",
+"Pnum": 11,
+"Pn": "M. Akliouche",
+"IT": 36,
+"Sc": [
+1,
+4
+],
+"Sor": 2981716769
+},
+{
+"Min": 62,
+"Nm": 2,
+"PosA": 4,
+"Aid": "18443",
+"ID": "18443",
+"Fn": "عثمان",
+"Ln": "ديمبيلي",
+"Pnt": "ousmane-dembele",
+"Pnum": 10,
+"Pn": "O. Dembélé",
+"IT": 63,
+"Sc": [
+1,
+4
+],
+"Sor": 2981716507
+}
+]
+},
+{
+"Min": 75,
+"Nm": 1,
+"Sc": [
+2,
+4
+],
+"Sor": 2981721567,
+"Incs": [
+{
+"Min": 75,
+"Nm": 1,
+"PosA": 4,
+"Aid": "15419",
+"ID": "15419",
+"Fn": "إيرلينج",
+"Ln": "هالاند",
+"Pnt": "erling-haaland",
+"Pnum": 9,
+"Pn": "E. Haaland",
+"IT": 36,
+"Sc": [
+2,
+4
+],
+"Sor": 2981721567
+},
+{
+"Min": 75,
+"Nm": 1,
+"PosA": 5,
+"Aid": "77210",
+"ID": "77210",
+"Ln": "بوادي، أيوب",
+"Pnt": "ayyoub-bouaddi",
+"Pnum": 32,
+"Pn": "A. Bouaddi",
+"IT": 63,
+"Sc": [
+2,
+4
+],
+"Sor": 2981721563
+}
+]
+}
+]
+}
+}

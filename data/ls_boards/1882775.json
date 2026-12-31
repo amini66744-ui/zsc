@@ -1,0 +1,259 @@
+{
+"Eid": "1882775",
+"Pids": {
+"1": "6106275",
+"101": "1882775",
+"102": "1882775",
+"103": "1882775",
+"104": "1882775",
+"112": "SBTE_2_1029938927",
+"28": "1221211796",
+"33": "61r48suvi9nxje9zozw2thkb8",
+"8": "1882775"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/61r48suvi9nxje9zozw2thkb8"
+}
+],
+"112": [
+{
+"eventId": "TNT Sports Extra",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"GB",
+"MX"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US",
+"US"
+]
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"deniedCountries": []
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"MX"
+]
+}
+]
+},
+"Tr1": "0",
+"Tr2": "0",
+"Trh1": "0",
+"Trh2": "0",
+"Tr1OR": "0",
+"Tr2OR": "0",
+"T1": [
+{
+"Nm": "إيه إس روما",
+"NmEn": "AS Roma",
+"ID": "4237",
+"Img": "enet/8686.png",
+"NewsTag": "/team/roma-2021020913320920836-249/",
+"Abr": "ROM",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"2tk2l9sgktwc9jhzqdd4mpdtb"
+],
+"1": [
+"8686"
+],
+"12": [
+"SBTP_1_1469"
+],
+"112": [
+"SBTP_2_1000000100"
+],
+"36": [
+"2tk2l9sgktwc9jhzqdd4mpdtb"
+],
+"15": [
+"347"
+],
+"37": [
+"Opta-121"
+],
+"6": [
+"2702"
+],
+"28": [
+"20919"
+],
+"8": [
+"4237"
+],
+"30": [
+"b89b3197-f252-4f96-b9b2-54ec32a803fe"
+]
+},
+"CoNm": "إيطاليا",
+"CoId": "ITA",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "8E1F2F",
+"secondColor": "F0BC42",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "سبورتنج لشبونة",
+"NmEn": "Sporting CP",
+"ID": "3442",
+"Img": "enet/9768.png",
+"NewsTag": "/team/sporting-cp-2021020913320920836-448/",
+"Abr": "SCP",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"7catg5lpivcmpf4xhggh6d8rk"
+],
+"1": [
+"9768"
+],
+"12": [
+"SBTP_1_230"
+],
+"112": [
+"SBTP_2_1000000206"
+],
+"36": [
+"7catg5lpivcmpf4xhggh6d8rk"
+],
+"15": [
+"659"
+],
+"37": [
+"Opta-255"
+],
+"6": [
+"3001"
+],
+"28": [
+"20765"
+],
+"8": [
+"3442"
+],
+"30": [
+"35286e6d-79dd-4982-a920-2ab5d7d3cd00"
+]
+},
+"CoNm": "البرتغال",
+"CoId": "PRT",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "FDFDFD",
+"secondColor": "008057",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "598",
+"Vnm": "Stadio Olimpico, Rome",
+"Vneut": 0,
+"Vsp": 62647,
+"Vcy": "Roma",
+"VImg": "stadio-olimpico---roma.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "6",
+"Ewt": 0,
+"Et": 1,
+"Esd": 20261208200000,
+"LuUT": 20261208200238,
+"Edf": 20261208215400,
+"Eds": 20261208200130,
+"Eact": 0,
+"EO": 840942461,
+"EOX": 1914684285,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [],
+"2": []
+}
+}

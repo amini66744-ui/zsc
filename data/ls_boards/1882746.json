@@ -1,0 +1,613 @@
+{
+"Eid": "1882746",
+"Pids": {
+"33": "5megqt8iqrd1z2ziwtb5rj6dw",
+"1": "6106248",
+"101": "1882746",
+"112": "SBTE_2_1029157284",
+"102": "1882746",
+"103": "1882746",
+"37": "2026-10-20-19-00-00-Liverpool-Villarreal",
+"104": "1882746",
+"28": "1221211688",
+"8": "1882746"
+},
+"Sids": {
+"33": "9boesu2yacr196bmv73jpkzkk",
+"1": "943230",
+"112": "SBTC3_40685",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5megqt8iqrd1z2ziwtb5rj6dw"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "Amazon Prime",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "amaon-prime.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US"
+]
+},
+{
+"eventId": "Premier Sports 1",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "premier-sports.png",
+"allowedCountries": [
+"IE"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "990990d1-27c1-4aa6-bfbc-f5e924047d77_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6ad7bb778b07743e394359d3",
+"storyUrl": "https://stories.dazn.com/en-ca/6ad7bb778b07743e394359d3.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "23e28888-2c37-4663-bc19-5047381d405a_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6ad7bcca5a154c170cca8d4e",
+"storyUrl": "https://stories.pl.canalplus.com/games/6ad7bcca5a154c170cca8d4e.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "0255ed15-a708-4acd-b1a6-b0065e0ff361_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6ad7bb5bd418eab86be9b5e5",
+"storyUrl": "https://stories.canalplus.com/games/6ad7bb5bd418eab86be9b5e5.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"deniedCountries": []
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"BE",
+"AU",
+"ZA",
+"NG",
+"MX",
+"GB",
+"US"
+]
+}
+]
+},
+"Tr1": "4",
+"Tr2": "3",
+"Trh1": "2",
+"Trh2": "2",
+"Tr1OR": "4",
+"Tr2OR": "3",
+"T1": [
+{
+"Nm": "ليفربول",
+"NmEn": "Liverpool",
+"ID": "3340",
+"Img": "teambadge/liverpool-2024.png",
+"NewsTag": "/team/liverpool-2021020913320920836-92/",
+"Abr": "LIV",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"c8h9bw1l82s06h77xxrelzhur"
+],
+"1": [
+"8650"
+],
+"12": [
+"SBTP_1_246"
+],
+"112": [
+"SBTP_2_1000000087"
+],
+"36": [
+"c8h9bw1l82s06h77xxrelzhur"
+],
+"15": [
+"1"
+],
+"37": [
+"SportsRadar-sr:competitor:44"
+],
+"6": [
+"44"
+],
+"28": [
+"29925"
+],
+"8": [
+"3340"
+],
+"30": [
+"ba81865d-adc2-4d7f-8df0-01eb14304298"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "liverpool.png",
+"firstColor": "C8102E",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "فياريال",
+"NmEn": "Villarreal",
+"ID": "3608",
+"Img": "enet/10205.png",
+"NewsTag": "/team/villarreal-2021020913320920836-211/",
+"Abr": "VIL",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"74mcjsm72vr3l9pw2i4qfjchj"
+],
+"1": [
+"10205"
+],
+"12": [
+"SBTP_1_293"
+],
+"112": [
+"SBTP_2_1000000285"
+],
+"36": [
+"74mcjsm72vr3l9pw2i4qfjchj"
+],
+"15": [
+"279"
+],
+"37": [
+"Statscore-136941"
+],
+"6": [
+"2819"
+],
+"28": [
+"5057"
+],
+"8": [
+"3608"
+],
+"30": [
+"b388a816-5877-435e-b9e0-8f49cfd071ee"
+]
+},
+"CoNm": "إسبانيا",
+"CoId": "ESP",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "FFE667",
+"secondColor": "005187",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "486",
+"Vnm": "Anfield",
+"Vneut": 0,
+"Vsp": 59610,
+"Vcy": "Liverpool",
+"VImg": "anfield---liverpool.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "3",
+"Ewt": 1,
+"Et": 1,
+"Esd": 20261020190000,
+"LuUT": 20261205084200,
+"Edf": 20261020205215,
+"Eds": 20261020190042,
+"Eact": 0,
+"EO": 304071549,
+"EOX": 1377813373,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 4,
+"Nm": 2,
+"PosA": 4,
+"Aid": "62476",
+"ID": "62476",
+"Fn": "جيورجيس",
+"Ln": "ميكاوتادزي",
+"Pnt": "georges-mikautadze",
+"Pnum": 9,
+"Pn": "G. Mikautadze",
+"IT": 36,
+"Sc": [
+0,
+1
+],
+"Sor": 2985042381
+},
+{
+"Min": 29,
+"Nm": 2,
+"Sc": [
+0,
+2
+],
+"Sor": 2985081101,
+"Incs": [
+{
+"Min": 29,
+"Nm": 2,
+"PosA": 2,
+"Aid": "39878",
+"ID": "39878",
+"Ln": "كاردونا، سيرجي",
+"Pnt": "sergi-cardona",
+"Pnum": 23,
+"Pn": "Sergi Cardona",
+"IT": 36,
+"Sc": [
+0,
+2
+],
+"Sor": 2985081101
+},
+{
+"Min": 29,
+"Nm": 2,
+"PosA": 3,
+"Aid": "7948",
+"ID": "7948",
+"Ln": "صليبا ، ناثان ديلان",
+"Pnt": "nathan-dylan-saliba",
+"Pnum": 24,
+"Pn": "N. Saliba",
+"IT": 63,
+"Sc": [
+0,
+2
+],
+"Sor": 2985081097
+}
+]
+},
+{
+"Min": 36,
+"Nm": 1,
+"Sc": [
+1,
+2
+],
+"Sor": 2985088653,
+"Incs": [
+{
+"Min": 36,
+"Nm": 1,
+"PosA": 3,
+"Aid": "21185",
+"ID": "21185",
+"Fn": "ألكسيس",
+"Ln": "ماك أليستر",
+"Pnt": "alexis-mac-allister",
+"Pnum": 10,
+"Pn": "A. Mac Allister",
+"IT": 36,
+"Sc": [
+1,
+2
+],
+"Sor": 2985088653
+},
+{
+"Min": 36,
+"Nm": 1,
+"PosA": 2,
+"Aid": "31492",
+"ID": "31492",
+"Ln": "كونستانتينوس تسيميكاس",
+"Pnt": "kostas-tsimikas",
+"Pnum": 21,
+"Pn": "K. Tsimikas",
+"IT": 63,
+"Sc": [
+1,
+2
+],
+"Sor": 2985088647
+}
+]
+},
+{
+"MinEx": 2,
+"Min": 45,
+"Nm": 1,
+"Sc": [
+2,
+2
+],
+"Sor": 2985095677,
+"Incs": [
+{
+"MinEx": 2,
+"Min": 45,
+"Nm": 1,
+"PosA": 2,
+"Aid": "18455",
+"ID": "18455",
+"Fn": "رونالد",
+"Ln": "اروجو",
+"Pnt": "ronald-araujo",
+"Pnum": 33,
+"Pn": "R. Araujo",
+"IT": 36,
+"Sc": [
+2,
+2
+],
+"Sor": 2985095677
+},
+{
+"MinEx": 2,
+"Min": 45,
+"Nm": 1,
+"PosA": 3,
+"Aid": "97873",
+"ID": "97873",
+"Ln": "ريو نجوموها",
+"Pnt": "rio-ngumoha",
+"Pnum": 73,
+"Pn": "R. Ngumoha",
+"IT": 63,
+"Sc": [
+2,
+2
+],
+"Sor": 2985095669
+}
+]
+}
+],
+"2": [
+{
+"Min": 65,
+"Nm": 1,
+"Sc": [
+3,
+2
+],
+"Sor": 2985136215,
+"Incs": [
+{
+"Min": 65,
+"Nm": 1,
+"PosA": 3,
+"Aid": "21185",
+"ID": "21185",
+"Fn": "ألكسيس",
+"Ln": "ماك أليستر",
+"Pnt": "alexis-mac-allister",
+"Pnum": 10,
+"Pn": "A. Mac Allister",
+"IT": 36,
+"Sc": [
+3,
+2
+],
+"Sor": 2985136215
+},
+{
+"Min": 65,
+"Nm": 1,
+"PosA": 3,
+"Aid": "97873",
+"ID": "97873",
+"Ln": "ريو نجوموها",
+"Pnt": "rio-ngumoha",
+"Pnum": 73,
+"Pn": "R. Ngumoha",
+"IT": 63,
+"Sc": [
+3,
+2
+],
+"Sor": 2985136205
+}
+]
+},
+{
+"Min": 68,
+"Nm": 1,
+"Sc": [
+4,
+2
+],
+"Sor": 2985139561,
+"Incs": [
+{
+"Min": 68,
+"Nm": 1,
+"PosA": 5,
+"Aid": "15610",
+"ID": "15610",
+"Ln": "فيرتز، فلوريان",
+"Pnt": "florian-wirtz",
+"Pnum": 7,
+"Pn": "F. Wirtz",
+"IT": 36,
+"Sc": [
+4,
+2
+],
+"Sor": 2985139561
+},
+{
+"Min": 68,
+"Nm": 1,
+"PosA": 3,
+"Aid": "20054",
+"ID": "20054",
+"Ln": "كودي جاكبو",
+"Pnt": "cody-gakpo",
+"Pnum": 18,
+"Pn": "C. Gakpo",
+"IT": 63,
+"Sc": [
+4,
+2
+],
+"Sor": 2985139557
+}
+]
+},
+{
+"Min": 87,
+"Nm": 2,
+"Sc": [
+4,
+3
+],
+"Sor": 2985156555,
+"Incs": [
+{
+"Min": 87,
+"Nm": 2,
+"PosA": 5,
+"Aid": "30939",
+"ID": "30939",
+"Ln": "أولواسي ، تاني",
+"Pnt": "tani-oluwaseyi",
+"Pnum": 21,
+"Pn": "T. Oluwaseyi",
+"IT": 36,
+"Sc": [
+4,
+3
+],
+"Sor": 2985156555
+},
+{
+"Min": 87,
+"Nm": 2,
+"PosA": 5,
+"Aid": "22666",
+"ID": "22666",
+"Fn": "ايوزي",
+"Ln": "بيريز",
+"Pnt": "ayoze-perez",
+"Pnum": 22,
+"Pn": "Ayoze Pérez",
+"IT": 63,
+"Sc": [
+4,
+3
+],
+"Sor": 2985156553
+}
+]
+}
+]
+}
+}

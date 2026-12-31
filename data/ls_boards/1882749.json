@@ -1,0 +1,192 @@
+{
+"Eid": "1882749",
+"Pids": {
+"33": "68bhft8604if829t3bqltm2ac",
+"1": "6106250",
+"112": "SBTE_2_1028943171",
+"28": "1221211775",
+"29": "1882749",
+"8": "1882749"
+},
+"Sids": {
+"33": "9boesu2yacr196bmv73jpkzkk",
+"1": "943230",
+"112": "SBTC3_40685",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/68bhft8604if829t3bqltm2ac"
+}
+],
+"29": [
+{
+"streamhls": "https://livesportradio.com/global/reeng19/playlist.m3u8",
+"deniedCountries": [],
+"ageRestricted": "false",
+"beforeStartTime": 5,
+"afterEndTime": 15
+}
+]
+},
+"T1": [
+{
+"Nm": "إنتر ميلان",
+"NmEn": "Inter",
+"ID": "3415",
+"Img": "enet/8636.png",
+"NewsTag": "/team/inter-2021020913320920836-247/",
+"Abr": "INT",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"3vo5mpj7catp66nrwwqiuhuup"
+],
+"1": [
+"8636"
+],
+"12": [
+"SBTP_1_51252"
+],
+"112": [
+"SBTP_2_1000000101"
+],
+"36": [
+"3vo5mpj7catp66nrwwqiuhuup"
+],
+"15": [
+"340"
+],
+"37": [
+"Opta-127"
+],
+"6": [
+"2697"
+],
+"28": [
+"5059141"
+],
+"8": [
+"3415"
+],
+"30": [
+"ba85cfac-6cc1-4f70-91c2-42945159f7d0"
+]
+},
+"CoNm": "إيطاليا",
+"CoId": "ITA",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "inter.png",
+"firstColor": "010E80",
+"secondColor": "000000",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "ليفربول",
+"NmEn": "Liverpool",
+"ID": "3340",
+"Img": "teambadge/liverpool-2024.png",
+"NewsTag": "/team/liverpool-2021020913320920836-92/",
+"Abr": "LIV",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"c8h9bw1l82s06h77xxrelzhur"
+],
+"1": [
+"8650"
+],
+"12": [
+"SBTP_1_246"
+],
+"112": [
+"SBTP_2_1000000087"
+],
+"36": [
+"c8h9bw1l82s06h77xxrelzhur"
+],
+"15": [
+"1"
+],
+"37": [
+"SportsRadar-sr:competitor:44"
+],
+"6": [
+"44"
+],
+"28": [
+"29925"
+],
+"8": [
+"3340"
+],
+"30": [
+"ba81865d-adc2-4d7f-8df0-01eb14304298"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "liverpool.png",
+"firstColor": "C8102E",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "553",
+"Vnm": "Giuseppe Meazza",
+"Vneut": 0,
+"Vcy": "Milano",
+"VImg": "san-siro---ac-milan-and-inter-milan.jpg"
+},
+"Eps": "NS",
+"Esid": 1,
+"Epr": 0,
+"Ecov": 0,
+"ErnInf": "7",
+"Et": 1,
+"Esd": 20270119200000,
+"LuUT": 20261212134739,
+"Eact": 0,
+"EO": 807256103,
+"EOX": 1880997927,
+"LuC": 0,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8
+}

@@ -1,0 +1,384 @@
+{
+"Eid": "1882820",
+"Pids": {
+"1": "6106318",
+"101": "1882820",
+"102": "1882820",
+"103": "1882820",
+"104": "1882820",
+"112": "SBTE_2_1028943246",
+"28": "1221211722",
+"33": "5b9qzpngqafnmsz619l3t73f8",
+"37": "2026-09-09-19-00-00-Napoli-Arsenal",
+"8": "1882820"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5b9qzpngqafnmsz619l3t73f8"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "Virgin Media Two",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "virgin-media.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT Sports 2",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX",
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "3c912e74-7222-4939-8d44-f7ce96c96164_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6aa1ae02e2314c2790586036",
+"storyUrl": "https://stories.dazn.com/en-ca/6aa1ae02e2314c2790586036.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "3ce89fcc-a585-4c8c-bfab-7a0e616a6961_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6aa1adf6854a2aa03b014d25",
+"storyUrl": "https://stories.canalplus.com/games/6aa1adf6854a2aa03b014d25.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "aa003715-3155-45ce-947d-dda0e5d5a1b9_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6aa1ae17cf1724ec177fbb5d",
+"storyUrl": "https://stories.pl.canalplus.com/games/6aa1ae17cf1724ec177fbb5d.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"allowedCountries": [
+"GG",
+"GI",
+"IM",
+"CH",
+"MX",
+"NZ",
+"AT",
+"TH",
+"AU",
+"LA",
+"VN",
+"PH",
+"TL",
+"GB",
+"JE",
+"ID",
+"IE",
+"LI",
+"KH",
+"US",
+"CA"
+]
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"AU",
+"ZA",
+"NG",
+"GB",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "0",
+"Tr2": "1",
+"Trh1": "0",
+"Trh2": "0",
+"Tr1OR": "0",
+"Tr2OR": "1",
+"T1": [
+{
+"Nm": "نادي نابولي",
+"NmEn": "Napoli",
+"ID": "3460",
+"Img": "enet/9875.png",
+"NewsTag": "/team/ssc-napoli-2021020913320920836-262/",
+"Abr": "NAP",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"gi0l1habji5hpgar77dl5jqe"
+],
+"1": [
+"9875"
+],
+"12": [
+"SBTP_1_1138"
+],
+"112": [
+"SBTP_2_1000000233"
+],
+"36": [
+"gi0l1habji5hpgar77dl5jqe"
+],
+"15": [
+"345"
+],
+"37": [
+"Opta-459"
+],
+"6": [
+"2714"
+],
+"28": [
+"27581"
+],
+"8": [
+"3460"
+],
+"30": [
+"64198bdc-e9cd-4a15-a313-1d97ede9b31f"
+]
+},
+"CoNm": "إيطاليا",
+"CoId": "ITA",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "12A0D7",
+"secondColor": "003C82",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "أرسنال",
+"NmEn": "Arsenal",
+"ID": "2773",
+"Img": "enet/9825.png",
+"NewsTag": "/team/arsenal-2021020913320920836-97/",
+"Abr": "ARS",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"4dsgumo7d4zupm2ugsvm4zm4d"
+],
+"1": [
+"9825"
+],
+"12": [
+"SBTP_1_248"
+],
+"112": [
+"SBTP_2_1000000085"
+],
+"36": [
+"4dsgumo7d4zupm2ugsvm4zm4d"
+],
+"15": [
+"4"
+],
+"37": [
+"SportsRadar-sr:competitor:42"
+],
+"6": [
+"42"
+],
+"28": [
+"23429"
+],
+"8": [
+"2773"
+],
+"30": [
+"40c7eb19-93d7-4c1a-a8b2-1cfc40bc2454"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "arsenal.png",
+"firstColor": "EF0107",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "595",
+"Vnm": "Diego Armando Maradona",
+"Vneut": 0,
+"Vsp": 44083,
+"Vcy": "Napoli",
+"VImg": "stadio-diego-armando-maradona---napoli.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "1",
+"Ewt": 2,
+"Et": 1,
+"Esd": 20260909190000,
+"LuUT": 20261120073151,
+"Edf": 20260909205443,
+"Eds": 20260909190148,
+"Eact": 0,
+"EO": 304071549,
+"EOX": 1377813373,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [],
+"2": [
+{
+"Min": 75,
+"Nm": 2,
+"Sc": [
+0,
+1
+],
+"Sor": 2967096355,
+"Incs": [
+{
+"Min": 75,
+"Nm": 2,
+"PosA": 3,
+"Aid": "31018",
+"ID": "31018",
+"Fn": "مارتن",
+"Ln": "مارتن أوديجارد",
+"Pnt": "martin-odegaard",
+"Pnum": 8,
+"Pn": "M. Ødegaard",
+"IT": 36,
+"Sc": [
+0,
+1
+],
+"Sor": 2967096355
+},
+{
+"Min": 75,
+"Nm": 2,
+"PosA": 5,
+"Aid": "15331",
+"ID": "15331",
+"Ln": "تزوليس، خريستوس",
+"Pnt": "christos-tzolis",
+"Pnum": 17,
+"Pn": "C. Tzolis",
+"IT": 63,
+"Sc": [
+0,
+1
+],
+"Sor": 2967096349
+}
+]
+}
+]
+}
+}

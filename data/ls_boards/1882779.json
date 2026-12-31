@@ -1,0 +1,394 @@
+{
+"Eid": "1882779",
+"Pids": {
+"1": "6106280",
+"101": "1882779",
+"102": "1882779",
+"103": "1882779",
+"104": "1882779",
+"112": "SBTE_2_1028943253",
+"28": "1221211723",
+"33": "5ahxi4l9k8fkbj3n2r6hgdmac",
+"37": "2026-09-09-19-00-00-SportingCP-Galatasaray",
+"8": "1882779"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5ahxi4l9k8fkbj3n2r6hgdmac"
+}
+],
+"112": [
+{
+"eventId": "TNT",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "TNT Sports Extra",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA",
+"US"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"GB",
+"MX"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "e7687107-a1ab-4684-95c2-32756f110325_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6aa1add79c1a69bf7a4d1061",
+"storyUrl": "https://stories.pl.canalplus.com/games/6aa1add79c1a69bf7a4d1061.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "d0b14ba7-10b7-4c30-a260-9b5fecfc9e34_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6aa1adc8a76baff0b4230a3e",
+"storyUrl": "https://stories.dazn.com/en-ca/6aa1adc8a76baff0b4230a3e.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "845c9db3-35c5-4d5f-bec1-e88fd770bcb4_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6aa1adc6d813df410d030e3a",
+"storyUrl": "https://stories.canalplus.com/games/6aa1adc6d813df410d030e3a.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"allowedCountries": [
+"GG",
+"DE",
+"GI",
+"IM",
+"CH",
+"MX",
+"NZ",
+"AU",
+"TH",
+"LA",
+"VN",
+"PH",
+"TL",
+"GB",
+"JE",
+"ID",
+"IE",
+"LI",
+"KH",
+"CA"
+]
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"GB",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "3",
+"Tr2": "1",
+"Trh1": "1",
+"Trh2": "1",
+"Tr1OR": "3",
+"Tr2OR": "1",
+"T1": [
+{
+"Nm": "سبورتنج لشبونة",
+"NmEn": "Sporting CP",
+"ID": "3442",
+"Img": "enet/9768.png",
+"NewsTag": "/team/sporting-cp-2021020913320920836-448/",
+"Abr": "SCP",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"7catg5lpivcmpf4xhggh6d8rk"
+],
+"1": [
+"9768"
+],
+"12": [
+"SBTP_1_230"
+],
+"112": [
+"SBTP_2_1000000206"
+],
+"36": [
+"7catg5lpivcmpf4xhggh6d8rk"
+],
+"15": [
+"659"
+],
+"37": [
+"Opta-255"
+],
+"6": [
+"3001"
+],
+"28": [
+"20765"
+],
+"8": [
+"3442"
+],
+"30": [
+"35286e6d-79dd-4982-a920-2ab5d7d3cd00"
+]
+},
+"CoNm": "البرتغال",
+"CoId": "PRT",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "FDFDFD",
+"secondColor": "008057",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "غلطة سراي",
+"NmEn": "Galatasaray",
+"ID": "189",
+"Img": "teambadge/galatasaray.png",
+"NewsTag": "/team/galatasaray-2022062716001253418-515/",
+"Abr": "GAL",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"esa748l653sss1wurz5ps3228"
+],
+"1": [
+"8637"
+],
+"12": [
+"SBTP_1_1646"
+],
+"112": [
+"SBTP_2_1000000053"
+],
+"36": [
+"esa748l653sss1wurz5ps3228"
+],
+"15": [
+"1643",
+"1429"
+],
+"37": [
+"Opta-208"
+],
+"6": [
+"3061"
+],
+"28": [
+"46568"
+],
+"8": [
+"189"
+],
+"30": [
+"539300f8-4819-4ab6-8b8e-c90d5631d7ef"
+]
+},
+"CoNm": "تركيا",
+"CoId": "TUR",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "FDB912",
+"secondColor": "A90432",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "882",
+"Vnm": "Estadio Jose Alvalade",
+"Vneut": 0,
+"Vsp": 44054,
+"Vcy": "Lisboa",
+"VImg": "estadio-jose-alvalade---sporting-cp.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "1",
+"Ewt": 1,
+"Et": 1,
+"Esd": 20260909190000,
+"LuUT": 20261021072547,
+"Edf": 20260909205747,
+"Eds": 20260909190141,
+"Eact": 0,
+"EO": 303809405,
+"EOX": 1377551229,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 5,
+"Nm": 2,
+"PosA": 2,
+"Aid": "21221",
+"ID": "21221",
+"Ln": "إيناسيو، جونكالو",
+"Pnt": "goncalo-inacio",
+"Pnum": 25,
+"Pn": "Gonçalo Inácio",
+"IT": 39,
+"Sc": [
+0,
+1
+],
+"Sor": 2967051277
+},
+{
+"Min": 27,
+"Nm": 1,
+"PosA": 3,
+"Aid": "21462",
+"ID": "21462",
+"Ln": "كاتامو، جيني",
+"Pnt": "geny-catamo",
+"Pnum": 10,
+"Pn": "Geny Catamo",
+"IT": 36,
+"Sc": [
+1,
+1
+],
+"Sor": 2967063951
+}
+],
+"2": [
+{
+"Min": 57,
+"Nm": 1,
+"PosA": 4,
+"Aid": "26759",
+"ID": "26759",
+"Ln": "سواريز، لويس",
+"Pnt": "luis-suarez",
+"Pnum": 97,
+"Pn": "L. Suárez",
+"IT": 37,
+"Sc": [
+2,
+1
+],
+"Sor": 2967087759
+},
+{
+"Min": 63,
+"Nm": 1,
+"PosA": 3,
+"Aid": "13913",
+"ID": "13913",
+"Ln": "رودريجو زالازار",
+"Pnt": "rodrigo-zalazar",
+"Pnum": 17,
+"Pn": "R. Zalazar",
+"IT": 36,
+"Sc": [
+3,
+1
+],
+"Sor": 2967090949
+}
+]
+}
+}

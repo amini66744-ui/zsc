@@ -1,0 +1,300 @@
+{
+"Eid": "1793701",
+"Pids": {
+"1": "5795599",
+"100": "1793701",
+"112": "SBTE_2_1028072702",
+"28": "1220716566",
+"29": "1793701",
+"33": "5np4xblfzp79c0j9btw7jpes4",
+"36": "5np4xblfzp79c0j9btw7jpes4",
+"37": "2027-01-03-14-00-00-Chelsea-NewcastleUnited",
+"8": "1793701"
+},
+"Sids": {
+"1": "937599",
+"112": "SBTC3_40253",
+"28": "1220715893",
+"30": "855adaf5-49f3-4887-b304-dfb8be78fdbb",
+"33": "6qer7wlpw2n77kwgbp7t06bys",
+"36": "2kwbbcootiqqgmrzs6o5inle5",
+"37": "50255",
+"8": "25545"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "6pdwluctev9iebv00r4qqukno/2kwbbcootiqqgmrzs6o5inle5/5np4xblfzp79c0j9btw7jpes4"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now-take-2.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"US",
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "Sky Sports Main Event",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "skysports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "Sky Sports Premier League",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "skysports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+}
+],
+"37": [
+{
+"type": "Top Plays",
+"thumbnail": "98750806-8667-4da4-9fe1-a6fd3d4896ab_0.jpg",
+"allowedCountries": [
+"CA"
+],
+"entryId": "6b33e8839366e76c43d74e1f",
+"storyUrl": "https://stories.fubo.tv/games/6b33e8839366e76c43d74e1f.html",
+"creationTimePeriod": "PRE-GAME"
+}
+],
+"29": [
+{
+"streamhls": "https://livesportradio.com/global/reeng5/playlist.m3u8",
+"deniedCountries": [],
+"ageRestricted": "false",
+"beforeStartTime": 5,
+"afterEndTime": 15
+}
+]
+},
+"T1": [
+{
+"Nm": "تشيلسي",
+"NmEn": "Chelsea",
+"ID": "2881",
+"Img": "teambadge/chelsea.png",
+"NewsTag": "/team/chelsea-2021020913320920836-82/",
+"Abr": "CHE",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"9q0arba2kbnywth8bkxlhgmdr"
+],
+"1": [
+"8455"
+],
+"12": [
+"SBTP_1_231"
+],
+"112": [
+"SBTP_2_1000000080"
+],
+"36": [
+"9q0arba2kbnywth8bkxlhgmdr"
+],
+"15": [
+"8"
+],
+"37": [
+"Opta-8"
+],
+"6": [
+"38"
+],
+"28": [
+"44631"
+],
+"8": [
+"2881"
+],
+"30": [
+"3291ef6c-ae1d-4c5d-97d6-5ce76aeef9c8"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "chelsea.png",
+"firstColor": "034694",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "نيوكاسل يونايتد",
+"NmEn": "Newcastle United",
+"ID": "2986",
+"Img": "teambadge/newcastle-united-2026.png",
+"NewsTag": "/team/newcastle-united-2021020913320920836-103/",
+"Abr": "NEW",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"7vn2i2kd35zuetw6b38gw9jsz"
+],
+"1": [
+"10261"
+],
+"12": [
+"SBTP_1_238"
+],
+"112": [
+"SBTP_2_1000000044"
+],
+"36": [
+"7vn2i2kd35zuetw6b38gw9jsz"
+],
+"15": [
+"14"
+],
+"37": [
+"SportsRadar-sr:competitor:39"
+],
+"6": [
+"39"
+],
+"28": [
+"20348"
+],
+"8": [
+"2986"
+],
+"30": [
+"e2c82093-bee4-4e0a-bd27-082e022e749c"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "newcastle.png",
+"firstColor": "241F20",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "253",
+"Vnm": "Stamford Bridge",
+"Vneut": 0,
+"Vcy": "London",
+"VImg": "stamford-bridge---chelsea.jpg"
+},
+"Eps": "NS",
+"Esid": 1,
+"Epr": 0,
+"Ecov": 0,
+"ErnInf": "19",
+"Et": 1,
+"Esd": 20270103140000,
+"LuUT": 20261230084148,
+"Eact": 1,
+"EO": 807256103,
+"EOX": 1880997927,
+"LuC": 0,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "25545",
+"Snm": "الدوري الإنجليزي الممتاز",
+"Scd": "premier-league",
+"badgeUrl": "premier-league-2024.png",
+"firstColor": "3F1152",
+"Cid": "34",
+"Cnm": "إنجلترا",
+"CnmT": "anjltra",
+"Csnm": "England",
+"Ccd": "england",
+"CompId": "65",
+"CompN": "الدوري الإنجليزي الممتاز",
+"CompD": "إنجلترا",
+"CompUrlName": "premier-league",
+"CompST": "إنجلترا",
+"Scu": 0,
+"Sds": "Premier League",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "ENG",
+"Sdn": "Premier League"
+},
+"Pid": 8,
+"Games": {
+"p6": [
+{
+"id": "681334bd5a041059deb5b7ae",
+"status": "ACTIVE",
+"closeTime": 1798902000000,
+"allowedCountries": [
+"NG"
+]
+}
+],
+"ls6": [
+{
+"id": "679a5dc64c58a24929681a30",
+"status": "ACTIVE",
+"closeTime": 1798902000000,
+"allowedCountries": [
+"GB",
+"IE"
+]
+}
+]
+}
+}

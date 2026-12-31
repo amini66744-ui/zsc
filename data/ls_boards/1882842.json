@@ -1,0 +1,484 @@
+{
+"Eid": "1882842",
+"Pids": {
+"33": "5f7mt3uxoda8ojo8jgngfuexg",
+"1": "6106338",
+"101": "1882842",
+"112": "SBTE_2_1029098158",
+"102": "1882842",
+"103": "1882842",
+"37": "2026-10-13-19-00-00-Galatasaray-Barcelona",
+"104": "1882842",
+"28": "1221211712",
+"8": "1882842"
+},
+"Sids": {
+"33": "9boesu2yacr196bmv73jpkzkk",
+"1": "943230",
+"112": "SBTC3_40685",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5f7mt3uxoda8ojo8jgngfuexg"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "TNT Sports 2",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"GB",
+"MX"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "b28bfdb2-1cdf-49eb-af80-580f1923cad5_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6ace80d2631075ca82e5015f",
+"storyUrl": "https://stories.dazn.com/en-ca/6ace80d2631075ca82e5015f.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "52d146ff-8b90-466c-8c06-e26913ee836c_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6ace81019831b10f0942eec4",
+"storyUrl": "https://stories.pl.canalplus.com/games/6ace81019831b10f0942eec4.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "b9834682-1043-4067-8a4d-be858cca60fc_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6ace80fe10722b363156433c",
+"storyUrl": "https://stories.canalplus.com/games/6ace80fe10722b363156433c.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"deniedCountries": []
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"AU",
+"ZA",
+"NG",
+"MX",
+"GB",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "1",
+"Tr2": "4",
+"Trh1": "1",
+"Trh2": "1",
+"Tr1OR": "1",
+"Tr2OR": "4",
+"T1": [
+{
+"Nm": "غلطة سراي",
+"NmEn": "Galatasaray",
+"ID": "189",
+"Img": "teambadge/galatasaray.png",
+"NewsTag": "/team/galatasaray-2022062716001253418-515/",
+"Abr": "GAL",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"esa748l653sss1wurz5ps3228"
+],
+"1": [
+"8637"
+],
+"12": [
+"SBTP_1_1646"
+],
+"112": [
+"SBTP_2_1000000053"
+],
+"36": [
+"esa748l653sss1wurz5ps3228"
+],
+"15": [
+"1643",
+"1429"
+],
+"37": [
+"Opta-208"
+],
+"6": [
+"3061"
+],
+"28": [
+"46568"
+],
+"8": [
+"189"
+],
+"30": [
+"539300f8-4819-4ab6-8b8e-c90d5631d7ef"
+]
+},
+"CoNm": "تركيا",
+"CoId": "TUR",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "FDB912",
+"secondColor": "A90432",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "برشلونة",
+"NmEn": "Barcelona",
+"ID": "2911",
+"Img": "enet/8634.png",
+"NewsTag": "/team/barcelona-2021020913320920836-205/",
+"Abr": "FCB",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"agh9ifb2mw3ivjusgedj7c3fe"
+],
+"1": [
+"8634"
+],
+"12": [
+"SBTP_1_286"
+],
+"112": [
+"SBTP_2_1000000160"
+],
+"36": [
+"agh9ifb2mw3ivjusgedj7c3fe"
+],
+"15": [
+"264"
+],
+"37": [
+"Statscore-136928"
+],
+"6": [
+"2817"
+],
+"28": [
+"5059232"
+],
+"8": [
+"2911"
+],
+"30": [
+"22d6e365-b7c7-4ccc-8615-846940348550"
+]
+},
+"CoNm": "إسبانيا",
+"CoId": "ESP",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "barcelona.png",
+"firstColor": "004D98",
+"secondColor": "A50044",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "687",
+"Vnm": "Rams Park",
+"Vneut": 0,
+"Vsp": 49623,
+"Vcy": "İstanbul",
+"VImg": "rams-park---galatasaray.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "2",
+"Ewt": 2,
+"Et": 1,
+"Esd": 20261013190000,
+"LuUT": 20261121073151,
+"Edf": 20261013205346,
+"Eds": 20261013190128,
+"Eact": 0,
+"EO": 304071549,
+"EOX": 1377813373,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 28,
+"Nm": 1,
+"Sc": [
+1,
+0
+],
+"Sor": 2981396637,
+"Incs": [
+{
+"Min": 28,
+"Nm": 1,
+"ID": "6pgpcjq7gy99afeki11x9hs7o",
+"Pnum": 83,
+"Pn": "A. Batrakov",
+"IT": 36,
+"Sc": [
+1,
+0
+],
+"Sor": 2981396637
+},
+{
+"Min": 28,
+"Nm": 1,
+"PosA": 3,
+"Aid": "9554",
+"ID": "9554",
+"Ln": "رافائيل لياو",
+"Pnt": "rafael-leao",
+"Pnum": 27,
+"Pn": "Rafael Leão",
+"IT": 63,
+"Sc": [
+1,
+0
+],
+"Sor": 2981396629
+}
+]
+},
+{
+"Min": 43,
+"Nm": 2,
+"PosA": 2,
+"Aid": "3241",
+"ID": "3241",
+"Fn": "جواو",
+"Ln": "كانسيلو",
+"Pnt": "joao-cancelo",
+"Pnum": 2,
+"Pn": "João Cancelo",
+"IT": 36,
+"Sc": [
+1,
+1
+],
+"Sor": 2981413819
+}
+],
+"2": [
+{
+"Min": 50,
+"Nm": 2,
+"Sc": [
+1,
+2
+],
+"Sor": 2981440073,
+"Incs": [
+{
+"Min": 50,
+"Nm": 2,
+"PosA": 3,
+"Aid": "73699",
+"ID": "73699",
+"Ln": "مارين، فيرمين لوبيز",
+"Pnt": "fermin-lopez",
+"Pnum": 7,
+"Pn": "Fermín López",
+"IT": 36,
+"Sc": [
+1,
+2
+],
+"Sor": 2981440073
+},
+{
+"Min": 50,
+"Nm": 2,
+"PosA": 4,
+"Aid": "66212",
+"ID": "66212",
+"Ln": "يامال، لامين",
+"Pnt": "lamine-yamal",
+"Pnum": 10,
+"Pn": "Lamine Yamal",
+"IT": 63,
+"Sc": [
+1,
+2
+],
+"Sor": 2981440063
+}
+]
+},
+{
+"Min": 53,
+"Nm": 2,
+"Sc": [
+1,
+3
+],
+"Sor": 2981443257,
+"Incs": [
+{
+"Min": 53,
+"Nm": 2,
+"PosA": 4,
+"Aid": "33655",
+"ID": "33655",
+"Ln": "أنتوني جوردون",
+"Pnt": "anthony-gordon",
+"Pnum": 17,
+"Pn": "A. Gordon",
+"IT": 36,
+"Sc": [
+1,
+3
+],
+"Sor": 2981443257
+},
+{
+"Min": 53,
+"Nm": 2,
+"PosA": 4,
+"Aid": "66212",
+"ID": "66212",
+"Ln": "يامال، لامين",
+"Pnt": "lamine-yamal",
+"Pnum": 10,
+"Pn": "Lamine Yamal",
+"IT": 63,
+"Sc": [
+1,
+3
+],
+"Sor": 2981443251
+}
+]
+},
+{
+"Min": 65,
+"Nm": 2,
+"PosA": 5,
+"Aid": "6481",
+"ID": "6481",
+"Ln": "أديمي، كريم",
+"Pnt": "karim-adeyemi",
+"Pnum": 14,
+"Pn": "K. Adeyemi",
+"IT": 36,
+"Sc": [
+1,
+4
+],
+"Sor": 2981455017
+}
+]
+}
+}

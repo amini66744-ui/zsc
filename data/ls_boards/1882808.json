@@ -1,0 +1,434 @@
+{
+"Eid": "1882808",
+"Pids": {
+"1": "6106306",
+"101": "1882808",
+"102": "1882808",
+"103": "1882808",
+"104": "1882808",
+"112": "SBTE_2_1028943215",
+"28": "1221211668",
+"33": "5s1xf423m1m2i68gm8sgbm9sk",
+"37": "2026-11-03-20-00-00-Feyenoord-Internazionale",
+"8": "1882808"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5s1xf423m1m2i68gm8sgbm9sk"
+}
+],
+"112": [
+{
+"eventId": "TNT Sports Extra",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"GB",
+"MX"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US",
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "abe96862-ab83-464b-981f-fcc6f4e40039_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6aea3e90eb03c138763a13a0",
+"storyUrl": "https://stories.dazn.com/en-ca/6aea3e90eb03c138763a13a0.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "16054b77-81c3-45ab-8365-a7048d4e1e43_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6aea3ea0fb77fd292ccea205",
+"storyUrl": "https://stories.canalplus.com/games/6aea3ea0fb77fd292ccea205.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "423f2919-7b64-4618-9992-853b16511803_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6aea3ec8860492ca3269aa5a",
+"storyUrl": "https://stories.pl.canalplus.com/games/6aea3ec8860492ca3269aa5a.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"allowedCountries": [
+"DE",
+"HK",
+"BN",
+"NZ",
+"SG",
+"GB",
+"ID",
+"IE",
+"KH",
+"US",
+"CA",
+"GG",
+"GI",
+"IM",
+"CH",
+"MX",
+"IT",
+"MY",
+"AU",
+"TH",
+"LA",
+"VN",
+"PH",
+"TL",
+"JE",
+"LI",
+"NL"
+]
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"GB",
+"MX",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "0",
+"Tr2": "3",
+"Trh1": "0",
+"Trh2": "2",
+"Tr1OR": "0",
+"Tr2OR": "3",
+"T1": [
+{
+"Nm": "فيينورد روتيردام",
+"NmEn": "Feyenoord",
+"ID": "449",
+"Img": "teambadge/feyenoord-2024.png",
+"NewsTag": "/team/feyenoord-2021020913320920836-406/",
+"Abr": "FEY",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"20vymiy7bo8wkyxai3ew494fz"
+],
+"1": [
+"10235"
+],
+"12": [
+"SBTP_1_2201"
+],
+"112": [
+"SBTP_2_1000000181"
+],
+"36": [
+"20vymiy7bo8wkyxai3ew494fz"
+],
+"15": [
+"612"
+],
+"37": [
+"Opta-198"
+],
+"6": [
+"2959"
+],
+"28": [
+"7961"
+],
+"8": [
+"449"
+],
+"30": [
+"cd5cea29-859c-4987-a3a0-0896ef47a41c"
+]
+},
+"CoNm": "هولندا",
+"CoId": "NLD",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "FDFDFD",
+"secondColor": "e2001a",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "إنتر ميلان",
+"NmEn": "Inter",
+"ID": "3415",
+"Img": "enet/8636.png",
+"NewsTag": "/team/inter-2021020913320920836-247/",
+"Abr": "INT",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"3vo5mpj7catp66nrwwqiuhuup"
+],
+"1": [
+"8636"
+],
+"12": [
+"SBTP_1_51252"
+],
+"112": [
+"SBTP_2_1000000101"
+],
+"36": [
+"3vo5mpj7catp66nrwwqiuhuup"
+],
+"15": [
+"340"
+],
+"37": [
+"Opta-127"
+],
+"6": [
+"2697"
+],
+"28": [
+"5059141"
+],
+"8": [
+"3415"
+],
+"30": [
+"ba85cfac-6cc1-4f70-91c2-42945159f7d0"
+]
+},
+"CoNm": "إيطاليا",
+"CoId": "ITA",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "inter.png",
+"firstColor": "010E80",
+"secondColor": "000000",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "478",
+"Vnm": "de Kuip",
+"Vneut": 0,
+"Vsp": 43649,
+"Vcy": "Rotterdam",
+"VImg": "de-kuip---feyenoord.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "4",
+"Ewt": 2,
+"Et": 1,
+"Esd": 20261103200000,
+"LuUT": 20261205084158,
+"Edf": 20261103215459,
+"Eds": 20261103200225,
+"Eact": 0,
+"EO": 304071549,
+"EOX": 1377813373,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 8,
+"Nm": 2,
+"Sc": [
+0,
+1
+],
+"Sor": 2992874599,
+"Incs": [
+{
+"Min": 8,
+"Nm": 2,
+"PosA": 2,
+"Aid": "1217",
+"ID": "1217",
+"Ln": "يان بيسيك",
+"Pnt": "yann-bisseck",
+"Pnum": 31,
+"Pn": "Y. Bisseck",
+"IT": 36,
+"Sc": [
+0,
+1
+],
+"Sor": 2992874599
+},
+{
+"Min": 8,
+"Nm": 2,
+"PosA": 3,
+"Aid": "1618",
+"ID": "1618",
+"Ln": "جاد سبينس",
+"Pnt": "djed-spence",
+"Pnum": 99,
+"Pn": "D. Spence",
+"IT": 63,
+"Sc": [
+0,
+1
+],
+"Sor": 2992874593
+}
+]
+},
+{
+"Min": 34,
+"Nm": 2,
+"PosA": 4,
+"Aid": "9525",
+"ID": "9525",
+"Ln": "إسبوزيتو، فرانشيسكو بيو",
+"Pnt": "francesco-pio-esposito",
+"Pnum": 94,
+"Pn": "F. Esposito",
+"IT": 36,
+"Sc": [
+0,
+2
+],
+"Sor": 2992903035
+}
+],
+"2": [
+{
+"Min": 54,
+"Nm": 2,
+"Sc": [
+0,
+3
+],
+"Sor": 2992934475,
+"Incs": [
+{
+"Min": 54,
+"Nm": 2,
+"PosA": 3,
+"Aid": "16571",
+"ID": "16571",
+"Ln": "پيوتر زيلينسكي",
+"Pnt": "piotr-zielinski",
+"Pnum": 7,
+"Pn": "P. Zieliński",
+"IT": 36,
+"Sc": [
+0,
+3
+],
+"Sor": 2992934475
+},
+{
+"Min": 54,
+"Nm": 2,
+"PosA": 3,
+"Aid": "16021",
+"ID": "16021",
+"Ln": "نيكولو باريلا",
+"Pnt": "nicolo-barella",
+"Pnum": 23,
+"Pn": "N. Barella",
+"IT": 63,
+"Sc": [
+0,
+3
+],
+"Sor": 2992935677
+}
+]
+}
+]
+}
+}

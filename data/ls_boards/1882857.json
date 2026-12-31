@@ -1,0 +1,501 @@
+{
+"Eid": "1882857",
+"Pids": {
+"1": "6106400",
+"101": "1882857",
+"102": "1882857",
+"103": "1882857",
+"104": "1882857",
+"112": "SBTE_2_1028943250",
+"28": "1221211725",
+"33": "59py1zk3ux0bes88k6ocob85w",
+"37": "2026-09-09-16-45-00-VfBStuttgart-Viking",
+"8": "1882857"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/59py1zk3ux0bes88k6ocob85w"
+}
+],
+"112": [
+{
+"eventId": "TNT",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "TNT Sports Extra",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA",
+"US"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"GB",
+"MX"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "a6ac8de0-a4cc-4905-8248-24595e75f9bd_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6aa18e35b728ff81aaa9491d",
+"storyUrl": "https://stories.dazn.com/en-ca/6aa18e35b728ff81aaa9491d.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "e2bbe622-d03f-41ea-87a1-64b5c73d00ce_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6aa18e2f1812048ac943585e",
+"storyUrl": "https://stories.canalplus.com/games/6aa18e2f1812048ac943585e.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "cad524cb-c6b1-4932-af26-e6ee109f39c8_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6aa18e505a3f7a6baa82b15e",
+"storyUrl": "https://stories.pl.canalplus.com/games/6aa18e505a3f7a6baa82b15e.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"allowedCountries": [
+"GG",
+"DE",
+"GI",
+"IM",
+"CH",
+"MX",
+"NZ",
+"AU",
+"TH",
+"LA",
+"PH",
+"TL",
+"GB",
+"JE",
+"ID",
+"IE",
+"LI",
+"KH",
+"CA"
+]
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"DE",
+"GB",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "3",
+"Tr2": "1",
+"Trh1": "3",
+"Trh2": "1",
+"Tr1OR": "3",
+"Tr2OR": "1",
+"T1": [
+{
+"Nm": "شتوتجارت",
+"NmEn": "VfB Stuttgart",
+"ID": "4378",
+"Img": "enet/10269.png",
+"NewsTag": "/team/vfb-stuttgart-2021020913320920836-237/",
+"Abr": "STU",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"3dwlvz6cl4lcavvrg0y2dycrt"
+],
+"1": [
+"10269"
+],
+"12": [
+"SBTP_1_1538"
+],
+"112": [
+"SBTP_2_1000000107"
+],
+"36": [
+"3dwlvz6cl4lcavvrg0y2dycrt"
+],
+"37": [
+"Statscore-136370"
+],
+"6": [
+"2677"
+],
+"28": [
+"56131"
+],
+"8": [
+"4378"
+],
+"30": [
+"c7f5b839-6429-42c1-b4a6-f5b677dc791b"
+]
+},
+"CoNm": "ألمانيا",
+"CoId": "DEU",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "E32219",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "الفايكنج FK",
+"NmEn": "Viking",
+"ID": "7351",
+"Img": "enet/8478.png",
+"Abr": "VIK",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"bsykw9d70ffqe9atosc92n1e9"
+],
+"1": [
+"8478"
+],
+"12": [
+"SBTP_1_3095"
+],
+"112": [
+"SBTP_2_1000000136"
+],
+"36": [
+"bsykw9d70ffqe9atosc92n1e9"
+],
+"37": [
+"Opta-bsykw9d70ffqe9atosc92n1e9"
+],
+"6": [
+"1164"
+],
+"28": [
+"28492"
+],
+"8": [
+"7351"
+],
+"30": [
+"9539cfaf-aaec-49b6-b894-2d89b60ab20f"
+]
+},
+"CoNm": "النرويج",
+"CoId": "NOR",
+"HasVideo": true,
+"TO": 11,
+"firstColor": "080042",
+"secondColor": "ffffff",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "549",
+"Vnm": "MHPArena",
+"Vneut": 0,
+"Vsp": 57500,
+"Vcy": "Stuttgart",
+"VImg": "mhp-arena---stuttgart.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "1",
+"Ewt": 1,
+"Et": 1,
+"Esd": 20260909164500,
+"LuUT": 20261121073143,
+"Edf": 20260909183746,
+"Eds": 20260909164656,
+"Eact": 0,
+"EO": 303809405,
+"EOX": 1377551229,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 20,
+"Nm": 1,
+"Sc": [
+1,
+0
+],
+"Sor": 2967008465,
+"Incs": [
+{
+"Min": 20,
+"Nm": 1,
+"PosA": 4,
+"Aid": "14060",
+"ID": "14060",
+"Fn": "إرمين",
+"Ln": "ديميروفيتش",
+"Pnt": "ermedin-demirovic",
+"Pnum": 9,
+"Pn": "E. Demirović",
+"IT": 36,
+"Sc": [
+1,
+0
+],
+"Sor": 2967008465
+},
+{
+"Min": 20,
+"Nm": 1,
+"PosA": 3,
+"Aid": "14741",
+"ID": "14741",
+"Fn": "أنجيلو",
+"Ln": "ستيلر",
+"Pnt": "angelo-stiller",
+"Pnum": 6,
+"Pn": "A. Stiller",
+"IT": 63,
+"Sc": [
+1,
+0
+],
+"Sor": 2967008463
+}
+]
+},
+{
+"Min": 22,
+"Nm": 2,
+"Sc": [
+1,
+1
+],
+"Sor": 2967009283,
+"Incs": [
+{
+"Min": 22,
+"Nm": 2,
+"PosA": 4,
+"Aid": "612",
+"ID": "612",
+"Ln": "زلاتكو تريبيتش",
+"Pnt": "zlatko-tripic",
+"Pnum": 10,
+"Pn": "Z. Tripić",
+"IT": 36,
+"Sc": [
+1,
+1
+],
+"Sor": 2967009283
+},
+{
+"Min": 22,
+"Nm": 2,
+"PosA": 4,
+"Aid": "639",
+"ID": "639",
+"Ln": "هنريك بجوردال",
+"Pnt": "henrik-bjordal",
+"Pnum": 16,
+"Pn": "H. Bjørdal",
+"IT": 63,
+"Sc": [
+1,
+1
+],
+"Sor": 2967009281
+}
+]
+},
+{
+"Min": 26,
+"Nm": 1,
+"Sc": [
+2,
+1
+],
+"Sor": 2967010851,
+"Incs": [
+{
+"Min": 26,
+"Nm": 1,
+"PosA": 4,
+"Aid": "14060",
+"ID": "14060",
+"Fn": "إرمين",
+"Ln": "ديميروفيتش",
+"Pnt": "ermedin-demirovic",
+"Pnum": 9,
+"Pn": "E. Demirović",
+"IT": 36,
+"Sc": [
+2,
+1
+],
+"Sor": 2967010851
+},
+{
+"Min": 26,
+"Nm": 1,
+"PosA": 3,
+"Aid": "34076",
+"ID": "34076",
+"Ln": "أون ديف ، دينيز",
+"Pnt": "deniz-undav",
+"Pnum": 26,
+"Pn": "D. Undav",
+"IT": 63,
+"Sc": [
+2,
+1
+],
+"Sor": 2967010847
+}
+]
+},
+{
+"Min": 32,
+"Nm": 1,
+"Sc": [
+3,
+1
+],
+"Sor": 2967013373,
+"Incs": [
+{
+"Min": 32,
+"Nm": 1,
+"PosA": 4,
+"Aid": "14060",
+"ID": "14060",
+"Fn": "إرمين",
+"Ln": "ديميروفيتش",
+"Pnt": "ermedin-demirovic",
+"Pnum": 9,
+"Pn": "E. Demirović",
+"IT": 36,
+"Sc": [
+3,
+1
+],
+"Sor": 2967013373
+},
+{
+"Min": 32,
+"Nm": 1,
+"PosA": 3,
+"Aid": "34076",
+"ID": "34076",
+"Ln": "أون ديف ، دينيز",
+"Pnt": "deniz-undav",
+"Pnum": 26,
+"Pn": "D. Undav",
+"IT": 63,
+"Sc": [
+3,
+1
+],
+"Sor": 2967013367
+}
+]
+}
+],
+"2": []
+}
+}

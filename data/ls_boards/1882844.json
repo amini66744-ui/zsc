@@ -1,0 +1,186 @@
+{
+"Eid": "1882844",
+"Pids": {
+"33": "6ekt30g92mgqvar4ve843fwno",
+"1": "6106390",
+"28": "1221211754",
+"29": "1882844",
+"8": "1882844"
+},
+"Sids": {
+"33": "9boesu2yacr196bmv73jpkzkk",
+"1": "943230",
+"112": "SBTC3_40685",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/6ekt30g92mgqvar4ve843fwno"
+}
+],
+"29": [
+{
+"streamhls": "https://livesportradio.com/global/reeng20/playlist.m3u8",
+"deniedCountries": [],
+"ageRestricted": "false",
+"beforeStartTime": 5,
+"afterEndTime": 15
+}
+]
+},
+"T1": [
+{
+"Nm": "سلافيا براغ",
+"NmEn": "Slavia Prague",
+"ID": "6145",
+"Img": "enet/7787.png",
+"NewsTag": "/team/slavia-prague-2021020913320920836-832/",
+"Abr": "SLA",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"8kpapuorr6hf0vosnovbreqqd"
+],
+"1": [
+"7787"
+],
+"12": [
+"SBTP_1_3025"
+],
+"112": [
+"SBTP_2_1000044499"
+],
+"36": [
+"8kpapuorr6hf0vosnovbreqqd"
+],
+"37": [
+"Opta-273"
+],
+"6": [
+"2216"
+],
+"28": [
+"7047257"
+],
+"8": [
+"6145"
+],
+"30": [
+"11f1e3d2-866a-4ccd-9681-5158911efe35"
+]
+},
+"CoNm": "تشيك",
+"CoId": "CZE",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "ffffff",
+"secondColor": "f72c30",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "أستون فيلا",
+"NmEn": "Aston Villa",
+"ID": "3863",
+"Img": "teambadge/aston-villa-2024.png",
+"NewsTag": "/team/aston-villa-2021020913320920836-101/",
+"Abr": "AVL",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"b496gs285it6bheuikox6z9mj"
+],
+"1": [
+"10252"
+],
+"12": [
+"SBTP_1_232"
+],
+"112": [
+"SBTP_2_1000000045"
+],
+"36": [
+"b496gs285it6bheuikox6z9mj"
+],
+"15": [
+"5"
+],
+"37": [
+"Opta-7"
+],
+"6": [
+"40"
+],
+"28": [
+"11204"
+],
+"8": [
+"3863"
+],
+"30": [
+"361d0906-8f0d-4955-865e-7b10b720f1a9"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "aston-villa.png",
+"firstColor": "670E36",
+"secondColor": "95BFE5",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "1383",
+"Vnm": "Fortuna Arena",
+"Vneut": 0,
+"Vcy": "Praha"
+},
+"Eps": "NS",
+"Esid": 1,
+"Epr": 0,
+"Ecov": 0,
+"ErnInf": "8",
+"Et": 1,
+"Esd": 20270127200000,
+"LuUT": 20261206084148,
+"Eact": 0,
+"EO": 807256103,
+"EOX": 1880997927,
+"LuC": 0,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8
+}

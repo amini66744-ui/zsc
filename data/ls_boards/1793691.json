@@ -1,0 +1,263 @@
+{
+"Eid": "1793691",
+"Pids": {
+"1": "5795598",
+"112": "SBTE_2_1028072695",
+"28": "1220716567",
+"29": "1793691",
+"33": "5ncutcyqm37dim21ztr2n5qtw",
+"36": "5ncutcyqm37dim21ztr2n5qtw",
+"37": "2027-01-02-12-30-00-Brighton-ManchesterUnited",
+"8": "1793691"
+},
+"Sids": {
+"1": "937599",
+"112": "SBTC3_40253",
+"28": "1220715893",
+"30": "855adaf5-49f3-4887-b304-dfb8be78fdbb",
+"33": "6qer7wlpw2n77kwgbp7t06bys",
+"36": "2kwbbcootiqqgmrzs6o5inle5",
+"37": "50255",
+"8": "25545"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "6pdwluctev9iebv00r4qqukno/2kwbbcootiqqgmrzs6o5inle5/5ncutcyqm37dim21ztr2n5qtw"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now-take-2.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT Sports 1",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"US",
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "FOX+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+}
+],
+"37": [
+{
+"type": "Top Plays",
+"thumbnail": "1058cd7d-196c-4b14-bc7a-9e8dc9d7bd06_0.jpg",
+"allowedCountries": [
+"CA"
+],
+"entryId": "6b3297d4cb4afb656b69693c",
+"storyUrl": "https://stories.fubo.tv/games/6b3297d4cb4afb656b69693c.html",
+"creationTimePeriod": "PRE-GAME"
+}
+],
+"29": [
+{
+"streamhls": "https://livesportradio.com/global/reeng5/playlist.m3u8",
+"deniedCountries": [],
+"ageRestricted": "false",
+"beforeStartTime": 5,
+"afterEndTime": 15
+}
+]
+},
+"T1": [
+{
+"Nm": "برايتون أند هوف ألبيون",
+"NmEn": "Brighton",
+"ID": "2918",
+"Img": "enet/10204.png",
+"NewsTag": "/team/brighton-2021020913320920836-134/",
+"Abr": "BHA",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"e5p0ehyguld7egzhiedpdnc3w"
+],
+"1": [
+"10204"
+],
+"12": [
+"SBTP_1_372"
+],
+"112": [
+"SBTP_2_1000074063"
+],
+"36": [
+"e5p0ehyguld7egzhiedpdnc3w"
+],
+"15": [
+"6"
+],
+"37": [
+"SportsRadar-sr:competitor:30"
+],
+"6": [
+"30"
+],
+"28": [
+"62974"
+],
+"8": [
+"2918"
+],
+"30": [
+"de96cb6f-f3d9-4b4f-b190-d912a7693963"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "brighton.png",
+"firstColor": "0057B8",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "مانشستر يونايتيد",
+"NmEn": "Manchester United",
+"ID": "2810",
+"Img": "enet/10260.png",
+"NewsTag": "/team/manchester-united-2021020913320920836-102/",
+"Abr": "MUN",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"6eqit8ye8aomdsrrq0hk3v7gh"
+],
+"1": [
+"10260"
+],
+"12": [
+"SBTP_1_235"
+],
+"112": [
+"SBTP_2_1000000086"
+],
+"36": [
+"6eqit8ye8aomdsrrq0hk3v7gh"
+],
+"37": [
+"SportsRadar-sr:competitor:35"
+],
+"6": [
+"35"
+],
+"28": [
+"7007315"
+],
+"8": [
+"2810"
+],
+"30": [
+"5dcf6d44-7510-49f4-8791-fe2c527579ad"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "manchester-united.png",
+"firstColor": "DA291C",
+"secondColor": "000000",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "514",
+"Vnm": "The American Express Community Stadium",
+"Vneut": 0,
+"Vcy": "Falmer, East Sussex",
+"VImg": "the-amex---brighton.jpg"
+},
+"Eps": "NS",
+"Esid": 1,
+"Epr": 0,
+"Ecov": 0,
+"ErnInf": "19",
+"Et": 1,
+"Esd": 20270102123000,
+"LuUT": 20261230084200,
+"Eact": 1,
+"EO": 807256103,
+"EOX": 1880997927,
+"LuC": 0,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "25545",
+"Snm": "الدوري الإنجليزي الممتاز",
+"Scd": "premier-league",
+"badgeUrl": "premier-league-2024.png",
+"firstColor": "3F1152",
+"Cid": "34",
+"Cnm": "إنجلترا",
+"CnmT": "anjltra",
+"Csnm": "England",
+"Ccd": "england",
+"CompId": "65",
+"CompN": "الدوري الإنجليزي الممتاز",
+"CompD": "إنجلترا",
+"CompUrlName": "premier-league",
+"CompST": "إنجلترا",
+"Scu": 0,
+"Sds": "Premier League",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "ENG",
+"Sdn": "Premier League"
+},
+"Pid": 8
+}

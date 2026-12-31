@@ -1,0 +1,381 @@
+{
+"Eid": "1882833",
+"Pids": {
+"33": "5cf6k10jlevcckyfaw9h9nehg",
+"1": "6106331",
+"101": "1882833",
+"112": "SBTE_2_1028943248",
+"102": "1882833",
+"103": "1882833",
+"104": "1882833",
+"28": "1221211720",
+"8": "1882833"
+},
+"Sids": {
+"33": "9boesu2yacr196bmv73jpkzkk",
+"1": "943230",
+"112": "SBTC3_40685",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5cf6k10jlevcckyfaw9h9nehg"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "Virgin Media Two",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "virgin-media.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "TNT Sports 2",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA",
+"US"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX",
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US"
+]
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"deniedCountries": []
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"ZA",
+"NG",
+"GB",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "1",
+"Tr2": "1",
+"Trh1": "0",
+"Trh2": "1",
+"Tr1OR": "1",
+"Tr2OR": "1",
+"T1": [
+{
+"Nm": "فينيرباخه",
+"NmEn": "Fenerbahçe",
+"ID": "4452",
+"Img": "teambadge/fenerbahce-120-years.png",
+"NewsTag": "/team/fenerbahce-2021020913320920836-516/",
+"Abr": "FEN",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"8lroq0cbhdxj8124qtxwrhvmm"
+],
+"1": [
+"8695"
+],
+"12": [
+"SBTP_1_336"
+],
+"112": [
+"SBTP_2_1000000205"
+],
+"36": [
+"8lroq0cbhdxj8124qtxwrhvmm"
+],
+"15": [
+"1778"
+],
+"37": [
+"Opta-8lroq0cbhdxj8124qtxwrhvmm"
+],
+"6": [
+"3052"
+],
+"28": [
+"6216"
+],
+"8": [
+"4452"
+],
+"30": [
+"da15a2e2-da72-4f78-9550-40b2ad181dfa"
+]
+},
+"CoNm": "تركيا",
+"CoId": "TUR",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "FFED00",
+"secondColor": "00417F",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "إيه إس روما",
+"NmEn": "AS Roma",
+"ID": "4237",
+"Img": "enet/8686.png",
+"NewsTag": "/team/roma-2021020913320920836-249/",
+"Abr": "ROM",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"2tk2l9sgktwc9jhzqdd4mpdtb"
+],
+"1": [
+"8686"
+],
+"12": [
+"SBTP_1_1469"
+],
+"112": [
+"SBTP_2_1000000100"
+],
+"36": [
+"2tk2l9sgktwc9jhzqdd4mpdtb"
+],
+"15": [
+"347"
+],
+"37": [
+"Opta-121"
+],
+"6": [
+"2702"
+],
+"28": [
+"20919"
+],
+"8": [
+"4237"
+],
+"30": [
+"b89b3197-f252-4f96-b9b2-54ec32a803fe"
+]
+},
+"CoNm": "إيطاليا",
+"CoId": "ITA",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "8E1F2F",
+"secondColor": "F0BC42",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "692",
+"Vnm": "Ulker Stadyumu Fenerbahce Sukru Saracoglu Spor Kompleksi",
+"Vneut": 0,
+"Vsp": 40577,
+"Vcy": "İstanbul",
+"VImg": "sukru-saracoglu-stadium---fenerbahce.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "1",
+"Ewt": 0,
+"Et": 1,
+"Esd": 20260910164500,
+"LuUT": 20261010072905,
+"Edf": 20260910183643,
+"Eds": 20260910164647,
+"Eact": 0,
+"EO": 304071549,
+"EOX": 1377813373,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 39,
+"Nm": 2,
+"Sc": [
+0,
+1
+],
+"Sor": 2967325635,
+"Incs": [
+{
+"Min": 39,
+"Nm": 2,
+"PosA": 3,
+"Aid": "16199",
+"ID": "16199",
+"Ln": "برايان كريستانتي",
+"Pnt": "bryan-cristante",
+"Pnum": 4,
+"Pn": "B. Cristante",
+"IT": 36,
+"Sc": [
+0,
+1
+],
+"Sor": 2967325635
+},
+{
+"Min": 39,
+"Nm": 2,
+"PosA": 4,
+"Aid": "15417",
+"ID": "15417",
+"Ln": "دونييل مالين",
+"Pnt": "donyell-malen",
+"Pnum": 14,
+"Pn": "D. Malen",
+"IT": 63,
+"Sc": [
+0,
+1
+],
+"Sor": 2967325633
+}
+]
+}
+],
+"2": [
+{
+"Min": 48,
+"Nm": 1,
+"Sc": [
+1,
+1
+],
+"Sor": 2967332471,
+"Incs": [
+{
+"Min": 48,
+"Nm": 1,
+"PosA": 2,
+"Aid": "12467",
+"ID": "12467",
+"Ln": "براون، ارشي",
+"Pnt": "archie-brown",
+"Pnum": 3,
+"Pn": "A. Brown",
+"IT": 36,
+"Sc": [
+1,
+1
+],
+"Sor": 2967332471
+},
+{
+"Min": 48,
+"Nm": 1,
+"PosA": 4,
+"Aid": "60677",
+"ID": "60677",
+"Fn": "ماسون",
+"Ln": "جرينوود",
+"Pnt": "mason-greenwood",
+"Pnum": 11,
+"Pn": "M. Greenwood",
+"IT": 63,
+"Sc": [
+1,
+1
+],
+"Sor": 2967332467
+}
+]
+}
+]
+}
+}

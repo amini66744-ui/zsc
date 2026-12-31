@@ -1,0 +1,451 @@
+{
+"Eid": "1882748",
+"Pids": {
+"33": "5avuvejd6k007cgzfm2q4s26s",
+"1": "6106246",
+"101": "1882748",
+"112": "SBTE_2_1028943258",
+"102": "1882748",
+"103": "1882748",
+"37": "2026-09-09-19-00-00-Liverpool-AtleticoMadrid",
+"104": "1882748",
+"28": "1221211724",
+"8": "1882748"
+},
+"Sids": {
+"33": "9boesu2yacr196bmv73jpkzkk",
+"1": "943230",
+"112": "SBTC3_40685",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5avuvejd6k007cgzfm2q4s26s"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT Sports 1",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "FOX+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US"
+]
+},
+{
+"eventId": "Premier Sports 1",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "premier-sports.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "RTE 2",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "rte.png",
+"allowedCountries": [
+"IE"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "67557d79-a110-4a41-bc20-db368cc528c2_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6aa1aeabcf1724ec177fbb61",
+"storyUrl": "https://stories.pl.canalplus.com/games/6aa1aeabcf1724ec177fbb61.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "5e604976-95f4-4ca8-b75c-6aa729f09d23_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6aa1ae85e2314c2790586039",
+"storyUrl": "https://stories.dazn.com/en-ca/6aa1ae85e2314c2790586039.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "e9a830fc-55bc-4434-ac34-710486d932fc_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6aa1ae94e051962f193132fa",
+"storyUrl": "https://stories.canalplus.com/games/6aa1ae94e051962f193132fa.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"deniedCountries": []
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"AU",
+"ZA",
+"NG",
+"GB",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "2",
+"Tr2": "1",
+"Trh1": "1",
+"Trh2": "1",
+"Tr1OR": "2",
+"Tr2OR": "1",
+"T1": [
+{
+"Nm": "ليفربول",
+"NmEn": "Liverpool",
+"ID": "3340",
+"Img": "teambadge/liverpool-2024.png",
+"NewsTag": "/team/liverpool-2021020913320920836-92/",
+"Abr": "LIV",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"c8h9bw1l82s06h77xxrelzhur"
+],
+"1": [
+"8650"
+],
+"12": [
+"SBTP_1_246"
+],
+"112": [
+"SBTP_2_1000000087"
+],
+"36": [
+"c8h9bw1l82s06h77xxrelzhur"
+],
+"15": [
+"1"
+],
+"37": [
+"SportsRadar-sr:competitor:44"
+],
+"6": [
+"44"
+],
+"28": [
+"29925"
+],
+"8": [
+"3340"
+],
+"30": [
+"ba81865d-adc2-4d7f-8df0-01eb14304298"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "liverpool.png",
+"firstColor": "C8102E",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "اتلتيكو مدريد",
+"NmEn": "Atletico Madrid",
+"ID": "2912",
+"Img": "teambadge/atletico-madrid-2024.png",
+"NewsTag": "/team/atletico-madrid-2021020913320920836-209/",
+"Abr": "ATM",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"4ku8o6uf87yd8iecdalipo6wd"
+],
+"1": [
+"9906"
+],
+"12": [
+"SBTP_1_14907"
+],
+"112": [
+"SBTP_2_1000000123"
+],
+"36": [
+"4ku8o6uf87yd8iecdalipo6wd"
+],
+"15": [
+"263"
+],
+"37": [
+"Statscore-136923"
+],
+"6": [
+"2836"
+],
+"28": [
+"32286"
+],
+"8": [
+"2912"
+],
+"30": [
+"7c3b86d2-8610-400a-8556-91ca8e2227ea"
+]
+},
+"CoNm": "إسبانيا",
+"CoId": "ESP",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "CB3524",
+"secondColor": "272E61",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "486",
+"Vnm": "Anfield",
+"Vneut": 0,
+"Vsp": 60216,
+"Vcy": "Liverpool",
+"VImg": "anfield---liverpool.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "1",
+"Ewt": 1,
+"Et": 1,
+"Esd": 20260909190000,
+"LuUT": 20261205084159,
+"Edf": 20260909205400,
+"Eds": 20260909190230,
+"Eact": 0,
+"EO": 304071549,
+"EOX": 1377813373,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 17,
+"Nm": 2,
+"Sc": [
+0,
+1
+],
+"Sor": 2967058563,
+"Incs": [
+{
+"Min": 17,
+"Nm": 2,
+"PosA": 3,
+"Aid": "18918",
+"ID": "18918",
+"Fn": "ماركوس",
+"Ln": "لورينتي",
+"Pnt": "marcos-llorente",
+"Pnum": 14,
+"Pn": "Marcos Llorente",
+"IT": 36,
+"Sc": [
+0,
+1
+],
+"Sor": 2967058563
+},
+{
+"Min": 17,
+"Nm": 2,
+"PosA": 4,
+"Aid": "24702",
+"ID": "24702",
+"Ln": "جوليان الفاريز",
+"Pnt": "julian-alvarez",
+"Pnum": 19,
+"Pn": "J. Alvarez",
+"IT": 63,
+"Sc": [
+0,
+1
+],
+"Sor": 2967058559
+}
+]
+},
+{
+"Min": 40,
+"Nm": 1,
+"Sc": [
+1,
+1
+],
+"Sor": 2967071583,
+"Incs": [
+{
+"Min": 40,
+"Nm": 1,
+"PosA": 3,
+"Aid": "28464",
+"ID": "28464",
+"Ln": "زوبوسزلاي، دومينيك",
+"Pnt": "dominik-szoboszlai",
+"Pnum": 8,
+"Pn": "D. Szoboszlai",
+"IT": 36,
+"Sc": [
+1,
+1
+],
+"Sor": 2967071583
+},
+{
+"Min": 40,
+"Nm": 1,
+"PosA": 2,
+"Aid": "18455",
+"ID": "18455",
+"Fn": "رونالد",
+"Ln": "اروجو",
+"Pnt": "ronald-araujo",
+"Pnum": 33,
+"Pn": "R. Araujo",
+"IT": 63,
+"Sc": [
+1,
+1
+],
+"Sor": 2967071581
+}
+]
+}
+],
+"2": [
+{
+"Min": 50,
+"Nm": 1,
+"PosA": 3,
+"Aid": "21185",
+"ID": "21185",
+"Fn": "ألكسيس",
+"Ln": "ماك أليستر",
+"Pnt": "alexis-mac-allister",
+"Pnum": 10,
+"Pn": "A. Mac Allister",
+"IT": 36,
+"Sc": [
+2,
+1
+],
+"Sor": 2967082123
+}
+]
+}
+}

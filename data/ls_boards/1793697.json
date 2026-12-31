@@ -1,0 +1,241 @@
+{
+"Eid": "1793697",
+"Pids": {
+"1": "5795596",
+"100": "1793697",
+"112": "SBTE_2_1028072691",
+"28": "1220716569",
+"29": "1793697",
+"33": "5mo07j30gwx7oizdw6ypbse8k",
+"36": "5mo07j30gwx7oizdw6ypbse8k",
+"37": "2027-01-02-15-00-00-Arsenal-IpswichTown",
+"8": "1793697"
+},
+"Sids": {
+"1": "937599",
+"112": "SBTC3_40253",
+"28": "1220715893",
+"30": "855adaf5-49f3-4887-b304-dfb8be78fdbb",
+"33": "6qer7wlpw2n77kwgbp7t06bys",
+"36": "2kwbbcootiqqgmrzs6o5inle5",
+"37": "50255",
+"8": "25545"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "6pdwluctev9iebv00r4qqukno/2kwbbcootiqqgmrzs6o5inle5/5mo07j30gwx7oizdw6ypbse8k"
+}
+],
+"112": [
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"US",
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+}
+],
+"37": [
+{
+"type": "Top Plays",
+"thumbnail": "d0e01141-b43f-487e-8010-1d65d67e41c6_0.jpg",
+"allowedCountries": [
+"CA"
+],
+"entryId": "6b3297989b046fb9d3dde310",
+"storyUrl": "https://stories.fubo.tv/games/6b3297989b046fb9d3dde310.html",
+"creationTimePeriod": "PRE-GAME"
+}
+],
+"29": [
+{
+"streamhls": "https://livesportradio.com/global/reeng6/playlist.m3u8",
+"deniedCountries": [],
+"ageRestricted": "false",
+"beforeStartTime": 5,
+"afterEndTime": 15
+}
+]
+},
+"T1": [
+{
+"Nm": "أرسنال",
+"NmEn": "Arsenal",
+"ID": "2773",
+"Img": "enet/9825.png",
+"NewsTag": "/team/arsenal-2021020913320920836-97/",
+"Abr": "ARS",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"4dsgumo7d4zupm2ugsvm4zm4d"
+],
+"1": [
+"9825"
+],
+"12": [
+"SBTP_1_248"
+],
+"112": [
+"SBTP_2_1000000085"
+],
+"36": [
+"4dsgumo7d4zupm2ugsvm4zm4d"
+],
+"15": [
+"4"
+],
+"37": [
+"SportsRadar-sr:competitor:42"
+],
+"6": [
+"42"
+],
+"28": [
+"23429"
+],
+"8": [
+"2773"
+],
+"30": [
+"40c7eb19-93d7-4c1a-a8b2-1cfc40bc2454"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "arsenal.png",
+"firstColor": "EF0107",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "ايبسويتش تاون",
+"NmEn": "Ipswich Town",
+"ID": "2786",
+"Img": "enet/9902.png",
+"NewsTag": "/team/ipswich-2022062716001253418-99/",
+"Abr": "IPS",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"8b523ujgl21tbc01me65q0aoh"
+],
+"1": [
+"9902"
+],
+"12": [
+"SBTP_1_368"
+],
+"112": [
+"SBTP_2_1000086243"
+],
+"15": [
+"99"
+],
+"37": [
+"SportsRadar-sr:competitor:32"
+],
+"6": [
+"32"
+],
+"28": [
+"13424"
+],
+"8": [
+"2786"
+],
+"30": [
+"88ee25a0-9ef1-4ed3-8c8e-e9cf12bd073b"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "ipswich.png",
+"firstColor": "3a64a3",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "513",
+"Vnm": "Emirates Stadium",
+"Vneut": 0,
+"Vcy": "London",
+"VImg": "emirates-stadium---arsenal.jpg"
+},
+"Eps": "NS",
+"Esid": 1,
+"Epr": 0,
+"Ecov": 0,
+"ErnInf": "19",
+"Et": 1,
+"Esd": 20270102150000,
+"LuUT": 20261230084139,
+"Eact": 1,
+"EO": 807256103,
+"EOX": 1880997927,
+"LuC": 0,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "25545",
+"Snm": "الدوري الإنجليزي الممتاز",
+"Scd": "premier-league",
+"badgeUrl": "premier-league-2024.png",
+"firstColor": "3F1152",
+"Cid": "34",
+"Cnm": "إنجلترا",
+"CnmT": "anjltra",
+"Csnm": "England",
+"Ccd": "england",
+"CompId": "65",
+"CompN": "الدوري الإنجليزي الممتاز",
+"CompD": "إنجلترا",
+"CompUrlName": "premier-league",
+"CompST": "إنجلترا",
+"Scu": 0,
+"Sds": "Premier League",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "ENG",
+"Sdn": "Premier League"
+},
+"Pid": 8,
+"Games": {
+"p6": [
+{
+"id": "681334bd5a041059deb5b7ae",
+"status": "ACTIVE",
+"closeTime": 1798902000000,
+"allowedCountries": [
+"NG"
+]
+}
+]
+}
+}

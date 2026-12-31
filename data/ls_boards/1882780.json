@@ -1,0 +1,473 @@
+{
+"Eid": "1882780",
+"Pids": {
+"1": "6106279",
+"101": "1882780",
+"102": "1882780",
+"103": "1882780",
+"104": "1882780",
+"112": "SBTE_2_1028943181",
+"28": "1221211800",
+"33": "60hbuz490ko3ybbb9wll0z4lw",
+"8": "1882780"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/60hbuz490ko3ybbb9wll0z4lw"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now-take-2.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT Sports 1",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"MX",
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US",
+"US"
+]
+},
+{
+"eventId": "Premier Sports 1",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "premier-sports.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "RTE 2",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "rte.png",
+"allowedCountries": [
+"IE"
+]
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"allowedCountries": [
+"DE",
+"HK",
+"BN",
+"NZ",
+"SG",
+"GB",
+"ID",
+"IE",
+"KH",
+"CA",
+"US",
+"GG",
+"GI",
+"IM",
+"CH",
+"MX",
+"IT",
+"MY",
+"TH",
+"AU",
+"LA",
+"PH",
+"TL",
+"VN",
+"JE",
+"LI"
+]
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"BE",
+"BF",
+"LR",
+"BJ",
+"LY",
+"SC",
+"BW",
+"SL",
+"KE",
+"MG",
+"SN",
+"GB",
+"SO",
+"IE",
+"US",
+"GH",
+"KM",
+"MR",
+"GM",
+"ZA",
+"MU",
+"MW",
+"MX",
+"MZ",
+"AO",
+"ET",
+"TD",
+"CV",
+"ZM",
+"AU",
+"NG"
+]
+}
+]
+},
+"Tr1": "2",
+"Tr2": "2",
+"Trh1": "1",
+"Trh2": "0",
+"Tr1OR": "2",
+"Tr2OR": "2",
+"T1": [
+{
+"Nm": "سبورتنج لشبونة",
+"NmEn": "Sporting CP",
+"ID": "3442",
+"Img": "enet/9768.png",
+"NewsTag": "/team/sporting-cp-2021020913320920836-448/",
+"Abr": "SCP",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"7catg5lpivcmpf4xhggh6d8rk"
+],
+"1": [
+"9768"
+],
+"12": [
+"SBTP_1_230"
+],
+"112": [
+"SBTP_2_1000000206"
+],
+"36": [
+"7catg5lpivcmpf4xhggh6d8rk"
+],
+"15": [
+"659"
+],
+"37": [
+"Opta-255"
+],
+"6": [
+"3001"
+],
+"28": [
+"20765"
+],
+"8": [
+"3442"
+],
+"30": [
+"35286e6d-79dd-4982-a920-2ab5d7d3cd00"
+]
+},
+"CoNm": "البرتغال",
+"CoId": "PRT",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "FDFDFD",
+"secondColor": "008057",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "مانشستر يونايتيد",
+"NmEn": "Manchester United",
+"ID": "2810",
+"Img": "enet/10260.png",
+"NewsTag": "/team/manchester-united-2021020913320920836-102/",
+"Abr": "MUN",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"6eqit8ye8aomdsrrq0hk3v7gh"
+],
+"1": [
+"10260"
+],
+"12": [
+"SBTP_1_235"
+],
+"112": [
+"SBTP_2_1000000086"
+],
+"36": [
+"6eqit8ye8aomdsrrq0hk3v7gh"
+],
+"37": [
+"SportsRadar-sr:competitor:35"
+],
+"6": [
+"35"
+],
+"28": [
+"7007315"
+],
+"8": [
+"2810"
+],
+"30": [
+"5dcf6d44-7510-49f4-8791-fe2c527579ad"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "manchester-united.png",
+"firstColor": "DA291C",
+"secondColor": "000000",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "882",
+"Vnm": "Estadio Jose Alvalade",
+"Vneut": 0,
+"Vsp": 50856,
+"Vcy": "Lisboa",
+"VImg": "estadio-jose-alvalade---sporting-cp.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "5",
+"Ewt": 0,
+"Et": 1,
+"Esd": 20261125200000,
+"LuUT": 20261204084151,
+"Edf": 20261125215459,
+"Eds": 20261125200009,
+"Eact": 0,
+"EO": 304071549,
+"EOX": 1377813373,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 33,
+"Nm": 1,
+"PosA": 4,
+"Aid": "26759",
+"ID": "26759",
+"Ln": "سواريز، لويس",
+"Pnt": "luis-suarez",
+"Pnum": 97,
+"Pn": "L. Suárez",
+"IT": 37,
+"Sc": [
+1,
+0
+],
+"Sor": 3001491439
+}
+],
+"2": [
+{
+"Min": 48,
+"Nm": 2,
+"PosA": 3,
+"Aid": "27772",
+"ID": "27772",
+"Ln": "برونو فيرنانديز",
+"Pnt": "bruno-fernandes",
+"Pnum": 8,
+"Pn": "Bruno Fernandes",
+"IT": 37,
+"Sc": [
+1,
+1
+],
+"Sor": 3001505745
+},
+{
+"Min": 50,
+"Nm": 2,
+"Sc": [
+1,
+2
+],
+"Sor": 3001506711,
+"Incs": [
+{
+"Min": 50,
+"Nm": 2,
+"PosA": 3,
+"Aid": "27772",
+"ID": "27772",
+"Ln": "برونو فيرنانديز",
+"Pnt": "bruno-fernandes",
+"Pnum": 8,
+"Pn": "Bruno Fernandes",
+"IT": 36,
+"Sc": [
+1,
+2
+],
+"Sor": 3001506711
+},
+{
+"Min": 50,
+"Nm": 2,
+"PosA": 3,
+"Aid": "10680",
+"ID": "10680",
+"Ln": "ديالو، عماد",
+"Pnt": "amad-diallo",
+"Pnum": 16,
+"Pn": "A. Diallo",
+"IT": 63,
+"Sc": [
+1,
+2
+],
+"Sor": 3001506709
+}
+]
+},
+{
+"Min": 80,
+"Nm": 1,
+"PosA": 4,
+"Aid": "26759",
+"ID": "26759",
+"Ln": "سواريز، لويس",
+"Pnt": "luis-suarez",
+"Pnum": 97,
+"Pn": "L. Suárez",
+"IT": 36,
+"Sc": [
+2,
+2
+],
+"Sor": 3001521147
+},
+{
+"Min": 82,
+"Nm": 2,
+"PosA": 1,
+"Aid": "5581",
+"ID": "5581",
+"Ln": "بيريرا، كايك",
+"Pnt": "kaique-pereira",
+"Pnum": 30,
+"Pn": "Kaique",
+"IT": 39,
+"IR": "no_goal",
+"Sc": [
+2,
+2
+],
+"Sor": 3001523201000
+},
+{
+"MinEx": 3,
+"Min": 90,
+"Nm": 2,
+"PosA": 3,
+"Aid": "22665",
+"ID": "22665",
+"Fn": "يوري",
+"Ln": "تيليمانس",
+"Pnt": "youri-tielemans",
+"Pnum": 18,
+"Pn": "Y. Tielemans",
+"IT": 44,
+"NoP": false,
+"Sor": 3001527103
+}
+]
+}
+}

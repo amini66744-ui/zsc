@@ -1,0 +1,174 @@
+{
+"Eid": "1882792",
+"Pids": {
+"33": "67dpyy2ua6i7nkizx6ub8d3bo",
+"1": "6106245",
+"112": "SBTE_2_1030167706",
+"28": "1221211778",
+"8": "1882792"
+},
+"Sids": {
+"33": "9boesu2yacr196bmv73jpkzkk",
+"1": "943230",
+"112": "SBTC3_40685",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/67dpyy2ua6i7nkizx6ub8d3bo"
+}
+]
+},
+"T1": [
+{
+"Nm": "ريال مدريد",
+"NmEn": "Real Madrid",
+"ID": "4009",
+"Img": "enet/8633.png",
+"NewsTag": "/team/real-madrid-2021020913320920836-204/",
+"Abr": "MAD",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"3kq9cckrnlogidldtdie2fkbl"
+],
+"1": [
+"8633"
+],
+"12": [
+"SBTP_1_304"
+],
+"112": [
+"SBTP_2_1000000125"
+],
+"36": [
+"3kq9cckrnlogidldtdie2fkbl"
+],
+"37": [
+"Statscore-136934"
+],
+"6": [
+"2829"
+],
+"28": [
+"11981"
+],
+"8": [
+"4009"
+],
+"30": [
+"1700af38-4d13-40f8-9621-f827c72045a0"
+]
+},
+"CoNm": "إسبانيا",
+"CoId": "ESP",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "leeds.png",
+"firstColor": "FDFDFD",
+"secondColor": "00529F",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "طلقة",
+"NmEn": "LASK",
+"ID": "5268",
+"Img": "enet/9977.png",
+"Abr": "LAS",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"boxkkgnpn38ywao4kzu7dx58h"
+],
+"1": [
+"9977"
+],
+"12": [
+"SBTP_1_3194"
+],
+"112": [
+"SBTP_2_1000063085"
+],
+"36": [
+"boxkkgnpn38ywao4kzu7dx58h"
+],
+"37": [
+"Statscore-136749"
+],
+"6": [
+"2058"
+],
+"28": [
+"32911"
+],
+"8": [
+"5268"
+],
+"30": [
+"641d24d4-84fa-471c-9d8c-f8d053c2c877"
+]
+},
+"CoNm": "النمسا",
+"CoId": "AUT",
+"HasVideo": true,
+"TO": 11,
+"firstColor": "ffffff",
+"secondColor": "000000",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "215",
+"Vnm": "Estadio Santiago Bernabeu",
+"Vneut": 0,
+"Vcy": "Madrid",
+"VImg": "santiago-bernabeu---real-madrid.jpg"
+},
+"Eps": "NS",
+"Esid": 1,
+"Epr": 0,
+"Ecov": 0,
+"ErnInf": "7",
+"Et": 1,
+"Esd": 20270119200000,
+"LuUT": 20261209084144,
+"Eact": 0,
+"EO": 807256103,
+"EOX": 1880997927,
+"LuC": 0,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8
+}

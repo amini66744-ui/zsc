@@ -1,0 +1,334 @@
+{
+"Eid": "1882837",
+"Pids": {
+"1": "6106335",
+"101": "1882837",
+"102": "1882837",
+"103": "1882837",
+"104": "1882837",
+"112": "SBTE_2_1029226843",
+"28": "1221211677",
+"33": "5pujntoerxb068g367w6tqluc",
+"8": "1882837"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5pujntoerxb068g367w6tqluc"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "Virgin Media Two",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "virgin-media.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT Sports 4",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "FOX+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US",
+"US"
+]
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"allowedCountries": [
+"GG",
+"DE",
+"GI",
+"HK",
+"IM",
+"MX",
+"IT",
+"BN",
+"MY",
+"AU",
+"SG",
+"TH",
+"LA",
+"VN",
+"PH",
+"TL",
+"GB",
+"JE",
+"ID",
+"IE",
+"KH",
+"US",
+"NL"
+]
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"US"
+]
+}
+]
+},
+"Tr1": "0",
+"Tr2": "1",
+"Trh1": "0",
+"Trh2": "0",
+"Tr1OR": "0",
+"Tr2OR": "1",
+"T1": [
+{
+"Nm": "شاختار دونيتسك",
+"NmEn": "Shakhtar Donetsk",
+"ID": "6389",
+"Img": "enet/9728.png",
+"NewsTag": "/team/shakhtar-donetsk-2021020913320920836-357/",
+"Abr": "SHA",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"cf8plcmeniaen0fc5emyb5j93"
+],
+"1": [
+"9728"
+],
+"12": [
+"SBTP_1_2981"
+],
+"112": [
+"SBTP_2_1000000197"
+],
+"36": [
+"cf8plcmeniaen0fc5emyb5j93"
+],
+"15": [
+"1994"
+],
+"37": [
+"Opta-455"
+],
+"6": [
+"3313"
+],
+"28": [
+"4507"
+],
+"8": [
+"6389"
+],
+"30": [
+"d79081f8-c774-4a07-9dbe-af4935886505"
+]
+},
+"CoNm": "أوكرانيا",
+"CoId": "UKR",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "F0612C",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "سبورتنج لشبونة",
+"NmEn": "Sporting CP",
+"ID": "3442",
+"Img": "enet/9768.png",
+"NewsTag": "/team/sporting-cp-2021020913320920836-448/",
+"Abr": "SCP",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"7catg5lpivcmpf4xhggh6d8rk"
+],
+"1": [
+"9768"
+],
+"12": [
+"SBTP_1_230"
+],
+"112": [
+"SBTP_2_1000000206"
+],
+"36": [
+"7catg5lpivcmpf4xhggh6d8rk"
+],
+"15": [
+"659"
+],
+"37": [
+"Opta-255"
+],
+"6": [
+"3001"
+],
+"28": [
+"20765"
+],
+"8": [
+"3442"
+],
+"30": [
+"35286e6d-79dd-4982-a920-2ab5d7d3cd00"
+]
+},
+"CoNm": "البرتغال",
+"CoId": "PRT",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "FDFDFD",
+"secondColor": "008057",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "253",
+"Vnm": "Stamford Bridge",
+"Vneut": 1,
+"Vsp": 28260,
+"Vcy": "London",
+"VImg": "stamford-bridge---chelsea.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "4",
+"Ewt": 2,
+"Et": 1,
+"Esd": 20261103174500,
+"LuUT": 20261103180511,
+"Edf": 20261103193624,
+"Eds": 20261103174601,
+"Eact": 0,
+"EO": 304008061,
+"EOX": 1377749885,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [],
+"2": [
+{
+"Min": 59,
+"Nm": 2,
+"PosA": 3,
+"Aid": "17078",
+"ID": "17078",
+"Ln": "عيسى دومبيا",
+"Pnt": "issa-doumbia",
+"Pnum": 77,
+"Pn": "I. Doumbia",
+"IT": 36,
+"Sc": [
+0,
+1
+],
+"Sor": 2992822843
+}
+]
+}
+}

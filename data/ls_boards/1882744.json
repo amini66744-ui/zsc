@@ -1,0 +1,502 @@
+{
+"Eid": "1882744",
+"Pids": {
+"33": "5olb9dux08shkuos91q0k39ck",
+"1": "6106244",
+"101": "1882744",
+"112": "SBTE_2_1028943235",
+"102": "1882744",
+"103": "1882744",
+"37": "2026-10-21-19-00-00-RealMadrid-RBLeipzig",
+"104": "1882744",
+"28": "1221211681",
+"8": "1882744"
+},
+"Sids": {
+"33": "9boesu2yacr196bmv73jpkzkk",
+"1": "943230",
+"112": "SBTC3_40685",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5olb9dux08shkuos91q0k39ck"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "Virgin Media Two",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "virgin-media.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT Sports 4",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "FOX+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "267c2085-61e1-4ec8-bd9f-791f31d14772_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6ad90cbc6c5c93308df29989",
+"storyUrl": "https://stories.dazn.com/en-ca/6ad90cbc6c5c93308df29989.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "7e1d5e6b-0fb0-4449-b322-231ebbde18f1_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6ad90ce4e63177f19e1134ff",
+"storyUrl": "https://stories.canalplus.com/games/6ad90ce4e63177f19e1134ff.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "be7f7b5c-02ac-4ca0-92ea-a9d4ecfc79ba_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6ad90cedbf61bc82c4a7b235",
+"storyUrl": "https://stories.pl.canalplus.com/games/6ad90cedbf61bc82c4a7b235.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"deniedCountries": []
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"DE",
+"ZA",
+"NG",
+"GB",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "4",
+"Tr2": "1",
+"Trh1": "1",
+"Trh2": "0",
+"Tr1OR": "4",
+"Tr2OR": "1",
+"T1": [
+{
+"Nm": "ريال مدريد",
+"NmEn": "Real Madrid",
+"ID": "4009",
+"Img": "enet/8633.png",
+"NewsTag": "/team/real-madrid-2021020913320920836-204/",
+"Abr": "MAD",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"3kq9cckrnlogidldtdie2fkbl"
+],
+"1": [
+"8633"
+],
+"12": [
+"SBTP_1_304"
+],
+"112": [
+"SBTP_2_1000000125"
+],
+"36": [
+"3kq9cckrnlogidldtdie2fkbl"
+],
+"37": [
+"Statscore-136934"
+],
+"6": [
+"2829"
+],
+"28": [
+"11981"
+],
+"8": [
+"4009"
+],
+"30": [
+"1700af38-4d13-40f8-9621-f827c72045a0"
+]
+},
+"CoNm": "إسبانيا",
+"CoId": "ESP",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "leeds.png",
+"firstColor": "FDFDFD",
+"secondColor": "00529F",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "آر بي لايبزيغ",
+"NmEn": "RB Leipzig",
+"ID": "4707",
+"Img": "teambadge/rb-leipzig-2024.png",
+"NewsTag": "/team/rb-leipzig-2021020913320920836-240/",
+"Abr": "RBL",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"9gefq4dz9b2hl8rqrxwrlrzmp"
+],
+"1": [
+"178475"
+],
+"12": [
+"SBTP_1_73228"
+],
+"112": [
+"SBTP_2_1000729828"
+],
+"36": [
+"9gefq4dz9b2hl8rqrxwrlrzmp"
+],
+"15": [
+"307"
+],
+"37": [
+"Statscore-138550"
+],
+"6": [
+"36360"
+],
+"28": [
+"11251"
+],
+"8": [
+"4707"
+],
+"30": [
+"80f4b538-50a2-4c08-bfc5-83671bdd7843"
+]
+},
+"CoNm": "ألمانيا",
+"CoId": "DEU",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "DD013F",
+"secondColor": "0C2043",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "215",
+"Vnm": "Estadio Santiago Bernabeu",
+"Vneut": 0,
+"Vsp": 73016,
+"Vcy": "Madrid",
+"VImg": "santiago-bernabeu---real-madrid.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "3",
+"Ewt": 1,
+"Et": 1,
+"Esd": 20261021190000,
+"LuUT": 20261205084148,
+"Edf": 20261021205330,
+"Eds": 20261021190149,
+"Eact": 0,
+"EO": 304071549,
+"EOX": 1377813373,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 43,
+"Nm": 1,
+"PosA": 3,
+"Aid": "3251",
+"ID": "3251",
+"Fn": "برناردو",
+"Ln": "سيلفا",
+"Pnt": "bernardo-silva",
+"Pnum": 20,
+"Pn": "Bernardo Silva",
+"IT": 36,
+"Sc": [
+1,
+0
+],
+"Sor": 2985456683
+}
+],
+"2": [
+{
+"Min": 52,
+"Nm": 1,
+"PosA": 3,
+"Aid": "22056",
+"ID": "22056",
+"Ln": "غولر، أردا",
+"Pnt": "arda-guler",
+"Pnum": 15,
+"Pn": "A. Güler",
+"IT": 36,
+"Sc": [
+2,
+0
+],
+"Sor": 2985469695
+},
+{
+"Min": 83,
+"Nm": 1,
+"Sc": [
+3,
+0
+],
+"Sor": 2985486427,
+"Incs": [
+{
+"Min": 83,
+"Nm": 1,
+"PosA": 4,
+"Aid": "2140",
+"ID": "2140",
+"Ln": "كيليان مباب",
+"Pnt": "kylian-mbappe",
+"Pnum": 10,
+"Pn": "K. Mbappé",
+"IT": 36,
+"Sc": [
+3,
+0
+],
+"Sor": 2985486427
+},
+{
+"Min": 83,
+"Nm": 1,
+"PosA": 5,
+"Aid": "102183",
+"ID": "102183",
+"Ln": "ديوماندي، يان",
+"Pnt": "yan-diomande",
+"Pnum": 25,
+"Pn": "Y. Diomande",
+"IT": 63,
+"Sc": [
+3,
+0
+],
+"Sor": 2985486421
+}
+]
+},
+{
+"Min": 85,
+"Nm": 2,
+"Sc": [
+3,
+1
+],
+"Sor": 2985487173,
+"Incs": [
+{
+"Min": 85,
+"Nm": 2,
+"PosA": 5,
+"Aid": "67454",
+"ID": "67454",
+"Ln": "تيديام غوميس",
+"Pnt": "tidiam-gomis",
+"Pnum": 27,
+"Pn": "T. Gomis",
+"IT": 36,
+"Sc": [
+3,
+1
+],
+"Sor": 2985487173
+},
+{
+"Min": 85,
+"Nm": 2,
+"PosA": 5,
+"Aid": "14739",
+"ID": "14739",
+"Fn": "كريستوف",
+"Ln": "بومغارتنر",
+"Pnt": "christoph-baumgartner",
+"Pnum": 14,
+"Pn": "C. Baumgartner",
+"IT": 63,
+"Sc": [
+3,
+1
+],
+"Sor": 2985487169
+}
+]
+},
+{
+"Min": 87,
+"Nm": 1,
+"Sc": [
+4,
+1
+],
+"Sor": 2985488157,
+"Incs": [
+{
+"Min": 87,
+"Nm": 1,
+"PosA": 5,
+"Aid": "102183",
+"ID": "102183",
+"Ln": "ديوماندي، يان",
+"Pnt": "yan-diomande",
+"Pnum": 25,
+"Pn": "Y. Diomande",
+"IT": 36,
+"Sc": [
+4,
+1
+],
+"Sor": 2985488157
+},
+{
+"Min": 87,
+"Nm": 1,
+"PosA": 5,
+"Aid": "15882",
+"ID": "15882",
+"Fn": "إبراهيم",
+"Ln": "دياز",
+"Pnt": "brahim-diaz",
+"Pnum": 21,
+"Pn": "B. Díaz",
+"IT": 63,
+"Sc": [
+4,
+1
+],
+"Sor": 2985488155
+}
+]
+}
+]
+}
+}

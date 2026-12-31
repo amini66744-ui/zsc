@@ -1,0 +1,462 @@
+{
+"Eid": "1882869",
+"Pids": {
+"33": "5dysh2bh57102oqycmo507tp0",
+"1": "6106392",
+"101": "1882869",
+"112": "SBTE_2_1028943262",
+"102": "1882869",
+"103": "1882869",
+"37": "2026-09-10-19-00-00-SlaviaPrague-Lens",
+"104": "1882869",
+"28": "1221211716",
+"8": "1882869"
+},
+"Sids": {
+"33": "9boesu2yacr196bmv73jpkzkk",
+"1": "943230",
+"112": "SBTC3_40685",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5dysh2bh57102oqycmo507tp0"
+}
+],
+"112": [
+{
+"eventId": "TNT Sports Extra",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "931607ce-cc81-42a1-a83e-992b7cd19fae_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6aa2ff822144be7be05bbf25",
+"storyUrl": "https://stories.dazn.com/en-ca/6aa2ff822144be7be05bbf25.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "b264db2d-37a2-4559-80b7-169f57a858c3_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6aa2ff7bf54b810041aa3832",
+"storyUrl": "https://stories.canalplus.com/games/6aa2ff7bf54b810041aa3832.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"allowedCountries": [
+"GG",
+"GI",
+"IM",
+"NZ",
+"AU",
+"VN",
+"PH",
+"TL",
+"GB",
+"JE",
+"ID",
+"IE",
+"CA",
+"US"
+]
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"GB",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "2",
+"Tr2": "3",
+"Trh1": "0",
+"Trh2": "0",
+"Tr1OR": "2",
+"Tr2OR": "3",
+"T1": [
+{
+"Nm": "سلافيا براغ",
+"NmEn": "Slavia Prague",
+"ID": "6145",
+"Img": "enet/7787.png",
+"NewsTag": "/team/slavia-prague-2021020913320920836-832/",
+"Abr": "SLA",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"8kpapuorr6hf0vosnovbreqqd"
+],
+"1": [
+"7787"
+],
+"12": [
+"SBTP_1_3025"
+],
+"112": [
+"SBTP_2_1000044499"
+],
+"36": [
+"8kpapuorr6hf0vosnovbreqqd"
+],
+"37": [
+"Opta-273"
+],
+"6": [
+"2216"
+],
+"28": [
+"7047257"
+],
+"8": [
+"6145"
+],
+"30": [
+"11f1e3d2-866a-4ccd-9681-5158911efe35"
+]
+},
+"CoNm": "تشيك",
+"CoId": "CZE",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "ffffff",
+"secondColor": "f72c30",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "راسينج كلوب دي لنس",
+"NmEn": "Lens",
+"ID": "4715",
+"Img": "enet/8588.png",
+"NewsTag": "/team/lens-2021020913320920836-288/",
+"Abr": "LEN",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"3xedluek08t2ka7oypwuullcn"
+],
+"1": [
+"8588"
+],
+"12": [
+"SBTP_1_265"
+],
+"112": [
+"SBTP_2_1000000157"
+],
+"36": [
+"3xedluek08t2ka7oypwuullcn"
+],
+"15": [
+"251"
+],
+"37": [
+"Opta-142"
+],
+"6": [
+"1648"
+],
+"28": [
+"80437"
+],
+"8": [
+"4715"
+],
+"30": [
+"618a5066-aea0-4b23-ab11-168d9e46cc41"
+]
+},
+"CoNm": "فرنسا",
+"CoId": "FRA",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "FFF200",
+"secondColor": "EC1C24",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "1383",
+"Vnm": "Fortuna Arena",
+"Vneut": 0,
+"Vsp": 18542,
+"Vcy": "Praha"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "1",
+"Ewt": 2,
+"Et": 1,
+"Esd": 20260910190000,
+"LuUT": 20261122073155,
+"Edf": 20260910205747,
+"Eds": 20260910190232,
+"Eact": 0,
+"EO": 303809405,
+"EOX": 1377551229,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [],
+"2": [
+{
+"Min": 49,
+"Nm": 1,
+"PosA": 5,
+"Aid": "57024",
+"ID": "57024",
+"Ln": "كونيكني، ميكولاس",
+"Pnt": "mikulas-konecny",
+"Pnum": 42,
+"Pn": "M. Konečný",
+"IT": 45,
+"NoP": false,
+"IR": "VAR:allowed",
+"Sor": 2967368457
+},
+{
+"Min": 51,
+"Nm": 1,
+"Sc": [
+1,
+0
+],
+"Sor": 2967369029,
+"Incs": [
+{
+"Min": 51,
+"Nm": 1,
+"PosA": 3,
+"Aid": "12006",
+"ID": "12006",
+"Ln": "ستورم، دانيال",
+"Pnt": "danijel-sturm",
+"Pnum": 10,
+"Pn": "D. Šturm",
+"IT": 36,
+"Sc": [
+1,
+0
+],
+"Sor": 2967369029
+},
+{
+"Min": 51,
+"Nm": 1,
+"ID": "1zu783m2glrryfivtnjninklw",
+"Pnum": 14,
+"Pn": "S. Isife",
+"IT": 63,
+"Sc": [
+1,
+0
+],
+"Sor": 2967369027
+}
+]
+},
+{
+"Min": 73,
+"Nm": 2,
+"PosA": 3,
+"Aid": "19529",
+"ID": "19529",
+"Ln": "سيما ، عبد الله",
+"Pnt": "abdallah-sima",
+"Pnum": 19,
+"Pn": "A. Sima",
+"IT": 36,
+"Sc": [
+1,
+1
+],
+"Sor": 2967377157
+},
+{
+"Min": 88,
+"Nm": 1,
+"PosA": 3,
+"Aid": "12006",
+"ID": "12006",
+"Ln": "ستورم، دانيال",
+"Pnt": "danijel-sturm",
+"Pnum": 10,
+"Pn": "D. Šturm",
+"IT": 36,
+"Sc": [
+2,
+1
+],
+"Sor": 2967382049
+},
+{
+"MinEx": 1,
+"Min": 90,
+"Nm": 2,
+"Sc": [
+2,
+2
+],
+"Sor": 2967382963,
+"Incs": [
+{
+"MinEx": 1,
+"Min": 90,
+"Nm": 2,
+"PosA": 3,
+"Aid": "5079",
+"ID": "5079",
+"Ln": "فلوريان توڢين",
+"Pnt": "florian-thauvin",
+"Pnum": 10,
+"Pn": "F. Thauvin",
+"IT": 36,
+"Sc": [
+2,
+2
+],
+"Sor": 2967382963
+},
+{
+"MinEx": 1,
+"Min": 90,
+"Nm": 2,
+"ID": "5eibxcpkkytuil2h3zfh1amms",
+"Pnum": 38,
+"Pn": "Mezian Mesloub",
+"IT": 63,
+"Sc": [
+2,
+2
+],
+"Sor": 2967382959
+}
+]
+},
+{
+"MinEx": 3,
+"Min": 90,
+"Nm": 2,
+"PosA": 5,
+"Aid": "2407",
+"ID": "2407",
+"Ln": "روبن أغيلار",
+"Pnt": "ruben-aguilar",
+"Pnum": 2,
+"Pn": "R. Aguilar",
+"IT": 36,
+"Sc": [
+2,
+3
+],
+"Sor": 2967383343
+}
+]
+}
+}

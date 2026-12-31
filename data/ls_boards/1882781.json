@@ -1,0 +1,465 @@
+{
+"Eid": "1882781",
+"Pids": {
+"1": "6106281",
+"101": "1882781",
+"102": "1882781",
+"103": "1882781",
+"104": "1882781",
+"112": "SBTE_2_1028943207",
+"28": "1221211685",
+"33": "5ncf7vgq2il43iuh1zb8kkjys",
+"8": "1882781"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5ncf7vgq2il43iuh1zb8kkjys"
+}
+],
+"112": [
+{
+"eventId": "Space",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "TNT Sports Extra",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"GB",
+"MX"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US"
+]
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"allowedCountries": [
+"DE",
+"HK",
+"BN",
+"NZ",
+"SG",
+"GB",
+"ID",
+"IE",
+"KH",
+"US",
+"CA",
+"GG",
+"GI",
+"IM",
+"CH",
+"MX",
+"IT",
+"MY",
+"AT",
+"AU",
+"TH",
+"LA",
+"VN",
+"PH",
+"TL",
+"JE",
+"LI"
+]
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"MX",
+"GB",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "2",
+"Tr2": "3",
+"Trh1": "1",
+"Trh2": "1",
+"Tr1OR": "2",
+"Tr2OR": "3",
+"T1": [
+{
+"Nm": "سبورتنج لشبونة",
+"NmEn": "Sporting CP",
+"ID": "3442",
+"Img": "enet/9768.png",
+"NewsTag": "/team/sporting-cp-2021020913320920836-448/",
+"Abr": "SCP",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"7catg5lpivcmpf4xhggh6d8rk"
+],
+"1": [
+"9768"
+],
+"12": [
+"SBTP_1_230"
+],
+"112": [
+"SBTP_2_1000000206"
+],
+"36": [
+"7catg5lpivcmpf4xhggh6d8rk"
+],
+"15": [
+"659"
+],
+"37": [
+"Opta-255"
+],
+"6": [
+"3001"
+],
+"28": [
+"20765"
+],
+"8": [
+"3442"
+],
+"30": [
+"35286e6d-79dd-4982-a920-2ab5d7d3cd00"
+]
+},
+"CoNm": "البرتغال",
+"CoId": "PRT",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "FDFDFD",
+"secondColor": "008057",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "طلقة",
+"NmEn": "LASK",
+"ID": "5268",
+"Img": "enet/9977.png",
+"Abr": "LAS",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"boxkkgnpn38ywao4kzu7dx58h"
+],
+"1": [
+"9977"
+],
+"12": [
+"SBTP_1_3194"
+],
+"112": [
+"SBTP_2_1000063085"
+],
+"36": [
+"boxkkgnpn38ywao4kzu7dx58h"
+],
+"37": [
+"Statscore-136749"
+],
+"6": [
+"2058"
+],
+"28": [
+"32911"
+],
+"8": [
+"5268"
+],
+"30": [
+"641d24d4-84fa-471c-9d8c-f8d053c2c877"
+]
+},
+"CoNm": "النمسا",
+"CoId": "AUT",
+"HasVideo": true,
+"TO": 11,
+"firstColor": "ffffff",
+"secondColor": "000000",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "882",
+"Vnm": "Estadio Jose Alvalade",
+"Vneut": 0,
+"Vsp": 48985,
+"Vcy": "Lisboa",
+"VImg": "estadio-jose-alvalade---sporting-cp.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "3",
+"Ewt": 2,
+"Et": 1,
+"Esd": 20261021190000,
+"LuUT": 20261021190403,
+"Edf": 20261021205827,
+"Eds": 20261021190148,
+"Eact": 0,
+"EO": 304006013,
+"EOX": 1377747837,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 5,
+"Nm": 1,
+"PosA": 4,
+"Aid": "26759",
+"ID": "26759",
+"Ln": "سواريز، لويس",
+"Pnt": "luis-suarez",
+"Pnum": 97,
+"Pn": "L. Suárez",
+"IT": 37,
+"Sc": [
+1,
+0
+],
+"Sor": 2985429703
+},
+{
+"Min": 15,
+"Nm": 2,
+"Sc": [
+1,
+1
+],
+"Sor": 2985437513,
+"Incs": [
+{
+"Min": 15,
+"Nm": 2,
+"PosA": 4,
+"Aid": "6580",
+"ID": "6580",
+"Ln": "لانج ، كريستوف",
+"Pnt": "christoph-lang",
+"Pnum": 27,
+"Pn": "C. Lang",
+"IT": 36,
+"Sc": [
+1,
+1
+],
+"Sor": 2985437513
+},
+{
+"Min": 15,
+"Nm": 2,
+"PosA": 3,
+"Aid": "46682",
+"ID": "46682",
+"Fn": "Kasper Poul Molgaard",
+"Ln": "Jorgensen",
+"Pnt": "kasper-jorgensen",
+"Pnum": 20,
+"Pn": "K. Jørgensen",
+"IT": 63,
+"Sc": [
+1,
+1
+],
+"Sor": 2985437503
+}
+]
+}
+],
+"2": [
+{
+"Min": 63,
+"Nm": 2,
+"Sc": [
+1,
+2
+],
+"Sor": 2985475785,
+"Incs": [
+{
+"Min": 63,
+"Nm": 2,
+"PosA": 4,
+"Aid": "15534",
+"ID": "15534",
+"Ln": "ساسا كالاجدزيتش",
+"Pnt": "sasa-kalajdzic",
+"Pnum": 11,
+"Pn": "S. Kalajdžić",
+"IT": 36,
+"Sc": [
+1,
+2
+],
+"Sor": 2985475785
+},
+{
+"Min": 63,
+"Nm": 2,
+"PosA": 3,
+"Aid": "6643",
+"ID": "6643",
+"Ln": "ليوبيسيتش، روبرت",
+"Pnt": "robert-ljubicic",
+"Pnum": 10,
+"Pn": "R. Ljubičić",
+"IT": 63,
+"Sc": [
+1,
+2
+],
+"Sor": 2985475783
+}
+]
+},
+{
+"Min": 68,
+"Nm": 2,
+"Sc": [
+1,
+3
+],
+"Sor": 2985478529,
+"Incs": [
+{
+"Min": 68,
+"Nm": 2,
+"PosA": 4,
+"Aid": "8321",
+"ID": "8321",
+"Ln": "دانيك، كريستوف",
+"Pnt": "krystof-danek",
+"Pnum": 9,
+"Pn": "K. Daněk",
+"IT": 36,
+"Sc": [
+1,
+3
+],
+"Sor": 2985478529
+},
+{
+"Min": 68,
+"Nm": 2,
+"PosA": 5,
+"Aid": "8006",
+"ID": "8006",
+"Ln": "صموئيل أدينيران",
+"Pnt": "samuel-adeniran",
+"Pnum": 7,
+"Pn": "S. Adeniran",
+"IT": 63,
+"Sc": [
+1,
+3
+],
+"Sor": 2985478525
+}
+]
+},
+{
+"Min": 89,
+"Nm": 1,
+"PosA": 4,
+"Aid": "26759",
+"ID": "26759",
+"Ln": "سواريز، لويس",
+"Pnt": "luis-suarez",
+"Pnum": 97,
+"Pn": "L. Suárez",
+"IT": 36,
+"Sc": [
+2,
+3
+],
+"Sor": 2985488931
+}
+]
+}
+}

@@ -1,0 +1,470 @@
+{
+"Eid": "1882736",
+"Pids": {
+"1": "6106235",
+"101": "1882736",
+"102": "1882736",
+"103": "1882736",
+"104": "1882736",
+"112": "SBTE_2_1028943189",
+"28": "1221211803",
+"33": "5zjt8v6rqntr92obbf3j4a1hw",
+"37": "2026-11-25-20-00-00-ParisSaint-Germain-Roma",
+"8": "1882736"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5zjt8v6rqntr92obbf3j4a1hw"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now-take-2.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT Sports 4",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "FOX+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US",
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "5617b540-8f21-4fd7-947f-a7e80b349081_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6b073fb42722496cc9d7f72e",
+"storyUrl": "https://stories.pl.canalplus.com/games/6b073fb42722496cc9d7f72e.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "61d77194-a458-4093-8c3b-d85843e32c60_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6b073fabd764086d27cb01b7",
+"storyUrl": "https://stories.canalplus.com/games/6b073fabd764086d27cb01b7.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "b81f7aeb-1f70-44c8-a018-113272c5b9cf_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6b073f391a4e4d7f6d897a2c",
+"storyUrl": "https://stories.dazn.com/en-ca/6b073f391a4e4d7f6d897a2c.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"deniedCountries": []
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"BF",
+"LR",
+"BJ",
+"LY",
+"SC",
+"BW",
+"SL",
+"KE",
+"MG",
+"GB",
+"SN",
+"IE",
+"SO",
+"US",
+"GH",
+"KM",
+"MR",
+"GM",
+"ZA",
+"MU",
+"MW",
+"MZ",
+"AO",
+"ET",
+"TD",
+"CV",
+"ZM",
+"NG"
+]
+}
+]
+},
+"Tr1": "2",
+"Tr2": "2",
+"Trh1": "1",
+"Trh2": "1",
+"Tr1OR": "2",
+"Tr2OR": "2",
+"T1": [
+{
+"Nm": "باريس سان جيرمان",
+"NmEn": "Paris Saint-Germain",
+"ID": "3910",
+"Img": "enet/9847.png",
+"NewsTag": "/team/paris-saint-germain-2021020913320920836-295/",
+"Abr": "PSG",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"2b3mar72yy8d6uvat1ka6tn3r"
+],
+"1": [
+"9847"
+],
+"12": [
+"SBTP_1_273"
+],
+"112": [
+"SBTP_2_1000000033"
+],
+"36": [
+"2b3mar72yy8d6uvat1ka6tn3r"
+],
+"37": [
+"Opta-149"
+],
+"6": [
+"1644"
+],
+"28": [
+"4311"
+],
+"8": [
+"3910"
+],
+"30": [
+"1feecbb8-f2a1-41f4-b2af-5bf33f1551f1"
+]
+},
+"CoNm": "فرنسا",
+"CoId": "FRA",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "004170",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "إيه إس روما",
+"NmEn": "AS Roma",
+"ID": "4237",
+"Img": "enet/8686.png",
+"NewsTag": "/team/roma-2021020913320920836-249/",
+"Abr": "ROM",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"2tk2l9sgktwc9jhzqdd4mpdtb"
+],
+"1": [
+"8686"
+],
+"12": [
+"SBTP_1_1469"
+],
+"112": [
+"SBTP_2_1000000100"
+],
+"36": [
+"2tk2l9sgktwc9jhzqdd4mpdtb"
+],
+"15": [
+"347"
+],
+"37": [
+"Opta-121"
+],
+"6": [
+"2702"
+],
+"28": [
+"20919"
+],
+"8": [
+"4237"
+],
+"30": [
+"b89b3197-f252-4f96-b9b2-54ec32a803fe"
+]
+},
+"CoNm": "إيطاليا",
+"CoId": "ITA",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "8E1F2F",
+"secondColor": "F0BC42",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "319",
+"Vnm": "Parc des Princes",
+"Vneut": 0,
+"Vsp": 46667,
+"Vcy": "Paris",
+"VImg": "parc-des-princes---psg.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "5",
+"Ewt": 0,
+"Et": 1,
+"Esd": 20261125200000,
+"LuUT": 20261204084153,
+"Edf": 20261125215412,
+"Eds": 20261125200132,
+"Eact": 0,
+"EO": 304071549,
+"EOX": 1377813373,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 5,
+"Nm": 2,
+"Sc": [
+0,
+1
+],
+"Sor": 3001472659,
+"Incs": [
+{
+"Min": 5,
+"Nm": 2,
+"PosA": 2,
+"Aid": "18917",
+"ID": "18917",
+"Fn": "ماريو",
+"Ln": "هيرموسو",
+"Pnt": "mario-hermoso",
+"Pnum": 22,
+"Pn": "Mario Hermoso",
+"IT": 36,
+"Sc": [
+0,
+1
+],
+"Sor": 3001472659
+},
+{
+"Min": 5,
+"Nm": 2,
+"PosA": 3,
+"Aid": "15721",
+"ID": "15721",
+"Ln": "سولي، ماتياس",
+"Pnt": "matias-soule",
+"Pnum": 18,
+"Pn": "M. Soulé",
+"IT": 63,
+"Sc": [
+0,
+1
+],
+"Sor": 3001472655
+}
+]
+},
+{
+"Min": 31,
+"Nm": 1,
+"Sc": [
+1,
+1
+],
+"Sor": 3001491487,
+"Incs": [
+{
+"Min": 31,
+"Nm": 1,
+"PosA": 2,
+"Aid": "26205",
+"ID": "26205",
+"Ln": "إيليا زبرني",
+"Pnt": "illia-zabarnyi",
+"Pnum": 6,
+"Pn": "I. Zabarnyi",
+"IT": 36,
+"Sc": [
+1,
+1
+],
+"Sor": 3001491487
+},
+{
+"Min": 31,
+"Nm": 1,
+"PosA": 4,
+"Aid": "81222",
+"ID": "81222",
+"Ln": "مايولو، سيني",
+"Pnt": "senny-mayulu",
+"Pnum": 24,
+"Pn": "S. Mayulu",
+"IT": 63,
+"Sc": [
+1,
+1
+],
+"Sor": 3001491481
+}
+]
+}
+],
+"2": [
+{
+"Min": 62,
+"Nm": 1,
+"PosA": 5,
+"Aid": "18443",
+"ID": "18443",
+"Fn": "عثمان",
+"Ln": "ديمبيلي",
+"Pnt": "ousmane-dembele",
+"Pnum": 10,
+"Pn": "O. Dembélé",
+"IT": 37,
+"Sc": [
+2,
+1
+],
+"Sor": 3001512097
+},
+{
+"Min": 78,
+"Nm": 2,
+"PosA": 5,
+"Aid": "15417",
+"ID": "15417",
+"Ln": "دونييل مالين",
+"Pnt": "donyell-malen",
+"Pnum": 14,
+"Pn": "D. Malen",
+"IT": 37,
+"IR": "VAR",
+"Sc": [
+2,
+2
+],
+"Sor": 3001520161
+}
+]
+}
+}

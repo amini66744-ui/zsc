@@ -1,0 +1,636 @@
+{
+"Eid": "1882741",
+"Pids": {
+"1": "6106241",
+"101": "1882741",
+"102": "1882741",
+"103": "1882741",
+"104": "1882741",
+"112": "SBTE_2_1028943192",
+"28": "1221211791",
+"33": "63bgfohxxelcrx399o3hbqdjo",
+"37": "2026-12-08-20-00-00-BayernMunich-SlaviaPrague",
+"8": "1882741"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/63bgfohxxelcrx399o3hbqdjo"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now-take-2.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT Sports 4",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US",
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "2aa9ebbc-0ad2-4142-afc8-55906dfb6ede_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6b18628ed547f5cd8643d016",
+"storyUrl": "https://stories.pl.canalplus.com/games/6b18628ed547f5cd8643d016.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "b3344037-faa3-439b-a6f6-815529d30651_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6b18625e0743ea16bed058b6",
+"storyUrl": "https://stories.canalplus.com/games/6b18625e0743ea16bed058b6.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"deniedCountries": []
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"BE",
+"GB",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "3",
+"Tr2": "5",
+"Trh1": "1",
+"Trh2": "3",
+"Tr1OR": "3",
+"Tr2OR": "5",
+"T1": [
+{
+"Nm": "نادي بايرن ميونيخ",
+"NmEn": "Bayern Munich",
+"ID": "2940",
+"Img": "enet/9823.png",
+"NewsTag": "/team/bayern-munich-2021020913320920836-233/",
+"Abr": "BAY",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"apoawtpvac4zqlancmvw4nk4o"
+],
+"1": [
+"9823"
+],
+"12": [
+"SBTP_1_1547"
+],
+"112": [
+"SBTP_2_1000000114"
+],
+"36": [
+"apoawtpvac4zqlancmvw4nk4o"
+],
+"15": [
+"311"
+],
+"37": [
+"Statscore-136357"
+],
+"6": [
+"2672"
+],
+"28": [
+"11322"
+],
+"8": [
+"2940"
+],
+"30": [
+"7967a485-78ff-49e5-9a30-659c86f8b67d"
+]
+},
+"CoNm": "ألمانيا",
+"CoId": "DEU",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "DC052D",
+"secondColor": "0066B2",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "سلافيا براغ",
+"NmEn": "Slavia Prague",
+"ID": "6145",
+"Img": "enet/7787.png",
+"NewsTag": "/team/slavia-prague-2021020913320920836-832/",
+"Abr": "SLA",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"8kpapuorr6hf0vosnovbreqqd"
+],
+"1": [
+"7787"
+],
+"12": [
+"SBTP_1_3025"
+],
+"112": [
+"SBTP_2_1000044499"
+],
+"36": [
+"8kpapuorr6hf0vosnovbreqqd"
+],
+"37": [
+"Opta-273"
+],
+"6": [
+"2216"
+],
+"28": [
+"7047257"
+],
+"8": [
+"6145"
+],
+"30": [
+"11f1e3d2-866a-4ccd-9681-5158911efe35"
+]
+},
+"CoNm": "تشيك",
+"CoId": "CZE",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "ffffff",
+"secondColor": "f72c30",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "519",
+"Vnm": "Allianz Arena",
+"Vneut": 0,
+"Vsp": 75000,
+"Vcy": "München",
+"VImg": "allianz-arena---bayern-munich.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "6",
+"Ewt": 2,
+"Et": 1,
+"Esd": 20261208200000,
+"LuUT": 20261208200308,
+"Edf": 20261208215130,
+"Eds": 20261208200009,
+"Eact": 0,
+"EO": 840680317,
+"EOX": 1914422141,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 5,
+"Nm": 1,
+"Sc": [
+1,
+0
+],
+"Sor": 3007223813,
+"Incs": [
+{
+"Min": 5,
+"Nm": 1,
+"PosA": 2,
+"Aid": "15535",
+"ID": "15535",
+"Ln": "هيروكي إيتو",
+"Pnt": "hiroki-ito",
+"Pnum": 21,
+"Pn": "H. Ito",
+"IT": 36,
+"Sc": [
+1,
+0
+],
+"Sor": 3007223813
+},
+{
+"Min": 5,
+"Nm": 1,
+"PosA": 3,
+"Aid": "66882",
+"ID": "66882",
+"Ln": "بافلوفيتش، الكسندر",
+"Pnt": "aleksandar-pavlovic",
+"Pnum": 45,
+"Pn": "A. Pavlović",
+"IT": 63,
+"Sc": [
+1,
+0
+],
+"Sor": 3007223801
+}
+]
+},
+{
+"Min": 19,
+"Nm": 2,
+"Sc": [
+1,
+1
+],
+"Sor": 3007239309,
+"Incs": [
+{
+"Min": 19,
+"Nm": 2,
+"PosA": 3,
+"Aid": "8474",
+"ID": "8474",
+"Ln": "جوراسيك، ديفيد",
+"Pnt": "david-jurasek",
+"Pnum": 39,
+"Pn": "D. Jurásek",
+"IT": 36,
+"Sc": [
+1,
+1
+],
+"Sor": 3007239309
+},
+{
+"Min": 19,
+"Nm": 2,
+"ID": "6hv9tqpqwe60p2z34uzr91l3o",
+"Pnum": 30,
+"Pn": "W. Nowak",
+"IT": 63,
+"Sc": [
+1,
+1
+],
+"Sor": 3007239301
+}
+]
+},
+{
+"Min": 40,
+"Nm": 2,
+"Sc": [
+1,
+2
+],
+"Sor": 3007258823,
+"Incs": [
+{
+"Min": 40,
+"Nm": 2,
+"PosA": 3,
+"Aid": "106717",
+"ID": "106717",
+"Ln": "Oskar Kubiak",
+"Pnt": "oskar-kubiak",
+"Pnum": 8,
+"Pn": "O. Kubiak",
+"IT": 36,
+"Sc": [
+1,
+2
+],
+"Sor": 3007258823
+},
+{
+"Min": 40,
+"Nm": 2,
+"PosA": 3,
+"Aid": "8474",
+"ID": "8474",
+"Ln": "جوراسيك، ديفيد",
+"Pnt": "david-jurasek",
+"Pnum": 39,
+"Pn": "D. Jurásek",
+"IT": 63,
+"Sc": [
+1,
+2
+],
+"Sor": 3007258817
+}
+]
+},
+{
+"MinEx": 1,
+"Min": 45,
+"Nm": 2,
+"Sc": [
+1,
+3
+],
+"Sor": 3007263721,
+"Incs": [
+{
+"MinEx": 1,
+"Min": 45,
+"Nm": 2,
+"PosA": 3,
+"Aid": "8474",
+"ID": "8474",
+"Ln": "جوراسيك، ديفيد",
+"Pnt": "david-jurasek",
+"Pnum": 39,
+"Pn": "D. Jurásek",
+"IT": 36,
+"Sc": [
+1,
+3
+],
+"Sor": 3007263721
+},
+{
+"MinEx": 1,
+"Min": 45,
+"Nm": 2,
+"PosA": 3,
+"Aid": "20147",
+"ID": "20147",
+"Ln": "ساديلك، ميشال",
+"Pnt": "michal-sadilek",
+"Pnum": 23,
+"Pn": "M. Sadílek",
+"IT": 63,
+"Sc": [
+1,
+3
+],
+"Sor": 3007263719
+}
+]
+}
+],
+"2": [
+{
+"Min": 49,
+"Nm": 1,
+"Sc": [
+2,
+3
+],
+"Sor": 3007275249,
+"Incs": [
+{
+"Min": 49,
+"Nm": 1,
+"PosA": 4,
+"Aid": "102829",
+"ID": "102829",
+"Ln": "كارل، لينارت",
+"Pnt": "lennart-karl",
+"Pnum": 42,
+"Pn": "L. Karl",
+"IT": 36,
+"Sc": [
+2,
+3
+],
+"Sor": 3007275249
+},
+{
+"Min": 49,
+"Nm": 1,
+"PosA": 3,
+"Aid": "66882",
+"ID": "66882",
+"Ln": "بافلوفيتش، الكسندر",
+"Pnt": "aleksandar-pavlovic",
+"Pnum": 45,
+"Pn": "A. Pavlović",
+"IT": 63,
+"Sc": [
+2,
+3
+],
+"Sor": 3007275243
+}
+]
+},
+{
+"Min": 64,
+"Nm": 2,
+"Sc": [
+2,
+4
+],
+"Sor": 3007284697,
+"Incs": [
+{
+"Min": 64,
+"Nm": 2,
+"PosA": 3,
+"Aid": "106717",
+"ID": "106717",
+"Ln": "Oskar Kubiak",
+"Pnt": "oskar-kubiak",
+"Pnum": 8,
+"Pn": "O. Kubiak",
+"IT": 36,
+"Sc": [
+2,
+4
+],
+"Sor": 3007284697
+},
+{
+"Min": 64,
+"Nm": 2,
+"PosA": 3,
+"Aid": "8474",
+"ID": "8474",
+"Ln": "جوراسيك، ديفيد",
+"Pnt": "david-jurasek",
+"Pnum": 39,
+"Pn": "D. Jurásek",
+"IT": 63,
+"Sc": [
+2,
+4
+],
+"Sor": 3007284685
+}
+]
+},
+{
+"Min": 76,
+"Nm": 1,
+"Sc": [
+3,
+4
+],
+"Sor": 3007291863,
+"Incs": [
+{
+"Min": 76,
+"Nm": 1,
+"PosA": 3,
+"Aid": "37576",
+"ID": "37576",
+"Ln": "اوليز ، مايكل",
+"Pnt": "michael-olise",
+"Pnum": 17,
+"Pn": "M. Olise",
+"IT": 36,
+"Sc": [
+3,
+4
+],
+"Sor": 3007291863
+},
+{
+"Min": 76,
+"Nm": 1,
+"PosA": 3,
+"Aid": "15379",
+"ID": "15379",
+"Fn": "جوشوا",
+"Ln": "كيميش",
+"Pnt": "joshua-kimmich",
+"Pnum": 6,
+"Pn": "J. Kimmich",
+"IT": 63,
+"Sc": [
+3,
+4
+],
+"Sor": 3007291857
+}
+]
+},
+{
+"Min": 78,
+"Nm": 2,
+"ID": "d2es8bsls5h79dhlqtpfrekgk",
+"Pnum": 15,
+"Pn": "M. Suleiman",
+"IT": 36,
+"Sc": [
+3,
+5
+],
+"Sor": 3007292927
+}
+]
+}
+}

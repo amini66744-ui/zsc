@@ -1,0 +1,258 @@
+{
+"Eid": "1793695",
+"Pids": {
+"1": "5795603",
+"100": "1793695",
+"112": "SBTE_2_1028072709",
+"28": "1220716562",
+"33": "5p2l8qsq5puiseijsntfo953o",
+"36": "5p2l8qsq5puiseijsntfo953o",
+"37": "2027-01-02-15-00-00-NottinghamForest-Fulham",
+"8": "1793695"
+},
+"Sids": {
+"1": "937599",
+"112": "SBTC3_40253",
+"28": "1220715893",
+"30": "855adaf5-49f3-4887-b304-dfb8be78fdbb",
+"33": "6qer7wlpw2n77kwgbp7t06bys",
+"36": "2kwbbcootiqqgmrzs6o5inle5",
+"37": "50255",
+"8": "25545"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "6pdwluctev9iebv00r4qqukno/2kwbbcootiqqgmrzs6o5inle5/5p2l8qsq5puiseijsntfo953o"
+}
+],
+"112": [
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"US",
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "FOX+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "Peacock",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US",
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Top Plays",
+"thumbnail": "3d1ca036-c870-4d0d-9299-c72d7a23c1ed_0.jpg",
+"allowedCountries": [
+"CA"
+],
+"entryId": "6b329764b471b0dccf348dbe",
+"storyUrl": "https://stories.fubo.tv/games/6b329764b471b0dccf348dbe.html",
+"creationTimePeriod": "PRE-GAME"
+}
+]
+},
+"T1": [
+{
+"Nm": "نوتنجهام فوريست",
+"NmEn": "Nottingham Forest",
+"ID": "3060",
+"Img": "enet/10203.png",
+"NewsTag": "/team/nottingham-forest-2021020913320920836-133/",
+"Abr": "FOR",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"1qtaiy11gswx327s0vkibf70n"
+],
+"1": [
+"10203"
+],
+"12": [
+"SBTP_1_22200"
+],
+"112": [
+"SBTP_2_1000000046"
+],
+"36": [
+"1qtaiy11gswx327s0vkibf70n"
+],
+"37": [
+"SportsRadar-sr:competitor:14"
+],
+"6": [
+"14"
+],
+"28": [
+"10639"
+],
+"8": [
+"3060"
+],
+"30": [
+"941490a5-526d-4a9e-9b1b-93acf3589958"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "nottingham-forest.png",
+"firstColor": "DD0000",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "فولهام",
+"NmEn": "Fulham",
+"ID": "2872",
+"Img": "enet/9879.png",
+"NewsTag": "/team/fulham-2021020913320920836-98/",
+"Abr": "FUL",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"hzqh7z0mdl3v7gwete66syxp"
+],
+"1": [
+"9879"
+],
+"12": [
+"SBTP_1_228"
+],
+"112": [
+"SBTP_2_1000000103"
+],
+"36": [
+"hzqh7z0mdl3v7gwete66syxp"
+],
+"15": [
+"30"
+],
+"37": [
+"Statscore-136198"
+],
+"6": [
+"43",
+"213936"
+],
+"28": [
+"25041"
+],
+"8": [
+"2872"
+],
+"30": [
+"abf33d37-822d-4e05-8071-dccae953af1c"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "fulham.png",
+"firstColor": "000000",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "482",
+"Vnm": "City Ground, Nottingham",
+"Vneut": 0,
+"Vcy": "Nottingham, Nottinghamshire",
+"VImg": "the-city-ground---nottingham-forest.jpg"
+},
+"Eps": "NS",
+"Esid": 1,
+"Epr": 0,
+"Ecov": 0,
+"ErnInf": "19",
+"Et": 1,
+"Esd": 20270102150000,
+"LuUT": 20261230084144,
+"Eact": 1,
+"EO": 807256103,
+"EOX": 1880997927,
+"LuC": 0,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "25545",
+"Snm": "الدوري الإنجليزي الممتاز",
+"Scd": "premier-league",
+"badgeUrl": "premier-league-2024.png",
+"firstColor": "3F1152",
+"Cid": "34",
+"Cnm": "إنجلترا",
+"CnmT": "anjltra",
+"Csnm": "England",
+"Ccd": "england",
+"CompId": "65",
+"CompN": "الدوري الإنجليزي الممتاز",
+"CompD": "إنجلترا",
+"CompUrlName": "premier-league",
+"CompST": "إنجلترا",
+"Scu": 0,
+"Sds": "Premier League",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "ENG",
+"Sdn": "Premier League"
+},
+"Pid": 8,
+"Games": {
+"ls6": [
+{
+"id": "679a5dc64c58a24929681a30",
+"status": "ACTIVE",
+"closeTime": 1798902000000,
+"allowedCountries": [
+"GB",
+"IE"
+]
+}
+]
+}
+}

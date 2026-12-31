@@ -1,0 +1,177 @@
+{
+"Eid": "1882836",
+"Pids": {
+"33": "6dbfukqwz50i6yx3k0yilxl3o",
+"1": "6106334",
+"28": "1221211758",
+"8": "1882836"
+},
+"Sids": {
+"33": "9boesu2yacr196bmv73jpkzkk",
+"1": "943230",
+"112": "SBTC3_40685",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/6dbfukqwz50i6yx3k0yilxl3o"
+}
+]
+},
+"T1": [
+{
+"Nm": "شاختار دونيتسك",
+"NmEn": "Shakhtar Donetsk",
+"ID": "6389",
+"Img": "enet/9728.png",
+"NewsTag": "/team/shakhtar-donetsk-2021020913320920836-357/",
+"Abr": "SHA",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"cf8plcmeniaen0fc5emyb5j93"
+],
+"1": [
+"9728"
+],
+"12": [
+"SBTP_1_2981"
+],
+"112": [
+"SBTP_2_1000000197"
+],
+"36": [
+"cf8plcmeniaen0fc5emyb5j93"
+],
+"15": [
+"1994"
+],
+"37": [
+"Opta-455"
+],
+"6": [
+"3313"
+],
+"28": [
+"4507"
+],
+"8": [
+"6389"
+],
+"30": [
+"d79081f8-c774-4a07-9dbe-af4935886505"
+]
+},
+"CoNm": "أوكرانيا",
+"CoId": "UKR",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "F0612C",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "ريال مدريد",
+"NmEn": "Real Madrid",
+"ID": "4009",
+"Img": "enet/8633.png",
+"NewsTag": "/team/real-madrid-2021020913320920836-204/",
+"Abr": "MAD",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"3kq9cckrnlogidldtdie2fkbl"
+],
+"1": [
+"8633"
+],
+"12": [
+"SBTP_1_304"
+],
+"112": [
+"SBTP_2_1000000125"
+],
+"36": [
+"3kq9cckrnlogidldtdie2fkbl"
+],
+"37": [
+"Statscore-136934"
+],
+"6": [
+"2829"
+],
+"28": [
+"11981"
+],
+"8": [
+"4009"
+],
+"30": [
+"1700af38-4d13-40f8-9621-f827c72045a0"
+]
+},
+"CoNm": "إسبانيا",
+"CoId": "ESP",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "leeds.png",
+"firstColor": "FDFDFD",
+"secondColor": "00529F",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "253",
+"Vnm": "Stamford Bridge",
+"Vneut": 1,
+"Vcy": "London",
+"VImg": "stamford-bridge---chelsea.jpg"
+},
+"Eps": "NS",
+"Esid": 1,
+"Epr": 0,
+"Ecov": 0,
+"ErnInf": "8",
+"Et": 1,
+"Esd": 20270127200000,
+"LuUT": 20261209084144,
+"Eact": 0,
+"EO": 807258151,
+"EOX": 1880999975,
+"LuC": 0,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8
+}

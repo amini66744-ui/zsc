@@ -1,0 +1,355 @@
+{
+"Eid": "1882847",
+"Pids": {
+"1": "6106394",
+"101": "1882847",
+"102": "1882847",
+"103": "1882847",
+"104": "1882847",
+"112": "SBTE_2_1029582507",
+"28": "1221211653",
+"33": "5wqckx0ie9oi9c40xbto1v6z8",
+"8": "1882847"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5wqckx0ie9oi9c40xbto1v6z8"
+}
+],
+"112": [
+{
+"eventId": "TNT Sports Extra",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US",
+"US"
+]
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"deniedCountries": []
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"BE",
+"GB",
+"IE"
+]
+}
+]
+},
+"Tr1": "0",
+"Tr2": "2",
+"Trh1": "0",
+"Trh2": "1",
+"Tr1OR": "0",
+"Tr2OR": "2",
+"T1": [
+{
+"Nm": "نادي سلوفان براتيسلافا",
+"NmEn": "Slovan Bratislava",
+"ID": "6793",
+"Img": "enet/6019.png",
+"Abr": "SLO",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"cmj1019uptq8i042n5y16itbd"
+],
+"1": [
+"6019"
+],
+"12": [
+"SBTP_1_5873"
+],
+"112": [
+"SBTP_2_1000038791"
+],
+"36": [
+"cmj1019uptq8i042n5y16itbd"
+],
+"37": [
+"Opta-211"
+],
+"6": [
+"2404"
+],
+"28": [
+"7046570"
+],
+"8": [
+"6793"
+],
+"30": [
+"7bddd7b3-c99c-4108-81c4-f7834a35c83b"
+]
+},
+"CoNm": "سلوفاكيا",
+"CoId": "SVK",
+"HasVideo": true,
+"TO": 11,
+"firstColor": "5899dd",
+"secondColor": "ffffff",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "ريال بيتيس بالومبي",
+"NmEn": "Real Betis",
+"ID": "3352",
+"Img": "enet/8603.png",
+"NewsTag": "/team/real-betis-2021020913320920836-215/",
+"Abr": "BET",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"ah8dala7suqqkj04n2l8xz4zd"
+],
+"1": [
+"8603"
+],
+"12": [
+"SBTP_1_6018"
+],
+"112": [
+"SBTP_2_1000000169"
+],
+"36": [
+"ah8dala7suqqkj04n2l8xz4zd"
+],
+"37": [
+"Statscore-136933"
+],
+"6": [
+"2816"
+],
+"28": [
+"9827"
+],
+"8": [
+"3352"
+],
+"30": [
+"9b6911f2-ad2d-4823-a1d6-7258169eee6a"
+]
+},
+"CoNm": "إسبانيا",
+"CoId": "ESP",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "0BB363",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "1063",
+"Vnm": "National Football Stadium",
+"Vneut": 0,
+"Vsp": 19365,
+"Vcy": "Bratislava"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "5",
+"Ewt": 2,
+"Et": 1,
+"Esd": 20261124200000,
+"LuUT": 20261205084150,
+"Edf": 20261124214925,
+"Eds": 20261124200014,
+"Eact": 0,
+"EO": 303809405,
+"EOX": 1377551229,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 43,
+"Nm": 2,
+"Sc": [
+0,
+1
+],
+"Sor": 3001166979,
+"Incs": [
+{
+"Min": 43,
+"Nm": 2,
+"PosA": 4,
+"Aid": "11609",
+"ID": "11609",
+"Ln": "خوان كاميلو هرنانديز",
+"Snm": "Cucho",
+"Pnt": "cucho-hernandez",
+"Pnum": 9,
+"Pn": "C. Hernández",
+"IT": 36,
+"Sc": [
+0,
+1
+],
+"Sor": 3001166979
+},
+{
+"Min": 43,
+"Nm": 2,
+"PosA": 2,
+"Aid": "96972",
+"ID": "96972",
+"Ln": "أنخل اورتيز",
+"Pnt": "angel-ortiz",
+"Pnum": 12,
+"Pn": "Ángel Ortiz",
+"IT": 63,
+"Sc": [
+0,
+1
+],
+"Sor": 3001166967
+}
+]
+}
+],
+"2": [
+{
+"Min": 57,
+"Nm": 2,
+"Sc": [
+0,
+2
+],
+"Sor": 3001192365,
+"Incs": [
+{
+"Min": 57,
+"Nm": 2,
+"PosA": 4,
+"Aid": "11609",
+"ID": "11609",
+"Ln": "خوان كاميلو هرنانديز",
+"Snm": "Cucho",
+"Pnt": "cucho-hernandez",
+"Pnum": 9,
+"Pn": "C. Hernández",
+"IT": 36,
+"Sc": [
+0,
+2
+],
+"Sor": 3001192365
+},
+{
+"Min": 57,
+"Nm": 2,
+"PosA": 3,
+"Aid": "18762",
+"ID": "18762",
+"Ln": "إيسكو",
+"Snm": "Isco",
+"Pnt": "isco",
+"Pnum": 22,
+"Pn": "Isco",
+"IT": 63,
+"Sc": [
+0,
+2
+],
+"Sor": 3001192329
+}
+]
+}
+]
+}
+}

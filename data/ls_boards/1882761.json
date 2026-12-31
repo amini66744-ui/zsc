@@ -1,0 +1,423 @@
+{
+"Eid": "1882761",
+"Pids": {
+"1": "6106262",
+"101": "1882761",
+"102": "1882761",
+"103": "1882761",
+"104": "1882761",
+"112": "SBTE_2_1029878852",
+"28": "1221211792",
+"33": "6303lszp8ner5w2iqbdln37ys",
+"37": "2026-12-08-20-00-00-Barcelona-ManchesterCity",
+"8": "1882761"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/6303lszp8ner5w2iqbdln37ys"
+}
+],
+"112": [
+{
+"eventId": "Virgin Media Two",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "virgin-media.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "Amazon Prime",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "amaon-prime.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US",
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "743032c2-44db-49a2-886d-93f785f910fd_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6b1862ae86329e583ce11aea",
+"storyUrl": "https://stories.dazn.com/en-ca/6b1862ae86329e583ce11aea.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "b976b67f-809d-4af6-87b1-a03e7586429f_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6b1862d4a3165b0148748e4a",
+"storyUrl": "https://stories.pl.canalplus.com/games/6b1862d4a3165b0148748e4a.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "f6275022-f25b-4f7b-a513-99dee4e5b887_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6b1862c2345827ce4424e3e6",
+"storyUrl": "https://stories.canalplus.com/games/6b1862c2345827ce4424e3e6.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"deniedCountries": []
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"BE",
+"BF",
+"LR",
+"BJ",
+"LY",
+"SC",
+"BW",
+"SL",
+"KE",
+"MG",
+"GB",
+"SN",
+"SO",
+"US",
+"GH",
+"KM",
+"MR",
+"GM",
+"ZA",
+"MU",
+"MW",
+"MX",
+"MZ",
+"AO",
+"ET",
+"TD",
+"CV",
+"ZM",
+"AU",
+"NG"
+]
+}
+]
+},
+"Tr1": "2",
+"Tr2": "1",
+"Trh1": "1",
+"Trh2": "0",
+"Tr1OR": "2",
+"Tr2OR": "1",
+"T1": [
+{
+"Nm": "برشلونة",
+"NmEn": "Barcelona",
+"ID": "2911",
+"Img": "enet/8634.png",
+"NewsTag": "/team/barcelona-2021020913320920836-205/",
+"Abr": "FCB",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"agh9ifb2mw3ivjusgedj7c3fe"
+],
+"1": [
+"8634"
+],
+"12": [
+"SBTP_1_286"
+],
+"112": [
+"SBTP_2_1000000160"
+],
+"36": [
+"agh9ifb2mw3ivjusgedj7c3fe"
+],
+"15": [
+"264"
+],
+"37": [
+"Statscore-136928"
+],
+"6": [
+"2817"
+],
+"28": [
+"5059232"
+],
+"8": [
+"2911"
+],
+"30": [
+"22d6e365-b7c7-4ccc-8615-846940348550"
+]
+},
+"CoNm": "إسبانيا",
+"CoId": "ESP",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "barcelona.png",
+"firstColor": "004D98",
+"secondColor": "A50044",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "مانشستر سيتي",
+"NmEn": "Manchester City",
+"ID": "12633",
+"Img": "enet/8456.png",
+"NewsTag": "/team/manchester-city-2021020913320920836-104/",
+"Abr": "MCI",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"a3nyxabgsqlnqfkeg41m6tnpp"
+],
+"1": [
+"8456"
+],
+"12": [
+"SBTP_1_240"
+],
+"112": [
+"SBTP_2_1000000139"
+],
+"36": [
+"a3nyxabgsqlnqfkeg41m6tnpp"
+],
+"15": [
+"12"
+],
+"37": [
+"SportsRadar-sr:competitor:17"
+],
+"6": [
+"17"
+],
+"28": [
+"6803"
+],
+"8": [
+"12633"
+],
+"30": [
+"d3f1d6b8-4a0a-426c-ae18-5a9a3f9a61f3"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "manchester-city.png",
+"firstColor": "6CABDD",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "1467",
+"Vnm": "Spotify Camp Nou",
+"Vneut": 0,
+"Vsp": 60689,
+"Vcy": "Barcelona"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "6",
+"Ewt": 1,
+"Et": 1,
+"Esd": 20261208200000,
+"LuUT": 20261208204738,
+"Edf": 20261208215038,
+"Eds": 20261208200054,
+"Eact": 0,
+"EO": 840942461,
+"EOX": 1914684285,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 34,
+"Nm": 1,
+"PosA": 3,
+"Aid": "73699",
+"ID": "73699",
+"Ln": "مارين، فيرمين لوبيز",
+"Pnt": "fermin-lopez",
+"Pnum": 7,
+"Pn": "Fermín López",
+"IT": 36,
+"Sc": [
+1,
+0
+],
+"Sor": 3007255313
+}
+],
+"2": [
+{
+"Min": 73,
+"Nm": 2,
+"PosA": 4,
+"Aid": "15419",
+"ID": "15419",
+"Fn": "إيرلينج",
+"Ln": "هالاند",
+"Pnt": "erling-haaland",
+"Pnum": 9,
+"Pn": "E. Haaland",
+"IT": 36,
+"Sc": [
+1,
+1
+],
+"Sor": 3007289421
+},
+{
+"Min": 78,
+"Nm": 1,
+"Sc": [
+2,
+1
+],
+"Sor": 3007292383,
+"Incs": [
+{
+"Min": 78,
+"Nm": 1,
+"PosA": 4,
+"Aid": "27029",
+"ID": "27029",
+"Ln": "رافينا",
+"Snm": "Raphinha",
+"Pnt": "raphinha",
+"Pnum": 11,
+"Pn": "Raphinha",
+"IT": 36,
+"Sc": [
+2,
+1
+],
+"Sor": 3007292383
+},
+{
+"Min": 78,
+"Nm": 1,
+"PosA": 3,
+"Aid": "28460",
+"ID": "28460",
+"Fn": "داني",
+"Ln": "أولمو",
+"Pnt": "dani-olmo",
+"Pnum": 20,
+"Pn": "Dani Olmo",
+"IT": 63,
+"Sc": [
+2,
+1
+],
+"Sor": 3007292377
+}
+]
+}
+]
+}
+}

@@ -1,0 +1,292 @@
+{
+"Eid": "1793704",
+"Pids": {
+"1": "5795602",
+"100": "1793704",
+"112": "SBTE_2_1028072712",
+"28": "1220716563",
+"29": "1793704",
+"33": "5oqa4vd1i84x3co6djnmj3klw",
+"36": "5oqa4vd1i84x3co6djnmj3klw",
+"37": "2027-01-03-16-30-00-ManchesterCity-TottenhamHotspur",
+"8": "1793704"
+},
+"Sids": {
+"1": "937599",
+"112": "SBTC3_40253",
+"28": "1220715893",
+"30": "855adaf5-49f3-4887-b304-dfb8be78fdbb",
+"33": "6qer7wlpw2n77kwgbp7t06bys",
+"36": "2kwbbcootiqqgmrzs6o5inle5",
+"37": "50255",
+"8": "25545"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "6pdwluctev9iebv00r4qqukno/2kwbbcootiqqgmrzs6o5inle5/5oqa4vd1i84x3co6djnmj3klw"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now-take-2.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"US",
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "Sky Sports Main Event",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "skysports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "Sky Sports Premier League",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "skysports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+}
+],
+"37": [
+{
+"type": "Top Plays",
+"thumbnail": "472bf311-3fb7-4229-ae22-2f2c69819a4d_0.jpg",
+"allowedCountries": [
+"CA"
+],
+"entryId": "6b33e80acb1196a95cb4d239",
+"storyUrl": "https://stories.fubo.tv/games/6b33e80acb1196a95cb4d239.html",
+"creationTimePeriod": "PRE-GAME"
+}
+],
+"29": [
+{
+"streamhls": "https://livesportradio.com/global/reeng6/playlist.m3u8",
+"deniedCountries": [],
+"ageRestricted": "false",
+"beforeStartTime": 5,
+"afterEndTime": 15
+}
+]
+},
+"T1": [
+{
+"Nm": "مانشستر سيتي",
+"NmEn": "Manchester City",
+"ID": "12633",
+"Img": "enet/8456.png",
+"NewsTag": "/team/manchester-city-2021020913320920836-104/",
+"Abr": "MCI",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"a3nyxabgsqlnqfkeg41m6tnpp"
+],
+"1": [
+"8456"
+],
+"12": [
+"SBTP_1_240"
+],
+"112": [
+"SBTP_2_1000000139"
+],
+"36": [
+"a3nyxabgsqlnqfkeg41m6tnpp"
+],
+"15": [
+"12"
+],
+"37": [
+"SportsRadar-sr:competitor:17"
+],
+"6": [
+"17"
+],
+"28": [
+"6803"
+],
+"8": [
+"12633"
+],
+"30": [
+"d3f1d6b8-4a0a-426c-ae18-5a9a3f9a61f3"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "manchester-city.png",
+"firstColor": "6CABDD",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "توتنهام هوتسبير",
+"NmEn": "Tottenham Hotspur",
+"ID": "3339",
+"Img": "teambadge/tottenham-hotspur-2024.png",
+"NewsTag": "/team/tottenham-2021020913320920836-89/",
+"Abr": "TOT",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"22doj4sgsocqpxw45h607udje"
+],
+"1": [
+"8586"
+],
+"12": [
+"SBTP_1_242"
+],
+"112": [
+"SBTP_2_1000000083"
+],
+"36": [
+"22doj4sgsocqpxw45h607udje"
+],
+"15": [
+"18"
+],
+"37": [
+"SportsRadar-sr:competitor:33"
+],
+"6": [
+"33"
+],
+"28": [
+"7760"
+],
+"8": [
+"3339"
+],
+"30": [
+"addf0d43-f862-4023-90a9-bb7e1318c43a"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "tottenham.png",
+"firstColor": "132257",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "455",
+"Vnm": "Etihad Stadium",
+"Vneut": 0,
+"Vcy": "Manchester",
+"VImg": "etihad-stadium---manchester-city.jpg"
+},
+"Eps": "NS",
+"Esid": 1,
+"Epr": 0,
+"Ecov": 0,
+"ErnInf": "19",
+"Et": 1,
+"Esd": 20270103163000,
+"LuUT": 20261230084150,
+"Eact": 1,
+"EO": 807256103,
+"EOX": 1880997927,
+"LuC": 0,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "25545",
+"Snm": "الدوري الإنجليزي الممتاز",
+"Scd": "premier-league",
+"badgeUrl": "premier-league-2024.png",
+"firstColor": "3F1152",
+"Cid": "34",
+"Cnm": "إنجلترا",
+"CnmT": "anjltra",
+"Csnm": "England",
+"Ccd": "england",
+"CompId": "65",
+"CompN": "الدوري الإنجليزي الممتاز",
+"CompD": "إنجلترا",
+"CompUrlName": "premier-league",
+"CompST": "إنجلترا",
+"Scu": 0,
+"Sds": "Premier League",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "ENG",
+"Sdn": "Premier League"
+},
+"Pid": 8,
+"Games": {
+"p6": [
+{
+"id": "681334bd5a041059deb5b7ae",
+"status": "ACTIVE",
+"closeTime": 1798902000000,
+"allowedCountries": [
+"NG"
+]
+}
+],
+"ls6": [
+{
+"id": "679a5dc64c58a24929681a30",
+"status": "ACTIVE",
+"closeTime": 1798902000000,
+"allowedCountries": [
+"GB",
+"IE"
+]
+}
+]
+}
+}

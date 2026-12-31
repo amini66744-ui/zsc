@@ -1,0 +1,484 @@
+{
+"Eid": "1882740",
+"Pids": {
+"33": "5csz9j45x6obevifggcfzhf6c",
+"1": "6106240",
+"101": "1882740",
+"112": "SBTE_2_1028943251",
+"102": "1882740",
+"103": "1882740",
+"37": "2026-09-10-19-00-00-BayernMunich-BodoeGlimt",
+"104": "1882740",
+"28": "1221211718",
+"8": "1882740"
+},
+"Sids": {
+"33": "9boesu2yacr196bmv73jpkzkk",
+"1": "943230",
+"112": "SBTC3_40685",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5csz9j45x6obevifggcfzhf6c"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "Virgin Media Two",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "virgin-media.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT Sports 2",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "FOX+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "43e6b80c-515c-4683-802b-a907dce3e4c2_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6aa2ffd2d72ffcd477c4c249",
+"storyUrl": "https://stories.dazn.com/en-ca/6aa2ffd2d72ffcd477c4c249.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "8cb41f11-ef9c-443d-a627-9ea03673ab68_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6aa2ffbefb32947f2e8f658f",
+"storyUrl": "https://stories.canalplus.com/games/6aa2ffbefb32947f2e8f658f.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "328823bc-0389-4515-997c-2a687798d1b0_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6aa2ffeff54b810041aa383a",
+"storyUrl": "https://stories.pl.canalplus.com/games/6aa2ffeff54b810041aa383a.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"deniedCountries": []
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"AU",
+"ZA",
+"NG",
+"GB",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "5",
+"Tr2": "0",
+"Trh1": "0",
+"Trh2": "0",
+"Tr1OR": "5",
+"Tr2OR": "0",
+"T1": [
+{
+"Nm": "نادي بايرن ميونيخ",
+"NmEn": "Bayern Munich",
+"ID": "2940",
+"Img": "enet/9823.png",
+"NewsTag": "/team/bayern-munich-2021020913320920836-233/",
+"Abr": "BAY",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"apoawtpvac4zqlancmvw4nk4o"
+],
+"1": [
+"9823"
+],
+"12": [
+"SBTP_1_1547"
+],
+"112": [
+"SBTP_2_1000000114"
+],
+"36": [
+"apoawtpvac4zqlancmvw4nk4o"
+],
+"15": [
+"311"
+],
+"37": [
+"Statscore-136357"
+],
+"6": [
+"2672"
+],
+"28": [
+"11322"
+],
+"8": [
+"2940"
+],
+"30": [
+"7967a485-78ff-49e5-9a30-659c86f8b67d"
+]
+},
+"CoNm": "ألمانيا",
+"CoId": "DEU",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "DC052D",
+"secondColor": "0066B2",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "بودو/غليمت",
+"NmEn": "Bodoe/Glimt",
+"ID": "329495",
+"Img": "enet/8402.png",
+"Abr": "BOD",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"ctvzi2jbl1q6xzq0s3sexj73g"
+],
+"1": [
+"8402"
+],
+"12": [
+"SBTP_1_3137"
+],
+"112": [
+"SBTP_2_1000040873"
+],
+"15": [
+"1657"
+],
+"37": [
+"Opta-2744"
+],
+"6": [
+"656"
+],
+"28": [
+"19807"
+],
+"8": [
+"329495"
+],
+"30": [
+"341e0e74-b49f-4909-8ccf-932067743f58"
+]
+},
+"CoNm": "النرويج",
+"CoId": "NOR",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "ffcc33",
+"secondColor": "000000",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "519",
+"Vnm": "Allianz Arena",
+"Vneut": 0,
+"Vsp": 75000,
+"Vcy": "München",
+"VImg": "allianz-arena---bayern-munich.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "1",
+"Ewt": 1,
+"Et": 1,
+"Esd": 20260910190000,
+"LuUT": 20261009072855,
+"Edf": 20260910205548,
+"Eds": 20260910190332,
+"Eact": 0,
+"EO": 303809405,
+"EOX": 1377551229,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [],
+"2": [
+{
+"Min": 47,
+"Nm": 1,
+"PosA": 3,
+"Aid": "15395",
+"ID": "15395",
+"Ln": "موسيالا، جمال",
+"Pnt": "jamal-musiala",
+"Pnum": 10,
+"Pn": "J. Musiala",
+"IT": 36,
+"Sc": [
+1,
+0
+],
+"Sor": 2967368315
+},
+{
+"Min": 61,
+"Nm": 1,
+"Sc": [
+2,
+0
+],
+"Sor": 2967373739,
+"Incs": [
+{
+"Min": 61,
+"Nm": 1,
+"PosA": 4,
+"Aid": "26051",
+"ID": "26051",
+"Fn": "هاري",
+"Ln": "كين",
+"Pnt": "harry-kane",
+"Pnum": 9,
+"Pn": "H. Kane",
+"IT": 36,
+"Sc": [
+2,
+0
+],
+"Sor": 2967373739
+},
+{
+"Min": 61,
+"Nm": 1,
+"PosA": 3,
+"Aid": "37576",
+"ID": "37576",
+"Ln": "اوليز ، مايكل",
+"Pnt": "michael-olise",
+"Pnum": 17,
+"Pn": "M. Olise",
+"IT": 63,
+"Sc": [
+2,
+0
+],
+"Sor": 2967373735
+}
+]
+},
+{
+"Min": 77,
+"Nm": 1,
+"PosA": 2,
+"Aid": "15387",
+"ID": "15387",
+"Fn": "ألفونسو",
+"Ln": "ديفيز",
+"Pnt": "alphonso-davies",
+"Pnum": 19,
+"Pn": "A. Davies",
+"IT": 36,
+"Sc": [
+3,
+0
+],
+"Sor": 2967379483
+},
+{
+"Min": 83,
+"Nm": 1,
+"Sc": [
+4,
+0
+],
+"Sor": 2967381101,
+"Incs": [
+{
+"Min": 83,
+"Nm": 1,
+"PosA": 3,
+"Aid": "37576",
+"ID": "37576",
+"Ln": "اوليز ، مايكل",
+"Pnt": "michael-olise",
+"Pnum": 17,
+"Pn": "M. Olise",
+"IT": 36,
+"Sc": [
+4,
+0
+],
+"Sor": 2967381101
+},
+{
+"Min": 83,
+"Nm": 1,
+"PosA": 5,
+"Aid": "102829",
+"ID": "102829",
+"Ln": "كارل، لينارت",
+"Pnt": "lennart-karl",
+"Pnum": 42,
+"Pn": "L. Karl",
+"IT": 63,
+"Sc": [
+4,
+0
+],
+"Sor": 2967381097
+}
+]
+},
+{
+"Min": 87,
+"Nm": 2,
+"PosA": 2,
+"Aid": "39901",
+"ID": "39901",
+"Ln": "بيورتوفت، أودين لوراس",
+"Pnt": "odin-luras-bjortuft",
+"Pnum": 4,
+"Pn": "O. Bjørtuft",
+"IT": 45,
+"NoP": false,
+"Sor": 2967382413
+},
+{
+"MinEx": 2,
+"Min": 90,
+"Nm": 1,
+"PosA": 3,
+"Aid": "37576",
+"ID": "37576",
+"Ln": "اوليز ، مايكل",
+"Pnt": "michael-olise",
+"Pnum": 17,
+"Pn": "M. Olise",
+"IT": 36,
+"Sc": [
+5,
+0
+],
+"Sor": 2967383671
+}
+]
+}
+}

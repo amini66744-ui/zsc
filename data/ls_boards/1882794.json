@@ -1,0 +1,497 @@
+{
+"Eid": "1882794",
+"Pids": {
+"1": "6106293",
+"101": "1882794",
+"102": "1882794",
+"103": "1882794",
+"104": "1882794",
+"112": "SBTE_2_1028943254",
+"28": "1221211717",
+"33": "5d6pxuyhm1k8r45qhdkajnris",
+"37": "2026-09-10-19-00-00-ManchesterUnited-SabahFK",
+"8": "1882794"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5d6pxuyhm1k8r45qhdkajnris"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "TNT Sports 1",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX",
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US"
+]
+},
+{
+"eventId": "Premier Sports 1",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "premier-sports.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "RTE 2",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "rte.png",
+"allowedCountries": [
+"IE"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "86fa2d5f-428f-4398-b11f-977369a2e09e_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6aa301e91459ab79287f499f",
+"storyUrl": "https://stories.dazn.com/en-ca/6aa301e91459ab79287f499f.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "ce718849-dfa4-4a75-a3fa-95c5387c23bb_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6aa2fff21459ab79287f4997",
+"storyUrl": "https://stories.canalplus.com/games/6aa2fff21459ab79287f4997.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "c1f3e37f-c0cb-40a4-b010-c27967fc1477_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6aa3002f5e2152b5905755c0",
+"storyUrl": "https://stories.pl.canalplus.com/games/6aa3002f5e2152b5905755c0.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"allowedCountries": [
+"GG",
+"DE",
+"GI",
+"IM",
+"CH",
+"MX",
+"NZ",
+"AU",
+"VN",
+"PH",
+"TL",
+"GB",
+"JE",
+"ID",
+"IE",
+"LI",
+"CA"
+]
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"DE",
+"AU",
+"ZA",
+"NG",
+"GB",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "4",
+"Tr2": "0",
+"Trh1": "3",
+"Trh2": "0",
+"Tr1OR": "4",
+"Tr2OR": "0",
+"T1": [
+{
+"Nm": "مانشستر يونايتيد",
+"NmEn": "Manchester United",
+"ID": "2810",
+"Img": "enet/10260.png",
+"NewsTag": "/team/manchester-united-2021020913320920836-102/",
+"Abr": "MUN",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"6eqit8ye8aomdsrrq0hk3v7gh"
+],
+"1": [
+"10260"
+],
+"12": [
+"SBTP_1_235"
+],
+"112": [
+"SBTP_2_1000000086"
+],
+"36": [
+"6eqit8ye8aomdsrrq0hk3v7gh"
+],
+"37": [
+"SportsRadar-sr:competitor:35"
+],
+"6": [
+"35"
+],
+"28": [
+"7007315"
+],
+"8": [
+"2810"
+],
+"30": [
+"5dcf6d44-7510-49f4-8791-fe2c527579ad"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "manchester-united.png",
+"firstColor": "DA291C",
+"secondColor": "000000",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "Sabah Masazir",
+"NmEn": "Sabah FK",
+"ID": "6181",
+"Img": "teambadge/sabah-fk-2024-updated.png",
+"Abr": "SAB",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"evvhmz4bq4dq1v9llaev1j97u"
+],
+"1": [
+"951893"
+],
+"12": [
+"SBTP_1_532930"
+],
+"112": [
+"SBTP_2_1004266177"
+],
+"36": [
+"evvhmz4bq4dq1v9llaev1j97u"
+],
+"37": [
+"Statscore-1015364"
+],
+"6": [
+"382568"
+],
+"28": [
+"7294451"
+],
+"8": [
+"6181"
+],
+"30": [
+"79079c5c-1078-42b0-93f5-e57b79755c93"
+]
+},
+"CoNm": "أذربيجان",
+"CoId": "AZE",
+"HasVideo": true,
+"TO": 11,
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "938",
+"Vnm": "Old Trafford",
+"Vneut": 0,
+"Vsp": 73685,
+"Vcy": "Manchester",
+"VImg": "old-trafford---manchester-united.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "1",
+"Ewt": 1,
+"Et": 1,
+"Esd": 20260910190000,
+"LuUT": 20261017072547,
+"Edf": 20260910205229,
+"Eds": 20260910190240,
+"Eact": 0,
+"EO": 303809405,
+"EOX": 1377551229,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 27,
+"Nm": 1,
+"Sc": [
+1,
+0
+],
+"Sor": 2967356029,
+"Incs": [
+{
+"Min": 27,
+"Nm": 1,
+"PosA": 3,
+"Aid": "18924",
+"ID": "18924",
+"Ln": "ماتيوس كونيا",
+"Pnt": "matheus-cunha",
+"Pnum": 10,
+"Pn": "Matheus Cunha",
+"IT": 36,
+"Sc": [
+1,
+0
+],
+"Sor": 2967356029
+},
+{
+"Min": 27,
+"Nm": 1,
+"PosA": 2,
+"Aid": "70056",
+"ID": "70056",
+"Ln": "دورجو، باتريك",
+"Pnt": "patrick-dorgu",
+"Pnum": 13,
+"Pn": "P. Dorgu",
+"IT": 63,
+"Sc": [
+1,
+0
+],
+"Sor": 2967356027
+}
+]
+},
+{
+"Min": 42,
+"Nm": 1,
+"Sc": [
+2,
+0
+],
+"Sor": 2967361943,
+"Incs": [
+{
+"Min": 42,
+"Nm": 1,
+"PosA": 3,
+"Aid": "27772",
+"ID": "27772",
+"Ln": "برونو فيرنانديز",
+"Pnt": "bruno-fernandes",
+"Pnum": 8,
+"Pn": "Bruno Fernandes",
+"IT": 36,
+"Sc": [
+2,
+0
+],
+"Sor": 2967361943
+},
+{
+"Min": 42,
+"Nm": 1,
+"PosA": 3,
+"Aid": "22665",
+"ID": "22665",
+"Fn": "يوري",
+"Ln": "تيليمانس",
+"Pnt": "youri-tielemans",
+"Pnum": 18,
+"Pn": "Y. Tielemans",
+"IT": 63,
+"Sc": [
+2,
+0
+],
+"Sor": 2967361937
+}
+]
+},
+{
+"Min": 45,
+"Nm": 1,
+"Sc": [
+3,
+0
+],
+"Sor": 2967362873,
+"Incs": [
+{
+"Min": 45,
+"Nm": 1,
+"PosA": 4,
+"Aid": "6484",
+"ID": "6484",
+"Ln": "سيسكو، بنيامين",
+"Pnt": "benjamin-sesko",
+"Pnum": 30,
+"Pn": "B. Šeško",
+"IT": 36,
+"Sc": [
+3,
+0
+],
+"Sor": 2967362873
+},
+{
+"Min": 45,
+"Nm": 1,
+"PosA": 3,
+"Aid": "34936",
+"ID": "34936",
+"Ln": "مبيومو ، بريان",
+"Pnt": "bryan-mbeumo",
+"Pnum": 19,
+"Pn": "B. Mbeumo",
+"IT": 63,
+"Sc": [
+3,
+0
+],
+"Sor": 2967362855
+}
+]
+}
+],
+"2": [
+{
+"Min": 68,
+"Nm": 1,
+"PosA": 2,
+"Aid": "20088",
+"ID": "20088",
+"Ln": "مارتينيز، ليساندرو",
+"Pnt": "lisandro-martinez",
+"Pnum": 6,
+"Pn": "L. Martínez",
+"IT": 36,
+"Sc": [
+4,
+0
+],
+"Sor": 2967375127
+}
+]
+}
+}

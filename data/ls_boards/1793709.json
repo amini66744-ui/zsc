@@ -1,0 +1,438 @@
+{
+"Eid": "1793709",
+"Pids": {
+"1": "5795592",
+"101": "1793709",
+"102": "1793709",
+"103": "1793709",
+"104": "1793709",
+"112": "SBTE_2_1028072681",
+"28": "1220716573",
+"33": "5la8l0tig69lnukmmmhy7ias4",
+"36": "5la8l0tig69lnukmmmhy7ias4",
+"37": "2026-12-30-19-30-00-ManchesterUnited-Sunderland",
+"8": "1793709"
+},
+"Sids": {
+"1": "937599",
+"112": "SBTC3_40253",
+"28": "1220715893",
+"30": "855adaf5-49f3-4887-b304-dfb8be78fdbb",
+"33": "6qer7wlpw2n77kwgbp7t06bys",
+"36": "2kwbbcootiqqgmrzs6o5inle5",
+"37": "50255",
+"8": "25545"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "6pdwluctev9iebv00r4qqukno/2kwbbcootiqqgmrzs6o5inle5/5la8l0tig69lnukmmmhy7ias4"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now-take-2.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA",
+"US"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "Peacock",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US",
+"US"
+]
+},
+{
+"eventId": "Sky Sports Premier League",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "skysports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+}
+],
+"37": [
+{
+"type": "Top Plays",
+"thumbnail": "d72d866d-a86a-4257-ab7f-d2154dd5c556_0.jpg",
+"allowedCountries": [
+"CA"
+],
+"entryId": "6b2ea2c087254f76c2bbe8db",
+"storyUrl": "https://stories.fubo.tv/games/6b2ea2c087254f76c2bbe8db.html",
+"creationTimePeriod": "PRE-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "351c9df5-18e0-4a60-9a96-877da1c84f52_0.jpg",
+"allowedCountries": [
+"ES"
+],
+"entryId": "6b355ccca7159c135bc41f87",
+"storyUrl": "https://stories.dazn.com/es-es/6b355ccca7159c135bc41f87.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "00980846-4e91-4209-a62b-690d74fc95b1_0.jpg",
+"allowedCountries": [
+"PT"
+],
+"entryId": "6b355cadb252572da63d1d58",
+"storyUrl": "https://stories.dazn.com/pt-pt/6b355cadb252572da63d1d58.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "087dd550-94a4-4543-834d-b6684ccf0914_0.jpg",
+"allowedCountries": [
+"TH",
+"KH"
+],
+"entryId": "6b355ca877332ed432e6c7e8",
+"storyUrl": "https://monomax-assets.mvp.fan/games/6b355ca877332ed432e6c7e8.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"deniedCountries": []
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"BE",
+"BF",
+"LR",
+"BJ",
+"LY",
+"SC",
+"BW",
+"SL",
+"KE",
+"MG",
+"GB",
+"SN",
+"IE",
+"SO",
+"US",
+"CA",
+"GH",
+"KM",
+"MR",
+"GM",
+"ZA",
+"MU",
+"MW",
+"MX",
+"MZ",
+"AO",
+"ET",
+"TD",
+"CV",
+"ZM",
+"AU",
+"NG"
+]
+}
+]
+},
+"Tr1": "2",
+"Tr2": "0",
+"Trh1": "1",
+"Trh2": "0",
+"Tr1OR": "2",
+"Tr2OR": "0",
+"T1": [
+{
+"Nm": "مانشستر يونايتيد",
+"NmEn": "Manchester United",
+"ID": "2810",
+"Img": "enet/10260.png",
+"NewsTag": "/team/manchester-united-2021020913320920836-102/",
+"Abr": "MUN",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"6eqit8ye8aomdsrrq0hk3v7gh"
+],
+"1": [
+"10260"
+],
+"12": [
+"SBTP_1_235"
+],
+"112": [
+"SBTP_2_1000000086"
+],
+"36": [
+"6eqit8ye8aomdsrrq0hk3v7gh"
+],
+"37": [
+"SportsRadar-sr:competitor:35"
+],
+"6": [
+"35"
+],
+"28": [
+"7007315"
+],
+"8": [
+"2810"
+],
+"30": [
+"5dcf6d44-7510-49f4-8791-fe2c527579ad"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "manchester-united.png",
+"firstColor": "DA291C",
+"secondColor": "000000",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "سندرلاند",
+"NmEn": "Sunderland",
+"ID": "2949",
+"Img": "enet/8472.png",
+"NewsTag": "/team/sunderland-2022062716001253418-85/",
+"Abr": "SUN",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"1r3545b2dzan8yqa80gtmcjch"
+],
+"1": [
+"8472"
+],
+"12": [
+"SBTP_1_378"
+],
+"112": [
+"SBTP_2_1000010221"
+],
+"36": [
+"1r3545b2dzan8yqa80gtmcjch"
+],
+"37": [
+"SportsRadar-sr:competitor:41"
+],
+"6": [
+"41"
+],
+"28": [
+"9906"
+],
+"8": [
+"2949"
+],
+"30": [
+"e529c932-f577-4b70-beca-9ea3bf5de0b8"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "sunderland.png",
+"firstColor": "eb172b",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "938",
+"Vnm": "Old Trafford",
+"Vneut": 0,
+"Vsp": 74091,
+"Vcy": "Manchester",
+"VImg": "old-trafford---manchester-united.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "18",
+"Ewt": 1,
+"Et": 1,
+"Esd": 20261230193000,
+"LuUT": 20261230193138,
+"Edf": 20261230212212,
+"Eds": 20261230193006,
+"Eact": 1,
+"EO": 908051325,
+"EOX": 1981793149,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "25545",
+"Snm": "الدوري الإنجليزي الممتاز",
+"Scd": "premier-league",
+"badgeUrl": "premier-league-2024.png",
+"firstColor": "3F1152",
+"Cid": "34",
+"Cnm": "إنجلترا",
+"CnmT": "anjltra",
+"Csnm": "England",
+"Ccd": "england",
+"CompId": "65",
+"CompN": "الدوري الإنجليزي الممتاز",
+"CompD": "إنجلترا",
+"CompUrlName": "premier-league",
+"CompST": "إنجلترا",
+"Scu": 0,
+"Sds": "Premier League",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "ENG",
+"Sdn": "Premier League"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 2,
+"Nm": 1,
+"Sc": [
+1,
+0
+],
+"Sor": 3012949469,
+"Incs": [
+{
+"Min": 2,
+"Nm": 1,
+"PosA": 4,
+"Aid": "27777",
+"ID": "27777",
+"Fn": "ماركوس",
+"Ln": "راشفورد",
+"Pnt": "marcus-rashford",
+"Pnum": 9,
+"Pn": "M. Rashford",
+"IT": 36,
+"Sc": [
+1,
+0
+],
+"Sor": 3012949469
+},
+{
+"Min": 2,
+"Nm": 1,
+"PosA": 3,
+"Aid": "34936",
+"ID": "34936",
+"Ln": "مبيومو ، بريان",
+"Pnt": "bryan-mbeumo",
+"Pnum": 19,
+"Pn": "B. Mbeumo",
+"IT": 63,
+"Sc": [
+1,
+0
+],
+"Sor": 3012949467
+}
+]
+}
+],
+"2": [
+{
+"Min": 67,
+"Nm": 1,
+"Sc": [
+2,
+0
+],
+"Sor": 3012979663,
+"Incs": [
+{
+"Min": 67,
+"Nm": 1,
+"PosA": 3,
+"Aid": "27772",
+"ID": "27772",
+"Ln": "برونو فيرنانديز",
+"Pnt": "bruno-fernandes",
+"Pnum": 8,
+"Pn": "Bruno Fernandes",
+"IT": 36,
+"Sc": [
+2,
+0
+],
+"Sor": 3012979663
+},
+{
+"Min": 67,
+"Nm": 1,
+"PosA": 4,
+"Aid": "27777",
+"ID": "27777",
+"Fn": "ماركوس",
+"Ln": "راشفورد",
+"Pnt": "marcus-rashford",
+"Pnum": 9,
+"Pn": "M. Rashford",
+"IT": 63,
+"Sc": [
+2,
+0
+],
+"Sor": 3012979661
+}
+]
+}
+]
+}
+}

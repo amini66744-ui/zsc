@@ -1,0 +1,359 @@
+{
+"Eid": "1882742",
+"Pids": {
+"33": "58675sqlr3a9h0ce3oliqeuxg",
+"1": "6106242",
+"101": "1882742",
+"102": "1882742",
+"103": "1882742",
+"37": "2026-09-08-19-00-00-RealMadrid-Inter",
+"104": "1882742",
+"28": "1221211729",
+"8": "1882742"
+},
+"Sids": {
+"33": "9boesu2yacr196bmv73jpkzkk",
+"1": "943230",
+"112": "SBTC3_40685",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/58675sqlr3a9h0ce3oliqeuxg"
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "b5925870-7c4e-4cef-8ffd-f74d95ef2f9b_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6aa05cd4457e71640c2ba709",
+"storyUrl": "https://stories.dazn.com/en-ca/6aa05cd4457e71640c2ba709.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "c2e4c0a2-3cf4-4436-b2c3-7eccc36a9df7_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6aa05d35857d2caaf0b5b9d1",
+"storyUrl": "https://stories.canalplus.com/games/6aa05d35857d2caaf0b5b9d1.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "b3634113-8146-48f0-b267-bc1216dadc93_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6aa05d1b457e66c6e68835da",
+"storyUrl": "https://stories.pl.canalplus.com/games/6aa05d1b457e66c6e68835da.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"deniedCountries": []
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"AU",
+"ZA",
+"NG",
+"GB",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "2",
+"Tr2": "1",
+"Trh1": "2",
+"Trh2": "0",
+"Tr1OR": "2",
+"Tr2OR": "1",
+"T1": [
+{
+"Nm": "ريال مدريد",
+"NmEn": "Real Madrid",
+"ID": "4009",
+"Img": "enet/8633.png",
+"NewsTag": "/team/real-madrid-2021020913320920836-204/",
+"Abr": "MAD",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"3kq9cckrnlogidldtdie2fkbl"
+],
+"1": [
+"8633"
+],
+"12": [
+"SBTP_1_304"
+],
+"112": [
+"SBTP_2_1000000125"
+],
+"36": [
+"3kq9cckrnlogidldtdie2fkbl"
+],
+"37": [
+"Statscore-136934"
+],
+"6": [
+"2829"
+],
+"28": [
+"11981"
+],
+"8": [
+"4009"
+],
+"30": [
+"1700af38-4d13-40f8-9621-f827c72045a0"
+]
+},
+"CoNm": "إسبانيا",
+"CoId": "ESP",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "leeds.png",
+"firstColor": "FDFDFD",
+"secondColor": "00529F",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "إنتر ميلان",
+"NmEn": "Inter",
+"ID": "3415",
+"Img": "enet/8636.png",
+"NewsTag": "/team/inter-2021020913320920836-247/",
+"Abr": "INT",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"3vo5mpj7catp66nrwwqiuhuup"
+],
+"1": [
+"8636"
+],
+"12": [
+"SBTP_1_51252"
+],
+"112": [
+"SBTP_2_1000000101"
+],
+"36": [
+"3vo5mpj7catp66nrwwqiuhuup"
+],
+"15": [
+"340"
+],
+"37": [
+"Opta-127"
+],
+"6": [
+"2697"
+],
+"28": [
+"5059141"
+],
+"8": [
+"3415"
+],
+"30": [
+"ba85cfac-6cc1-4f70-91c2-42945159f7d0"
+]
+},
+"CoNm": "إيطاليا",
+"CoId": "ITA",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "inter.png",
+"firstColor": "010E80",
+"secondColor": "000000",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "215",
+"Vnm": "Estadio Santiago Bernabeu",
+"Vneut": 0,
+"Vsp": 74858,
+"Vcy": "Madrid",
+"VImg": "santiago-bernabeu---real-madrid.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "1",
+"Ewt": 1,
+"Et": 1,
+"Esd": 20260908190000,
+"LuUT": 20261205084147,
+"Edf": 20260908205500,
+"Eds": 20260908190341,
+"Eact": 0,
+"EO": 304071549,
+"EOX": 1377813373,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 14,
+"Nm": 1,
+"Sc": [
+1,
+0
+],
+"Sor": 2966739727,
+"Incs": [
+{
+"Min": 14,
+"Nm": 1,
+"PosA": 4,
+"Aid": "2140",
+"ID": "2140",
+"Ln": "كيليان مباب",
+"Pnt": "kylian-mbappe",
+"Pnum": 10,
+"Pn": "K. Mbappé",
+"IT": 36,
+"Sc": [
+1,
+0
+],
+"Sor": 2966739727
+},
+{
+"Min": 14,
+"Nm": 1,
+"PosA": 3,
+"Aid": "15882",
+"ID": "15882",
+"Fn": "إبراهيم",
+"Ln": "دياز",
+"Pnt": "brahim-diaz",
+"Pnum": 21,
+"Pn": "B. Díaz",
+"IT": 63,
+"Sc": [
+1,
+0
+],
+"Sor": 2966739719
+}
+]
+},
+{
+"Min": 23,
+"Nm": 1,
+"PosA": 3,
+"Aid": "18774",
+"ID": "18774",
+"Fn": "فيديريكو",
+"Ln": "فالفيردي",
+"Pnt": "federico-valverde",
+"Pnum": 8,
+"Pn": "F. Valverde",
+"IT": 36,
+"Sc": [
+2,
+0
+],
+"Sor": 2966752901
+}
+],
+"2": [
+{
+"Min": 77,
+"Nm": 2,
+"Sc": [
+2,
+1
+],
+"Sor": 2966819931,
+"Incs": [
+{
+"Min": 77,
+"Nm": 2,
+"PosA": 3,
+"Aid": "17007",
+"ID": "17007",
+"Fn": "كارلوس",
+"Ln": "أوغوستو",
+"Pnt": "carlos-augusto",
+"Pnum": 30,
+"Pn": "Carlos Augusto",
+"IT": 36,
+"Sc": [
+2,
+1
+],
+"Sor": 2966819931
+},
+{
+"Min": 77,
+"Nm": 2,
+"PosA": 4,
+"Aid": "16025",
+"ID": "16025",
+"Ln": "وتارو مارتينيز",
+"Pnt": "lautaro-martinez",
+"Pnum": 10,
+"Pn": "Lautaro Martínez",
+"IT": 63,
+"Sc": [
+2,
+1
+],
+"Sor": 2966819929
+}
+]
+}
+]
+}
+}

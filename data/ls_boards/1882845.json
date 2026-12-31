@@ -1,0 +1,175 @@
+{
+"Eid": "1882845",
+"Pids": {
+"33": "6dybftr34tgox1sjc4x2or5sk",
+"1": "6106393",
+"28": "1221211757",
+"8": "1882845"
+},
+"Sids": {
+"33": "9boesu2yacr196bmv73jpkzkk",
+"1": "943230",
+"112": "SBTC3_40685",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/6dybftr34tgox1sjc4x2or5sk"
+}
+]
+},
+"T1": [
+{
+"Nm": "نادي سلوفان براتيسلافا",
+"NmEn": "Slovan Bratislava",
+"ID": "6793",
+"Img": "enet/6019.png",
+"Abr": "SLO",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"cmj1019uptq8i042n5y16itbd"
+],
+"1": [
+"6019"
+],
+"12": [
+"SBTP_1_5873"
+],
+"112": [
+"SBTP_2_1000038791"
+],
+"36": [
+"cmj1019uptq8i042n5y16itbd"
+],
+"37": [
+"Opta-211"
+],
+"6": [
+"2404"
+],
+"28": [
+"7046570"
+],
+"8": [
+"6793"
+],
+"30": [
+"7bddd7b3-c99c-4108-81c4-f7834a35c83b"
+]
+},
+"CoNm": "سلوفاكيا",
+"CoId": "SVK",
+"HasVideo": true,
+"TO": 11,
+"firstColor": "5899dd",
+"secondColor": "ffffff",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "إنتر ميلان",
+"NmEn": "Inter",
+"ID": "3415",
+"Img": "enet/8636.png",
+"NewsTag": "/team/inter-2021020913320920836-247/",
+"Abr": "INT",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"3vo5mpj7catp66nrwwqiuhuup"
+],
+"1": [
+"8636"
+],
+"12": [
+"SBTP_1_51252"
+],
+"112": [
+"SBTP_2_1000000101"
+],
+"36": [
+"3vo5mpj7catp66nrwwqiuhuup"
+],
+"15": [
+"340"
+],
+"37": [
+"Opta-127"
+],
+"6": [
+"2697"
+],
+"28": [
+"5059141"
+],
+"8": [
+"3415"
+],
+"30": [
+"ba85cfac-6cc1-4f70-91c2-42945159f7d0"
+]
+},
+"CoNm": "إيطاليا",
+"CoId": "ITA",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "inter.png",
+"firstColor": "010E80",
+"secondColor": "000000",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "1063",
+"Vnm": "National Football Stadium",
+"Vneut": 0,
+"Vcy": "Bratislava"
+},
+"Eps": "NS",
+"Esid": 1,
+"Epr": 0,
+"Ecov": 0,
+"ErnInf": "8",
+"Et": 1,
+"Esd": 20270127200000,
+"LuUT": 20261209084144,
+"Eact": 0,
+"EO": 806993959,
+"EOX": 1880735783,
+"LuC": 0,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8
+}

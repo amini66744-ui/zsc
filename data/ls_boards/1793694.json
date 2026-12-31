@@ -1,0 +1,280 @@
+{
+"Eid": "1793694",
+"Pids": {
+"1": "5795597",
+"100": "1793694",
+"112": "SBTE_2_1028072697",
+"28": "1220716568",
+"29": "1793694",
+"33": "5n0fber6ck9xgd8tjp60gpel0",
+"36": "5n0fber6ck9xgd8tjp60gpel0",
+"37": "2027-01-02-15-00-00-Brentford-CrystalPalace",
+"8": "1793694"
+},
+"Sids": {
+"1": "937599",
+"112": "SBTC3_40253",
+"28": "1220715893",
+"30": "855adaf5-49f3-4887-b304-dfb8be78fdbb",
+"33": "6qer7wlpw2n77kwgbp7t06bys",
+"36": "2kwbbcootiqqgmrzs6o5inle5",
+"37": "50255",
+"8": "25545"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "6pdwluctev9iebv00r4qqukno/2kwbbcootiqqgmrzs6o5inle5/5n0fber6ck9xgd8tjp60gpel0"
+}
+],
+"112": [
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"US",
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "Peacock",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US",
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Top Plays",
+"thumbnail": "04560ef9-f2d5-4988-bb5b-1ccfc4f8f521_0.jpg",
+"allowedCountries": [
+"CA"
+],
+"entryId": "6b32979ab471b0dccf348dc9",
+"storyUrl": "https://stories.fubo.tv/games/6b32979ab471b0dccf348dc9.html",
+"creationTimePeriod": "PRE-GAME"
+}
+],
+"29": [
+{
+"streamhls": "https://livesportradio.com/global/reeng7/playlist.m3u8",
+"deniedCountries": [],
+"ageRestricted": "false",
+"beforeStartTime": 5,
+"afterEndTime": 15
+}
+]
+},
+"T1": [
+{
+"Nm": "برينتفورد",
+"NmEn": "Brentford",
+"ID": "2865",
+"Img": "enet/9937.png",
+"NewsTag": "/team/brentford-2021020913320920836-136/",
+"Abr": "BRE",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"7yx5dqhhphyvfisohikodajhv"
+],
+"1": [
+"9937"
+],
+"12": [
+"SBTP_1_536"
+],
+"112": [
+"SBTP_2_1000069183"
+],
+"36": [
+"7yx5dqhhphyvfisohikodajhv"
+],
+"15": [
+"25"
+],
+"37": [
+"SportsRadar-sr:competitor:50"
+],
+"6": [
+"50"
+],
+"28": [
+"9255"
+],
+"8": [
+"2865"
+],
+"30": [
+"46bfcedd-fca4-478d-825a-bd0483daa30a"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "brentford.png",
+"firstColor": "e30613",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "كريستال بالاس",
+"NmEn": "Crystal Palace",
+"ID": "2772",
+"Img": "enet/9826.png",
+"NewsTag": "/team/crystal-palace-2021020913320920836-110/",
+"Abr": "CRY",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"1c8m2ko0wxq1asfkuykurdr0y"
+],
+"1": [
+"9826"
+],
+"12": [
+"SBTP_1_233"
+],
+"112": [
+"SBTP_2_1000013415"
+],
+"36": [
+"1c8m2ko0wxq1asfkuykurdr0y"
+],
+"15": [
+"9"
+],
+"37": [
+"Opta-31"
+],
+"6": [
+"7"
+],
+"28": [
+"39469"
+],
+"8": [
+"2772"
+],
+"30": [
+"4b14da14-4310-4e07-bdcb-f30688e6c800"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "crystal-palace.png",
+"firstColor": "1B458F",
+"secondColor": "C4122E",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "485",
+"Vnm": "Gtech Community Stadium",
+"Vneut": 0,
+"Vcy": "Brentford, Middlesex",
+"VImg": "brentford-community-stadium---brentford.jpg"
+},
+"Eps": "NS",
+"Esid": 1,
+"Epr": 0,
+"Ecov": 0,
+"ErnInf": "19",
+"Et": 1,
+"Esd": 20270102150000,
+"LuUT": 20261228084140,
+"Eact": 1,
+"EO": 807256103,
+"EOX": 1880997927,
+"LuC": 0,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "25545",
+"Snm": "الدوري الإنجليزي الممتاز",
+"Scd": "premier-league",
+"badgeUrl": "premier-league-2024.png",
+"firstColor": "3F1152",
+"Cid": "34",
+"Cnm": "إنجلترا",
+"CnmT": "anjltra",
+"Csnm": "England",
+"Ccd": "england",
+"CompId": "65",
+"CompN": "الدوري الإنجليزي الممتاز",
+"CompD": "إنجلترا",
+"CompUrlName": "premier-league",
+"CompST": "إنجلترا",
+"Scu": 0,
+"Sds": "Premier League",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "ENG",
+"Sdn": "Premier League"
+},
+"Pid": 8,
+"Games": {
+"p6": [
+{
+"id": "681334bd5a041059deb5b7ae",
+"status": "ACTIVE",
+"closeTime": 1798902000000,
+"allowedCountries": [
+"NG"
+]
+}
+],
+"ls6": [
+{
+"id": "679a5dc64c58a24929681a30",
+"status": "ACTIVE",
+"closeTime": 1798902000000,
+"allowedCountries": [
+"GB",
+"IE"
+]
+}
+]
+}
+}

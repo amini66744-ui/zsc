@@ -1,0 +1,527 @@
+{
+"Eid": "1882752",
+"Pids": {
+"1": "6106251",
+"101": "1882752",
+"102": "1882752",
+"103": "1882752",
+"104": "1882752",
+"112": "SBTE_2_1028943226",
+"28": "1221211709",
+"33": "5ftzryfwab8hnshuh2ytcs4k4",
+"37": "2026-10-13-19-00-00-Internazionale-ClubBrugge",
+"8": "1882752"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5ftzryfwab8hnshuh2ytcs4k4"
+}
+],
+"112": [
+{
+"eventId": "TNT Sports Extra",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"GB",
+"MX"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "fe4070eb-fb9f-48d2-bff1-cadb8106a163_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6ace8082be272897b6353103",
+"storyUrl": "https://stories.dazn.com/en-ca/6ace8082be272897b6353103.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "ca295dfa-ad6b-42e3-9161-b764eb5a0131_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6ace80c40407c93132c93537",
+"storyUrl": "https://stories.canalplus.com/games/6ace80c40407c93132c93537.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "88e76645-55d2-48a6-ade2-c1a80ab35c2a_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6ace80c1284dbd1f266b1968",
+"storyUrl": "https://stories.pl.canalplus.com/games/6ace80c1284dbd1f266b1968.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"allowedCountries": [
+"GG",
+"GI",
+"HK",
+"IM",
+"MX",
+"IT",
+"BN",
+"MY",
+"NZ",
+"SG",
+"TH",
+"LA",
+"PH",
+"TL",
+"GB",
+"JE",
+"ID",
+"IE",
+"KH",
+"US",
+"CA"
+]
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"GB",
+"MX",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "3",
+"Tr2": "4",
+"Trh1": "1",
+"Trh2": "1",
+"Tr1OR": "3",
+"Tr2OR": "4",
+"T1": [
+{
+"Nm": "إنتر ميلان",
+"NmEn": "Inter",
+"ID": "3415",
+"Img": "enet/8636.png",
+"NewsTag": "/team/inter-2021020913320920836-247/",
+"Abr": "INT",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"3vo5mpj7catp66nrwwqiuhuup"
+],
+"1": [
+"8636"
+],
+"12": [
+"SBTP_1_51252"
+],
+"112": [
+"SBTP_2_1000000101"
+],
+"36": [
+"3vo5mpj7catp66nrwwqiuhuup"
+],
+"15": [
+"340"
+],
+"37": [
+"Opta-127"
+],
+"6": [
+"2697"
+],
+"28": [
+"5059141"
+],
+"8": [
+"3415"
+],
+"30": [
+"ba85cfac-6cc1-4f70-91c2-42945159f7d0"
+]
+},
+"CoNm": "إيطاليا",
+"CoId": "ITA",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "inter.png",
+"firstColor": "010E80",
+"secondColor": "000000",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "برووج",
+"NmEn": "Club Brugge",
+"ID": "3365",
+"Img": "teambadge/club-brugge.png",
+"NewsTag": "/team/club-bruges-2021020913320920836-417/",
+"Abr": "BRU",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"1oyb7oym5nwzny8vxf03szd2h"
+],
+"1": [
+"8342"
+],
+"12": [
+"SBTP_1_367"
+],
+"112": [
+"SBTP_2_1000000199"
+],
+"36": [
+"1oyb7oym5nwzny8vxf03szd2h"
+],
+"15": [
+"377"
+],
+"37": [
+"Opta-413"
+],
+"6": [
+"2888"
+],
+"28": [
+"6511978"
+],
+"8": [
+"3365"
+],
+"30": [
+"819b2d0e-5403-422a-9033-f9063acdd155"
+]
+},
+"CoNm": "بلجيكا",
+"CoId": "BEL",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "000000",
+"secondColor": "367fc7",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "553",
+"Vnm": "Giuseppe Meazza",
+"Vneut": 0,
+"Vsp": 73859,
+"Vcy": "Milano",
+"VImg": "san-siro---ac-milan-and-inter-milan.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "2",
+"Ewt": 2,
+"Et": 1,
+"Esd": 20261013190000,
+"LuUT": 20261121073200,
+"Edf": 20261013205612,
+"Eds": 20261013190050,
+"Eact": 0,
+"EO": 303809405,
+"EOX": 1377551229,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 30,
+"Nm": 2,
+"PosA": 4,
+"Aid": "14169",
+"ID": "14169",
+"Ln": "تريسولدي، نيكولو",
+"Pnt": "nicolo-tresoldi",
+"Pnum": 7,
+"Pn": "N. Tresoldi",
+"IT": 37,
+"Sc": [
+0,
+1
+],
+"Sor": 2981399519
+},
+{
+"Min": 44,
+"Nm": 1,
+"Sc": [
+1,
+1
+],
+"Sor": 2981414355,
+"Incs": [
+{
+"Min": 44,
+"Nm": 1,
+"PosA": 4,
+"Aid": "16025",
+"ID": "16025",
+"Ln": "وتارو مارتينيز",
+"Pnt": "lautaro-martinez",
+"Pnum": 10,
+"Pn": "L. Martínez",
+"IT": 36,
+"Sc": [
+1,
+1
+],
+"Sor": 2981414355
+},
+{
+"Min": 44,
+"Nm": 1,
+"PosA": 3,
+"Aid": "16019",
+"ID": "16019",
+"Ln": "فيديريكو دي ماركو",
+"Pnt": "federico-dimarco",
+"Pnum": 32,
+"Pn": "F. Dimarco",
+"IT": 63,
+"Sc": [
+1,
+1
+],
+"Sor": 2981414349
+}
+]
+}
+],
+"2": [
+{
+"Min": 63,
+"Nm": 2,
+"PosA": 4,
+"Aid": "14169",
+"ID": "14169",
+"Ln": "تريسولدي، نيكولو",
+"Pnt": "nicolo-tresoldi",
+"Pnum": 7,
+"Pn": "N. Tresoldi",
+"IT": 36,
+"Sc": [
+1,
+2
+],
+"Sor": 2981450857
+},
+{
+"Min": 74,
+"Nm": 2,
+"PosA": 4,
+"Aid": "14169",
+"ID": "14169",
+"Ln": "تريسولدي، نيكولو",
+"Pnt": "nicolo-tresoldi",
+"Pnum": 7,
+"Pn": "N. Tresoldi",
+"IT": 36,
+"Sc": [
+1,
+3
+],
+"Sor": 2981461331
+},
+{
+"Min": 81,
+"Nm": 1,
+"PosA": 4,
+"Aid": "16025",
+"ID": "16025",
+"Ln": "وتارو مارتينيز",
+"Pnt": "lautaro-martinez",
+"Pnum": 10,
+"Pn": "L. Martínez",
+"IT": 36,
+"Sc": [
+2,
+3
+],
+"Sor": 2981466921
+},
+{
+"Min": 87,
+"Nm": 2,
+"Sc": [
+2,
+4
+],
+"Sor": 2981470331,
+"Incs": [
+{
+"Min": 87,
+"Nm": 2,
+"PosA": 5,
+"Aid": "64170",
+"ID": "64170",
+"Ln": "فيرمانت، روميو",
+"Pnt": "romeo-vermant",
+"Pnum": 17,
+"Pn": "R. Vermant",
+"IT": 36,
+"Sc": [
+2,
+4
+],
+"Sor": 2981470331
+},
+{
+"Min": 87,
+"Nm": 2,
+"PosA": 3,
+"Aid": "70815",
+"ID": "70815",
+"Fn": "Carlos",
+"Ln": "Borges",
+"Pnt": "carlos-forbs",
+"Pnum": 9,
+"Pn": "Carlos Forbs",
+"IT": 63,
+"Sc": [
+2,
+4
+],
+"Sor": 2981470323
+}
+]
+},
+{
+"MinEx": 3,
+"Min": 90,
+"Nm": 1,
+"Sc": [
+3,
+4
+],
+"Sor": 2981472933,
+"Incs": [
+{
+"MinEx": 3,
+"Min": 90,
+"Nm": 1,
+"PosA": 5,
+"Aid": "15826",
+"ID": "15826",
+"Ln": "يوان بوني",
+"Pnt": "ange-bonny",
+"Pnum": 14,
+"Pn": "A. Bonny",
+"IT": 36,
+"Sc": [
+3,
+4
+],
+"Sor": 2981472933
+},
+{
+"MinEx": 3,
+"Min": 90,
+"Nm": 1,
+"PosA": 5,
+"Aid": "56881",
+"ID": "56881",
+"Ln": "ستانكوفيتش، الكسندر",
+"Pnt": "aleksandar-stankovic",
+"Pnum": 5,
+"Pn": "A. Stanković",
+"IT": 63,
+"Sc": [
+3,
+4
+],
+"Sor": 2981472903
+}
+]
+}
+]
+}
+}

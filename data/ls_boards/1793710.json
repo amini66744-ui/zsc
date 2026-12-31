@@ -1,0 +1,224 @@
+{
+"Eid": "1793710",
+"Pids": {
+"1": "5795604",
+"112": "SBTE_2_1028072718",
+"28": "1220716561",
+"33": "5pf0ixhsg2tf2flnwr7nz87bo",
+"36": "5pf0ixhsg2tf2flnwr7nz87bo",
+"37": "2027-01-02-15-00-00-Sunderland-HullCity",
+"8": "1793710"
+},
+"Sids": {
+"1": "937599",
+"112": "SBTC3_40253",
+"28": "1220715893",
+"30": "855adaf5-49f3-4887-b304-dfb8be78fdbb",
+"33": "6qer7wlpw2n77kwgbp7t06bys",
+"36": "2kwbbcootiqqgmrzs6o5inle5",
+"37": "50255",
+"8": "25545"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "6pdwluctev9iebv00r4qqukno/2kwbbcootiqqgmrzs6o5inle5/5pf0ixhsg2tf2flnwr7nz87bo"
+}
+],
+"112": [
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"US",
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "Peacock",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US",
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Top Plays",
+"thumbnail": "a715770b-7540-40f9-ae19-528f39c7ed67_0.jpg",
+"allowedCountries": [
+"CA"
+],
+"entryId": "6b32972fcf4fb074dcfdc514",
+"storyUrl": "https://stories.fubo.tv/games/6b32972fcf4fb074dcfdc514.html",
+"creationTimePeriod": "PRE-GAME"
+}
+]
+},
+"T1": [
+{
+"Nm": "سندرلاند",
+"NmEn": "Sunderland",
+"ID": "2949",
+"Img": "enet/8472.png",
+"NewsTag": "/team/sunderland-2022062716001253418-85/",
+"Abr": "SUN",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"1r3545b2dzan8yqa80gtmcjch"
+],
+"1": [
+"8472"
+],
+"12": [
+"SBTP_1_378"
+],
+"112": [
+"SBTP_2_1000010221"
+],
+"36": [
+"1r3545b2dzan8yqa80gtmcjch"
+],
+"37": [
+"SportsRadar-sr:competitor:41"
+],
+"6": [
+"41"
+],
+"28": [
+"9906"
+],
+"8": [
+"2949"
+],
+"30": [
+"e529c932-f577-4b70-beca-9ea3bf5de0b8"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "sunderland.png",
+"firstColor": "eb172b",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "هل سيتي",
+"NmEn": "Hull City",
+"ID": "2871",
+"Img": "enet/8667.png",
+"NewsTag": "/team/hull-2022062716001253418-116/",
+"Abr": "HUL",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"f0figafm2v9h8ofo6slajj7xf"
+],
+"1": [
+"8667"
+],
+"12": [
+"SBTP_1_539"
+],
+"112": [
+"SBTP_2_1000066582"
+],
+"36": [
+"f0figafm2v9h8ofo6slajj7xf"
+],
+"37": [
+"Statscore-136202"
+],
+"6": [
+"96"
+],
+"28": [
+"8261"
+],
+"8": [
+"2871"
+],
+"30": [
+"522be785-9767-406c-858c-6bcaf080b2fd"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "hull.png",
+"firstColor": "F18A01",
+"secondColor": "000000",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "677",
+"Vnm": "Stadium of Light",
+"Vneut": 0,
+"Vcy": "Sunderland",
+"VImg": "stadium-of-light---sunderland.jpg"
+},
+"Eps": "NS",
+"Esid": 1,
+"Epr": 0,
+"Ecov": 0,
+"ErnInf": "19",
+"Et": 1,
+"Esd": 20270102150000,
+"LuUT": 20261230084146,
+"Eact": 1,
+"EO": 807256103,
+"EOX": 1880997927,
+"LuC": 0,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "25545",
+"Snm": "الدوري الإنجليزي الممتاز",
+"Scd": "premier-league",
+"badgeUrl": "premier-league-2024.png",
+"firstColor": "3F1152",
+"Cid": "34",
+"Cnm": "إنجلترا",
+"CnmT": "anjltra",
+"Csnm": "England",
+"Ccd": "england",
+"CompId": "65",
+"CompN": "الدوري الإنجليزي الممتاز",
+"CompD": "إنجلترا",
+"CompUrlName": "premier-league",
+"CompST": "إنجلترا",
+"Scu": 0,
+"Sds": "Premier League",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "ENG",
+"Sdn": "Premier League"
+},
+"Pid": 8
+}

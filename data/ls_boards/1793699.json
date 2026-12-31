@@ -1,0 +1,278 @@
+{
+"Eid": "1793699",
+"Pids": {
+"1": "5795600",
+"112": "SBTE_2_1028072699",
+"28": "1220716565",
+"29": "1793699",
+"30": "7e57fa19-691c-41c0-bc9b-0fc0b82c6431",
+"33": "5o1jbjdl9dgssrir56ilccums",
+"36": "5o1jbjdl9dgssrir56ilccums",
+"37": "2027-01-01-20-00-00-LeedsUnited-Everton",
+"8": "1793699"
+},
+"Sids": {
+"1": "937599",
+"112": "SBTC3_40253",
+"28": "1220715893",
+"30": "855adaf5-49f3-4887-b304-dfb8be78fdbb",
+"33": "6qer7wlpw2n77kwgbp7t06bys",
+"36": "2kwbbcootiqqgmrzs6o5inle5",
+"37": "50255",
+"8": "25545"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "6pdwluctev9iebv00r4qqukno/2kwbbcootiqqgmrzs6o5inle5/5o1jbjdl9dgssrir56ilccums"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now-take-2.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA",
+"US"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "Sky Sports Main Event",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "skysports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "Sky Sports Premier League",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "skysports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+}
+],
+"37": [
+{
+"type": "Top Plays",
+"thumbnail": "c0bebacc-76dd-4c70-85c3-028e46bde20b_0.jpg",
+"allowedCountries": [
+"CA"
+],
+"entryId": "6b3144c7e07edf7fc21849f8",
+"storyUrl": "https://stories.fubo.tv/games/6b3144c7e07edf7fc21849f8.html",
+"creationTimePeriod": "PRE-GAME"
+}
+],
+"29": [
+{
+"streamhls": "https://livesportradio.com/global/reeng5/playlist.m3u8",
+"deniedCountries": [],
+"ageRestricted": "false",
+"beforeStartTime": 5,
+"afterEndTime": 15
+}
+]
+},
+"T1": [
+{
+"Nm": "ليدز يونايتد",
+"NmEn": "Leeds United",
+"ID": "3143",
+"Img": "enet/8463.png",
+"NewsTag": "/team/leeds-2021020913320920836-83/",
+"Abr": "LEE",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"48gk2hpqtsl6p9sx9kjhaydq4"
+],
+"1": [
+"8463"
+],
+"12": [
+"SBTP_1_379"
+],
+"112": [
+"SBTP_2_1000007584"
+],
+"36": [
+"48gk2hpqtsl6p9sx9kjhaydq4"
+],
+"15": [
+"2"
+],
+"37": [
+"SportsRadar-sr:competitor:34"
+],
+"6": [
+"34"
+],
+"28": [
+"7421"
+],
+"8": [
+"3143"
+],
+"30": [
+"300f9cb7-d9ca-4146-85bb-a86805470343"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "leeds.png",
+"firstColor": "FDFDFD",
+"secondColor": "FFCD00",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "إيفرتون",
+"NmEn": "Everton",
+"ID": "2917",
+"Img": "enet/8668.png",
+"NewsTag": "/team/everton-2021020913320920836-96/",
+"Abr": "EVE",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"ehd2iemqmschhj2ec0vayztzz"
+],
+"1": [
+"8668"
+],
+"12": [
+"SBTP_1_239"
+],
+"112": [
+"SBTP_2_1000000047"
+],
+"36": [
+"ehd2iemqmschhj2ec0vayztzz"
+],
+"15": [
+"10"
+],
+"37": [
+"SportsRadar-sr:competitor:48"
+],
+"6": [
+"48"
+],
+"28": [
+"58594"
+],
+"8": [
+"2917"
+],
+"30": [
+"0b7e138b-a9b1-421f-8c92-832182685c8d"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "everton.png",
+"firstColor": "003399",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "674",
+"Vnm": "Elland Road",
+"Vneut": 0,
+"Vcy": "Leeds, West Yorkshire",
+"VImg": "elland-road---leeds-united.jpg"
+},
+"Eps": "NS",
+"Esid": 1,
+"Epr": 0,
+"Ecov": 0,
+"ErnInf": "19",
+"Et": 1,
+"Esd": 20270101200000,
+"LuUT": 20261230084149,
+"Eact": 1,
+"EO": 832421927,
+"EOX": 1906163751,
+"LuC": 0,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "25545",
+"Snm": "الدوري الإنجليزي الممتاز",
+"Scd": "premier-league",
+"badgeUrl": "premier-league-2024.png",
+"firstColor": "3F1152",
+"Cid": "34",
+"Cnm": "إنجلترا",
+"CnmT": "anjltra",
+"Csnm": "England",
+"Ccd": "england",
+"CompId": "65",
+"CompN": "الدوري الإنجليزي الممتاز",
+"CompD": "إنجلترا",
+"CompUrlName": "premier-league",
+"CompST": "إنجلترا",
+"Scu": 0,
+"Sds": "Premier League",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "ENG",
+"Sdn": "Premier League"
+},
+"Pid": 8
+}

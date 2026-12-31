@@ -1,0 +1,483 @@
+{
+"Eid": "1882872",
+"Pids": {
+"1": "6106415",
+"101": "1882872",
+"102": "1882872",
+"103": "1882872",
+"104": "1882872",
+"112": "SBTE_2_1028943185",
+"28": "1221211786",
+"33": "64kfmugov0czroqkndj11l5w4",
+"37": "2026-12-09-20-00-00-RacingClubdeLens-FKBodGlimt",
+"8": "1882872"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/64kfmugov0czroqkndj11l5w4"
+}
+],
+"112": [
+{
+"eventId": "TNT Sports Extra",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US",
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "93db22d1-bca5-4879-8a85-c0432e04c0a4_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6b19b48036662c51e376f94a",
+"storyUrl": "https://stories.pl.canalplus.com/games/6b19b48036662c51e376f94a.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"allowedCountries": [
+"GG",
+"GI",
+"HK",
+"IM",
+"MX",
+"IT",
+"BN",
+"MY",
+"NZ",
+"AU",
+"SG",
+"TH",
+"LA",
+"VN",
+"PH",
+"TL",
+"GB",
+"JE",
+"ID",
+"IE",
+"KH",
+"US",
+"CA"
+]
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"GB",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "4",
+"Tr2": "0",
+"Trh1": "2",
+"Trh2": "0",
+"Tr1OR": "4",
+"Tr2OR": "0",
+"T1": [
+{
+"Nm": "راسينج كلوب دي لنس",
+"NmEn": "Lens",
+"ID": "4715",
+"Img": "enet/8588.png",
+"NewsTag": "/team/lens-2021020913320920836-288/",
+"Abr": "LEN",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"3xedluek08t2ka7oypwuullcn"
+],
+"1": [
+"8588"
+],
+"12": [
+"SBTP_1_265"
+],
+"112": [
+"SBTP_2_1000000157"
+],
+"36": [
+"3xedluek08t2ka7oypwuullcn"
+],
+"15": [
+"251"
+],
+"37": [
+"Opta-142"
+],
+"6": [
+"1648"
+],
+"28": [
+"80437"
+],
+"8": [
+"4715"
+],
+"30": [
+"618a5066-aea0-4b23-ab11-168d9e46cc41"
+]
+},
+"CoNm": "فرنسا",
+"CoId": "FRA",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "FFF200",
+"secondColor": "EC1C24",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "بودو/غليمت",
+"NmEn": "Bodoe/Glimt",
+"ID": "329495",
+"Img": "enet/8402.png",
+"Abr": "BOD",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"ctvzi2jbl1q6xzq0s3sexj73g"
+],
+"1": [
+"8402"
+],
+"12": [
+"SBTP_1_3137"
+],
+"112": [
+"SBTP_2_1000040873"
+],
+"15": [
+"1657"
+],
+"37": [
+"Opta-2744"
+],
+"6": [
+"656"
+],
+"28": [
+"19807"
+],
+"8": [
+"329495"
+],
+"30": [
+"341e0e74-b49f-4909-8ccf-932067743f58"
+]
+},
+"CoNm": "النرويج",
+"CoId": "NOR",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "ffcc33",
+"secondColor": "000000",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "890",
+"Vnm": "Stade Bollaert-Delelis",
+"Vneut": 0,
+"Vsp": 37878,
+"Vcy": "Lens",
+"VImg": "stade-bollaert-delelis---rc-lens.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "6",
+"Ewt": 1,
+"Et": 1,
+"Esd": 20261209200000,
+"LuUT": 20261210101258,
+"Edf": 20261209215049,
+"Eds": 20261209200051,
+"Eact": 0,
+"EO": 840680317,
+"EOX": 1914422141,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 20,
+"Nm": 1,
+"Sc": [
+1,
+0
+],
+"Sor": 3007478273,
+"Incs": [
+{
+"Min": 20,
+"Nm": 1,
+"PosA": 4,
+"Aid": "5079",
+"ID": "5079",
+"Ln": "فلوريان توڢين",
+"Pnt": "florian-thauvin",
+"Pnum": 10,
+"Pn": "F. Thauvin",
+"IT": 36,
+"Sc": [
+1,
+0
+],
+"Sor": 3007478273
+},
+{
+"Min": 20,
+"Nm": 1,
+"PosA": 4,
+"Aid": "2268",
+"ID": "2268",
+"Ln": "فلوريان سوتوكا",
+"Pnt": "florian-sotoca",
+"Pnum": 7,
+"Pn": "F. Sotoca",
+"IT": 63,
+"Sc": [
+1,
+0
+],
+"Sor": 3007478271
+}
+]
+},
+{
+"Min": 34,
+"Nm": 1,
+"Sc": [
+2,
+0
+],
+"Sor": 3007488369,
+"Incs": [
+{
+"Min": 34,
+"Nm": 1,
+"PosA": 4,
+"Aid": "70755",
+"ID": "70755",
+"Ln": "إيفانوفيتش، فرانجو",
+"Pnt": "franjo-ivanovic",
+"Pnum": 29,
+"Pn": "F. Ivanović",
+"IT": 36,
+"Sc": [
+2,
+0
+],
+"Sor": 3007488369
+},
+{
+"Min": 34,
+"Nm": 1,
+"PosA": 4,
+"Aid": "5079",
+"ID": "5079",
+"Ln": "فلوريان توڢين",
+"Pnt": "florian-thauvin",
+"Pnum": 10,
+"Pn": "F. Thauvin",
+"IT": 63,
+"Sc": [
+2,
+0
+],
+"Sor": 3007488363
+}
+]
+}
+],
+"2": [
+{
+"Min": 61,
+"Nm": 1,
+"Sc": [
+3,
+0
+],
+"Sor": 3007508149,
+"Incs": [
+{
+"Min": 61,
+"Nm": 1,
+"PosA": 3,
+"Aid": "104831",
+"ID": "104831",
+"Ln": "بولاتوفيتش، أندريا",
+"Pnt": "andrija-bulatovic",
+"Pnum": 5,
+"Pn": "A. Bulatović",
+"IT": 36,
+"Sc": [
+3,
+0
+],
+"Sor": 3007508149
+},
+{
+"Min": 61,
+"Nm": 1,
+"PosA": 4,
+"Aid": "5079",
+"ID": "5079",
+"Ln": "فلوريان توڢين",
+"Pnt": "florian-thauvin",
+"Pnum": 10,
+"Pn": "F. Thauvin",
+"IT": 63,
+"Sc": [
+3,
+0
+],
+"Sor": 3007508143
+}
+]
+},
+{
+"Min": 68,
+"Nm": 1,
+"Sc": [
+4,
+0
+],
+"Sor": 3007511849,
+"Incs": [
+{
+"Min": 68,
+"Nm": 1,
+"PosA": 4,
+"Aid": "5079",
+"ID": "5079",
+"Ln": "فلوريان توڢين",
+"Pnt": "florian-thauvin",
+"Pnum": 10,
+"Pn": "F. Thauvin",
+"IT": 36,
+"Sc": [
+4,
+0
+],
+"Sor": 3007511849
+},
+{
+"Min": 68,
+"Nm": 1,
+"PosA": 3,
+"Aid": "2336",
+"ID": "2336",
+"Ln": "ماتيو أودول",
+"Pnt": "matthieu-udol",
+"Pnum": 14,
+"Pn": "M. Udol",
+"IT": 63,
+"Sc": [
+4,
+0
+],
+"Sor": 3007511847
+}
+]
+}
+]
+}
+}

@@ -1,0 +1,420 @@
+{
+"Eid": "1882753",
+"Pids": {
+"1": "6106253",
+"101": "1882753",
+"102": "1882753",
+"103": "1882753",
+"104": "1882753",
+"112": "SBTE_2_1028943193",
+"28": "1221211805",
+"33": "5yxew19fgyl23rxqi2dqx73f8",
+"37": "2026-11-25-20-00-00-Internazionale-VfBStuttgart",
+"8": "1882753"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5yxew19fgyl23rxqi2dqx73f8"
+}
+],
+"112": [
+{
+"eventId": "Space",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "TNT Sports Extra",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"MX",
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US",
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "c6795565-5ed4-4245-8bf1-644997af9a0c_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6b073f01ee470762dd5fd7e2",
+"storyUrl": "https://stories.dazn.com/en-ca/6b073f01ee470762dd5fd7e2.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "d4809512-6fbe-4076-b9c6-862180933da8_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6b073f2e6d7ef0868dbd419e",
+"storyUrl": "https://stories.pl.canalplus.com/games/6b073f2e6d7ef0868dbd419e.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "e4ce82c4-4947-4053-8a4a-5f7cb1c10f8e_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6b073f316a61779249583dfe",
+"storyUrl": "https://stories.canalplus.com/games/6b073f316a61779249583dfe.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"allowedCountries": [
+"DE",
+"HK",
+"DJ",
+"MG",
+"ID",
+"IE",
+"US",
+"ML",
+"IM",
+"MR",
+"MU",
+"MX",
+"MY",
+"AT",
+"AU",
+"NE",
+"VN",
+"NG",
+"JE",
+"BF",
+"RW",
+"BI",
+"BJ",
+"BN",
+"NZ",
+"SG",
+"SL",
+"GA",
+"GB",
+"SN",
+"KH",
+"CA",
+"GG",
+"CD",
+"GH",
+"GI",
+"CF",
+"CG",
+"CH",
+"CI",
+"GM",
+"GN",
+"CM",
+"GQ",
+"GW",
+"TD",
+"CV",
+"TG",
+"TH",
+"LA",
+"PH",
+"TL",
+"LI"
+]
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"GB",
+"MX",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "2",
+"Tr2": "0",
+"Trh1": "0",
+"Trh2": "0",
+"Tr1OR": "2",
+"Tr2OR": "0",
+"T1": [
+{
+"Nm": "إنتر ميلان",
+"NmEn": "Inter",
+"ID": "3415",
+"Img": "enet/8636.png",
+"NewsTag": "/team/inter-2021020913320920836-247/",
+"Abr": "INT",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"3vo5mpj7catp66nrwwqiuhuup"
+],
+"1": [
+"8636"
+],
+"12": [
+"SBTP_1_51252"
+],
+"112": [
+"SBTP_2_1000000101"
+],
+"36": [
+"3vo5mpj7catp66nrwwqiuhuup"
+],
+"15": [
+"340"
+],
+"37": [
+"Opta-127"
+],
+"6": [
+"2697"
+],
+"28": [
+"5059141"
+],
+"8": [
+"3415"
+],
+"30": [
+"ba85cfac-6cc1-4f70-91c2-42945159f7d0"
+]
+},
+"CoNm": "إيطاليا",
+"CoId": "ITA",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "inter.png",
+"firstColor": "010E80",
+"secondColor": "000000",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "شتوتجارت",
+"NmEn": "VfB Stuttgart",
+"ID": "4378",
+"Img": "enet/10269.png",
+"NewsTag": "/team/vfb-stuttgart-2021020913320920836-237/",
+"Abr": "STU",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"3dwlvz6cl4lcavvrg0y2dycrt"
+],
+"1": [
+"10269"
+],
+"12": [
+"SBTP_1_1538"
+],
+"112": [
+"SBTP_2_1000000107"
+],
+"36": [
+"3dwlvz6cl4lcavvrg0y2dycrt"
+],
+"37": [
+"Statscore-136370"
+],
+"6": [
+"2677"
+],
+"28": [
+"56131"
+],
+"8": [
+"4378"
+],
+"30": [
+"c7f5b839-6429-42c1-b4a6-f5b677dc791b"
+]
+},
+"CoNm": "ألمانيا",
+"CoId": "DEU",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "E32219",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "553",
+"Vnm": "Giuseppe Meazza",
+"Vneut": 0,
+"Vsp": 74003,
+"Vcy": "Milano",
+"VImg": "san-siro---ac-milan-and-inter-milan.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "5",
+"Ewt": 1,
+"Et": 1,
+"Esd": 20261125200000,
+"LuUT": 20261209084144,
+"Edf": 20261125215316,
+"Eds": 20261125200017,
+"Eact": 0,
+"EO": 303809405,
+"EOX": 1377551229,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [],
+"2": [
+{
+"Min": 57,
+"Nm": 1,
+"PosA": 3,
+"Aid": "51007",
+"ID": "51007",
+"Ln": "سوتشيك، بيتار",
+"Pnt": "petar-sucic",
+"Pnum": 8,
+"Pn": "P. Sučić",
+"IT": 37,
+"IR": "VAR",
+"Sc": [
+1,
+0
+],
+"Sor": 3001509635
+},
+{
+"Min": 74,
+"Nm": 1,
+"Sc": [
+2,
+0
+],
+"Sor": 3001518149,
+"Incs": [
+{
+"Min": 74,
+"Nm": 1,
+"PosA": 5,
+"Aid": "16025",
+"ID": "16025",
+"Ln": "وتارو مارتينيز",
+"Pnt": "lautaro-martinez",
+"Pnum": 10,
+"Pn": "L. Martínez",
+"IT": 36,
+"Sc": [
+2,
+0
+],
+"Sor": 3001518149
+},
+{
+"Min": 74,
+"Nm": 1,
+"PosA": 5,
+"Aid": "16019",
+"ID": "16019",
+"Ln": "فيديريكو دي ماركو",
+"Pnt": "federico-dimarco",
+"Pnum": 32,
+"Pn": "F. Dimarco",
+"IT": 63,
+"Sc": [
+2,
+0
+],
+"Sor": 3001518145
+}
+]
+}
+]
+}
+}

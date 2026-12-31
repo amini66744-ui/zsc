@@ -1,0 +1,491 @@
+{
+"Eid": "1882877",
+"Pids": {
+"1": "6106421",
+"101": "1882877",
+"102": "1882877",
+"103": "1882877",
+"104": "1882877",
+"112": "SBTE_2_1028943198",
+"28": "1221211649",
+"33": "5xz2f42sc373fsgx000sthp1w",
+"37": "2026-11-25-17-45-00-SabahFK-Barcelona",
+"8": "1882877"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5xz2f42sc373fsgx000sthp1w"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now-take-2.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "Virgin Media Two",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "virgin-media.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT Sports 4",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "FOX+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US",
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "eaeff338-50dd-4b8d-8cfd-dce01bdc7818_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6b071f7e5e3ccf03bf19af14",
+"storyUrl": "https://stories.dazn.com/en-ca/6b071f7e5e3ccf03bf19af14.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "4d768231-f14e-4120-bfd1-f532c646dd28_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6b071f855e459fd70141b741",
+"storyUrl": "https://stories.pl.canalplus.com/games/6b071f855e459fd70141b741.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "e07abcb4-99fa-46ed-9098-9e511123e0c4_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6b071f610b2af51ce96e4d6b",
+"storyUrl": "https://stories.canalplus.com/games/6b071f610b2af51ce96e4d6b.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"deniedCountries": []
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"BE",
+"BF",
+"LR",
+"BJ",
+"LY",
+"SC",
+"BW",
+"SL",
+"KE",
+"MG",
+"SN",
+"GB",
+"SO",
+"IE",
+"US",
+"GH",
+"KM",
+"MR",
+"GM",
+"ZA",
+"MU",
+"MW",
+"MZ",
+"AO",
+"ET",
+"TD",
+"CV",
+"ZM",
+"NG"
+]
+}
+]
+},
+"Tr1": "1",
+"Tr2": "4",
+"Trh1": "0",
+"Trh2": "1",
+"Tr1OR": "1",
+"Tr2OR": "4",
+"T1": [
+{
+"Nm": "Sabah Masazir",
+"NmEn": "Sabah FK",
+"ID": "6181",
+"Img": "teambadge/sabah-fk-2024-updated.png",
+"Abr": "SAB",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"evvhmz4bq4dq1v9llaev1j97u"
+],
+"1": [
+"951893"
+],
+"12": [
+"SBTP_1_532930"
+],
+"112": [
+"SBTP_2_1004266177"
+],
+"36": [
+"evvhmz4bq4dq1v9llaev1j97u"
+],
+"37": [
+"Statscore-1015364"
+],
+"6": [
+"382568"
+],
+"28": [
+"7294451"
+],
+"8": [
+"6181"
+],
+"30": [
+"79079c5c-1078-42b0-93f5-e57b79755c93"
+]
+},
+"CoNm": "أذربيجان",
+"CoId": "AZE",
+"HasVideo": true,
+"TO": 11,
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "برشلونة",
+"NmEn": "Barcelona",
+"ID": "2911",
+"Img": "enet/8634.png",
+"NewsTag": "/team/barcelona-2021020913320920836-205/",
+"Abr": "FCB",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"agh9ifb2mw3ivjusgedj7c3fe"
+],
+"1": [
+"8634"
+],
+"12": [
+"SBTP_1_286"
+],
+"112": [
+"SBTP_2_1000000160"
+],
+"36": [
+"agh9ifb2mw3ivjusgedj7c3fe"
+],
+"15": [
+"264"
+],
+"37": [
+"Statscore-136928"
+],
+"6": [
+"2817"
+],
+"28": [
+"5059232"
+],
+"8": [
+"2911"
+],
+"30": [
+"22d6e365-b7c7-4ccc-8615-846940348550"
+]
+},
+"CoNm": "إسبانيا",
+"CoId": "ESP",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "barcelona.png",
+"firstColor": "004D98",
+"secondColor": "A50044",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "2116",
+"Vnm": "Baku Olimpiya Stadionu",
+"Vneut": 1,
+"Vsp": 66321,
+"Vcy": "Baku"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "5",
+"Ewt": 2,
+"Et": 1,
+"Esd": 20261125174500,
+"LuUT": 20261208084144,
+"Edf": 20261125193437,
+"Eds": 20261125174516,
+"Eact": 0,
+"EO": 303811453,
+"EOX": 1377553277,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 31,
+"Nm": 2,
+"PosA": 4,
+"Aid": "33655",
+"ID": "33655",
+"Ln": "أنتوني جوردون",
+"Pnt": "anthony-gordon",
+"Pnum": 17,
+"Pn": "A. Gordon",
+"IT": 36,
+"Sc": [
+0,
+1
+],
+"Sor": 3001422577
+}
+],
+"2": [
+{
+"Min": 51,
+"Nm": 2,
+"PosA": 4,
+"Aid": "33655",
+"ID": "33655",
+"Ln": "أنتوني جوردون",
+"Pnt": "anthony-gordon",
+"Pnum": 17,
+"Pn": "A. Gordon",
+"IT": 36,
+"Sc": [
+0,
+2
+],
+"Sor": 3001436727
+},
+{
+"Min": 55,
+"Nm": 2,
+"Sc": [
+0,
+3
+],
+"Sor": 3001438579,
+"Incs": [
+{
+"Min": 55,
+"Nm": 2,
+"PosA": 4,
+"Aid": "6481",
+"ID": "6481",
+"Ln": "أديمي، كريم",
+"Pnt": "karim-adeyemi",
+"Pnum": 14,
+"Pn": "K. Adeyemi",
+"IT": 36,
+"Sc": [
+0,
+3
+],
+"Sor": 3001438579
+},
+{
+"Min": 55,
+"Nm": 2,
+"PosA": 2,
+"Aid": "18462",
+"ID": "18462",
+"Ln": "بالدي ، أليخاندرو",
+"Pnt": "alejandro-balde",
+"Pnum": 3,
+"Pn": "Alejandro Balde",
+"IT": 63,
+"Sc": [
+0,
+3
+],
+"Sor": 3001438577
+}
+]
+},
+{
+"Min": 60,
+"Nm": 2,
+"PosA": 4,
+"Aid": "3253",
+"ID": "3253",
+"Ln": "جابرييل خيسوس",
+"Pnt": "gabriel-jesus",
+"Pnum": 9,
+"Pn": "Gabriel Jesus",
+"IT": 36,
+"Sc": [
+0,
+4
+],
+"Sor": 3001440745
+},
+{
+"Min": 63,
+"Nm": 1,
+"Sc": [
+1,
+4
+],
+"Sor": 3001442247,
+"Incs": [
+{
+"Min": 63,
+"Nm": 1,
+"PosA": 5,
+"Aid": "105395",
+"ID": "105395",
+"Ln": "جوي لانس ميكلس",
+"Pnt": "joy-lance-mickels",
+"Pnum": 20,
+"Pn": "J. Mickels",
+"IT": 36,
+"Sc": [
+1,
+4
+],
+"Sor": 3001442247
+},
+{
+"Min": 63,
+"Nm": 1,
+"PosA": 3,
+"Aid": "85586",
+"ID": "85586",
+"Ln": "Christian Nwachukwu",
+"Pnt": "christian-nwachukwu",
+"Pnum": 8,
+"Pn": "C. Nwachukwu",
+"IT": 63,
+"Sc": [
+1,
+4
+],
+"Sor": 3001442245
+}
+]
+}
+]
+}
+}

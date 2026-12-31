@@ -1,0 +1,728 @@
+{
+"Eid": "1882862",
+"Pids": {
+"33": "5he2w7q1bwsgg7ajqvhck2dqs",
+"1": "6106405",
+"101": "1882862",
+"112": "SBTE_2_1028943244",
+"102": "1882862",
+"103": "1882862",
+"37": "2026-10-14-16-45-00-LASK-Liverpool",
+"104": "1882862",
+"28": "1221211704",
+"8": "1882862"
+},
+"Sids": {
+"33": "9boesu2yacr196bmv73jpkzkk",
+"1": "943230",
+"112": "SBTC3_40685",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5he2w7q1bwsgg7ajqvhck2dqs"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "Virgin Media Two",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "virgin-media.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT Sports 2",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "FOX+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "e95ae96e-0b48-42ce-b85d-10086e859774_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6acfb27bee4ed2cb0c53c07d",
+"storyUrl": "https://stories.dazn.com/en-ca/6acfb27bee4ed2cb0c53c07d.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "6067b08a-036e-46fb-998e-74ad80baface_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6acfb2aa1258abe0443497e6",
+"storyUrl": "https://stories.canalplus.com/games/6acfb2aa1258abe0443497e6.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"allowedCountries": [
+"DE",
+"HK",
+"BN",
+"NZ",
+"SG",
+"GB",
+"ID",
+"IE",
+"KH",
+"US",
+"CA",
+"GG",
+"GI",
+"IM",
+"CH",
+"MX",
+"IT",
+"MY",
+"AT",
+"TH",
+"AU",
+"LA",
+"VN",
+"PH",
+"TL",
+"JE",
+"LI"
+]
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"ZA",
+"NG",
+"GB",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "3",
+"Tr2": "6",
+"Trh1": "0",
+"Trh2": "3",
+"Tr1OR": "3",
+"Tr2OR": "6",
+"T1": [
+{
+"Nm": "طلقة",
+"NmEn": "LASK",
+"ID": "5268",
+"Img": "enet/9977.png",
+"Abr": "LAS",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"boxkkgnpn38ywao4kzu7dx58h"
+],
+"1": [
+"9977"
+],
+"12": [
+"SBTP_1_3194"
+],
+"112": [
+"SBTP_2_1000063085"
+],
+"36": [
+"boxkkgnpn38ywao4kzu7dx58h"
+],
+"37": [
+"Statscore-136749"
+],
+"6": [
+"2058"
+],
+"28": [
+"32911"
+],
+"8": [
+"5268"
+],
+"30": [
+"641d24d4-84fa-471c-9d8c-f8d053c2c877"
+]
+},
+"CoNm": "النمسا",
+"CoId": "AUT",
+"HasVideo": true,
+"TO": 11,
+"firstColor": "ffffff",
+"secondColor": "000000",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "ليفربول",
+"NmEn": "Liverpool",
+"ID": "3340",
+"Img": "teambadge/liverpool-2024.png",
+"NewsTag": "/team/liverpool-2021020913320920836-92/",
+"Abr": "LIV",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"c8h9bw1l82s06h77xxrelzhur"
+],
+"1": [
+"8650"
+],
+"12": [
+"SBTP_1_246"
+],
+"112": [
+"SBTP_2_1000000087"
+],
+"36": [
+"c8h9bw1l82s06h77xxrelzhur"
+],
+"15": [
+"1"
+],
+"37": [
+"SportsRadar-sr:competitor:44"
+],
+"6": [
+"44"
+],
+"28": [
+"29925"
+],
+"8": [
+"3340"
+],
+"30": [
+"ba81865d-adc2-4d7f-8df0-01eb14304298"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "liverpool.png",
+"firstColor": "C8102E",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "664",
+"Vnm": "Raiffeisen Arena",
+"Vneut": 0,
+"Vsp": 18910,
+"Vcy": "Linz"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "2",
+"Ewt": 2,
+"Et": 1,
+"Esd": 20261014164500,
+"LuUT": 20261205084200,
+"Edf": 20261014183529,
+"Eds": 20261014164542,
+"Eact": 0,
+"EO": 304071549,
+"EOX": 1377813373,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 22,
+"Nm": 2,
+"Sc": [
+0,
+1
+],
+"Sor": 2981658815,
+"Incs": [
+{
+"Min": 22,
+"Nm": 2,
+"PosA": 2,
+"Aid": "18455",
+"ID": "18455",
+"Fn": "رونالد",
+"Ln": "اروجو",
+"Pnt": "ronald-araujo",
+"Pnum": 33,
+"Pn": "R. Araujo",
+"IT": 36,
+"Sc": [
+0,
+1
+],
+"Sor": 2981658815
+},
+{
+"Min": 22,
+"Nm": 2,
+"PosA": 2,
+"Aid": "31492",
+"ID": "31492",
+"Ln": "كونستانتينوس تسيميكاس",
+"Pnt": "kostas-tsimikas",
+"Pnum": 21,
+"Pn": "K. Tsimikas",
+"IT": 63,
+"Sc": [
+0,
+1
+],
+"Sor": 2981658797
+}
+]
+},
+{
+"Min": 24,
+"Nm": 2,
+"Sc": [
+0,
+2
+],
+"Sor": 2981659525,
+"Incs": [
+{
+"Min": 24,
+"Nm": 2,
+"PosA": 3,
+"Aid": "2313",
+"ID": "2313",
+"Ln": "باركولا ، برادلي",
+"Pnt": "bradley-barcola",
+"Pnum": 29,
+"Pn": "B. Barcola",
+"IT": 36,
+"Sc": [
+0,
+2
+],
+"Sor": 2981659525
+},
+{
+"Min": 24,
+"Nm": 2,
+"PosA": 4,
+"Aid": "72923",
+"ID": "72923",
+"Ln": "كوماس، لويس",
+"Pnt": "lewis-koumas",
+"Pnum": 67,
+"Pn": "L. Koumas",
+"IT": 63,
+"Sc": [
+0,
+2
+],
+"Sor": 2981659523
+}
+]
+},
+{
+"Min": 37,
+"Nm": 2,
+"Sc": [
+0,
+3
+],
+"Sor": 2981665311,
+"Incs": [
+{
+"Min": 37,
+"Nm": 2,
+"PosA": 3,
+"Aid": "2313",
+"ID": "2313",
+"Ln": "باركولا ، برادلي",
+"Pnt": "bradley-barcola",
+"Pnum": 29,
+"Pn": "B. Barcola",
+"IT": 36,
+"Sc": [
+0,
+3
+],
+"Sor": 2981665311
+},
+{
+"Min": 37,
+"Nm": 2,
+"PosA": 3,
+"Aid": "15610",
+"ID": "15610",
+"Ln": "فيرتز، فلوريان",
+"Pnt": "florian-wirtz",
+"Pnum": 7,
+"Pn": "F. Wirtz",
+"IT": 63,
+"Sc": [
+0,
+3
+],
+"Sor": 2981665309
+}
+]
+}
+],
+"2": [
+{
+"Min": 51,
+"Nm": 2,
+"Sc": [
+0,
+4
+],
+"Sor": 2981674517,
+"Incs": [
+{
+"Min": 51,
+"Nm": 2,
+"PosA": 2,
+"Aid": "15605",
+"ID": "15605",
+"Fn": "جيريمي",
+"Ln": "فريمبونغ",
+"Pnt": "jeremie-frimpong",
+"Pnum": 30,
+"Pn": "J. Frimpong",
+"IT": 36,
+"Sc": [
+0,
+4
+],
+"Sor": 2981674517
+},
+{
+"Min": 51,
+"Nm": 2,
+"PosA": 2,
+"Aid": "31492",
+"ID": "31492",
+"Ln": "كونستانتينوس تسيميكاس",
+"Pnt": "kostas-tsimikas",
+"Pnum": 21,
+"Pn": "K. Tsimikas",
+"IT": 63,
+"Sc": [
+0,
+4
+],
+"Sor": 2981674515
+}
+]
+},
+{
+"Min": 63,
+"Nm": 1,
+"Sc": [
+1,
+4
+],
+"Sor": 2981675857,
+"Incs": [
+{
+"Min": 63,
+"Nm": 1,
+"PosA": 5,
+"Aid": "6643",
+"ID": "6643",
+"Ln": "ليوبيسيتش، روبرت",
+"Pnt": "robert-ljubicic",
+"Pnum": 10,
+"Pn": "R. Ljubičić",
+"IT": 36,
+"Sc": [
+1,
+4
+],
+"Sor": 2981675857
+},
+{
+"Min": 63,
+"Nm": 1,
+"PosA": 3,
+"Aid": "55088",
+"ID": "55088",
+"Ln": "Yvan Dibango",
+"Pnt": "yvan-dibango",
+"Pnum": 25,
+"Pn": "Y. Dibango",
+"IT": 63,
+"Sc": [
+1,
+4
+],
+"Sor": 2981675855
+}
+]
+},
+{
+"Min": 66,
+"Nm": 2,
+"Sc": [
+1,
+5
+],
+"Sor": 2981676363,
+"Incs": [
+{
+"Min": 66,
+"Nm": 2,
+"PosA": 3,
+"Aid": "2313",
+"ID": "2313",
+"Ln": "باركولا ، برادلي",
+"Pnt": "bradley-barcola",
+"Pnum": 29,
+"Pn": "B. Barcola",
+"IT": 36,
+"Sc": [
+1,
+5
+],
+"Sor": 2981676363
+},
+{
+"Min": 66,
+"Nm": 2,
+"PosA": 2,
+"Aid": "15605",
+"ID": "15605",
+"Fn": "جيريمي",
+"Ln": "فريمبونغ",
+"Pnt": "jeremie-frimpong",
+"Pnum": 30,
+"Pn": "J. Frimpong",
+"IT": 63,
+"Sc": [
+1,
+5
+],
+"Sor": 2981676361
+}
+]
+},
+{
+"Min": 72,
+"Nm": 2,
+"Sc": [
+1,
+6
+],
+"Sor": 2981677441,
+"Incs": [
+{
+"Min": 72,
+"Nm": 2,
+"PosA": 4,
+"Aid": "72923",
+"ID": "72923",
+"Ln": "كوماس، لويس",
+"Pnt": "lewis-koumas",
+"Pnum": 67,
+"Pn": "L. Koumas",
+"IT": 36,
+"Sc": [
+1,
+6
+],
+"Sor": 2981677441
+},
+{
+"Min": 72,
+"Nm": 2,
+"PosA": 2,
+"Aid": "15605",
+"ID": "15605",
+"Fn": "جيريمي",
+"Ln": "فريمبونغ",
+"Pnt": "jeremie-frimpong",
+"Pnum": 30,
+"Pn": "J. Frimpong",
+"IT": 63,
+"Sc": [
+1,
+6
+],
+"Sor": 2981677439
+}
+]
+},
+{
+"Min": 74,
+"Nm": 1,
+"PosA": 5,
+"Aid": "6709",
+"ID": "6709",
+"Fn": "فلوريان",
+"Ln": "فليكر",
+"Pnt": "florian-flecker",
+"Pnum": 29,
+"Pn": "F. Flecker",
+"IT": 36,
+"Sc": [
+2,
+6
+],
+"Sor": 2981677845
+},
+{
+"Min": 77,
+"Nm": 1,
+"Sc": [
+3,
+6
+],
+"Sor": 2981678557,
+"Incs": [
+{
+"Min": 77,
+"Nm": 1,
+"PosA": 5,
+"Aid": "6709",
+"ID": "6709",
+"Fn": "فلوريان",
+"Ln": "فليكر",
+"Pnt": "florian-flecker",
+"Pnum": 29,
+"Pn": "F. Flecker",
+"IT": 36,
+"Sc": [
+3,
+6
+],
+"Sor": 2981678557
+},
+{
+"Min": 77,
+"Nm": 1,
+"PosA": 3,
+"Aid": "55088",
+"ID": "55088",
+"Ln": "Yvan Dibango",
+"Pnt": "yvan-dibango",
+"Pnum": 25,
+"Pn": "Y. Dibango",
+"IT": 63,
+"Sc": [
+3,
+6
+],
+"Sor": 2981678551
+}
+]
+}
+]
+}
+}

@@ -1,0 +1,640 @@
+{
+"Eid": "1882754",
+"Pids": {
+"1": "6106258",
+"101": "1882754",
+"102": "1882754",
+"103": "1882754",
+"104": "1882754",
+"112": "SBTE_2_1028943172",
+"28": "1221211784",
+"33": "65i87i68uf273xpm2n1et6oes",
+"37": "2026-12-09-20-00-00-Arsenal-RealMadrid",
+"8": "1882754"
+},
+"Sids": {
+"1": "943230",
+"112": "SBTC3_40685",
+"33": "9boesu2yacr196bmv73jpkzkk",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/65i87i68uf273xpm2n1et6oes"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now-take-2.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT Sports 1",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "FOX+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US",
+"US"
+]
+},
+{
+"eventId": "Premier Sports 1",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "premier-sports.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "RTE 2",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "rte.png",
+"allowedCountries": [
+"IE"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "fe11b499-ae12-42c6-9c74-48a42ecb4553_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6b19b4dbb516a794941709c2",
+"storyUrl": "https://stories.dazn.com/en-ca/6b19b4dbb516a794941709c2.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "0c760c55-459b-4e98-9522-a2226e740d08_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6b19b4f736662c51e376f952",
+"storyUrl": "https://stories.pl.canalplus.com/games/6b19b4f736662c51e376f952.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "3cf9a2ee-e7cd-408d-b465-0492e8c54d7c_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6b19b4f5dc178461dbdd5cd9",
+"storyUrl": "https://stories.canalplus.com/games/6b19b4f5dc178461dbdd5cd9.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"deniedCountries": []
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"BF",
+"LR",
+"BJ",
+"LY",
+"SC",
+"BW",
+"SL",
+"KE",
+"MG",
+"SN",
+"GB",
+"IE",
+"SO",
+"US",
+"GH",
+"KM",
+"MR",
+"GM",
+"ZA",
+"MU",
+"MW",
+"MZ",
+"AO",
+"ET",
+"TD",
+"CV",
+"ZM",
+"AU",
+"NG"
+]
+}
+]
+},
+"Tr1": "2",
+"Tr2": "4",
+"Trh1": "2",
+"Trh2": "4",
+"Tr1OR": "2",
+"Tr2OR": "4",
+"T1": [
+{
+"Nm": "أرسنال",
+"NmEn": "Arsenal",
+"ID": "2773",
+"Img": "enet/9825.png",
+"NewsTag": "/team/arsenal-2021020913320920836-97/",
+"Abr": "ARS",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"4dsgumo7d4zupm2ugsvm4zm4d"
+],
+"1": [
+"9825"
+],
+"12": [
+"SBTP_1_248"
+],
+"112": [
+"SBTP_2_1000000085"
+],
+"36": [
+"4dsgumo7d4zupm2ugsvm4zm4d"
+],
+"15": [
+"4"
+],
+"37": [
+"SportsRadar-sr:competitor:42"
+],
+"6": [
+"42"
+],
+"28": [
+"23429"
+],
+"8": [
+"2773"
+],
+"30": [
+"40c7eb19-93d7-4c1a-a8b2-1cfc40bc2454"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "arsenal.png",
+"firstColor": "EF0107",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "ريال مدريد",
+"NmEn": "Real Madrid",
+"ID": "4009",
+"Img": "enet/8633.png",
+"NewsTag": "/team/real-madrid-2021020913320920836-204/",
+"Abr": "MAD",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"3kq9cckrnlogidldtdie2fkbl"
+],
+"1": [
+"8633"
+],
+"12": [
+"SBTP_1_304"
+],
+"112": [
+"SBTP_2_1000000125"
+],
+"36": [
+"3kq9cckrnlogidldtdie2fkbl"
+],
+"37": [
+"Statscore-136934"
+],
+"6": [
+"2829"
+],
+"28": [
+"11981"
+],
+"8": [
+"4009"
+],
+"30": [
+"1700af38-4d13-40f8-9621-f827c72045a0"
+]
+},
+"CoNm": "إسبانيا",
+"CoId": "ESP",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "leeds.png",
+"firstColor": "FDFDFD",
+"secondColor": "00529F",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "513",
+"Vnm": "Emirates Stadium",
+"Vneut": 0,
+"Vsp": 58226,
+"Vcy": "London",
+"VImg": "emirates-stadium---arsenal.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "6",
+"Ewt": 2,
+"Et": 1,
+"Esd": 20261209200000,
+"LuUT": 20261210101315,
+"Edf": 20261209215344,
+"Eds": 20261209200049,
+"Eact": 0,
+"EO": 840942461,
+"EOX": 1914684285,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 2,
+"Nm": 2,
+"Sc": [
+0,
+1
+],
+"Sor": 3007464983,
+"Incs": [
+{
+"Min": 2,
+"Nm": 2,
+"PosA": 4,
+"Aid": "2140",
+"ID": "2140",
+"Ln": "كيليان مباب",
+"Pnt": "kylian-mbappe",
+"Pnum": 10,
+"Pn": "K. Mbappé",
+"IT": 36,
+"Sc": [
+0,
+1
+],
+"Sor": 3007464983
+},
+{
+"Min": 2,
+"Nm": 2,
+"PosA": 3,
+"Aid": "102183",
+"ID": "102183",
+"Ln": "ديوماندي، يان",
+"Pnt": "yan-diomande",
+"Pnum": 25,
+"Pn": "Y. Diomande",
+"IT": 63,
+"Sc": [
+0,
+1
+],
+"Sor": 3007464981
+}
+]
+},
+{
+"Min": 4,
+"Nm": 2,
+"Sc": [
+0,
+2
+],
+"Sor": 3007466737,
+"Incs": [
+{
+"Min": 4,
+"Nm": 2,
+"PosA": 3,
+"Aid": "102183",
+"ID": "102183",
+"Ln": "ديوماندي، يان",
+"Pnt": "yan-diomande",
+"Pnum": 25,
+"Pn": "Y. Diomande",
+"IT": 36,
+"Sc": [
+0,
+2
+],
+"Sor": 3007466737
+},
+{
+"Min": 4,
+"Nm": 2,
+"PosA": 3,
+"Aid": "18780",
+"ID": "18780",
+"Ln": "إدواردو كامافينجا",
+"Pnt": "eduardo-camavinga",
+"Pnum": 6,
+"Pn": "E. Camavinga",
+"IT": 63,
+"Sc": [
+0,
+2
+],
+"Sor": 3007466735
+}
+]
+},
+{
+"Min": 13,
+"Nm": 1,
+"Sc": [
+1,
+2
+],
+"Sor": 3007473561,
+"Incs": [
+{
+"Min": 13,
+"Nm": 1,
+"PosA": 3,
+"Aid": "31018",
+"ID": "31018",
+"Fn": "مارتن",
+"Ln": "مارتن أوديجارد",
+"Pnt": "martin-odegaard",
+"Pnum": 8,
+"Pn": "M. Ødegaard",
+"IT": 36,
+"Sc": [
+1,
+2
+],
+"Sor": 3007473561
+},
+{
+"Min": 13,
+"Nm": 1,
+"PosA": 3,
+"Aid": "59297",
+"ID": "59297",
+"Ln": "لويس سكيلي، مايلز",
+"Pnt": "myles-lewis-skelly",
+"Pnum": 49,
+"Pn": "M. Lewis-Skelly",
+"IT": 63,
+"Sc": [
+1,
+2
+],
+"Sor": 3007473557
+}
+]
+},
+{
+"Min": 19,
+"Nm": 2,
+"Sc": [
+1,
+3
+],
+"Sor": 3007477595,
+"Incs": [
+{
+"Min": 19,
+"Nm": 2,
+"PosA": 4,
+"Aid": "2140",
+"ID": "2140",
+"Ln": "كيليان مباب",
+"Pnt": "kylian-mbappe",
+"Pnum": 10,
+"Pn": "K. Mbappé",
+"IT": 36,
+"Sc": [
+1,
+3
+],
+"Sor": 3007477595
+},
+{
+"Min": 19,
+"Nm": 2,
+"PosA": 2,
+"Aid": "18774",
+"ID": "18774",
+"Fn": "فيديريكو",
+"Ln": "فالفيردي",
+"Pnt": "federico-valverde",
+"Pnum": 8,
+"Pn": "F. Valverde",
+"IT": 63,
+"Sc": [
+1,
+3
+],
+"Sor": 3007477589
+}
+]
+},
+{
+"Min": 38,
+"Nm": 1,
+"Sc": [
+2,
+3
+],
+"Sor": 3007491233,
+"Incs": [
+{
+"Min": 38,
+"Nm": 1,
+"PosA": 4,
+"Aid": "153",
+"ID": "153",
+"Fn": "فيكتور",
+"Ln": "جيوكيريس",
+"Pnt": "viktor-gyokeres",
+"Pnum": 14,
+"Pn": "V. Gyökeres",
+"IT": 36,
+"Sc": [
+2,
+3
+],
+"Sor": 3007491233
+},
+{
+"Min": 38,
+"Nm": 1,
+"PosA": 3,
+"Aid": "29269",
+"ID": "29269",
+"Fn": "ديكلان",
+"Ln": "رايس",
+"Pnt": "declan-rice",
+"Pnum": 41,
+"Pn": "D. Rice",
+"IT": 63,
+"Sc": [
+2,
+3
+],
+"Sor": 3007491227
+}
+]
+},
+{
+"MinEx": 3,
+"Min": 45,
+"Nm": 2,
+"Sc": [
+2,
+4
+],
+"Sor": 3007496913,
+"Incs": [
+{
+"MinEx": 3,
+"Min": 45,
+"Nm": 2,
+"PosA": 3,
+"Aid": "15423",
+"ID": "15423",
+"Ln": "بيلينغهام، جود",
+"Pnt": "jude-bellingham",
+"Pnum": 5,
+"Pn": "J. Bellingham",
+"IT": 36,
+"Sc": [
+2,
+4
+],
+"Sor": 3007496913
+},
+{
+"MinEx": 3,
+"Min": 45,
+"Nm": 2,
+"PosA": 2,
+"Aid": "9130",
+"ID": "9130",
+"Ln": "هويسن، دين دوني",
+"Pnt": "dean-huijsen",
+"Pnum": 4,
+"Pn": "Dean Huijsen",
+"IT": 63,
+"Sc": [
+2,
+4
+],
+"Sor": 3007497071
+}
+]
+}
+],
+"2": []
+}
+}

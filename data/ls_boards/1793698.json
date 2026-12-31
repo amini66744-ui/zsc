@@ -1,0 +1,475 @@
+{
+"Eid": "1793698",
+"Pids": {
+"1": "5795589",
+"101": "1793698",
+"102": "1793698",
+"103": "1793698",
+"104": "1793698",
+"112": "SBTE_2_1028072775",
+"28": "1220716576",
+"33": "5k98u10rvrdf6gp4vnc5fndas",
+"36": "5k98u10rvrdf6gp4vnc5fndas",
+"37": "2026-12-30-19-30-00-Fulham-Arsenal",
+"8": "1793698"
+},
+"Sids": {
+"1": "937599",
+"112": "SBTC3_40253",
+"28": "1220715893",
+"30": "855adaf5-49f3-4887-b304-dfb8be78fdbb",
+"33": "6qer7wlpw2n77kwgbp7t06bys",
+"36": "2kwbbcootiqqgmrzs6o5inle5",
+"37": "50255",
+"8": "25545"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "6pdwluctev9iebv00r4qqukno/2kwbbcootiqqgmrzs6o5inle5/5k98u10rvrdf6gp4vnc5fndas"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now-take-2.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"US",
+"CA"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "Peacock",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US",
+"US"
+]
+},
+{
+"eventId": "Sky Sports Main Event",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "skysports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+}
+],
+"37": [
+{
+"type": "Top Plays",
+"thumbnail": "ab37ca1c-ef72-49a4-ad12-9f9c5c667a1d_0.jpg",
+"allowedCountries": [
+"CA"
+],
+"entryId": "6b2ea196bb68075cfd8c2965",
+"storyUrl": "https://stories.fubo.tv/games/6b2ea196bb68075cfd8c2965.html",
+"creationTimePeriod": "PRE-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "6bc88023-6bee-4213-a386-0b6d9d0a6795_0.jpg",
+"allowedCountries": [
+"TH",
+"KH"
+],
+"entryId": "6b355cbaa25a39aa8e37c51e",
+"storyUrl": "https://monomax-assets.mvp.fan/games/6b355cbaa25a39aa8e37c51e.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "a9b48ec5-9dd8-47b9-b231-5d67e7739c28_0.jpg",
+"allowedCountries": [
+"ES"
+],
+"entryId": "6b355c87e1353f5c1f4f04aa",
+"storyUrl": "https://stories.dazn.com/es-es/6b355c87e1353f5c1f4f04aa.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "25130462-9fdf-41ad-9538-70c1acc0ef8e_0.jpg",
+"allowedCountries": [
+"GR"
+],
+"entryId": "6b355cd64a680bf2a32b5371",
+"storyUrl": "https://stories.novasports.gr/games/6b355cd64a680bf2a32b5371.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "e374af52-866d-4d93-8a0d-77d9e5ed140f_0.jpg",
+"allowedCountries": [
+"PT"
+],
+"entryId": "6b355c74e417fefaf5c748c8",
+"storyUrl": "https://stories.dazn.com/pt-pt/6b355c74e417fefaf5c748c8.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"deniedCountries": []
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"BF",
+"LR",
+"BJ",
+"LY",
+"SC",
+"BW",
+"SL",
+"KE",
+"MG",
+"SN",
+"GB",
+"SO",
+"IE",
+"US",
+"CA",
+"GH",
+"KM",
+"MR",
+"GM",
+"ZA",
+"MU",
+"MW",
+"MZ",
+"AO",
+"ET",
+"TD",
+"CV",
+"ZM",
+"AU",
+"NG"
+]
+}
+]
+},
+"Tr1": "1",
+"Tr2": "2",
+"Trh1": "1",
+"Trh2": "2",
+"Tr1OR": "1",
+"Tr2OR": "2",
+"T1": [
+{
+"Nm": "فولهام",
+"NmEn": "Fulham",
+"ID": "2872",
+"Img": "enet/9879.png",
+"NewsTag": "/team/fulham-2021020913320920836-98/",
+"Abr": "FUL",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"hzqh7z0mdl3v7gwete66syxp"
+],
+"1": [
+"9879"
+],
+"12": [
+"SBTP_1_228"
+],
+"112": [
+"SBTP_2_1000000103"
+],
+"36": [
+"hzqh7z0mdl3v7gwete66syxp"
+],
+"15": [
+"30"
+],
+"37": [
+"Statscore-136198"
+],
+"6": [
+"43",
+"213936"
+],
+"28": [
+"25041"
+],
+"8": [
+"2872"
+],
+"30": [
+"abf33d37-822d-4e05-8071-dccae953af1c"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "fulham.png",
+"firstColor": "000000",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "أرسنال",
+"NmEn": "Arsenal",
+"ID": "2773",
+"Img": "enet/9825.png",
+"NewsTag": "/team/arsenal-2021020913320920836-97/",
+"Abr": "ARS",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"4dsgumo7d4zupm2ugsvm4zm4d"
+],
+"1": [
+"9825"
+],
+"12": [
+"SBTP_1_248"
+],
+"112": [
+"SBTP_2_1000000085"
+],
+"36": [
+"4dsgumo7d4zupm2ugsvm4zm4d"
+],
+"15": [
+"4"
+],
+"37": [
+"SportsRadar-sr:competitor:42"
+],
+"6": [
+"42"
+],
+"28": [
+"23429"
+],
+"8": [
+"2773"
+],
+"30": [
+"40c7eb19-93d7-4c1a-a8b2-1cfc40bc2454"
+]
+},
+"CoNm": "إنجلترا",
+"CoId": "ENG",
+"HasVideo": true,
+"TO": 27,
+"tsImg": "arsenal.png",
+"firstColor": "EF0107",
+"secondColor": "FDFDFD",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "578",
+"Vnm": "Craven Cottage",
+"Vneut": 0,
+"Vsp": 27568,
+"Vcy": "London",
+"VImg": "craven-cottage---fulham.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "18",
+"Ewt": 2,
+"Et": 1,
+"Esd": 20261230193000,
+"LuUT": 20261230193708,
+"Edf": 20261230212134,
+"Eds": 20261230193011,
+"Eact": 1,
+"EO": 908051325,
+"EOX": 1981793149,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "25545",
+"Snm": "الدوري الإنجليزي الممتاز",
+"Scd": "premier-league",
+"badgeUrl": "premier-league-2024.png",
+"firstColor": "3F1152",
+"Cid": "34",
+"Cnm": "إنجلترا",
+"CnmT": "anjltra",
+"Csnm": "England",
+"Ccd": "england",
+"CompId": "65",
+"CompN": "الدوري الإنجليزي الممتاز",
+"CompD": "إنجلترا",
+"CompUrlName": "premier-league",
+"CompST": "إنجلترا",
+"Scu": 0,
+"Sds": "Premier League",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "ENG",
+"Sdn": "Premier League"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 12,
+"Nm": 1,
+"PosA": 2,
+"Aid": "10669",
+"ID": "10669",
+"Ln": "باسي، كالفين",
+"Pnt": "calvin-bassey",
+"Pnum": 3,
+"Pn": "C. Bassey",
+"IT": 36,
+"Sc": [
+1,
+0
+],
+"Sor": 3012952061
+},
+{
+"Min": 20,
+"Nm": 2,
+"Sc": [
+1,
+1
+],
+"Sor": 3012954493,
+"Incs": [
+{
+"Min": 20,
+"Nm": 2,
+"PosA": 2,
+"Aid": "15608",
+"ID": "15608",
+"Ln": "هينكابي، بييرو",
+"Pnt": "piero-hincapie",
+"Pnum": 5,
+"Pn": "P. Hincapié",
+"IT": 36,
+"Sc": [
+1,
+1
+],
+"Sor": 3012954493
+},
+{
+"Min": 20,
+"Nm": 2,
+"PosA": 3,
+"Aid": "20058",
+"ID": "20058",
+"Ln": "مادويكي، نوني",
+"Pnt": "noni-madueke",
+"Pnum": 20,
+"Pn": "N. Madueke",
+"IT": 63,
+"Sc": [
+1,
+1
+],
+"Sor": 3012954491
+}
+]
+},
+{
+"Min": 41,
+"Nm": 2,
+"Sc": [
+1,
+2
+],
+"Sor": 3012963169,
+"Incs": [
+{
+"Min": 41,
+"Nm": 2,
+"PosA": 3,
+"Aid": "15331",
+"ID": "15331",
+"Ln": "تزوليس، خريستوس",
+"Pnt": "christos-tzolis",
+"Pnum": 17,
+"Pn": "C. Tzolis",
+"IT": 36,
+"Sc": [
+1,
+2
+],
+"Sor": 3012963169
+},
+{
+"Min": 41,
+"Nm": 2,
+"PosA": 4,
+"Aid": "29939",
+"ID": "29939",
+"Fn": "كاي",
+"Ln": "هافرتز",
+"Pnt": "kai-havertz",
+"Pnum": 29,
+"Pn": "K. Havertz",
+"IT": 63,
+"Sc": [
+1,
+2
+],
+"Sor": 3012963167
+}
+]
+}
+],
+"2": []
+}
+}

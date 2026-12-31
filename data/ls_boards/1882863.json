@@ -1,0 +1,408 @@
+{
+"Eid": "1882863",
+"Pids": {
+"33": "5ea0wfosapkq2fwi6ua7jmrys",
+"1": "6106414",
+"101": "1882863",
+"112": "SBTE_2_1028943221",
+"102": "1882863",
+"103": "1882863",
+"37": "2026-10-13-16-45-00-RacingClubdeLens-SportingClubedePortugal",
+"104": "1882863",
+"28": "1221211713",
+"8": "1882863"
+},
+"Sids": {
+"33": "9boesu2yacr196bmv73jpkzkk",
+"1": "943230",
+"112": "SBTC3_40685",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5ea0wfosapkq2fwi6ua7jmrys"
+}
+],
+"112": [
+{
+"eventId": "NOW",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "now.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "Virgin Media Two",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "virgin-media.png",
+"allowedCountries": [
+"IE"
+]
+},
+{
+"eventId": "TNT",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "TNT Sports 2",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-sports.png",
+"allowedCountries": [
+"IE",
+"GB"
+]
+},
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA",
+"US"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"GB",
+"MX"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "c2524614-6781-45ec-b1ee-f3eda47bab5f_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6ace616d631075ca82e4ffce",
+"storyUrl": "https://stories.pl.canalplus.com/games/6ace616d631075ca82e4ffce.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"allowedCountries": [
+"GG",
+"GI",
+"IM",
+"CH",
+"MX",
+"IT",
+"AU",
+"VN",
+"GB",
+"JE",
+"IE",
+"LI",
+"US",
+"NL"
+]
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"MX",
+"GB",
+"IE",
+"US"
+]
+}
+]
+},
+"Tr1": "0",
+"Tr2": "2",
+"Trh1": "0",
+"Trh2": "1",
+"Tr1OR": "0",
+"Tr2OR": "2",
+"T1": [
+{
+"Nm": "راسينج كلوب دي لنس",
+"NmEn": "Lens",
+"ID": "4715",
+"Img": "enet/8588.png",
+"NewsTag": "/team/lens-2021020913320920836-288/",
+"Abr": "LEN",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"3xedluek08t2ka7oypwuullcn"
+],
+"1": [
+"8588"
+],
+"12": [
+"SBTP_1_265"
+],
+"112": [
+"SBTP_2_1000000157"
+],
+"36": [
+"3xedluek08t2ka7oypwuullcn"
+],
+"15": [
+"251"
+],
+"37": [
+"Opta-142"
+],
+"6": [
+"1648"
+],
+"28": [
+"80437"
+],
+"8": [
+"4715"
+],
+"30": [
+"618a5066-aea0-4b23-ab11-168d9e46cc41"
+]
+},
+"CoNm": "فرنسا",
+"CoId": "FRA",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "FFF200",
+"secondColor": "EC1C24",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "سبورتنج لشبونة",
+"NmEn": "Sporting CP",
+"ID": "3442",
+"Img": "enet/9768.png",
+"NewsTag": "/team/sporting-cp-2021020913320920836-448/",
+"Abr": "SCP",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"7catg5lpivcmpf4xhggh6d8rk"
+],
+"1": [
+"9768"
+],
+"12": [
+"SBTP_1_230"
+],
+"112": [
+"SBTP_2_1000000206"
+],
+"36": [
+"7catg5lpivcmpf4xhggh6d8rk"
+],
+"15": [
+"659"
+],
+"37": [
+"Opta-255"
+],
+"6": [
+"3001"
+],
+"28": [
+"20765"
+],
+"8": [
+"3442"
+],
+"30": [
+"35286e6d-79dd-4982-a920-2ab5d7d3cd00"
+]
+},
+"CoNm": "البرتغال",
+"CoId": "PRT",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "FDFDFD",
+"secondColor": "008057",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "890",
+"Vnm": "Stade Bollaert-Delelis",
+"Vneut": 0,
+"Vsp": 37548,
+"Vcy": "Lens",
+"VImg": "stade-bollaert-delelis---rc-lens.jpg"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "2",
+"Ewt": 2,
+"Et": 1,
+"Esd": 20261013164500,
+"LuUT": 20261013165447,
+"Edf": 20261013183940,
+"Eds": 20261013164707,
+"Eact": 0,
+"EO": 303809405,
+"EOX": 1377551229,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [
+{
+"Min": 22,
+"Nm": 2,
+"Sc": [
+0,
+1
+],
+"Sor": 2981279991,
+"Incs": [
+{
+"Min": 22,
+"Nm": 2,
+"PosA": 4,
+"Aid": "26759",
+"ID": "26759",
+"Ln": "سواريز، لويس",
+"Pnt": "luis-suarez",
+"Pnum": 97,
+"Pn": "L. Suárez",
+"IT": 36,
+"Sc": [
+0,
+1
+],
+"Sor": 2981279991
+},
+{
+"Min": 22,
+"Nm": 2,
+"PosA": 4,
+"Aid": "19869",
+"ID": "19869",
+"Ln": "نيستوري إرانكوندا",
+"Pnt": "nestory-irankunda",
+"Pnum": 19,
+"Pn": "N. Irankunda",
+"IT": 63,
+"Sc": [
+0,
+1
+],
+"Sor": 2981279987
+}
+]
+}
+],
+"2": [
+{
+"Min": 74,
+"Nm": 2,
+"Sc": [
+0,
+2
+],
+"Sor": 2981319467,
+"Incs": [
+{
+"Min": 74,
+"Nm": 2,
+"PosA": 3,
+"Aid": "17078",
+"ID": "17078",
+"Ln": "عيسى دومبيا",
+"Pnt": "issa-doumbia",
+"Pnum": 77,
+"Pn": "I. Doumbia",
+"IT": 36,
+"Sc": [
+0,
+2
+],
+"Sor": 2981319467
+},
+{
+"Min": 74,
+"Nm": 2,
+"PosA": 5,
+"Aid": "76800",
+"ID": "76800",
+"Fn": "Silas Sinan Erhen",
+"Ln": "Thorup Andersen",
+"Pnt": "silas-andersen",
+"Pnum": 4,
+"Pn": "S. Andersen",
+"IT": 63,
+"Sc": [
+0,
+2
+],
+"Sor": 2981319421
+}
+]
+}
+]
+}
+}

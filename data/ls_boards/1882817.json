@@ -1,0 +1,328 @@
+{
+"Eid": "1882817",
+"Pids": {
+"33": "5j9f7ilgouelxpnxn58ibj2fo",
+"1": "6106315",
+"101": "1882817",
+"112": "SBTE_2_1028943199",
+"102": "1882817",
+"103": "1882817",
+"37": "2026-10-14-19-00-00-BodoeGlimt-BorussiaDortmund",
+"104": "1882817",
+"28": "1221211698",
+"8": "1882817"
+},
+"Sids": {
+"33": "9boesu2yacr196bmv73jpkzkk",
+"1": "943230",
+"112": "SBTC3_40685",
+"8": "26261"
+},
+"Media": {
+"33": [
+{
+"type": "liveactions",
+"deniedCountries": [],
+"entryId": "99jev9kv55deht65t6myggxlg/4oogyu6o156iphvdvphwpck10/5j9f7ilgouelxpnxn58ibj2fo"
+}
+],
+"112": [
+{
+"eventId": "FuboTV",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "fubo.png",
+"allowedCountries": [
+"CA",
+"US"
+]
+},
+{
+"eventId": "DAZN",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "dazn.png",
+"allowedCountries": [
+"CA"
+]
+},
+{
+"eventId": "FOX One",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"MX"
+]
+},
+{
+"eventId": "HBO Max",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"thumbnail": "tnt-hbo-max.png",
+"allowedCountries": [
+"GB"
+]
+},
+{
+"eventId": "Paramount+",
+"provider": "ABELSON",
+"type": "TV_CHANNEL",
+"allowedCountries": [
+"US"
+]
+}
+],
+"37": [
+{
+"type": "Highlight",
+"thumbnail": "43681de9-859d-4ea4-8db1-80611554e2ea_0.jpg",
+"allowedCountries": [
+"NZ",
+"CA"
+],
+"entryId": "6acfd2199927c5813e316708",
+"storyUrl": "https://stories.dazn.com/en-ca/6acfd2199927c5813e316708.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "2430aab1-c1d7-4d9b-87e9-9f5479e2ad09_0.jpg",
+"allowedCountries": [
+"PL"
+],
+"entryId": "6acfd23c45727d62b157c414",
+"storyUrl": "https://stories.pl.canalplus.com/games/6acfd23c45727d62b157c414.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+},
+{
+"type": "Highlight",
+"thumbnail": "25c38011-75e2-4851-9807-86f373089a47_0.jpg",
+"allowedCountries": [
+"FR"
+],
+"entryId": "6acfd2411d786c9d70f84932",
+"storyUrl": "https://stories.canalplus.com/games/6acfd2411d786c9d70f84932.html?utm_source=Livescore_Syndication",
+"creationTimePeriod": "IN-GAME"
+}
+],
+"8": [
+{
+"type": "YoutubeHighlights",
+"deniedCountries": []
+},
+{
+"type": "TwitterHighlights",
+"allowedCountries": [
+"US"
+]
+}
+]
+},
+"Tr1": "1",
+"Tr2": "0",
+"Trh1": "0",
+"Trh2": "0",
+"Tr1OR": "1",
+"Tr2OR": "0",
+"T1": [
+{
+"Nm": "بودو/غليمت",
+"NmEn": "Bodoe/Glimt",
+"ID": "329495",
+"Img": "enet/8402.png",
+"Abr": "BOD",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"ctvzi2jbl1q6xzq0s3sexj73g"
+],
+"1": [
+"8402"
+],
+"12": [
+"SBTP_1_3137"
+],
+"112": [
+"SBTP_2_1000040873"
+],
+"15": [
+"1657"
+],
+"37": [
+"Opta-2744"
+],
+"6": [
+"656"
+],
+"28": [
+"19807"
+],
+"8": [
+"329495"
+],
+"30": [
+"341e0e74-b49f-4909-8ccf-932067743f58"
+]
+},
+"CoNm": "النرويج",
+"CoId": "NOR",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "ffcc33",
+"secondColor": "000000",
+"aG": 0,
+"Spid": 1
+}
+],
+"T2": [
+{
+"Nm": "بوروسيا دورتموند",
+"NmEn": "Borussia Dortmund",
+"ID": "448",
+"Img": "enet/9789.png",
+"NewsTag": "/team/borussia-dortmund-2021020913320920836-230/",
+"Abr": "DOR",
+"tbd": 0,
+"Gd": 1,
+"Pids": {
+"33": [
+"dt4pinj0vw0t0cvz7za6mhmzy"
+],
+"1": [
+"9789"
+],
+"12": [
+"SBTP_1_1441"
+],
+"112": [
+"SBTP_2_1000000110"
+],
+"36": [
+"dt4pinj0vw0t0cvz7za6mhmzy"
+],
+"37": [
+"Statscore-136359"
+],
+"6": [
+"2673"
+],
+"28": [
+"7156"
+],
+"8": [
+"448"
+],
+"30": [
+"be5676f2-85e9-425f-964a-ed652da2a676"
+]
+},
+"CoNm": "ألمانيا",
+"CoId": "DEU",
+"HasVideo": true,
+"TO": 27,
+"firstColor": "FDE100",
+"secondColor": "000000",
+"aG": 0,
+"Spid": 1
+}
+],
+"Venue": {
+"id": "575",
+"Vnm": "Aspmyra Stadion",
+"Vneut": 0,
+"Vsp": 7885,
+"Vcy": "Bodø"
+},
+"Eps": "FT",
+"Esid": 6,
+"Epr": 2,
+"Ecov": 0,
+"ErnInf": "2",
+"Ewt": 1,
+"Et": 1,
+"Esd": 20261014190000,
+"LuUT": 20261205084156,
+"Edf": 20261014204906,
+"Eds": 20261014190052,
+"Eact": 0,
+"EO": 304071549,
+"EOX": 1377813373,
+"LuC": 1,
+"Ehid": 0,
+"Spid": 1,
+"Stg": {
+"Sid": "26261",
+"Snm": "دوري أبطال أوروبا",
+"Scd": "league-stage",
+"badgeUrl": "2023-champions-league.png",
+"firstColor": "152E58",
+"Cid": "130",
+"Cnm": "دوري الأبطال",
+"CnmT": "dwry-alabtal",
+"Csnm": "Champions League",
+"Ccd": "champions-league",
+"CompId": "60",
+"CompN": "دوري الأبطال",
+"CompD": "الاتحاد الأوروبي لكرة القدم",
+"CompUrlName": "champions-league",
+"Scu": 0,
+"Sds": "League Stage",
+"Chi": 0,
+"Shi": 0,
+"Ccdiso": "NON",
+"Sdn": "League Stage",
+"CompCnmt": "awrwba"
+},
+"Pid": 8,
+"Incs-s": {
+"1": [],
+"2": [
+{
+"Min": 52,
+"Nm": 1,
+"Sc": [
+1,
+0
+],
+"Sor": 2981710191,
+"Incs": [
+{
+"Min": 52,
+"Nm": 1,
+"PosA": 2,
+"Aid": "39815",
+"ID": "39815",
+"Ln": "سيوفولد ، فريدريك",
+"Pnt": "fredrik-sjovold",
+"Pnum": 20,
+"Pn": "F. Sjøvold",
+"IT": 36,
+"Sc": [
+1,
+0
+],
+"Sor": 2981710191
+},
+{
+"Min": 52,
+"Nm": 1,
+"PosA": 3,
+"Aid": "626",
+"ID": "626",
+"Ln": "سوندري أوكلاند",
+"Pnt": "sondre-auklend",
+"Pnum": 8,
+"Pn": "S. Auklend",
+"IT": 63,
+"Sc": [
+1,
+0
+],
+"Sor": 2981710159
+}
+]
+}
+]
+}
+}
