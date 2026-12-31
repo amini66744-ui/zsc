@@ -57,11 +57,18 @@
   var SEEN={};        // what this page last saw for a mapped match
   function apply(d){
     LIVE={};
+    /* the source files the same competition under a different stage id from one day to the
+       next (the English league was 25545 yesterday and 25708 today), so a stage list cannot
+       decide what we care about. A match we have a pair for is ours wherever it sits. */
+    var WANT={},mid;
+    for(mid in MAP)WANT[String(MAP[mid].eid)]=1;
     var st=d.Stages||[], n=0;
     for(var i=0;i<st.length;i++){
-      if(!SIDS[String(st[i].Sid)])continue;
-      var ev=st[i].Events||[];
-      for(var j=0;j<ev.length;j++)LIVE[String(ev[j].Eid)]=ev[j];
+      var ev=st[i].Events||[], byStage=!!SIDS[String(st[i].Sid)];
+      for(var j=0;j<ev.length;j++){
+        var id=String(ev[j].Eid);
+        if(byStage||WANT[id])LIVE[id]=ev[j];
+      }
     }
     at=Date.now();
     for(var mid in MAP){
