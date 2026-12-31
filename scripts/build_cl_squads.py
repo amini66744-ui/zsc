@@ -5,7 +5,7 @@ There is no squad endpoint, so a squad is the set of players the source has publ
 club's lineups this season: name, shirt number, position and the source's player picture. Each
 player also gets a player page keyed ls-<id>, which is what the club page links to.
 """
-import json, os, subprocess, sys, time
+import json, os, re, subprocess, sys, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data')
@@ -69,8 +69,23 @@ def find_file(club, idx):
     return ''
 
 
+def epl_fixtures():
+    """the English league's fixtures, as (eid, home, away) from the pairing file"""
+    m = load(os.path.join(DATA, 'lsmap.json'), {})
+    ms = load(os.path.join(DATA, 'matches.json'), {'matches': []}).get('matches') or []
+    byid = {str(x.get('id')): x for x in ms}
+    out = []
+    for mid, pair in (m.get('pairs') or {}).items():
+        row = byid.get(str(mid)) or {}
+        if row.get('comp') != 'epl':
+            continue
+        out.append({'id': str(pair.get('eid')), 'home': row.get('home'), 'away': row.get('away')})
+    return {'matches': out}
+
+
 def main():
-    cl = load(os.path.join(DATA, 'cl_fixtures.json'), {})
+    which = (sys.argv[1] if len(sys.argv) > 1 else 'cl')
+    cl = epl_fixtures() if which == 'epl' else load(os.path.join(DATA, 'cl_fixtures.json'), {})
     teams = load(os.path.join(DATA, 'teams.js'), None)
     idx = json.loads(open(os.path.join(DATA, 'teams.js'), encoding='utf-8').read().split('=', 1)[1].rstrip().rstrip(';'))
     squads = {}
@@ -107,8 +122,24 @@ def main():
         path = os.path.join(DATA, 'teams', f)
         doc = load(path, {})
         old = {p.get('id'): p for p in (doc.get('squad') or []) if p.get('id')}
+        # the file may already carry the same man from the old source: same shirt number and the
+        # same surname means one player, and the source's own record wins
+        def surname(n):
+            raw = str(n or '')
+            parts = nk(raw).split()
+            if not parts:
+                return ''
+            # the source writes "surname, first" for some players and "first surname" for others
+            if re.search(r'[،,]', raw):
+                return parts[0]
+            return parts[-1]
+        newpairs = {(str(p.get('num') or ''), surname(p.get('name') or '')) for p in players.values()}
+        for k, p in list(old.items()):
+            key = (str(p.get('num') or ''), surname(p.get('name') or ''))
+            if key in newpairs and k not in players:
+                old.pop(k)
         for pid, p in players.items():
-            old[p['id']] = p
+            old[pid] = p
         doc['squad'] = sorted(old.values(), key=lambda x: (x.get('num') or '999').zfill(3))
         save(path, doc)
         written += 1

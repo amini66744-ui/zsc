@@ -200,7 +200,10 @@ function render(){
     var sq=(D.squad||[]).filter(function(x){return x&&x.name&&(/[\u0600-\u06FF]/.test(x.name))});
     if(!sq.length){b.innerHTML=empty('قائمة اللاعبين لسه ما نزلتش من المصدر للنادي ده.');return}
     var h='<div class="card"><h3>اللاعبين ('+sq.length+')</h3>';
+    var _seen={};      /* one photo file for two players in a squad is a mapping failure */
     sq.forEach(function(p){
+      if(p.img&&_seen[p.img])p.img='';
+      if(p.img)_seen[p.img]=1;
       h+='<a class="prow2" href="player.html?id='+encodeURIComponent(p.id)+'&n='+encodeURIComponent(p.name||'')
         +'&t='+encodeURIComponent(D.name||'')+(D.crest?('&cr='+encodeURIComponent(D.crest)):'')+'">'
         +(p.img?'<img src="'+esc(p.img)+'" alt="" loading="lazy" onerror="this.style.display=\'none\';this.nextElementSibling&&(this.nextElementSibling.style.display=\'flex\')">':'')
