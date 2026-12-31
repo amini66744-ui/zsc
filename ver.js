@@ -28,11 +28,16 @@
     .then(function (d) {
       var b = String((d && d.v) || '');
       if (!b || b === mine) return;
+      /* the guard is the URL itself: a page already carrying this build's stamp has been
+         reloaded for it, so it stops there. Storage is only a second opinion, because a WebView
+         can refuse it and a refusal must never turn into a reload loop. */
+      var u = location.pathname + location.search;
+      var m = /[?&]v=([^&]*)/.exec(location.search);
+      if (m && decodeURIComponent(m[1]) === b) return;
       try {
         if (sessionStorage.getItem('zsc_reload') === b) return;
         sessionStorage.setItem('zsc_reload', b);
       } catch (e) {}
-      var u = location.pathname + location.search;
       location.replace(u + (u.indexOf('?') < 0 ? '?' : '&') + 'v=' + encodeURIComponent(b));
     })
     .catch(function () {});

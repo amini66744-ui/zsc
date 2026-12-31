@@ -1174,6 +1174,7 @@ function staticDetails(){
     if(e.events&&e.events.length&&window.ZSCEV){
       try{S.items=ZSCEV.fromData(e.events);S.events=ZSCEV.listHTML(S.items);}catch(x){}
     }
+    if(!Object.keys(S.stats||{}).length){var _ss=statsLoad(S.mid);if(_ss)S.stats=_ss}
     S.built=true;
     render();
     return true;
@@ -1276,7 +1277,7 @@ function applyLsStats(){
       }
       if(!Object.keys(rows).length)throw new Error('no stats rows');
       LSSTAT={eid:pair.eid,at:Date.now(),rows:rows};
-      S.stats=rows;
+      statsMerge(rows);
       return true;
     }).catch(function(){return false});
 }
@@ -1287,6 +1288,20 @@ function applyLsStats(){
    is simply not there. A number livescore already gave is never overwritten, so the card cannot
    flicker between two providers' readings. */
 var YSST={mid:'',at:0};
+/* The stats card accumulates: a row that has appeared stays, its value is replaced whenever a
+   source sends a newer one, and a row a source stops sending keeps the last value it did send
+   rather than disappearing between polls. Kept per match on the device, so a reload does not
+   empty the card either. Nothing here invents a number: every value is one a source sent. */
+function statsKey(id){return 'zsc_stats_'+id}
+function statsLoad(id){try{var d=JSON.parse(localStorage.getItem(statsKey(id))||'null');return (d&&typeof d==='object')?d:null}catch(e){return null}}
+function statsSave(id,o){try{localStorage.setItem(statsKey(id),JSON.stringify(o))}catch(e){}}
+function statsMerge(rows){
+  if(!rows)return;
+  var cur=S.stats||{},k;
+  for(k in rows)cur[k]=rows[k];
+  S.stats=cur;
+  if(S.mid)statsSave(S.mid,cur);
+}
 function parseYssStats(doc){
   var rows={},items=doc?doc.querySelectorAll('.stats-text-item'):[];
   for(var i=0;i<items.length;i++){
@@ -1310,9 +1325,7 @@ function applyYssStats(){
     var rows=parseYssStats(parse(h));
     if(!Object.keys(rows).length)return false;
     YSST={mid:S.mid,at:Date.now()};
-    var cur=S.stats||{};
-    for(var k in rows)if(!cur[k])cur[k]=rows[k];
-    S.stats=cur;
+    statsMerge(rows);
     return true;
   }).catch(function(){return false});
 }
