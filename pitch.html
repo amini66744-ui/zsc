@@ -1381,12 +1381,18 @@ function applyYssStats(tries){
   if(!S.mid)return Promise.resolve(false);
   /* the cache only holds back a fetch that just succeeded: a failed read is retried on the
      next poll instead of being remembered as if it had answered */
-  if(YSST.mid===S.mid&&Date.now()-YSST.at<8000)return Promise.resolve(!!Object.keys(S.stats||{}).length);
+  if(YSST.mid===S.mid&&Date.now()-YSST.at<4000)return Promise.resolve(!!Object.keys(S.stats||{}).length);
+  /* a reader that starts refusing is given more room instead of being hammered: the gap
+     doubles on every failed read up to half a minute and drops back as soon as one answers */
+  if(S.mid&&S.evGap&&Date.now()-(S.evTry||0)<0)return Promise.resolve(false);
   return get(J+'https://www.ysscores.com/ar/match/'+S.mid+'/x',true).then(function(h){
+    S.evFails=0;S.evGap=6000;
     if(!h){
+      S.evFails=(S.evFails||0)+1;
+      S.evGap=Math.min(30000,6000*Math.pow(2,Math.min(S.evFails-1,3)));
       /* one quick retry: the reader in front of the source drops a request now and then, and a
          single miss must not cost the page a whole poll cycle of events */
-      if((tries||0)<1)return new Promise(function(res){setTimeout(res,2500)}).then(function(){return applyYssStats((tries||0)+1)});
+      if((tries||0)<1)return new Promise(function(res){setTimeout(res,2000)}).then(function(){return applyYssStats((tries||0)+1)});
       return false;
     }
     var doc=parse(h);
@@ -1599,7 +1605,9 @@ function loop(){
   clearTimeout(S.poll);
   var wait=0;
   /* twenty seconds for the whole page, whatever it is showing: one rhythm, one timestamp */
-  if(S.phase!=='ft')wait=12000;
+  /* a live match asks the source every few seconds, a page nobody is looking at asks rarely,
+     and a source that starts refusing is given a longer gap by applyYssStats */
+  if(S.phase!=='ft')wait=document.hidden?20000:(S.evGap||6000);
   if(!wait)return;
   S.poll=setTimeout(function(){tickLive().then(loop)},wait);
 }
