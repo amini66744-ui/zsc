@@ -881,8 +881,12 @@ function absentHTML(side){
 function lineupPane(){
   var side=S.side==='away'?'away':'home';
   var lx=(!S.luConf&&S.lastXI)?S.lastXI[side==='home'?'h':'a']:null;
+  var _t=DATA&&DATA[side];
+  var hasShape=!!(_t&&_t.team&&_t.team.lines&&_t.team.lines.length);
+  /* the badge describes what is drawn: a shape on screen is never labelled "not out yet" */
   var pill=S.luConf?'<span class="st ok">التشكيلة المؤكدة</span>'
-    :(lx?'<span class="st">تشكيلة متوقعة</span>':'<span class="st">التشكيلة لسه ما نزلتش</span>');
+    :(!hasShape?'<span class="st">التشكيلة لسه ما نزلتش</span>'
+      :(lx?'<span class="st">تشكيلة متوقعة</span>':'<span class="st">آخر تشكيلة معروفة</span>'));
   var h='<div class="lubar">'+pill+'</div>';
   h+='<div class="switch">'
     +'<div class="sw'+(side==='home'?' on':'')+'" onclick="pick(\'home\')">'+crestImg(CH,H)+esc(H)+'</div>'
@@ -1121,6 +1125,47 @@ function lsLabel(t){
   if(t===44||t===45)return 'بطاقة حمراء';
   return '';
 }
+
+/* ---------- the source's own lineup: starters, bench, injuries, formation ----------
+   The same object carries everything the pane needs, so the official XI and the expected one
+   are drawn by the same code and read the same photo lookup. */
+function lsPhoto(id){
+  if(!id)return '';
+  return /^https?:/.test(id)?id:'https://storage.lsmedia1.com/images/player/'+id;
+}
+function lsTeamLines(t){
+  var byPos={1:[],2:[],3:[],4:[]},subs=[];
+  var Ps=(t&&t.Ps)||[];
+  for(var i=0;i<Ps.length;i++){
+    var p=Ps[i],row=[p.Snu||'',p.Ln||'',lsPhoto(p.imageUrl),p.Pon||'',0];
+    if(p.PosA>=1&&p.PosA<=4)byPos[p.PosA].push(row);
+    else if(p.PosA===5)subs.push({n:p.Snu||'',name:p.Ln||'',img:lsPhoto(p.imageUrl),pos:p.Pon||''});
+  }
+  var lines=[];
+  for(var k=1;k<=4;k++)if(byPos[k].length)lines.push(byPos[k]);
+  return {lines:lines,subs:subs};
+}
+function lsInjuries(t){
+  var out=[],IS=(t&&t.IS)||[];
+  for(var i=0;i<IS.length;i++){
+    var p=IS[i],d='';
+    if(p.Rton){var x=String(p.Rton);d='الرجوع '+x.slice(6,8)+'/'+x.slice(4,6)+'/'+x.slice(0,4)}
+    out.push({name:p.Ln||'',img:lsPhoto(p.imageUrl),detail:(p.Rs||'')+(d?' · '+d:''),type:''});
+  }
+  return out;
+}
+function applyLsLineup(d){
+  if(!d||!d.Lu||d.Lu.length<2)return false;
+  var a=lsTeamLines(d.Lu[0]),b=lsTeamLines(d.Lu[1]);
+  if(a.lines.length<3||b.lines.length<3)return false;      /* not published yet */
+  var fa=(d.Lu[0].Fo||[]).join('-'),fb=(d.Lu[1].Fo||[]).join('-');
+  DATA={home:{team:{lines:mkLines(a.lines.map(function(l){return l.map(function(r){return [r[0],r[1],r[2],r[3],0]})})),title:H},fm:fa,expected:false},
+        away:{team:{lines:mkLines(b.lines.map(function(l){return l.map(function(r){return [r[0],r[1],r[2],r[3],0]})})),title:A},fm:fb,expected:false}};
+  S.lu={info:{home_team:'h',away_team:'a'},subs:{h:a.subs,a:b.subs},inj:{h:lsInjuries(d.Lu[0]),a:lsInjuries(d.Lu[1])}};
+  S.luConf=true;S.lastXI=null;
+  return true;
+}
+
 function buildLsEvents(inc,lu){
   var raw=[];
   var INC=(inc&&inc.Incs)||{};
@@ -1187,6 +1232,7 @@ function applyLsEvents(){
     if(!raw.length)return false;
     LSEV={eid:pair.eid,at:Date.now(),raw:raw};
     if(window.ZSCEV){try{S.items=ZSCEV.fromData(raw);S.events=ZSCEV.listHTML(S.items)}catch(e){}}
+    if(switched)render();
     return true;
   }).catch(function(){return false});
 }
