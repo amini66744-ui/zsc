@@ -241,10 +241,13 @@
     return Math.floor(total/60)+':'+two(total%60);
   }
 
-  /* the added minutes the referee announced, as the source prints them: 0 when it has not */
+  /* The added minutes the referee announced. It is only ever a number a source published as the
+     announcement for that half: a minute printed as 90+4 is the minute the match is in, not the
+     announcement, so it is never used for this line. 0 means nobody has announced it yet. */
   function addedOf(r){
     if(!r||!r.live)return 0;
-    return (r.stoppage||0);
+    if(r.addedAnnounced)return r.addedAnnounced;
+    return 0;
   }
 
   /* the card's circle: the minute, or HT while the source says the match is between halves */

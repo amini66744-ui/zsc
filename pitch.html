@@ -172,7 +172,7 @@ html.theme-dark .scline .kick{background:#3a1f24;color:#ffc2cb}
 </style>
 <script src="zsc-back.js?v=1"></script>
 <script src="zsc-net.js?v=1"></script>
-<script src="zsc-clock.js?v=14"></script>
+<script src="zsc-clock.js?v=15"></script>
 <script src="ls-live.js?v=4"></script>
 <script src="zsc-src.js?v=8"></script>
 <meta name="zsc-build" content="20261231131600">
@@ -1342,6 +1342,19 @@ function statsMerge(rows){
   S.stats=cur;
   if(S.mid)statsSave(S.mid,cur);
 }
+/* The referee's announced added minutes, when the source prints the announcement itself:
+   "وقت بدل ضايع: 9" or "9 دقائق بدل". A minute printed as 90+4 is the minute the match is in and
+   is never read as the announcement, so nothing is shown until the source says the figure. */
+function parseAdded(doc){
+  if(!doc)return 0;
+  var txt='';
+  try{txt=(doc.body?doc.body.textContent:'')||''}catch(e){return 0}
+  var m=txt.match(/(?:وقت\s+بدل\s+ضايع|وقت\s+بدل\s+ضائع|دقائق\s+إضافية|دقائق\s+اضافية)\s*[:：]?\s*(\d{1,2})/);
+  if(m)return Math.min(20,parseInt(m[1],10)||0);
+  var m2=txt.match(/(\d{1,2})\s*دقائق\s*(?:وقت\s+)?(?:بدل|إضافية|اضافية)/);
+  if(m2)return Math.min(20,parseInt(m2[1],10)||0);
+  return 0;
+}
 function parseYssStats(doc){
   /* the source prints its numbers in more than one block: the compact possession strip and the
      attack/defence rows are marked up differently, and a stat can sit in either. Every element
@@ -1396,6 +1409,10 @@ function applyYssStats(tries){
     }
     var doc=parse(h);
     var rows=parseYssStats(doc);
+    /* the announcement, when the source carries one, is stamped on the record the header reads */
+    var add=parseAdded(doc);
+    S.addedAnnounced=add||0;
+    try{var _r=ZSC_CLOCK.read(S.mid);if(_r)_r.addedAnnounced=S.addedAnnounced}catch(e){}
     YSST={mid:S.mid,at:Date.now()};
     if(Object.keys(rows).length)statsMerge(rows);
     /* the same page carries the incidents, in the block the page's own parser already reads;
