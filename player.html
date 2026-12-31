@@ -196,7 +196,7 @@ function heroHTML(p){
   h+='<div class="phbar"><button class="phb" onclick="goBack()" aria-label="رجوع">'+IC_BACK+'</button>'
     +'</div>';
   var row='';
-  if(p.img)row+='<span class="pface"><img src="'+esc0(p.img)+'" alt=""></span>';
+  if(p.img)row+='<span class="pface"><img src="'+esc0(p.img)+'" alt="" onerror="this.style.display=\'none\';var b=this.parentNode;if(b&&!b.querySelector(\'.pinit\')){var s=document.createElement(\'span\');s.className=\'pinit\';s.textContent='+JSON.stringify((p.name||'?').slice(0,2))+';b.appendChild(s)}"></span>';
   if(p.crest)row+='<span class="pcrest"><img src="'+esc0(p.crest)+'" alt="">'+(p.num?'<b>'+esc0(p.num)+'</b>':'')+'</span>';
   else if(p.num)row+='<span class="pnumonly">رقم '+esc0(p.num)+'</span>';
   if(p.flag)row+='<img class="pflag" src="'+esc0(p.flag)+'" alt="">';

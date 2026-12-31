@@ -197,13 +197,14 @@ function render(){
     b.innerHTML=h;return;
   }
   if(CUR==='p'){
-    var sq=D.squad||[];
+    var sq=(D.squad||[]).filter(function(x){return x&&x.name&&(/[\u0600-\u06FF]/.test(x.name))});
     if(!sq.length){b.innerHTML=empty('قائمة اللاعبين لسه ما نزلتش من المصدر للنادي ده.');return}
     var h='<div class="card"><h3>اللاعبين ('+sq.length+')</h3>';
     sq.forEach(function(p){
       h+='<a class="prow2" href="player.html?id='+encodeURIComponent(p.id)+'&n='+encodeURIComponent(p.name||'')
         +'&t='+encodeURIComponent(D.name||'')+(D.crest?('&cr='+encodeURIComponent(D.crest)):'')+'">'
-        +(p.img?'<img src="'+esc(p.img)+'" alt="" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="noimg">'+esc((p.name||'').slice(0,2))+'</span>')
+        +(p.img?'<img src="'+esc(p.img)+'" alt="" loading="lazy" onerror="this.style.display=\'none\';this.nextElementSibling&&(this.nextElementSibling.style.display=\'flex\')">':'')
+        +'<span class="noimg" style="display:'+(p.img?'none':'flex')+'">'+esc((p.name||'').slice(0,2))+'</span>'
         +'<span class="nm"><b>'+esc(p.name||'')+'</b><span>'+esc(p.pos||'')+'</span></span>'
         +'<span class="n">'+(p.num?esc(p.num):'')+'</span></a>';
     });
