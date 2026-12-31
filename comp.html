@@ -221,7 +221,12 @@ function fixtures(){
      carries European ties the feed files under this competition, and those are not the
      Champions League, so they stay off this page */
   if(K==='cl'&&CLF&&CLF.length){CLF.forEach(function(m){base.push(m)})}
-  else{MT.forEach(function(m){base.push(m)})}
+  else{MT.forEach(function(m){
+    /* the live list files the English cup ties under the league, and they are not league
+       rounds, so the league page leaves them out */
+    if(K==='epl'&&!/^الجولة\s*\d+$/.test(String(m.round||'')))return;
+    base.push(m);
+  })}
   if(K!=='cl'&&CLF&&CLF.length)CLF.forEach(function(m){base.push(m)});
   MT=dedupeList(base);
   MT.forEach(function(m){
