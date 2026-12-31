@@ -75,7 +75,6 @@ body{padding-top:env(safe-area-inset-top,0px)}
 <div class="top"><div class="back" onclick="goBack()">&#8594;</div></div>
 <div class="tabs">
   <div class="tab on" id="tabS" onclick="show('s')">الترتيب</div>
-  <div class="tab" id="tabG" onclick="show('g')">هدافي الدوري</div>
   <div class="tab" id="tabA" onclick="show('a')">أبطال أفريقيا</div>
   <div class="tab" id="tabK" onclick="show('k')">الكونفدرالية</div>
   <div class="tab" id="tabE" onclick="show('e')">الإنجليزي</div>
@@ -101,7 +100,7 @@ var PL={'Mahmoud Mamdouh':'محمود ممدوح','Salah Mohsen':'صلاح مح�
 var D={standings:[],scorers:[],africa:null,cafscorers:[],updated:''},cur='s';
 var C={},LOADING={};
 function tr(t){return CLUB[t]||t}
-function show(w){cur=w;['s','g','a','k','e','l'].forEach(function(k){var e=document.getElementById('tab'+k.toUpperCase());if(e)e.className='tab'+(k===w?' on':'');});if(w==='a')loadComp('acl');if(w==='k')loadComp('conf');if(w==='e'||w==='l'||w==='s')loadLs();render();}
+function show(w){if(w==='g')w='s';/* the scorers live under the table now, so an old link lands there */cur=w;['s','g','a','k','e','l'].forEach(function(k){var e=document.getElementById('tab'+k.toUpperCase());if(e)e.className='tab'+(k===w?' on':'');});if(w==='a')loadComp('acl');if(w==='k')loadComp('conf');if(w==='e'||w==='l'||w==='s')loadLs();render();}
 function nrm(s){return String(s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[\s\-_.·()]/g,'').replace(/^نادي/,'').replace(/^ال/,'')}
 var CI={},PI={};
 function buildIdx(){var k;for(k in (window.ZCREST||{})){CI[nrm(k)]=window.ZCREST[k]}for(k in (window.ZPHOTO||{})){PI[nrm(k)]=window.ZPHOTO[k]}}
@@ -221,7 +220,7 @@ function render(){
     if(D&&D.scorers&&D.scorers.length)h+='<div class="sect"><div class="sh">هدافو الدوري المصري</div>'+scHTML(D.scorers)+'</div>';
     o.innerHTML=h;
   }
-  else if(cur==='g') o.innerHTML=scHTML((D&&D.scorers)||[]);
+
   else if(cur==='a') o.innerHTML=compHTML('acl');
   else o.innerHTML=compHTML('conf');
 }
