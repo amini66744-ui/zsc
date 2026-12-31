@@ -4,32 +4,32 @@
 "team": "كومو 1907",
 "num": "28",
 "position": "مدافع",
-"img": "https://storage.lsmedia1.com/images/player/24061267.png",
 "height": "181 سم",
 "dob": "2000-08-17",
 "age": "26 سنة",
+"crest": "https://storage.lsmedia1.com/images/team/high/enet/10171.png",
 "flag": "https://storage.lsmedia1.com/images/flag/croatia.jpg",
 "clubs": [
-"كومو 1907",
-"ريجكا",
-"Orijent 1919 Rijeka"
+"كومو 1907 (من 2025 لحد دلوقتي)",
+"ريجكا (من 2021 لـ 2025)",
+"Orijent 1919 Rijeka (من 2020 لـ 2021)",
+"Orijent 1919 Rijeka (من 2019 لـ 2020)",
+"ريجكا (من 2019 لـ 2019)"
 ],
+"comps": [
+{
+"name": "دوري أبطال أوروبا",
 "stats": {
 "المشاركات": "11",
 "عدد الأهداف": "0"
-},
+}
+}
+],
 "totals": {
 "المشاركات": "11",
 "عدد الأهداف": "0"
 },
-"comps": [
-{
-"name": "الدوري",
-"stats": {
-"المشاركات": "11",
-"عدد الأهداف": "0"
-}
-}
-],
-"statsSrc": "https://www.livescore.com/ar/season-stats/x/6233/"
+"sub": "البيانات من livescore: المركز والطول وتاريخ الميلاد ورقم القميص والدولة وفرق لعب لها، وأرقام الدوري (مباريات، أهداف، صناعة). المصدر مش ناشر للاعبين: القدم المفضلة، البطاقات، الدقائق، القيمة السوقية، ولا تفصيل البطولات التانية.",
+"link": "https://www.livescore.com/ar/season-stats/x/6233/",
+"fetched": "2026-12-31T03:06:28+02:00"
 }

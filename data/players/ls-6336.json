@@ -4,35 +4,32 @@
 "team": "كومو 1907",
 "num": "20",
 "position": "لاعب خط وسط",
-"img": "https://storage.lsmedia1.com/images/player/24065108.png",
 "height": "172 سم",
 "dob": "2003-02-16",
 "age": "23 سنة",
+"crest": "https://storage.lsmedia1.com/images/team/high/enet/10171.png",
 "flag": "https://storage.lsmedia1.com/images/flag/croatia.jpg",
 "clubs": [
-"كومو 1907",
-"دينامو زغرب",
-"Gnk Dinamo Zagreb II"
+"كومو 1907 (من 2025 لحد دلوقتي)",
+"دينامو زغرب (من 2020 لـ 2025)",
+"Gnk Dinamo Zagreb II (من 2021 لـ 2022)"
 ],
+"comps": [
+{
+"name": "دوري أبطال أوروبا",
 "stats": {
 "المشاركات": "14",
 "عدد الأهداف": "3",
 "تمريرات حاسمة": "1"
-},
+}
+}
+],
 "totals": {
 "المشاركات": "14",
 "عدد الأهداف": "3",
 "تمريرات حاسمة": "1"
 },
-"comps": [
-{
-"name": "الدوري",
-"stats": {
-"المشاركات": "14",
-"عدد الأهداف": "3",
-"تمريرات حاسمة": "1"
-}
-}
-],
-"statsSrc": "https://www.livescore.com/ar/season-stats/x/6336/"
+"sub": "البيانات من livescore: المركز والطول وتاريخ الميلاد ورقم القميص والدولة وفرق لعب لها، وأرقام الدوري (مباريات، أهداف، صناعة). المصدر مش ناشر للاعبين: القدم المفضلة، البطاقات، الدقائق، القيمة السوقية، ولا تفصيل البطولات التانية.",
+"link": "https://www.livescore.com/ar/season-stats/x/6336/",
+"fetched": "2026-12-31T03:06:28+02:00"
 }
