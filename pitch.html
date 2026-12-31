@@ -746,8 +746,15 @@ function headHTML(){
     else if(S.phase==='ht')mid+='<div class="phase">استراحة</div>';
     else if(S.phase==='ft')mid+='<div class="phase">انتهت المباراة</div>';
   }else{
-    var when0=S.kickText||WHEN;
-    mid='<div class="scline"><span class="kick">'+esc(PKT||S.kickText||'')+'</span></div>';
+    var when0=S.kickText||WHEN, pill=PKT;
+    /* the pill carries the clock and the line under it the day: the source's own kickoff text is
+       one string, so it is split rather than printed twice */
+    if(!pill&&S.kickText){
+      var sp=S.kickText.split(' في ');
+      if(sp.length>1){pill=sp[1];when0=sp[0];}
+      else pill=S.kickText;
+    }
+    mid='<div class="scline"><span class="kick">'+esc(pill||'')+'</span></div>';
     if(when0)mid+='<div class="phase">'+esc(when0)+'</div>';
   }
   return '<div class="teams">'
