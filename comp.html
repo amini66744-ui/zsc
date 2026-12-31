@@ -121,7 +121,7 @@ function goBack(){
   if(window.ZSC_GO_BACK){window.ZSC_GO_BACK();return}
 try{if(window.ZSC_BACK){window.ZSC_BACK();return}}catch(e){}try{if(history.length>1){history.back();return}}catch(e){}location.href='matches.html'}
 function shareC(){var u=location.href;if(navigator.share){try{navigator.share({title:K||'',text:K||'',url:u});return}catch(e){}}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u)}}
-var K=q('k')||q('c')||'lge',D=null,CUR='m',SUB='next';
+var K=q('k')||q('c')||'lge',D=null,CLF=null,CUR='m',SUB='next';
 /* the competitions the app carries, with the name and the badge the list header uses */
 var REG={'lge':{'n':'الدوري المصري','c':'https://imgs.ysscores.com/championship/128/17882925978755.png','f':'lge.json'},
          'cup':{'n':'كأس مصر','c':'https://imgs.ysscores.com/championship/128/17965660112550.png','f':'cup.json'},
@@ -212,11 +212,18 @@ function dedupeList(rows){
 }
 function fixtures(){
   var now=new Date(),out={up:[],fin:[]};
-  MT=dedupeList(MT);
+  /* every source the page has goes into one list: the competition file (whole season), the
+     Champions League file (whole league stage) and the live feed. The file used to be only a
+     fallback for the feed, so a round the feed had not reached yet rendered short. */
+  var base=[];
+  if(D){(D.upcoming||[]).forEach(function(m){base.push(m)});(D.finished||[]).forEach(function(m){base.push(m)})}
+  if(CLF&&CLF.length)CLF.forEach(function(m){base.push(m)});
+  MT.forEach(function(m){base.push(m)});
+  MT=dedupeList(base);
   MT.forEach(function(m){
     var p=String(m.date||'').split('-');if(p.length!==3)return;
     var d=new Date(+p[0],+p[1]-1,+p[2]);if(isNaN(d.getTime()))return;
-    var fin=!!(m.hs||m.as)||d<new Date(now.getFullYear(),now.getMonth(),now.getDate());
+    var fin=!!(m.hs||m.as||m.score)||d<new Date(now.getFullYear(),now.getMonth(),now.getDate());
     (fin?out.fin:out.up).push(m);
   });
   out.up.sort(function(a,b){return String(a.date+a.time).localeCompare(String(b.date+b.time))});
@@ -346,6 +353,8 @@ function boot(){
   jobs.push(fetch('data/matches.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
     .then(function(r){return r.json()}).then(function(d){MT=(d.matches||[]).filter(function(m){return m.comp===K})})
     .catch(function(){}));
+  if(K==='cl')jobs.push(fetch('data/cl_fixtures.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
+    .then(function(r){return r.json()}).then(function(d){CLF=(d&&d.matches)||[]}).catch(function(){}));
   if(LIVEK[K]&&window.ZSC_LS){
     jobs.push(window.ZSC_LS.load().then(function(d){LS=d}).catch(function(){}));
   }

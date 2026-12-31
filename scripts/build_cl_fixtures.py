@@ -12,6 +12,7 @@ match it is.
 import datetime
 import json
 import os
+import re
 import sys
 import urllib.request
 
@@ -30,6 +31,30 @@ def get(url, timeout=25):
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read().decode('utf-8', 'ignore'))
+
+
+def fix_rounds(rows):
+    """The source labels some league-stage matches 'League Stage' instead of a round number.
+    Every other match on that date carries the round, so the date decides: when a day has one
+    numeric round, the rows without one belong to it. Nothing is invented for a day that has
+    no numeric round at all."""
+    byday = {}
+    for m in rows:
+        byday.setdefault(str(m.get('date') or ''), set())
+        r = str(m.get('round') or '')
+        if r.isdigit():
+            byday[str(m.get('date') or '')].add(r)
+    fixed = 0
+    for m in rows:
+        r = str(m.get('round') or '')
+        if r.isdigit():
+            continue
+        day = str(m.get('date') or '')
+        nums = byday.get(day) or set()
+        if len(nums) == 1:
+            m['round'] = next(iter(nums))
+            fixed += 1
+    return fixed
 
 
 def main():
@@ -64,6 +89,11 @@ def main():
                 t2 = (e.get('T2') or [{}])[0]
                 if not t1.get('Nm') or not t2.get('Nm'):
                     continue
+                tr1, tr2 = str(e.get('Tr1') or ''), str(e.get('Tr2') or '')
+                eps = str(e.get('Eps') or '')
+                score = ''
+                if re.match(r'^\d+$', tr1) and re.match(r'^\d+$', tr2) and eps in ('FT', 'AET', 'AP'):
+                    score = tr1 + ' - ' + tr2
                 out.append({
                     'id': str(e.get('Eid')),
                     'date': cairo.strftime('%Y-%m-%d'),
@@ -73,9 +103,11 @@ def main():
                     'hi': (CREST + t1['Img']) if t1.get('Img') else '',
                     'ai': (CREST + t2['Img']) if t2.get('Img') else '',
                     'round': str(e.get('ErnInf') or ''),
-                    'eps': str(e.get('Eps') or ''),
+                    'eps': eps,
+                    'score': score,
                 })
     out.sort(key=lambda m: (m['date'], m['time']))
+    print('round labels filled from the date:', fix_rounds(out))
     payload = {'updated': datetime.datetime.now(CAIRO).strftime('%Y-%m-%dT%H:%M:%S+02:00'),
                'competition': CL_NAME, 'stage': CL_SID, 'matches': out}
     path = os.path.join(DATA, 'cl_fixtures.json')
@@ -84,6 +116,13 @@ def main():
         old = json.load(open(path, encoding='utf-8'))
     except Exception:
         pass
+    # a read that comes back without a score must not wipe a score we already had
+    if old and old.get('matches'):
+        prev = {str(m.get('id')): m for m in old['matches']}
+        for m in out:
+            p = prev.get(str(m.get('id')))
+            if p and not m.get('score') and p.get('score'):
+                m['score'] = p['score']
     # never replace a good list with an empty read
     if not out and old and old.get('matches'):
         print('empty read; keeping the previous file')

@@ -74,6 +74,9 @@ def main():
 
     up, fin = [], []
     for m in merged.values():
+        # a team page lists that club's cup ties too; the league page carries league rounds only
+        if not re.match(r'^الجولة\s*\d+$', str(m.get('round') or '')):
+            continue
         item = {'id': m['id'], 'home': m['home'], 'away': m['away'],
                 'hi': m['hi'], 'ai': m['ai'], 'date': m.get('date') or '',
                 'round': m.get('round') or '', 'comp': KEY}
