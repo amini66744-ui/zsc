@@ -272,17 +272,39 @@ function render(){
 function nk(s){return String(s||'').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^\w\u0600-\u06FF ]/g,' ').replace(/\s+/g,' ').trim()}
 function nk2(s){return nk(s).split(' ').map(function(w){return (w.indexOf('ال')===0&&w.length>3)?w.slice(2):w}).map(function(w){return w==='مانشستر'?'مان':w}).join(' ')}
 function boot(){
-  head();render();
+  head();
   if(!T&&!CR){document.getElementById('body').innerHTML=empty('مفيش نادي محدد في اللينك.');return}
-  var s=document.createElement('script');s.src='data/teams.js';
-  var s3=document.createElement('script');s3.src='data/ls_tables.js';document.head.appendChild(s3);
-  var s2=document.createElement('script');s2.src='data/team_crest.js';document.head.appendChild(s2);
-  var s4=document.createElement('script');s4.src='data/team_alias.js';document.head.appendChild(s4);
-  var s5=document.createElement('script');s5.src='data/team_index.js';document.head.appendChild(s5);
-  s.onload=function(){
-    /* the index rides a separate file: if it has not landed yet, wait for it once instead of
-       resolving without it */
-    if(!window.ZTINDEX&&!window.__tiWaited){window.__tiWaited=1;setTimeout(function(){s.onload()},250);return}
+  /* nothing is resolved and no empty card is drawn until every index has actually loaded: a
+     missing index used to look exactly like a club with no data */
+  document.getElementById('body').innerHTML='<div class="card"><div class="note">بحمّل بيانات النادي…</div></div>';
+  var loaded={};
+  function loadScript(src,key){
+    return new Promise(function(res){
+      var el=document.createElement('script');
+      el.src=src;
+      el.onload=function(){loaded[key]=1;res(true)};
+      el.onerror=function(){res(false)};
+      document.head.appendChild(el);
+    });
+  }
+  function stamp(){
+    /* one small file carries the build stamp, read without any cache; the big indexes are then
+       asked for under that stamp, so a new deploy is always picked up and a stale one is never
+       half-loaded */
+    return fetch('data/build.json?x='+Date.now(),{cache:'no-store'})
+      .then(function(r){return r.json()}).then(function(d){return String(d&&d.v||'')})
+      .catch(function(){return String(Math.floor(Date.now()/600000))});
+  }
+  stamp().then(function(v){
+    var q=v?('?v='+encodeURIComponent(v)):'?v='+Math.floor(Date.now()/600000);
+    return Promise.all([
+      loadScript('data/teams.js'+q,'teams'),
+      loadScript('data/ls_tables.js'+q,'tables'),
+      loadScript('data/team_crest.js'+q,'crest'),
+      loadScript('data/team_alias.js'+q,'alias'),
+      loadScript('data/team_index.js'+q,'index')
+    ]);
+  }).then(function(){
     var idx=window.ZTEAMS||{},f='',key='';
     var AL=window.ZALIAS||{},IX=window.ZTINDEX||{crests:{},names:{}};
     /* 1) the crest first: it is the one key that does not change with spelling, so a link that
@@ -296,12 +318,10 @@ function boot(){
       key=ck(CR);
       if(!key){var cn=(window.ZCRESTNAME||{})[CR]||'';if(cn&&idx[cn])key=cn}
     }
-    /* 2) the name we store, then the alias table, then the id the competitions carry */
     if(!key&&T&&idx[T])key=T;
     if(!key&&T&&AL[T]&&idx[AL[T]])key=AL[T];
     if(!key&&TID&&idx[TID])key=TID;
     if(!key&&TID&&window.ZLSNAME&&window.ZLSNAME[TID]&&idx[window.ZLSNAME[TID]])key=window.ZLSNAME[TID];
-    /* 3) any name the source uses for the same club: Arabic spelling, English spelling, abbreviation */
     if(!key&&T){
       var N=IX.names||{};
       key=N[nk(T)]||N[nk2(T)]||N[String(T).trim().toLowerCase()]||'';
@@ -310,12 +330,17 @@ function boot(){
     if(!key&&T){var k=nk(T),name='';for(var n in idx){if(nk(n)===k){name=n;break}}if(name)key=name}
     if(!key&&T){var k2=nk2(T),n2='';for(var n in idx){if(nk2(n)===k2){n2=n;break}}if(n2)key=n2}
     if(key){T=key;f=idx[key].f;head()}
-    if(!f){render();return}
+    if(!f){
+      /* the indexes are loaded and this club is still unknown: say so as a resolution miss, not as
+         a club with no data */
+      document.getElementById('body').innerHTML=empty('مش لاقي النادي ده في الفهرس. ابعت اللينك اللي فتحته وأنا أضيفه.');
+      return;
+    }
     fetch('data/teams/'+f+'?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(d){D=d;head();render()})
-      .catch(function(){render()});
-  };
-  s.onerror=function(){render()};
-  document.head.appendChild(s);
+      .catch(function(){document.getElementById('body').innerHTML=empty('مش قادر أجيب ملف النادي دلوقتي. جرّب تحديث الصفحة.');});
+  }).catch(function(){
+    document.getElementById('body').innerHTML=empty('مش قادر أحمّل فهرس الأندية دلوقتي. جرّب تحديث الصفحة.');
+  });
 }
 boot();
 </script>

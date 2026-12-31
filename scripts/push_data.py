@@ -39,6 +39,18 @@ def main():
         return 2
     msg, paths = sys.argv[1], sys.argv[2:]
 
+    # every push carries a fresh build stamp: the pages ask the index files for ?v=<stamp>, so a
+    # phone's WebView can never run a stale index against fresh data
+    try:
+        import datetime, json
+        stamp = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=2))).strftime('%Y%m%d%H%M%S')
+        bpath = os.path.join(ROOT, 'data', 'build.json')
+        json.dump({'v': stamp}, open(bpath, 'w', encoding='utf-8'), ensure_ascii=False)
+        if 'data/build.json' not in paths:
+            paths = list(paths) + ['data/build.json']
+    except Exception as e:
+        print('build stamp failed: %s' % e)
+
     git('add', '--', *paths)
     if git('diff', '--cached', '--quiet').returncode == 0:
         print('nothing staged')
