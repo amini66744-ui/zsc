@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T02:05:20+02:00",
+"updated": "2026-12-31T05:06:06+02:00",
 "comps": {
 "epl": {
 "name": "الدوري الإنجليزي الممتاز",
@@ -293,13 +293,12 @@
 "id": "ls-15419",
 "slug": "erling-haaland",
 "team": "مانشستر سيتي",
-"img": "data/photos/e8806abbeb71b4d3.jpg",
+"img": "",
 "stats": {
 "g": 16,
 "xG": 13.6,
 "df": 2.4
-},
-"imgFill": "store"
+}
 },
 {
 "rank": 2,
@@ -307,12 +306,12 @@
 "id": "ls-33650",
 "slug": "dominic-calvert-lewin",
 "team": "ليدز يونايتد",
+"img": "",
 "stats": {
 "g": 11,
 "xG": 11.2,
 "df": -0.2
-},
-"img": "data/photos/819a4fa8a7fb554a.jpg"
+}
 },
 {
 "rank": 3,
@@ -320,13 +319,12 @@
 "id": "ls-22677",
 "slug": "harvey-barnes",
 "team": "نيوكاسل يونايتد",
-"img": "data/photos/07370bd1f370b0c2.jpg",
+"img": "",
 "stats": {
 "g": 10,
-"xG": 6.2,
-"df": 3.8
-},
-"imgFill": "store"
+"xG": 6,
+"df": 4
+}
 }
 ],
 "assists": [
@@ -336,7 +334,7 @@
 "id": "ls-15610",
 "slug": "florian-wirtz",
 "team": "ليفربول",
-"img": "https://storage.lsmedia1.com/images/team/high/teambadge/liverpool-2024.png",
+"img": "",
 "stats": {
 "a": 8,
 "xA": 4.8,
@@ -349,11 +347,11 @@
 "id": "ls-71029",
 "slug": "johan-manzambi",
 "team": "أستون فيلا",
-"img": "https://storage.lsmedia1.com/images/team/high/teambadge/aston-villa-2024.png",
+"img": "",
 "stats": {
 "a": 8,
-"xA": 2.9,
-"df": 5.1
+"xA": 3.1,
+"df": 4.9
 }
 },
 {
@@ -362,7 +360,7 @@
 "id": "ls-19339",
 "slug": "maxime-de-cuyper",
 "team": "برايتون أند هوف ألبيون",
-"img": "https://storage.lsmedia1.com/images/team/high/enet/10204.png",
+"img": "",
 "stats": {
 "a": 6,
 "xA": 3.8,
@@ -854,7 +852,7 @@
 {
 "rank": 35,
 "tid": "6181",
-"name": "صباح",
+"name": "Sabah Masazir",
 "played": 6,
 "won": 1,
 "drawn": 0,
@@ -887,13 +885,12 @@
 "id": "ls-2140",
 "slug": "kylian-mbappe",
 "team": "ريال مدريد",
-"img": "data/photos/bde9d6738f807628.jpg",
+"img": "",
 "stats": {
 "g": 8,
 "xG": 6.3,
 "df": 1.7
-},
-"imgFill": "store"
+}
 },
 {
 "rank": 2,
@@ -901,13 +898,12 @@
 "id": "ls-19928",
 "slug": "anastasios-douvikas",
 "team": "كومو 1907",
-"img": "data/photos/6f6db20cbba8c6a7.jpg",
+"img": "",
 "stats": {
 "g": 6,
 "xG": 3.7,
 "df": 2.3
-},
-"imgFill": "store"
+}
 },
 {
 "rank": 3,
@@ -915,13 +911,12 @@
 "id": "ls-15419",
 "slug": "erling-haaland",
 "team": "مانشستر سيتي",
-"img": "data/photos/e8806abbeb71b4d3.jpg",
+"img": "",
 "stats": {
 "g": 6,
 "xG": 3.8,
 "df": 2.2
-},
-"imgFill": "store"
+}
 }
 ],
 "assists": [
@@ -931,7 +926,7 @@
 "id": "ls-33689",
 "slug": "nico-paz",
 "team": "كومو 1907",
-"img": "https://storage.lsmedia1.com/images/team/high/enet/10171.png",
+"img": "",
 "stats": {
 "a": 5,
 "xA": 1.8,
@@ -944,7 +939,7 @@
 "id": "ls-612",
 "slug": "zlatko-tripic",
 "team": "الفايكنج FK",
-"img": "https://storage.lsmedia1.com/images/team/high/enet/8478.png",
+"img": "",
 "stats": {
 "a": 4,
 "xA": 2,
@@ -957,7 +952,7 @@
 "id": "ls-66212",
 "slug": "lamine-yamal",
 "team": "برشلونة",
-"img": "https://storage.lsmedia1.com/images/team/high/enet/8634.png",
+"img": "",
 "stats": {
 "a": 4,
 "xA": 1.9,
