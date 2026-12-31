@@ -385,6 +385,11 @@ function clockText(){
       if(r.finished)return 'انتهت';
       if(r.half==='ht')return 'استراحة';
       if(r.live){
+        /* a record that has printed no minute yet carries a placeholder zero: the moment the
+           whistle goes the counted clock is the better reading, and it is the one that starts
+           the match at 1:00 instead of crawling up from 0:00 */
+        var _cc=localClock();
+        if(_cc&&_cc.phase==='live'&&!(r.minute>0))return _cc.text;
         if(r.stoppage)return r.text;
         return r.text+':'+(r.secs<10?'0':'')+r.secs;
       }
