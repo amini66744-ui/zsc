@@ -809,7 +809,7 @@ function stadiumPhoto(){
   if(S.stadImg)return '<img class="stphoto" src="'+esc(S.stadImg)+'" onerror="this.style.display=\'none\'">';
   var f=VEN[S.venue]||VEN[String(S.venue||'').replace(/^استاد /,'ستاد ')]||VEN[String(S.venue||'').replace(/^ستاد /,'استاد ')]||VEN[String(S.venue||'').replace(/^ملعب /,'ستاد ')];
   if(f)return '<img class="stphoto" src="stadiums/'+esc(f)+'" onerror="this.style.display=\'none\'">';
-  if(S.venue)return '<div class="stblank"><span>🏟</span>'+esc(S.venue)+'</div>';
+  /* no picture from the source means no block at all: the ground's name already sits under the score */
   return '';
 }
 function row(k,v){return v?'<div class="kv"><span class="k">'+esc(k)+'</span><span class="v">'+esc(v)+'</span></div>':''}
