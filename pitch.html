@@ -172,7 +172,7 @@ html.theme-dark .scline .kick{background:#3a1f24;color:#ffc2cb}
 </style>
 <script src="zsc-back.js?v=1"></script>
 <script src="zsc-net.js?v=1"></script>
-<script src="zsc-clock.js?v=13"></script>
+<script src="zsc-clock.js?v=14"></script>
 <script src="ls-live.js?v=4"></script>
 <script src="zsc-src.js?v=8"></script>
 <meta name="zsc-build" content="20261231131600">
@@ -816,6 +816,10 @@ function headHTML(){
       if(window.ZSC_CLOCK&&ZSC_CLOCK.read){var rr=ZSC_CLOCK.read(S.mid)||ZSC_CLOCK.read(S.mid,S.liveRec);if(rr)ph2=rr.phase||''}
       if(!ph2){var _lc=localClock();if(_lc&&_lc.phase==='live')ph2=(_lc.half===2?'الشوط الثاني':'الشوط الأول')}
       mid+='<div class="phase">'+esc(ph2||S.livePhase||'الشوط الأول')+'</div>';
+      /* the referee's added minutes sit under the clock, beside the minute that keeps rolling */
+      var _add=0;
+      try{var _rr=ZSC_CLOCK.read(S.mid)||ZSC_CLOCK.read(S.mid,S.liveRec);if(_rr)_add=ZSC_CLOCK.added?ZSC_CLOCK.added(_rr):(_rr.stoppage||0)}catch(e){}
+      if(_add)mid+='<div class="phase" style="color:var(--red);font-weight:700">وقت بدل ضايع: '+esc(String(_add))+'</div>';
     }
     else if(S.phase==='ht')mid+='<div class="phase">استراحة</div>';
     else if(S.phase==='ft')mid+='<div class="phase">انتهت المباراة</div>';

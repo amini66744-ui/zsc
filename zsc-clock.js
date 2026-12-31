@@ -235,19 +235,16 @@
        still has its clock read as 46, 47 and on, never back at the start */
     if(r.half==='2'&&base&&base<45)base+=45;
     if(!base)return '';
-    var first=(r.half!=='2'), endMin=first?45:90, pre=first?'45+':'90+';
-    var two=function(n){return (n<10?'0':'')+n};
-    /* the base minute stays where the half ends and the added time sits beside it, in seconds.
-       The added minutes are the referee's announced figure (the source prints it, or its own
-       minute past the end of the half says it); once those minutes are used up the clock holds
-       at their last second until the source blows for the break. */
-    var add=0,secs=0;
-    if(r.stoppage){add=r.stoppage;secs=Math.min(age,59)}
-    else if(base>endMin){add=base-endMin;secs=Math.min(age,59)}
-    else if(base===endMin&&age>=60){add=1;secs=Math.min(age-60,59)}
-    if(add)return pre+add+':'+two(secs);
-    var m=Math.floor((base*60+age)/60), sec=(base*60+age)%60;
-    return m+':'+two(sec);
+    /* the clock rolls on through the added time - 45, 46, 47 - and the referee's announced
+       figure is shown beside it, never folded into the minute */
+    var total=base*60+age;
+    return Math.floor(total/60)+':'+two(total%60);
+  }
+
+  /* the added minutes the referee announced, as the source prints them: 0 when it has not */
+  function addedOf(r){
+    if(!r||!r.live)return 0;
+    return (r.stoppage||0);
   }
 
   /* the card's circle: the minute, or HT while the source says the match is between halves */
@@ -274,7 +271,7 @@
     return {minute:r.minute,secs:r.minute*60+r.secs,stale:false,text:r.text,stoppage:r.stoppage};
   }
 
-  window.ZSC_CLOCK={read:read,state:state,text:text,counted:counted,liveText:liveText,clockFrom:clockFrom,setLive:setLive,lockFinished:lockFinished,isFinished:isFinished,
+  window.ZSC_CLOCK={read:read,state:state,text:text,counted:counted,liveText:liveText,added:addedOf,clockFrom:clockFrom,setLive:setLive,lockFinished:lockFinished,isFinished:isFinished,
     fetchLive:fetchLive,
     entry:function(id){return M[String(id==null?'':id)]||null},
     all:function(){return M},
