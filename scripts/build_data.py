@@ -986,6 +986,26 @@ def main():
                          'hi': m.get('hi') or '', 'ai': m.get('ai') or '',
                          'venue': m.get('venue') or '', 'channel': '', 'commentator': '',
                          'referee': '', 'comp_known': True, 'status': '', 'hs': '', 'as': ''})
+    # Serie A and La Liga carry their own files, like the English one; their fixtures belong on
+    # the matches screen too, not only inside their competition page.
+    for _k in ('seriea', 'laliga'):
+        try:
+            _c = json.load(open(os.path.join(DATA, 'comps', _k + '.json'), encoding='utf-8'))
+        except Exception:
+            continue
+        _n = 0
+        for _m in (_c.get('upcoming') or []):
+            if any(f['id'] == str(_m.get('id')) for f in fixtures):
+                continue
+            fixtures.append({'id': str(_m.get('id')), 'comp': _k, 'round': _m.get('round') or '',
+                             'date': _m.get('date') or '', 'time': _m.get('time') or '',
+                             'home': _m.get('home') or '', 'away': _m.get('away') or '',
+                             'hi': _m.get('hi') or '', 'ai': _m.get('ai') or '',
+                             'venue': _m.get('venue') or '', 'channel': '', 'commentator': '',
+                             'referee': '', 'comp_known': True, 'status': '', 'hs': '', 'as': ''})
+            _n += 1
+        print('+%d %s fixtures from its own file' % (_n, _k))
+
     print('fixtures', len(fixtures), 'across', len(COMPS) + (1 if epl else 0), 'competitions')
 
     # A competition whose page came back empty keeps what we already published for it,
