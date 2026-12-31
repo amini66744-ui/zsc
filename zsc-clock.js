@@ -189,12 +189,41 @@
     return r;
   }
 
+  /* The clock counted from the kickoff instant, for every surface that wants the minute and
+     the seconds to move between polls. The rules are the same ones the match page uses:
+     minute 1 at the whistle, 45 plus stoppage at the end of the first half, the break, the
+     second half from 46, 90 plus stoppage, and then it holds - it never ticks on past the
+     last minute of stoppage, and it says nothing at all before the kickoff instant. */
+  var LHF=45*60000, LFHSTOP=4, LBREAK=15*60000, LSHSTOP=6;
+  function two(n){return (n<10?'0':'')+n}
+  function counted(kickMs, now){
+    var kick=kickMs||0;
+    if(!kick)return null;
+    var el=(now||Date.now())-kick;
+    if(el<0)return {phase:'pre'};
+    var secs=Math.floor(el/1000)%60;
+    if(el<LHF){var m=Math.floor(el/60000)+1;return {phase:'live',half:1,minute:m,secs:secs,text:m+':'+two(secs)}}
+    if(el<LHF+LFHSTOP*60000){
+      var st=Math.floor((el-LHF)/60000)+1;
+      return {phase:'live',half:1,minute:45,stoppage:st,secs:secs,text:'45+'+st+':'+two(secs)};
+    }
+    if(el<LHF+LBREAK)return {phase:'ht',half:'ht',text:'استراحة'};
+    var e2=el-(LHF+LBREAK);if(e2<0)e2=0;
+    if(e2<LHF){var m2=Math.floor(e2/60000)+46;return {phase:'live',half:2,minute:m2,secs:secs,text:m2+':'+two(secs)}}
+    if(e2<LHF+LSHSTOP*60000){
+      var s2=Math.floor((e2-LHF)/60000)+1;
+      return {phase:'live',half:2,minute:90,stoppage:s2,secs:secs,text:'90+'+s2+':'+two(secs)};
+    }
+    return {phase:'live',half:2,minute:90,stoppage:LSHSTOP,secs:0,held:true,text:'90+'+LSHSTOP};
+  }
+
   /* the card's circle: the minute, or HT while the source says the match is between halves */
   function state(id){
     var r=read(id);
     if(!r)return null;
     return {live:r.live,finished:r.finished,hs:r.hs||'0',as:r.as||'0',
-            clock:r.live?(r.half==='ht'?'HT':r.text):'',phase:r.live?r.phase:'',marker:r.marker};
+            clock:r.live?(r.half==='ht'?'HT':r.text):'',secs:r.live?r.secs:0,
+            minute:r.live?r.minute:0,phase:r.live?r.phase:'',marker:r.marker};
   }
 
   /* the compact chip the team and competition pages use */
@@ -212,7 +241,7 @@
     return {minute:r.minute,secs:r.minute*60+r.secs,stale:false,text:r.text,stoppage:r.stoppage};
   }
 
-  window.ZSC_CLOCK={read:read,state:state,text:text,clockFrom:clockFrom,setLive:setLive,lockFinished:lockFinished,isFinished:isFinished,
+  window.ZSC_CLOCK={read:read,state:state,text:text,counted:counted,clockFrom:clockFrom,setLive:setLive,lockFinished:lockFinished,isFinished:isFinished,
     fetchLive:fetchLive,
     entry:function(id){return M[String(id==null?'':id)]||null},
     all:function(){return M},

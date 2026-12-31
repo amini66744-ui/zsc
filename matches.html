@@ -128,7 +128,7 @@ html.theme-dark .mc .csd .mono{background:#3a1f24;color:#ffc2cb}
    come and what has finished, so the day you go back to is the day you see */
 </style>
 <script src="zsc-back.js?v=1"></script>
-<script src="zsc-clock.js?v=9"></script>
+<script src="zsc-clock.js?v=10"></script>
 <meta name="zsc-build" content="20261231094202">
 </head>
 <body>
@@ -501,16 +501,44 @@ function teamBox(name,img){
   var crest=img?('<img src="'+esc2(img)+'" alt="" loading="lazy">'):('<div class="cmono">'+esc2(String(name||'').slice(0,1))+'</div>');
   return '<div class="csd">'+crest+'<div class="cnm">'+esc2(name)+'</div></div>';
 }
+/* every card remembers its own kickoff instant, so the clock on it can be counted from the
+   whistle rather than waiting for the next poll to move the minute */
+var KICKMS={};
+function cardCounted(id){
+  var k=KICKMS[String(id)];
+  if(!k||!window.ZSC_CLOCK||!ZSC_CLOCK.counted)return null;
+  try{return ZSC_CLOCK.counted(k)}catch(e){return null}
+}
+/* the minute on the card: the source's own minute with the seconds counted on the phone, or
+   the whole clock counted from kickoff when the source has not printed a minute yet */
+function cardClock(id,st){
+  var c=cardCounted(id);
+  var m=st&&st.clock?String(st.clock):'';
+  if(m&&/^HT$/i.test(m))return m;
+  if(c&&c.phase==='pre')return '';                 /* nothing counts before the whistle */
+  if(!m)return c?(c.phase==='ht'?'استراحة':(c.phase==='live'?c.text:'')):'';
+  if(st.secs==null)return m;
+  return m+':'+(st.secs<10?'0':'')+st.secs;
+}
+/* a card is live only when the source says so AND the kickoff instant has passed: the source
+   lists a fixture as in play before it starts, with no minute on it */
+function rowLive(id,st){
+  if(!st||!st.live)return false;
+  var c=cardCounted(id);
+  return !(c&&c.phase==='pre');
+}
 function dayRow(e){
   var x=e.x;
   var st=(window.ZSC_CLOCK&&ZSC_CLOCK.state)?ZSC_CLOCK.state(x.id):null;
+  KICKMS[String(x.id)]=kickAt(e);
+  var liveNow=rowLive(String(x.id),st);
   var mid;
-  if(st&&st.live){
+  if(liveNow){
     var ev=st.marker?('<div class="cevm">'+st.marker+'</div>'):'';
     var phase=st.phase||'';
     mid='<div class="cc">'+ev
       +'<div class="crow2"><div class="cnum">'+esc2(st.hs)+'</div>'
-      +'<div class="cdot run'+(String(st.clock||'').length>5?' xs':(String(st.clock||'').length>3?' sm':''))+'">'+esc2(st.clock||"")+'</div>'
+      +'<div class="cdot run'+(String(cardClock(String(x.id),st)||'').length>5?' xs':(String(cardClock(String(x.id),st)||'').length>3?' sm':''))+'">'+esc2(cardClock(String(x.id),st)||"")+'</div>'
       +'<div class="cnum">'+esc2(st.as)+'</div></div>'
       +(phase?'<div class="cph">'+esc2(phase)+'</div>':'')+'</div>';
   }else if(st&&st.finished){
@@ -521,7 +549,7 @@ function dayRow(e){
     var kt=x.time?('<div class="ckt">'+esc2(tf(x.time))+'</div>'):(x.win?('<div class="ckt">'+esc2(x.win)+'</div>'):'<div class="cph">الوقت مش معلن</div>');
     mid='<div class="cc">'+kt+'</div>';
   }
-  return '<a class="m'+(st&&st.live?' lv':'')+(isZ(x)?' z':'')+'" data-mid="'+esc2(x.id)+'" href="'+pitchHref(x,e)+'" onclick="return nav(event,this)">'
+  return '<a class="m'+(liveNow?' lv':'')+(isZ(x)?' z':'')+'" data-mid="'+esc2(x.id)+'" href="'+pitchHref(x,e)+'" onclick="return nav(event,this)">'
     +'<div class="mc">'+teamBox(x.home,x.hi)+mid+teamBox(x.away,x.ai)+'</div></a>';
 }
 function esc2(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -914,7 +942,7 @@ function paintLive(){
     }
     if(!st.live)continue;
     var dot=cards[i].querySelector('.cdot');
-    var txt=st.clock||'';
+    var txt=cardClock(id,st);
     if(dot&&txt&&dot.textContent!==txt){
       dot.textContent=txt;
       dot.className='cdot run'+(txt.length>5?' xs':(txt.length>3?' sm':''));
@@ -944,7 +972,9 @@ function markVisible(){
 }
 function sweepVisible(){
   if(document.hidden||!window.ZSC_SRC)return;
-  var ids=liveIds().filter(function(id){return ONSCREEN[id]});
+  /* every match on screen is swept, not only the ones already known to be in play: a card
+     could never become live if only live cards were asked about */
+  var ids=Object.keys(ONSCREEN);
   if(ids.length)ZSC_SRC.sweep(ids);
 }
 window.addEventListener('scroll',markVisible,{passive:true});
