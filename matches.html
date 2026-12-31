@@ -19,9 +19,6 @@
   body{margin:0;background:var(--bg);color:var(--text);font-family:'ZSC',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
   .top{display:flex;align-items:center;gap:10px;background:#fff;padding:10px 14px}
   .back{width:38px;height:38px;border-radius:50%;border:1px solid var(--stroke);display:flex;align-items:center;justify-content:center;background:#fff;font-size:18px;color:var(--red)}
-  .tabs{display:flex;gap:7px;padding:6px 14px 10px;background:#fff}
-  .tab{flex:1;text-align:center;padding:9px 3px;border-radius:18px;background:#fff;border:1px solid var(--stroke);color:var(--red);font-size:10.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .tab.on{background:var(--red);color:#fff;border-color:var(--red)}
   .list{padding:12px 14px 24px}
   .m{background:#fff;border:1px solid var(--stroke);border-radius:14px;padding:2px 8px;margin-bottom:7px;display:block;text-decoration:none;color:inherit}
   .m .r1{display:flex;align-items:center;justify-content:space-between;font-size:10.5px;color:var(--muted)}
@@ -76,8 +73,8 @@ html:not(.theme-dark) .mk.w{background:#1c1c1e;border-radius:50%;padding:2px}
 html.theme-dark .mk.w{background:rgba(255,255,255,.18);border-radius:50%;padding:2px}
 </style>
 <style>.live .lvd{width:6px;height:6px;border-radius:50%;background:var(--red);display:inline-block;margin-left:5px;flex:none}
-.live{flex:1.05;display:flex;align-items:center;justify-content:center;padding:9px 3px;border-radius:18px;background:#fff;border:1px solid var(--red);color:var(--red);font-size:10.5px;font-weight:700;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}html.theme-dark .live{background:var(--card);border-color:var(--red);color:var(--red)}.daybar{position:relative;padding:0 14px 8px;background:#fff}.daynav{display:flex;align-items:center;gap:16px;color:var(--red)}.daynav .ic{display:flex;align-items:center;justify-content:center;font-size:27px;line-height:1;padding:2px 3px;min-width:26px;cursor:pointer;color:var(--red)}.daynav .ic.cal svg{display:block}.daylbl{text-align:right;font-size:14px;font-weight:800;color:var(--ink);padding-top:6px}#dpick{position:absolute;bottom:0;right:14px;width:1px;height:1px;opacity:0;border:0;padding:0;pointer-events:none}.cmp{display:flex;align-items:center;gap:7px;text-decoration:none;color:inherit;margin:9px 2px 6px;padding:0 2px 5px;border-bottom:1px solid var(--stroke)}.cmp .mk{width:16px;height:16px;fill:var(--red);flex:0 0 auto;object-fit:contain;border-radius:3px}.cmp .cn{font-size:12.5px;font-weight:800;color:var(--ink)}.cmp .cr{font-size:10.5px;color:var(--muted);margin-inline-start:auto}.mid .tm.nw{color:var(--muted);background:transparent;padding:3px 2px;font-weight:600}
-.mid .tm.sc{background:#fff;color:var(--red);font-size:13.5px;font-weight:800;padding:4px 11px}html.theme-dark .mid .tm.sc{background:#fff;color:var(--red-bg)}html.theme-dark .daybar{background:var(--card)}html.theme-dark .daynav .ic{color:var(--red)}html.theme-dark .daylbl{color:var(--text)}html.theme-dark .cmp{border-color:var(--stroke)}html.theme-dark .cmp .cn{color:var(--text)}html.theme-dark .cmp .mk{fill:var(--red)}</style>
+.live{flex:1.05;display:flex;align-items:center;justify-content:center;padding:9px 3px;border-radius:18px;background:#fff;border:1px solid var(--red);color:var(--red);font-size:10.5px;font-weight:700;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}html.theme-dark .live{background:var(--card);border-color:var(--red);color:var(--red)}.daybar{position:relative;padding:0 14px 10px;background:#fff}.dayrow{display:flex;align-items:center;gap:12px}.dayrow .ic{display:flex;align-items:center;justify-content:center;font-size:27px;line-height:1;padding:2px 3px;min-width:26px;cursor:pointer;color:var(--red);flex:0 0 auto}.dayrow .ic.cal svg{display:block}.daylbl{font-size:15px;font-weight:800;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:0 1 auto}.daysp{flex:1 1 auto;min-width:2px}#dpick{position:absolute;bottom:0;right:14px;width:1px;height:1px;opacity:0;border:0;padding:0;pointer-events:none}.cmp{display:flex;align-items:center;gap:7px;text-decoration:none;color:inherit;margin:9px 2px 6px;padding:0 2px 5px;border-bottom:1px solid var(--stroke)}.cmp .mk{width:16px;height:16px;fill:var(--red);flex:0 0 auto;object-fit:contain;border-radius:3px}.cmp .cn{font-size:12.5px;font-weight:800;color:var(--ink)}.cmp .cr{font-size:10.5px;color:var(--muted);margin-inline-start:auto}.mid .tm.nw{color:var(--muted);background:transparent;padding:3px 2px;font-weight:600}
+.mid .tm.sc{background:#fff;color:var(--red);font-size:13.5px;font-weight:800;padding:4px 11px}html.theme-dark .mid .tm.sc{background:#fff;color:var(--red-bg)}html.theme-dark .daybar{background:var(--card)}html.theme-dark .dayrow .ic{color:var(--red)}html.theme-dark .daylbl{color:var(--text)}html.theme-dark .cmp{border-color:var(--stroke)}html.theme-dark .cmp .cn{color:var(--text)}html.theme-dark .cmp .mk{fill:var(--red)}</style>
 <style>
 html.theme-dark{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;--bg:#0f0f10;--text:#f2f2f3;--ink:#f2f2f3;--muted:#a9a9b0;--mut:#a9a9b0;--stroke:#2c2c30;--card:#1b1b1d;--gold:#e8c463;color-scheme:dark}html.theme-dark{background:var(--bg);min-height:100%}html.theme-dark body{background:var(--bg);color:var(--text);min-height:100vh}html.theme-dark .card,html.theme-dark .m,html.theme-dark .wrap,html.theme-dark .lu,html.theme-dark .kvs,html.theme-dark .vote div,html.theme-dark .stblank,html.theme-dark .switch,html.theme-dark .fm,html.theme-dark .noimg{background:var(--card);border-color:var(--stroke)}html.theme-dark .tab,html.theme-dark .sw{background:var(--card);color:var(--red);border-color:var(--stroke)}html.theme-dark .tab.on,html.theme-dark .sw.on,html.theme-dark .btn,html.theme-dark .livebtn{background:var(--red-bg);border-color:var(--red-bg);color:#fff}html.theme-dark .vote div.on,html.theme-dark .logo,html.theme-dark .rank.r1,html.theme-dark .sc .item.hdr{background:var(--red-bg);border-color:var(--red-bg);color:#fff}html.theme-dark thead th{background:var(--red-bg);color:#fff}html.theme-dark tbody td{border-color:var(--stroke);color:var(--text)}html.theme-dark .note,html.theme-dark .empty,html.theme-dark .msg,html.theme-dark .load,html.theme-dark .loading,html.theme-dark .lu .fmt,html.theme-dark .sub,html.theme-dark .kv .k,html.theme-dark .m .r1,html.theme-dark .mid .d,html.theme-dark .stblank{color:var(--muted)}html.theme-dark .det,html.theme-dark .kv,html.theme-dark .pos,html.theme-dark .wk,html.theme-dark .h2h li,html.theme-dark .sc .item,html.theme-dark .tabs,html.theme-dark .top,html.theme-dark .tab,html.theme-dark .sw,html.theme-dark .card,html.theme-dark .m,html.theme-dark .wrap,html.theme-dark .kvs{border-color:var(--stroke)}html.theme-dark .back{background:var(--card);border-color:var(--stroke);color:var(--red)}html.theme-dark .kvs{background:#232326}html.theme-dark .mid .tm,html.theme-dark .side .mono,html.theme-dark .rank,html.theme-dark .sc .pos,html.theme-dark .mid .when{background:#3a1f24;color:#ffc2cb}html.theme-dark tr.zsc td,html.theme-dark .sc .item.zsc{background:#3a1f24;color:#ffc2cb}html.theme-dark .err{background:#3a1f24;border-color:#5a2b34;color:#ffc2cb}html.theme-dark .head{background:linear-gradient(90deg,#6d0c1c,#a3122a)}html.theme-dark .otherbtn{background:var(--card);color:var(--red);border-color:var(--red)}html.theme-dark .top,html.theme-dark .tabs{background:var(--card)}html.theme-dark .side .mono{background:#3a1f24;color:#ffc2cb}
 html.theme-dark .m.z{background:var(--red-bg);border-color:var(--red-bg)}
@@ -127,8 +124,8 @@ html.theme-dark .mc .cc .cdot{background:#3a1f24;color:#ffc2cb}
 html.theme-dark .mc .cc .cdot.run{background:var(--red);color:#fff}
 html.theme-dark .mc .csd .mono{background:#3a1f24;color:#ffc2cb}
 
-/* the live filter is gone: a match in play lives in القادمة with its score and clock */
-.tabs.two .tab{flex:1}
+/* the switch is gone too: the date row is the only header, and one day holds what is still to
+   come and what has finished, so the day you go back to is the day you see */
 </style>
 <script src="zsc-back.js?v=1"></script>
 <script src="zsc-clock.js?v=9"></script>
@@ -136,9 +133,8 @@ html.theme-dark .mc .csd .mono{background:#3a1f24;color:#ffc2cb}
 </head>
 <body>
 <div class="top"><div class="back" onclick="goBack()">&#8594;</div></div>
-<div class="tabs two"><div class="tab on" id="tabU" onclick="show('u')">المباريات القادمة</div><div class="tab" id="tabF" onclick="show('f')">المنتهية</div></div>
 <div id="livebar" class="livebar" style="display:none"></div>
-<div class="daybar" id="daybar"><div class="daynav"><span class="ic" onclick="dayStep(-1)">&#8249;</span><span class="ic cal" onclick="pickDay()"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M4 7.2h16v12.3H4zM4 10.6h16M8 4.4v3.6M16 4.4v3.6"/></svg></span><span class="ic" onclick="dayStep(1)">&#8250;</span><input type="date" id="dpick" onchange="jumpDay(this.value)"></div><div class="daylbl" id="daylbl">&#8212;</div></div>
+<div class="daybar" id="daybar"><div class="dayrow"><div class="daylbl" id="daylbl">&#8212;</div><span class="ic cal" onclick="pickDay()"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M4 7.2h16v12.3H4zM4 10.6h16M8 4.4v3.6M16 4.4v3.6"/></svg></span><span class="daysp"></span><span class="ic" onclick="dayStep(-1)">&#8249;</span><span class="ic" onclick="dayStep(1)">&#8250;</span></div><input type="date" id="dpick" onchange="jumpDay(this.value)"></div>
 <div class="list" id="out"></div>
 <script>document.write('<scr'+'ipt src="matches_data.js?t='+Math.floor(Date.now()/60000)+'"><\/scr'+'ipt>')</script>
 <script>document.write('<scr'+'ipt src="fixtures-live.js?t='+Math.floor(Date.now()/86400000)+'"><\/scr'+'ipt>')</script>
@@ -168,10 +164,10 @@ var LOCAL={'يانغ أفريكانز':'crests/young-africans.png','بيرامي
 var COMP={'Egyptian Premier League':'الدوري المصري','Egypt Cup':'كأس مصر','Egyptian League Cup':'كأس الرابطة','Egyptian Super Cup':'السوبر المصري','CAF Champions League':'دوري أبطال أفريقيا','CAF Confederation Cup':'كأس الكونفدرالية','Friendly':'ودية'};
 function cmp(n){return COMP[n]||n}
 var VEN={'استاد السويس الجديد':'suez-new.jpg','ستاد السويس الجديد':'suez-new.jpg','استاد السلام':'al-salam.jpg','استاد القاهرة الدولي':'cairo-international.jpg','استاد الجيش ببرج العرب':'borg-el-arab.jpg','استاد برج العرب':'borg-el-arab.jpg','استاد هيئة قناة السويس':'suez-canal-authority.jpg','استاد الإسكندرية':'alexandria.jpg','استاد الكلية الحربية':'military-academy.jpg','استاد 30 يونيو':'30-june.jpg','استاد بتروسبورت':'petrosport.jpg','استاد عثمان أحمد عثمان':'osman-ahmed-osman.jpg','استاد الإسماعيلية':'ismailia.jpg','استاد أمان':'aman.jpg','ستاد القاهرة الدولي':'cairo-international.jpg','ستاد الجيش ببرج العرب':'borg-el-arab.jpg','ستاد برج العرب':'borg-el-arab.jpg','ستاد هيئة قناة السويس':'suez-canal-authority.jpg','ستاد السلام':'al-salam.jpg','ستاد الإسكندرية':'alexandria.jpg','ستاد الكلية الحربية':'military-academy.jpg','ستاد 30 يونيو':'30-june.jpg','ستاد بتروسبورت':'petrosport.jpg','ستاد عثمان أحمد عثمان':'osman-ahmed-osman.jpg','استاد الإسماعيلية':'ismailia.jpg','استاد أمان':'aman.jpg'};
-var M=[],cur='u';
+var M=[];
 var CHS=[['lge','الدوري المصري'],['acl','دوري أبطال أفريقيا'],['conf','كأس الكونفدرالية'],['cup','كأس مصر'],['lc','كأس الرابطة']];
 var IDX=null,DAYS=[],dayKey='',IDXERR=0;
-var FIDX=null,FDAYS=[],fdayKey='',FIDXERR=0;
+var FIDX=null,FDAYS=[],FIDXERR=0,FINSEEN={};
 function pdate(s){var y=(s.match(/\d{4}/)||['2026'])[0];var m=s.toLowerCase().match(/[a-z]+/g)||[];var mo=1;for(var i=0;i<m.length;i++){if(MON[m[i]]){mo=MON[m[i]];break;}}var d=(s.match(/\d{1,2}/)||['1'])[0];return new Date(+y,mo-1,+d);}
 function tf(t){if(!t)return '';var p=t.split(':');var h=+p[0];var ap=h<12?'ص':'م';var hh=h%12;if(hh===0)hh=12;return hh+':'+p[1]+' '+ap;}
 function fmt(x){var d=x._d;return WD[d.getDay()]+' '+d.getDate()+' '+AR[d.getMonth()]+' '+d.getFullYear();}
@@ -180,13 +176,28 @@ function played(x){return x.hs!==null&&x.hs!==undefined;}
 function upcoming(x){var t=new Date();t.setHours(0,0,0,0);return !played(x)&&x._d>=t;}
 function crestFallback(el,n){var s=document.createElement('span');s.className='mono';s.textContent=n.replace(/^(ال|نادي )/,'').slice(0,3);el.parentNode.replaceChild(s,el);}
 function side(n,l,cls){var src=LOCAL[n]||l;var m=n.replace(/^(ال|نادي )/,'').slice(0,3);var at=' data-team="'+String(n).replace(/"/g,'&quot;')+'" data-crest="'+String(src||'').replace(/"/g,'&quot;')+'"';var img=src?'<img src="'+src+'"'+at+' onerror="crestFallback(this,this.alt)" alt="'+n+'">':'<span class="mono"'+at+'>'+m+'</span>';return '<div class="side '+cls+'">'+img+'<span class="nm">'+n+'</span></div>';}
-function show(w){cur=w;document.getElementById('tabU').className='tab'+(w==='u'?' on':'');document.getElementById('tabF').className='tab'+(w==='f'?' on':'');if(w==='f'&&!FIDX)loadFin();var l=document.getElementById('daylbl');if(l)l.textContent=fmtDay(curDayKey());var p=document.getElementById('dpick');if(p)p.value=curDayKey();render();}
+/* the day is the only state this screen has: there is no second list to switch to */
 function dayDate(k){var p=String(k||'').split('-');return new Date(+p[0],+p[1]-1,+p[2]);}
 function fmtDay(k){var d=dayDate(k);if(isNaN(d.getTime()))return '';var dd=('0'+d.getDate()).slice(-2),mm=('0'+(d.getMonth()+1)).slice(-2);return WD[d.getDay()]+'، '+dd+'/'+mm+'/'+d.getFullYear();}
-function curDayKey(){return cur==='f'?fdayKey:dayKey}
-function curDays(){return cur==='f'?FDAYS:DAYS}
-function setDay(k){if(!k)return;if(cur==='f'){fdayKey=k}else{dayKey=k}var l=document.getElementById('daylbl');if(l)l.textContent=fmtDay(k);var p=document.getElementById('dpick');if(p)p.value=k;render();fillDayTimes();}
-function dayStep(dir){var D=curDays();if(!D.length)return;var K=curDayKey(),i=D.indexOf(K);if(i<0){var c=D.filter(function(k){return dir>0?k>K:k<K});if(!c.length){setDay(dir>0?D[0]:D[D.length-1]);return}setDay(dir>0?c[0]:c[c.length-1]);return}var j=(i+dir+D.length)%D.length;setDay(D[j]);}
+function curDayKey(){return dayKey}
+function curDays(){return DAYS}
+function setDay(k){
+  if(!k)return;
+  dayKey=k;
+  var l=document.getElementById('daylbl');if(l)l.textContent=fmtDay(k);
+  var p=document.getElementById('dpick');if(p)p.value=k;
+  render();fillDayTimes();ensureFinDay(k);
+}
+/* the arrows move the date itself, one day at a time, so the day he lands on is the day he
+   asked for: a finished match is reached by going back the way it happened */
+function shiftDay(k,dir){
+  var p=String(k||'').split('-');
+  var d=(p.length===3)?new Date(+p[0],+p[1]-1,+p[2]):new Date();
+  if(!d||isNaN(d.getTime()))d=new Date();
+  d.setDate(d.getDate()+dir);
+  return ymd(d);
+}
+function dayStep(dir){setDay(shiftDay(dayKey,dir));}
 function pickDay(){
   /* our own picker, not the system dialog: same value out (YYYY-MM-DD), so the list reloads on
      the day chosen exactly as it did with the native control */
@@ -198,7 +209,7 @@ function pickDay(){
 /* a link can still open the picker directly (and it lets the served page be checked) */
 try{if(/[?&]pick=1/.test(location.search)&&window.ZSC_PICKER)ZSC_PICKER.open({value:curDayKey(),onPick:function(k){setDay(k)}});}catch(e){}
 function jumpDay(v){if(v)setDay(v);}
-function curList(){var l=M.filter(function(x){return cur==='u'?upcoming(x):!upcoming(x)});l.sort(function(a,b){return cur==='u'?a._d-b._d:b._d-a._d});return l;}
+function curList(){var l=M.slice();l.sort(function(a,b){return a._d-b._d});return l;}
 function renderStatic(list){
   var o=document.getElementById('out'),h='';
   list.forEach(function(x,i){
@@ -209,8 +220,80 @@ function renderStatic(list){
   });
   o.innerHTML=h;
 }
+/* One list for the day: the fixtures of that day and the results of that day, drawn together.
+   A match both sides know is drawn once. The fixture row is the richer card (kickoff, crests,
+   the live clock) and keeps the match while it is in play; once it is over the results row wins
+   because that is the row that carries the final score. */
+function pairKey(h,a){var x=nmKey(h),y=nmKey(a);return (x||y)?(x+'|'+y):''}
+function clockState(id){
+  try{return (window.ZSC_CLOCK&&ZSC_CLOCK.state&&id)?ZSC_CLOCK.state(id):null}catch(e){return null}
+}
+function dayItems(){
+  var up=(IDX||[]).filter(function(e){return e.key===dayKey});
+  var fin=(FIDX||[]).filter(function(e){return e.key===dayKey});
+  var fbyId={},fbyPair={};
+  fin.forEach(function(e){
+    if(e.x&&e.x.id)fbyId[String(e.x.id)]=e;
+    var pk=pairKey(e.x.home,e.x.away);if(pk)fbyPair[pk]=e;
+  });
+  var ids={},pairs={},out=[];
+  up.forEach(function(e){
+    var id=(e.x&&e.x.id)?String(e.x.id):'';
+    var pk=pairKey(e.x.home,e.x.away);
+    var st=clockState(id);
+    var done=!st||!st.live;
+    var f=done?((id&&fbyId[id])||(pk&&fbyPair[pk])||null):null;
+    if(f){
+      /* keep the crests the app already has for this club; the results feed sometimes has none */
+      if(!f.x.hi&&e.x.hi)f.x.hi=e.x.hi;
+      if(!f.x.ai&&e.x.ai)f.x.ai=e.x.ai;
+      if(!f.x.time&&e.x.time)f.x.time=e.x.time;
+      return;
+    }
+    if(id)ids[id]=1;if(pk)pairs[pk]=1;
+    out.push({e:e,fin:false});
+  });
+  fin.forEach(function(e){
+    var id=(e.x&&e.x.id)?String(e.x.id):'';
+    var pk=pairKey(e.x.home,e.x.away);
+    if((id&&ids[id])||(pk&&pairs[pk]))return;
+    if(id)ids[id]=1;if(pk)pairs[pk]=1;
+    out.push({e:e,fin:true});
+  });
+  return out;
+}
+function tkey(e){
+  var x=(e&&e.x)||{},t=String(x.time||e.t||'');
+  return /^\d{1,2}:\d{2}/.test(t)?('0'+t):'99:99';
+}
 function render(){
-  if(cur==='u'){renderDay()}else{renderFin()}
+  var o=document.getElementById('out');
+  var items=dayItems();
+  if(!items.length){
+    if(IDX===null||FIDX===null){o.innerHTML='<div class="load">بجيب المباريات…</div>';renderLiveBar();return}
+    var bad=(IDXERR||!IDX||!IDX.length)&&(FIDXERR||!FIDX||!FIDX.length);
+    o.innerHTML='<div class="empty">'+(bad?'مش قادر أجيب المباريات دلوقتي. جرّب تحديث الصفحة.':'مفيش مباريات في اليوم ده.')+'</div>';
+    renderLiveBar();return;
+  }
+  var by={},h='';
+  items.forEach(function(it){(by[it.e.comp]=by[it.e.comp]||[]).push(it)});
+  /* the five Egyptian and African competitions keep their order, and any other competition
+     that has matches today (the English Premier League) follows them under its own header */
+  var ORDER=CHS.slice();
+  Object.keys(by).forEach(function(k){
+    for(var i=0;i<ORDER.length;i++){if(ORDER[i][0]===k)return}
+    var nm=((window.ZCOMPS||{})[k]||{}).n||nameOf(k)||k;
+    ORDER.push([k,nm]);
+  });
+  ORDER.forEach(function(c){
+    var list=by[c[0]];if(!list)return;
+    var rd='';
+    for(var i=0;i<list.length;i++){if(list[i].e.round){rd=list[i].e.round;break}}
+    h+=compHead(c,rd);
+    list.sort(function(a,b){return tkey(a.e).localeCompare(tkey(b.e))});
+    list.forEach(function(it){h+=it.fin?finRow(it.e):dayRow(it.e)});
+  });
+  o.innerHTML=h;
   renderLiveBar();
 }
 /* ---- finished matches straight from livescore ----
@@ -271,15 +354,15 @@ function lsFinRows(store){
   return rows;
 }
 function loadFin(){
-  /* The finished tab used to read results.json alone, and that file carries only the Egyptian
-     and African competitions - so a day of English matches showed an empty tab. It now merges
-     three things: what the live feed saw finish, the results file, and the fixture list that
-     holds the team names. The live feed wins, because it is the one that saw the last goal. */
+  /* The results used to be a screen of their own reading results.json alone, and that file
+     carries only the Egyptian and African competitions - so a day of English matches came out
+     empty. It merges three things: what the live feed saw finish, the results file, and the
+     fixture list that holds the team names. The live feed wins, because it saw the last goal. */
   Promise.all([
     fetch('data/live.json?t='+Math.floor(Date.now()/60000),{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return {}}),
     fetch('data/results.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).catch(function(){return {}}),
     fetch('data/matches.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).catch(function(){return {}}),
-    lsDayFetch(fdayKey||ymd(new Date())).then(function(a){return a||[]})
+    lsDayFetchHere(lsDayKey()).then(function(a){return a||[]})
   ]).then(function(res){
     var rows=[], seen={};
     function add(f,hs,as_){
@@ -287,7 +370,7 @@ function loadFin(){
       var p=String(f.date||'').split('-'),dt=(p.length===3)?new Date(+p[0],+p[1]-1,+p[2]):null;
       if(!dt||isNaN(dt.getTime()))return;
       seen[f.id]=1;
-      rows.push({x:{id:f.id,home:f.home,away:f.away,hi:f.hi||'',ai:f.ai||'',hs:hs,as:as_},
+      rows.push({x:{id:f.id,home:f.home,away:f.away,hi:f.hi||'',ai:f.ai||'',hs:hs,as:as_,time:f.time||''},
                  comp:f.comp,name:nameOf(f.comp),d:dt,key:ymd(dt),date:f.date,round:f.round||''});
     }
     var live=(res[0]||{}).matches||{};
@@ -337,6 +420,41 @@ function finOk(e){
   if(!nm||nm===k){if(zc.n)e.name=zc.n;else return false}
   return true;
 }
+function lsDayKey(){return dayKey||ymd(new Date())}
+/* nothing has finished on a day that has not been played, so the feed is only asked about a day
+   up to today; the day it was asked about is remembered so a revisit costs no request */
+function lsDayFetchHere(k){
+  if(!k||k>ymd(new Date()))return Promise.resolve([]);
+  FINSEEN[k]=1;
+  return lsDayFetch(k);
+}
+/* a day he walks back to is read from the source the first time he lands on it, so a date the
+   results file never covered still fills in; the store keeps it for the next visit */
+function ensureFinDay(k){
+  if(!k||FINSEEN[k]||k>ymd(new Date()))return;
+  FINSEEN[k]=1;
+  lsDayFetch(k).then(function(fresh){
+    if(!fresh||!fresh.length)return;
+    var store=lsStore(),have={},add=0;
+    Object.keys(store).forEach(function(id){have[id]=1});
+    fresh.forEach(function(r){
+      if(!r||!r.id||have[r.id])return;
+      have[r.id]=1;add++;
+      store[r.id]={home:r.home,away:r.away,hi:r.hi,ai:r.ai,hs:r.hs,as:r.as,comp:r.comp,cname:r.cname,key:r.key};
+    });
+    if(!add)return;
+    lsStoreSave(store);
+    var rows=(FIDX||[]).slice(),seen={};
+    rows.forEach(function(e){if(e.x&&e.x.id)seen[String(e.x.id)]=1});
+    lsFinRows(store).forEach(function(e){
+      var id=(e.x&&e.x.id)?String(e.x.id):'';
+      if(id&&seen[id])return;
+      if(id)seen[id]=1;
+      rows.push(e);
+    });
+    afterFin(rows);
+  });
+}
 function afterFin(rows){
   rows=(rows||[]).filter(finOk);
   FIDXERR=(!rows||!rows.length)?1:0;
@@ -344,8 +462,7 @@ function afterFin(rows){
   var seen={};FDAYS=[];
   FIDX.forEach(function(e){if(!seen[e.key]){seen[e.key]=1;FDAYS.push(e.key)}});
   FDAYS.sort();
-  if(!FIDXERR&&(!fdayKey||!seen[fdayKey]))fdayKey=FDAYS[FDAYS.length-1]||ymd(new Date());
-  if(cur==='f'){var l=document.getElementById('daylbl');if(l)l.textContent=fmtDay(fdayKey);var p=document.getElementById('dpick');if(p)p.value=fdayKey;render();}
+  buildDays();render();
 }
 function finRow(e){
   var x=e.x;
@@ -362,55 +479,6 @@ function compHead(c,rd){
     :'<svg class="mk" viewBox="0 0 24 24"><path d="M8 3h8v1h3v3a4 4 0 0 1-4 4h-.4A4.6 4.6 0 0 1 13 13.6V17h3v2H8v-2h3v-3.4A4.6 4.6 0 0 1 9.4 11H9a4 4 0 0 1-4-4V4h3V3zm-1 3v1a2 2 0 0 0 1 1.7V6H7zm10 0h-1v2.7A2 2 0 0 0 17 7V6z"/></svg>';
   return '<a class="cmp" href="comp.html?k='+encodeURIComponent(c[0])+'" onclick="return nav(event,this)">'+mark
     +'<span class="cn">'+esc2(c[1])+'</span>'+(rd?'<span class="cr">'+esc2(rd)+'</span>':'')+'</a>';
-}
-function renderFin(){
-  var o=document.getElementById('out');
-  if(FIDX===null){o.innerHTML='<div class="load">بجيب النتائج…</div>';return}
-  if(FIDXERR&&!FIDX.length){o.innerHTML='<div class="empty">مش قادر أجيب النتائج دلوقتي. جرّب تحديث الصفحة.</div>';return}
-  var items=FIDX.filter(function(e){return e.key===fdayKey});
-  if(!items.length){o.innerHTML='<div class="empty">مفيش نتائج في اليوم ده.</div>';return}
-  var by={},h='';
-  items.forEach(function(e){(by[e.comp]=by[e.comp]||[]).push(e)});
-  /* the five Egyptian and African competitions keep their order, and any other competition
-     that has matches today (the English Premier League) follows them under its own header */
-  var ORDER=CHS.slice();
-  Object.keys(by).forEach(function(k){
-    for(var i=0;i<ORDER.length;i++){if(ORDER[i][0]===k)return}
-    var nm=((window.ZCOMPS||{})[k]||{}).n||nameOf(k)||k;
-    ORDER.push([k,nm]);
-  });
-  ORDER.forEach(function(c){
-    var list=by[c[0]];if(!list)return;
-    var rd='';
-    for(var i=0;i<list.length;i++){if(list[i].round){rd=list[i].round;break}}
-    h+=compHead(c,rd);
-    list.forEach(function(e){h+=finRow(e)});
-  });
-  o.innerHTML=h;
-}
-function renderDay(){
-  var o=document.getElementById('out');
-  if(IDX===null){o.innerHTML='<div class="load">بجيب المباريات…</div>';return}
-  if(!IDX.length&&!IDXERR){o.innerHTML='<div class="load">بجيب المباريات…</div>';return}
-  var items=IDX.filter(function(e){return e.key===dayKey});
-  if(!items.length){o.innerHTML='<div class="empty">'+(IDXERR?'مش قادر أجيب المباريات دلوقتي. جرّب تحديث الصفحة.':'مفيش مباريات في اليوم ده.')+'</div>';return}
-  var by={},h='';
-  items.forEach(function(e){(by[e.comp]=by[e.comp]||[]).push(e)});
-  var ORDER=CHS.slice();
-  Object.keys(by).forEach(function(k){
-    for(var i=0;i<ORDER.length;i++){if(ORDER[i][0]===k)return}
-    var nm=((window.ZCOMPS||{})[k]||{}).n||nameOf(k)||k;
-    ORDER.push([k,nm]);
-  });
-  ORDER.forEach(function(c){
-    var list=by[c[0]];if(!list)return;
-    var rd='';
-    for(var i=0;i<list.length;i++){if(list[i].round){rd=list[i].round;break}}
-    h+=compHead(c,rd);
-    list.sort(function(a,b){return String(a.x.time||'99:99').localeCompare(String(b.x.time||'99:99'))});
-    list.forEach(function(e){h+=dayRow(e)});
-  });
-  o.innerHTML=h;
 }
 function pitchHref(x,e){
   var th=String(x.hlink||'').split('/team/')[1]||''; th=th.split('/')[0];
@@ -490,12 +558,14 @@ function idxCacheGet(){
 function buildDays(){
   var seen={};DAYS=[];
   (IDX||[]).forEach(function(e){if(!seen[e.key]){seen[e.key]=1;DAYS.push(e.key)}});
+  (FIDX||[]).forEach(function(e){if(!seen[e.key]){seen[e.key]=1;DAYS.push(e.key)}});
   DAYS.sort();
-  if(!dayKey||!seen[dayKey]){
+  /* the first day is the nearest one that still has a match; after that the day is his, so a
+     date he picked is never moved off under him, even when that day turns out empty */
+  if(!dayKey){
     var today=ymd(new Date()),pick='';
     for(var i=0;i<DAYS.length;i++){if(DAYS[i]>=today){pick=DAYS[i];break}}
-    if(!pick)pick=DAYS[DAYS.length-1]||today;
-    dayKey=pick;
+    dayKey=pick||today;
   }
   var l=document.getElementById('daylbl');if(l)l.textContent=fmtDay(dayKey);
   var p=document.getElementById('dpick');if(p)p.value=dayKey;
@@ -623,12 +693,12 @@ function loadIndex(){
     if(!rows.length)throw new Error('empty');
     mergeCl(rows).then(function(rr){
       IDX=mergeConf(rr);IDXERR=0;buildDays();
-      if(cur==='u')render();
+      render();
     });
   }).catch(function(){
     var fb=staticIndex();
-    if(fb.length){IDX=mergeConf(fb);IDXERR=0;buildDays();if(cur==='u')render();return}
-    IDX=IDX||[];IDXERR=1;buildDays();if(cur==='u')render();
+    if(fb.length){IDX=mergeConf(fb);IDXERR=0;buildDays();render();return}
+    IDX=IDX||[];IDXERR=1;buildDays();render();
   });
 }
 function afterIndex(rows,ok){
@@ -637,15 +707,15 @@ function afterIndex(rows,ok){
     IDX.forEach(function(e){if(!have[e.comp]&&!ok[e.comp])rows.push(e)});
   }
   if(!rows.length){
-    if(IDX&&IDX.length){IDXERR=0;buildDays();if(cur==='u')render();return}
+    if(IDX&&IDX.length){IDXERR=0;buildDays();render();return}
     var fb=staticIndex();
-    if(fb.length){IDX=mergeConf(fb);IDXERR=0;buildDays();if(cur==='u')render();return}
-    IDX=[];IDXERR=1;buildDays();if(cur==='u')render();return;
+    if(fb.length){IDX=mergeConf(fb);IDXERR=0;buildDays();render();return}
+    IDX=[];IDXERR=1;buildDays();render();return;
   }
   mergeCl(rows).then(function(rr){
     IDX=mergeConf(rr);IDXERR=0;
     idxCacheSet(IDX);buildDays();
-    if(cur==='u'){render();fillDayTimes();prefetchTimes();}
+    render();fillDayTimes();prefetchTimes();
   });
 }
 var prefetchRun=false;
@@ -655,30 +725,31 @@ function prefetchTimes(){
   setTimeout(function(){prefetchRun=false},120000);
   /* only the next couple of days ahead are warmed up: pulling every match page at once
      is what gets the reader in front of the source to start refusing requests */
-  var D=curDays(),K=curDayKey(),i=D.indexOf(K),warm=D.slice(i<0?0:i,i<0?3:i+3);
+  var today=ymd(new Date());
+  var warm=curDays().filter(function(k){return k>=today}).slice(0,3);
   var rest=IDX.filter(function(e){return !e.x.time&&warm.indexOf(e.key)>=0}).map(function(e){return e.x}),k=0;
   (function chunk(){
     if(k>=rest.length)return;
     var part=rest.slice(k,k+3);k+=3;
-    window.ZSCFixtures.fillTimes([{items:part}],function(){if(cur==='u')render()});
+    window.ZSCFixtures.fillTimes([{items:part}],function(){render()});
     setTimeout(chunk,5000);
   })();
 }
 function fillDayTimes(){
-  if(cur==='f')return;
+  if(!dayKey||dayKey<ymd(new Date()))return;
   if(!window.ZSCFixtures||!IDX)return;
   var items=IDX.filter(function(e){return e.key===dayKey}).map(function(e){return e.x});
   if(!items.length)return;
-  window.ZSCFixtures.fillTimes([{items:items}],function(){if(cur==='u')render()});
+  window.ZSCFixtures.fillTimes([{items:items}],function(){render()});
 }
-setInterval(function(){if(cur==='u')loadIndex()},300000);
-if(window.ZSC_CLOCK)ZSC_CLOCK.start(function(){if(cur==='u')try{renderDay()}catch(e){}});
+setInterval(loadIndex,300000);
+if(window.ZSC_CLOCK)ZSC_CLOCK.start(function(){try{render()}catch(e){}});
 /* the list keeps moving while he watches: the live file is re-read and the day is redrawn
    every twenty seconds, so a goal lands and the minute advances without a reload */
 setInterval(function(){
-  if(document.hidden||cur!=='u')return;
+  if(document.hidden)return;
   if(window.ZSC_CLOCK)ZSC_CLOCK.refresh();
-  try{renderDay()}catch(e){}
+  try{render()}catch(e){}
 },20000);
 
 /* ---- live strip: any match starting within 5 minutes, or already under way ---- */
@@ -787,19 +858,17 @@ function refresh(){
 }
 
 function boot(){
+  /* ?day= is the day the shell or the match page hands back; ?tab= from an older link is
+     simply not read any more, because there is no second list for it to point at */
   var dm=/[?&]day=(\d{4}-\d{2}-\d{2})/.exec(location.search);
   if(dm)dayKey=dm[1];
-  var tm=/[?&]tab=([a-z]+)/.exec(location.search);
-  var wantF=tm&&(tm[1]==='f'||tm[1]==='finished'||tm[1]==='fin');
-  if(wantF){fdayKey=dayKey;}
   var snap=window.SNAPSHOT||{matches:[]};
   M=snap.matches.map(function(x){x._d=pdate(x.date);return x;});
   /* the list the page had last time paints first, so opening it is instant; the fetch that
      follows only refreshes what is already on screen */
   var cached=idxCacheGet();
   if(cached&&cached.length){IDX=mergeConf(cached);IDXERR=0;buildDays()}
-  render();loadIndex();setTimeout(refresh,600);
-  if(wantF)setTimeout(function(){show('f')},0);
+  render();loadIndex();loadFin();setTimeout(refresh,600);
 }
 boot();
 </script>
