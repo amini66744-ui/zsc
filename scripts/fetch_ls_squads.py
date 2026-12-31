@@ -13,7 +13,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data')
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122 Safari/537.36'
 LS = 'https://storage.lsmedia1.com/images/team/high/'
-POS = {'goalkeeper': 'حارس مرمى', 'defender': 'مدافع', 'midfielder': 'لاعب خط وسط', 'attacker': 'مهاجم'}
+POS = {'goalkeeper': 'حارس مرمى', 'defender': 'مدافع', 'midfielder': 'لاعب خط وسط',
+       'attacker': 'مهاجم', 'forward': 'مهاجم'}
 
 
 def load(p, d=None):
@@ -110,10 +111,16 @@ def main():
         save(p, d)
         for r in rows:
             pf = os.path.join(DATA, 'players', r['id'] + '.json')
-            if os.path.exists(pf):
+            old = load(pf)
+            if old and (old.get('team') or '') == club:
                 continue
-            save(pf, {'id': r['id'], 'name': r['name'], 'team': club, 'num': r['num'],
-                      'position': r['pos'], 'nat': r['nat'], 'src': 'livescore squad page'})
+            base = old or {}
+            base.update({'id': r['id'], 'name': r['name'] or base.get('name') or '', 'team': club,
+                         'num': r['num'] or base.get('num') or '',
+                         'position': r['pos'] or base.get('position') or '',
+                         'nat': r['nat'] or base.get('nat') or ''})
+            base['src'] = base.get('src') or 'livescore squad page'
+            save(pf, base)
     print('clubs filled:', len(made), 'players:', sum(len(v) for v in made.values()))
     print('not filled:', len(missing))
     for c, w in missing:
