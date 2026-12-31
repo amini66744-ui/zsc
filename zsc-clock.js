@@ -175,6 +175,9 @@
     var age=written?Math.max(0,Math.floor((Date.now()-written)/1000)):0;
     var extra=age;
     r.secs=extra%60;
+    /* how long ago the source printed this minute, so a surface can count on from it */
+    r.age=age;
+    r.minute=base;
     if(plus){
       /* the source printed the stoppage minute itself: keep it as printed */
       r.text=base+'+'+plus;
@@ -217,6 +220,32 @@
     return {phase:'live',half:2,minute:90,stoppage:LSHSTOP,secs:0,held:true,text:'90+'+LSHSTOP};
   }
 
+  /* The clock that continues from the source's own minute. The source prints a minute; the
+     seconds and the minutes after it are counted here, so the clock moves between polls
+     instead of sitting on the same number until the next one. A later poll that carries a new
+     minute re-anchors it, and nothing runs past the end of a half: the last minute of a half
+     is printed as stoppage and then the clock holds. */
+  function liveText(r){
+    if(!r)return '';
+    if(r.finished)return 'انتهت';
+    if(r.half==='ht')return 'استراحة';
+    if(!r.live)return '';
+    var base=r.minute||0, age=r.age||0;
+    if(!base)return '';                        /* no minute printed yet: nothing to continue from */
+    var total=(base+(r.stoppage||0))*60+age;   /* seconds of match time */
+    var m=Math.floor(total/60), sec=total%60;
+    var first=(r.half!=='2');
+    if(first&&m>=45){
+      var st=Math.floor((total-45*60)/60)+1;
+      return st>4?'45+4':('45+'+st+':'+two(sec));
+    }
+    if(!first&&m>=90){
+      var st2=Math.floor((total-90*60)/60)+1;
+      return st2>6?'90+6':('90+'+st2+':'+two(sec));
+    }
+    return m+':'+two(sec);
+  }
+
   /* the card's circle: the minute, or HT while the source says the match is between halves */
   function state(id){
     var r=read(id);
@@ -241,7 +270,7 @@
     return {minute:r.minute,secs:r.minute*60+r.secs,stale:false,text:r.text,stoppage:r.stoppage};
   }
 
-  window.ZSC_CLOCK={read:read,state:state,text:text,counted:counted,clockFrom:clockFrom,setLive:setLive,lockFinished:lockFinished,isFinished:isFinished,
+  window.ZSC_CLOCK={read:read,state:state,text:text,counted:counted,liveText:liveText,clockFrom:clockFrom,setLive:setLive,lockFinished:lockFinished,isFinished:isFinished,
     fetchLive:fetchLive,
     entry:function(id){return M[String(id==null?'':id)]||null},
     all:function(){return M},

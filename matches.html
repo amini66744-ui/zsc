@@ -513,12 +513,15 @@ function cardCounted(id){
    the whole clock counted from kickoff when the source has not printed a minute yet */
 function cardClock(id,st){
   var c=cardCounted(id);
-  var m=st&&st.clock?String(st.clock):'';
-  if(m&&/^HT$/i.test(m))return m;
   if(c&&c.phase==='pre')return '';                 /* nothing counts before the whistle */
-  if(!m)return c?(c.phase==='ht'?'استراحة':(c.phase==='live'?c.text:'')):'';
-  if(st.secs==null)return m;
-  return m+':'+(st.secs<10?'0':'')+st.secs;
+  var r=null;
+  try{if(window.ZSC_CLOCK&&ZSC_CLOCK.read)r=ZSC_CLOCK.read(id)}catch(e){}
+  if(r&&r.live&&window.ZSC_CLOCK&&ZSC_CLOCK.liveText){
+    var t=ZSC_CLOCK.liveText(r);
+    if(t)return t;
+  }
+  if(st&&st.clock&&/^HT$/i.test(String(st.clock)))return 'استراحة';
+  return c?(c.phase==='ht'?'استراحة':(c.phase==='live'?c.text:'')):'';
 }
 /* a card is live only when the source says so AND the kickoff instant has passed: the source
    lists a fixture as in play before it starts, with no minute on it */
