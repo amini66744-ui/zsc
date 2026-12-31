@@ -37,6 +37,20 @@ window.ZSC_LS = (function () {
     return rows;
   }
 
+  /* the Arabic feed still prints two clubs in Latin, so every club name the page shows goes
+     through one rule: a known Latin name becomes its Arabic name, and a Latin word hanging off
+     an Arabic name is dropped. A name that is Latin and unknown is left alone. */
+  var LATN = {'Sabah Masazir': 'صباح', 'Sabah FK': 'صباح', 'Sabah': 'صباح'};
+  function arName(n) {
+    var s = String(n == null ? '' : n).trim();
+    if (LATN[s]) return LATN[s];
+    var parts = s.split(/\s+/), keep = [], i;
+    for (i = 0; i < parts.length; i++) {
+      if (parts[i] && !/[A-Za-z]/.test(parts[i])) keep.push(parts[i]);
+    }
+    return keep.length ? keep.join(' ') : s;
+  }
+
   function num(v) { var n = parseFloat(v); return isNaN(n) ? 0 : n; }
 
   function table(txt) {
@@ -54,7 +68,7 @@ window.ZSC_LS = (function () {
           for (var k = 0; k < team.length; k++) {
             var r = team[k];
             rows.push({
-              rank: r.rnk, tid: String(r.Tid || ''), name: r.Tnm || r.NmEn || '',
+              rank: r.rnk, tid: String(r.Tid || ''), name: arName(r.Tnm || r.NmEn || ''),
               played: r.pld, won: r.win, drawn: r.drw, lost: r.lst,
               gf: r.gf, ga: r.ga, gd: r.gd, points: r.pts,
               img: r.Img ? (CREST + r.Img) : ''
@@ -76,7 +90,7 @@ window.ZSC_LS = (function () {
       var g = st[i], list = (g.players || []).slice(0, 15).map(function (p) {
         return {
           rank: p.rank, name: p.name, id: p.id ? ('ls-' + p.id) : '', slug: p.slug || '',
-          team: p.teamName || '', img: p.teamBadgeSlug ? (CREST + p.teamBadgeSlug) : '',
+          team: arName(p.teamName || ''), img: p.teamBadgeSlug ? (CREST + p.teamBadgeSlug) : '',
           stats: p.stats || {}
         };
       });

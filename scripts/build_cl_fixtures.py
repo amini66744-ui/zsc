@@ -16,6 +16,11 @@ import re
 import sys
 import urllib.request
 
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+
+from ar_names import ar_name, round_label  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data')
 CAIRO = datetime.timezone(datetime.timedelta(hours=2))
@@ -42,17 +47,17 @@ def fix_rounds(rows):
     for m in rows:
         byday.setdefault(str(m.get('date') or ''), set())
         r = str(m.get('round') or '')
-        if r.isdigit():
-            byday[str(m.get('date') or '')].add(r)
+        if re.match(r'^(?:الجولة\s*)?\d+$', r):
+            byday[str(m.get('date') or '')].add(round_label(r))
     fixed = 0
     for m in rows:
         r = str(m.get('round') or '')
-        if r.isdigit():
+        if re.match(r'^(?:الجولة\s*)?\d+$', r):
             continue
         day = str(m.get('date') or '')
         nums = byday.get(day) or set()
         if len(nums) == 1:
-            m['round'] = next(iter(nums))
+            m['round'] = round_label(next(iter(nums)))
             fixed += 1
     return fixed
 
@@ -98,11 +103,11 @@ def main():
                     'id': str(e.get('Eid')),
                     'date': cairo.strftime('%Y-%m-%d'),
                     'time': cairo.strftime('%H:%M'),
-                    'home': t1.get('Nm'),
-                    'away': t2.get('Nm'),
+                    'home': ar_name(t1.get('Nm')),
+                    'away': ar_name(t2.get('Nm')),
                     'hi': (CREST + t1['Img']) if t1.get('Img') else '',
                     'ai': (CREST + t2['Img']) if t2.get('Img') else '',
-                    'round': str(e.get('ErnInf') or ''),
+                    'round': round_label(e.get('ErnInf') or ''),
                     'eps': eps,
                     'score': score,
                 })
