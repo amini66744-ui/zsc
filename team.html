@@ -264,7 +264,7 @@ function boot(){
     }
     if(!f&&T){var k=nk(T),name='';for(var n in idx){if(nk(n)===k){name=n;break}}if(name)f=idx[name].f}
     if(!f){render();return}
-    fetch('data/teams/'+f).then(function(r){return r.json()}).then(function(d){D=d;head();render()})
+    fetch('data/teams/'+f+'?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).then(function(d){D=d;head();render()})
       .catch(function(){render()});
   };
   s.onerror=function(){render()};
