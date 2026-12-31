@@ -199,7 +199,7 @@ function lsHTML(key){
        local crop first, then the source's own picture, then the neutral mark */
     var lst=en.scorers.map(function(g){
       return {player:g.name, club:g.team, goals:((g.stats||{}).g!==undefined?(g.stats||{}).g:''),
-              id:g.id, img:''};
+              id:g.id, img:(g.img||'')};
     });
     h+='<div class="sect"><div class="sh">هدافي '+title+'</div>'+scHTML(lst)+'</div>';
   }
