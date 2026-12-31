@@ -1,0 +1,2232 @@
+{
+"info": {
+"home_team": 10229,
+"away_team": 9885,
+"home_coach": {
+"id": 1233419,
+"title": "ليروي إختيلد",
+"image": "https://imgs.ysscores.com/coach/48/17689182461319.png",
+"link": "https://www.ysscores.com/ar/coach/1233419/Lee-Roy-Echteld"
+},
+"away_coach": {
+"id": 78584,
+"title": "لوتشيانو سباليتي",
+"image": "https://imgs.ysscores.com/coach/48/17797312704736.png",
+"link": "https://www.ysscores.com/ar/coach/78584/Luciano-Spalletti"
+},
+"home_r_coach": 6.6,
+"away_r_coach": 6.9,
+"home_formation": "4-3-3",
+"away_formation": "4-2-3-1",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"10229": {
+"G": {
+"1": {
+"team_id": 10229,
+"player": {
+"row_id": 824747,
+"title": "دي بوسر",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17865004757996.png",
+"age": 27,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/824747/Jari-De-Busser",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"4": {
+"team_id": 10229,
+"player": {
+"row_id": 1114874,
+"title": "كاسيوس",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/5851691424496.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1114874/Denso-Kasius",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10229,
+"player": {
+"row_id": 1307387,
+"title": "خوس",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17865002992835.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1307387/Wouter-Goes",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10229,
+"player": {
+"row_id": 1329774,
+"title": "شوتين",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17865003374511.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1329774/Lewis-Schouten",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10229,
+"player": {
+"row_id": 873560,
+"title": "دي ويت",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/17865002322612.png",
+"age": 28,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/873560/Mees-de-Wit",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"3": {
+"team_id": 10229,
+"player": {
+"row_id": 1389199,
+"title": "كواكمان",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/3321692716583.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1389199/Dave-Kwakman",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10229,
+"player": {
+"row_id": 1332217,
+"title": "بيسكوف",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/3541722968665.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1332217/Valdemar-Byskov",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10229,
+"player": {
+"row_id": 915415,
+"title": "كوبماينرز",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17865001559219.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/915415/Peer-Koopmeiners",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"3": {
+"team_id": 10229,
+"player": {
+"row_id": 800624,
+"title": "ستينجز",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17865003519654.png",
+"age": 28,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/800624/Calvin-Stengs",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10229,
+"player": {
+"row_id": 1321125,
+"title": "ميردينك",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17865003254083.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1321125/Mexx-Meerdink",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10229,
+"player": {
+"row_id": 1352213,
+"title": "دال",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17865005084793.png",
+"age": 22,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1352213/Ro-Zangelo-Daal",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"9885": {
+"G": {
+"1": {
+"team_id": 9885,
+"player": {
+"row_id": 538501,
+"title": "فيكاريو",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/851690213293.png",
+"age": 30,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/538501/Guglielmo-Vicario",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"4": {
+"team_id": 9885,
+"player": {
+"row_id": 1131217,
+"title": "كالولو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/7471690283178.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1131217/Pierre-Kalulu",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9885,
+"player": {
+"row_id": 1189288,
+"title": "غاتي",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/9401690283273.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1189288/Federico-Gatti",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.3",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9885,
+"player": {
+"row_id": 860913,
+"title": "لوكومي",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/17888676121482.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/860913/Jhon-Lucumí",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 9885,
+"player": {
+"row_id": 819215,
+"title": "كيلي",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/981690117444.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/819215/Lloyd-Kelly",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"2": {
+"team_id": 9885,
+"player": {
+"row_id": 866516,
+"title": "كووبميينيرز",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17888675407581.png",
+"age": 28,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/866516/Teun-Koopmeiners",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "8.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 9885,
+"player": {
+"row_id": 1107280,
+"title": "سار",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17888674788934.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1107280/Pape-Matar-Sarr",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"3": {
+"team_id": 9885,
+"player": {
+"row_id": 1078846,
+"title": "كامبياسو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17888676727801.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1078846/Andrea-Cambiaso",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9885,
+"player": {
+"row_id": 1106563,
+"title": "فولتماده",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17888676959048.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1106563/Nick-Woltemade",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 9885,
+"player": {
+"row_id": 1684401,
+"title": "ألايبغوفيتش",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17888677564460.png",
+"age": 19,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1684401/Kerim-Alajbegovic",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 9885,
+"player": {
+"row_id": 823825,
+"title": "مواني",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888677063690.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/823825/Randal-Kolo-Muani",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "8.3",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"10229": {
+"sub": [
+{
+"team_id": 10229,
+"player": {
+"row_id": 1321124,
+"title": "أودورو",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17865003117837.png",
+"age": 22,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1321124/Rome-Jayden-Owusu-Oduro",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10229,
+"player": {
+"row_id": 212521,
+"title": "فيرهوست",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17865002183466.png",
+"age": 33,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/212521/Hobie-Verhulst",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10229,
+"player": {
+"row_id": 1432212,
+"title": "شافيز",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17865004602069.png",
+"age": 22,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1432212/Mateo-Chávez",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10229,
+"player": {
+"row_id": 1513227,
+"title": "إيشيهارا",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17865005978867.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1513227/Rion-Ichihara",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10229,
+"player": {
+"row_id": 1466557,
+"title": "ديكسترا",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17865005465044.png",
+"age": 20,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1466557/Elijah-Dijkstra",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 63,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1114874,
+"title": "كاسيوس",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/5851691424496.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1114874/Denso-Kasius",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+}
+},
+{
+"team_id": 10229,
+"player": {
+"row_id": 1134723,
+"title": "ماكوما",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17865001328935.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1134723/Seiya-Maikuma",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10229,
+"player": {
+"row_id": 465628,
+"title": "هويدت",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/2691695352076.png",
+"age": 32,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/465628/Wesley-Hoedt",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 23,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1329774,
+"title": "شوتين",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17865003374511.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1329774/Lewis-Schouten",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+}
+},
+{
+"team_id": 10229,
+"player": {
+"row_id": 1574200,
+"title": "بوزيان",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17865005745667.png",
+"age": 20,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1574200/Wassim-Bouziane",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10229,
+"player": {
+"row_id": 209384,
+"title": "كلاسي",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17865002713471.png",
+"age": 35,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/209384/Jordy-Clasie",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 63,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1307387,
+"title": "خوس",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17865002992835.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1307387/Wouter-Goes",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+}
+},
+{
+"team_id": 10229,
+"player": {
+"row_id": 1656600,
+"title": "أوفقير",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17865004379015.png",
+"age": 20,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1656600/Ayoub-Oufkir",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 73,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 800624,
+"title": "ستينجز",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17865003519654.png",
+"age": 28,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/800624/Calvin-Stengs",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+}
+},
+{
+"team_id": 10229,
+"player": {
+"row_id": 1417581,
+"title": "سميت",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/1971716121660.png",
+"age": 20,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1417581/Kees-Smit",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 63,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1332217,
+"title": "بيسكوف",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/3541722968665.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1332217/Valdemar-Byskov",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+}
+},
+{
+"team_id": 10229,
+"player": {
+"row_id": 1835054,
+"title": "كوفاتش",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17741924237777.png",
+"age": 19,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1835054/Bendegúz-Kovács",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"9885": {
+"sub": [
+{
+"team_id": 9885,
+"player": {
+"row_id": 196074,
+"title": "بنسوليو",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/7011690283267.png",
+"age": 36,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/196074/Carlo-Pinsoglio",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 176186,
+"title": "نيتو",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/7151690225135.png",
+"age": 37,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/176186/Neto",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 1083562,
+"title": "كابال",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17888676239859.png",
+"age": 25,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1083562/Juan-Cabal",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 60,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1078846,
+"title": "كامبياسو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17888676727801.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1078846/Andrea-Cambiaso",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+}
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 857269,
+"title": "بريمر",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888676629266.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/857269/Bremer",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 79,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1189288,
+"title": "غاتي",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/9401690283273.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1189288/Federico-Gatti",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+}
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 1842306,
+"title": "إليموغالي",
+"player_number": 48,
+"image": "https://imgs.ysscores.com/player/64/17896693923447.png",
+"age": 17,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1842306/Destiny-Elimoghale",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 1836204,
+"title": "ميرولا",
+"player_number": 51,
+"image": "https://imgs.ysscores.com/player/64/17939091003332.png",
+"age": 19,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1836204/Antonio-Stefano-Merola",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 1667019,
+"title": "أوسو",
+"player_number": 41,
+"image": "https://imgs.ysscores.com/player/64/17888677659285.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1667019/Augusto-Owusu",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 1697407,
+"title": "باجنوكو",
+"player_number": 43,
+"image": "https://imgs.ysscores.com/player/64/9631733080055.png",
+"age": 20,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/1697407/Filippo-Pagnucco",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 787350,
+"title": "دوجلاس",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17888675036817.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/787350/Douglas-Luiz",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 85,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 823825,
+"title": "مواني",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888677063690.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/823825/Randal-Kolo-Muani",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+}
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 1669628,
+"title": "إخيتور",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17888677427766.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1669628/Jeff-Ekhator",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 78,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1106563,
+"title": "فولتماده",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17888676959048.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1106563/Nick-Woltemade",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+}
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 643229,
+"title": "بوغا",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17888675739980.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/643229/Jérémie-Boga",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 60,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1684401,
+"title": "ألايبغوفيتش",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17888677564460.png",
+"age": 19,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1684401/Kerim-Alajbegovic",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"10229": [
+{
+"team_id": 10229,
+"player": {
+"row_id": 150236,
+"title": "جيرون زوت",
+"player_number": 41,
+"image": "https://imgs.ysscores.com/player/64/2351723105738.png",
+"age": 35,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/150236/Jeroen-Zoet",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "19/11/2026"
+}
+]
+},
+{
+"team_id": 10229,
+"player": {
+"row_id": 1206846,
+"title": "ستيج ريسينك",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17865071761524.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1206846/Stije-Resink",
+"team": {
+"row_id": 10229,
+"title": "ألكمار",
+"short_title": "ألكمار",
+"full_title": "ألكمار",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"link": "https://www.ysscores.com/ar/team/10229/AZ-Alkmaar"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الركبة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "15/01/2027"
+}
+]
+}
+],
+"9885": [
+{
+"team_id": 9885,
+"player": {
+"row_id": 862616,
+"title": "إيدون زيجروفا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/8731690611395.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/862616/Edon-Zhegrova",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": 4,
+"type_name": "موقوف",
+"injury": []
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 848266,
+"title": "وستون مكيني",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/9601690283271.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/848266/Weston-McKennie",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إجهاد عضلى"
+},
+{
+"label": "العودة المتوقعة",
+"value": "06/11/2026"
+}
+]
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 841672,
+"title": "نيكولاس غونزاليس",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/6441690283151.png",
+"age": 28,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/841672/Nico-González",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة ربلة الساق"
+},
+{
+"label": "العودة المتوقعة",
+"value": "13/11/2026"
+}
+]
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 867225,
+"title": "محمد زكي سيلك",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/4041690283216.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/867225/Zeki-Çelik",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 1185336,
+"title": "فرانشيسكو كونسيساو",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17810428066615.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1185336/Francisco-Conceição",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "خلع الكتف"
+},
+{
+"label": "العودة المتوقعة",
+"value": "شهر"
+}
+]
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 277460,
+"title": "اركاديوز ميليك",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/7491690283267.png",
+"age": 32,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/277460/Arkadiusz-Milik",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 980793,
+"title": "كيفرين تورام",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/1431690608647.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/980793/Khéphren-Thuram",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "جراحة الركبة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "03/01/2027"
+}
+]
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 624166,
+"title": "مانويل لوكاتيلي",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/8081690283269.png",
+"age": 28,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/624166/Manuel-Locatelli",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الغضروف الهلالي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "06/02/2027"
+}
+]
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 1412132,
+"title": "كنان يلديز",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/9831726570967.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1412132/Kenan-Yıldız",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كسر في القدم"
+},
+{
+"label": "العودة المتوقعة",
+"value": "01/12/2026"
+}
+]
+},
+{
+"team_id": 9885,
+"player": {
+"row_id": 760722,
+"title": "كاميل غرابارا",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17888677277130.png",
+"age": 27,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/760722/Kamil-Grabara",
+"team": {
+"row_id": 9885,
+"title": "يوفنتوس",
+"short_title": "يوفنتوس",
+"full_title": "يوفنتوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"link": "https://www.ysscores.com/ar/team/9885/Juventus-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "20/04/2027"
+}
+]
+}
+]
+}
+}

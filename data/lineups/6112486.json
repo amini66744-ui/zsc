@@ -1,0 +1,1987 @@
+{
+"info": {
+"home_team": 10116,
+"away_team": 8524,
+"home_coach": {
+"id": 277040,
+"title": "فينكو مارينوفيتش",
+"image": "https://imgs.ysscores.com/coach/48/17834223738930.png",
+"link": "https://www.ysscores.com/ar/coach/277040/Vinko-Marinovic"
+},
+"away_coach": {
+"id": 557567,
+"title": "ماوريسيو ساري",
+"image": "https://imgs.ysscores.com/coach/48/721694328365.png",
+"link": "https://www.ysscores.com/ar/coach/557567/Maurizio-Sarri"
+},
+"home_r_coach": 6.4,
+"away_r_coach": 7,
+"home_formation": "4-2-3-1",
+"away_formation": "4-2-3-1",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"10116": {
+"G": {
+"1": {
+"team_id": 10116,
+"player": {
+"row_id": 1726288,
+"title": "يوركاس",
+"player_number": 72,
+"image": "https://imgs.ysscores.com/player/64/17811017504848.png",
+"age": 19,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1726288/Mladen-Jurkas",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"4": {
+"team_id": 10116,
+"player": {
+"row_id": 909824,
+"title": "تشيبيتيتش",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17921484163747.png",
+"age": 31,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/909824/Branimir-Cipetic",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10116,
+"player": {
+"row_id": 662534,
+"title": "مايرز",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/4281720436337.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/662534/Bart-Meijers",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10116,
+"player": {
+"row_id": 665192,
+"title": "كارولينا",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/1501720436446.png",
+"age": 28,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/665192/Jurich-Carolina",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10116,
+"player": {
+"row_id": 653453,
+"title": "هيريرا",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/7401720436311.png",
+"age": 31,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/653453/Sebastián-Herrera",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "5.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": 1,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"2": {
+"team_id": 10116,
+"player": {
+"row_id": 387727,
+"title": "يوجيك",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/5621721487282.png",
+"age": 34,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/387727/Milos-Jojic",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10116,
+"player": {
+"row_id": 1192056,
+"title": "سيجاريك",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/1011721232853.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1192056/Omar-Sijaric",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10116,
+"player": {
+"row_id": 1381438,
+"title": "فوكوفيتش",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/361720436801.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1381438/David-Vukovic",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 10116,
+"player": {
+"row_id": 1904713,
+"title": "ديكيت",
+"player_number": 89,
+"image": "https://imgs.ysscores.com/player/64/17834334653409.png",
+"age": 17,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1904713/Matej-Deket",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10116,
+"player": {
+"row_id": 553775,
+"title": "هيروس",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/8361721604369.png",
+"age": 30,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/553775/Amer-Hiros",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 10116,
+"player": {
+"row_id": 1108600,
+"title": "جوريسيتش",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/5621720433320.png",
+"age": 30,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1108600/Luka-Juricic",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"8524": {
+"G": {
+"1": {
+"team_id": 8524,
+"player": {
+"row_id": 212630,
+"title": "سبورتيلو",
+"player_number": 57,
+"image": "https://imgs.ysscores.com/player/64/6001690283171.png",
+"age": 34,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/212630/Marco-Sportiello",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"4": {
+"team_id": 8524,
+"player": {
+"row_id": 244811,
+"title": "زاباكوستا",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17888584255724.png",
+"age": 34,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/244811/Davide-Zappacosta",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8524,
+"player": {
+"row_id": 1202358,
+"title": "سكالفيني",
+"player_number": 42,
+"image": "https://imgs.ysscores.com/player/64/17888585564194.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1202358/Giorgio-Scalvini",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8524,
+"player": {
+"row_id": 304345,
+"title": "كولاسيناك",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17888584937567.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/304345/Sead-Kolasinac",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "8.2",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8524,
+"player": {
+"row_id": 1191093,
+"title": "بيرناسكوني",
+"player_number": 47,
+"image": "https://imgs.ysscores.com/player/64/17888585821351.png",
+"age": 23,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/1191093/Lorenzo-Bernasconi",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8524,
+"player": {
+"row_id": 446266,
+"title": "باساليتش",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17888584675560.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/446266/Mario-Pašalić",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8524,
+"player": {
+"row_id": 957203,
+"title": "إيدرسون",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17888584815173.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/957203/Éderson",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 8524,
+"player": {
+"row_id": 1053714,
+"title": "زاليفسكي",
+"player_number": 59,
+"image": "https://imgs.ysscores.com/player/64/17888586288867.png",
+"age": 24,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/1053714/Nicola-Zalewski",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8524,
+"player": {
+"row_id": 951743,
+"title": "راسبادوري",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17888586665609.png",
+"age": 26,
+"position": "مهاجم ثاني",
+"link": "https://www.ysscores.com/ar/player/951743/Giacomo-Raspadori",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8524,
+"player": {
+"row_id": 1113694,
+"title": "رووي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/1491695232216.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1113694/Jonathan-Rowe",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8524,
+"player": {
+"row_id": 721089,
+"title": "سكاماكا",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888584076587.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/721089/Gianluca-Scamacca",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"10116": {
+"sub": [
+{
+"team_id": 10116,
+"player": {
+"row_id": 464622,
+"title": "سيسكوفسكي",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/9721697239771.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/464622/Damjan-Siskovski",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10116,
+"player": {
+"row_id": 1269941,
+"title": "سيتكوفيتش",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/9491720436727.png",
+"age": 24,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1269941/Nikola-Cetkovic",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10116,
+"player": {
+"row_id": 1319194,
+"title": "باسكوال",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17834279807292.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1319194/Abel-Pascual",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "5.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": 1,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 67,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 909824,
+"title": "تشيبيتيتش",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17921484163747.png",
+"age": 31,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/909824/Branimir-Cipetic",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+}
+},
+{
+"team_id": 10116,
+"player": {
+"row_id": 466820,
+"title": "سانيكانين",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17834281095503.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/466820/Sinisa-Sanicanin",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 76,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1904713,
+"title": "ديكيت",
+"player_number": 89,
+"image": "https://imgs.ysscores.com/player/64/17834334653409.png",
+"age": 17,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1904713/Matej-Deket",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+}
+},
+{
+"team_id": 10116,
+"player": {
+"row_id": 1284481,
+"title": "روجان",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/321696533689.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1284481/Viktor-Rogan",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 57,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1192056,
+"title": "سيجاريك",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/1011721232853.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1192056/Omar-Sijaric",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+}
+},
+{
+"team_id": 10116,
+"player": {
+"row_id": 1596339,
+"title": "ريدجان",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17834335323718.png",
+"age": 21,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1596339/Erik-Ridjan",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10116,
+"player": {
+"row_id": 188857,
+"title": "غراهوفاك",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/2641690927720.png",
+"age": 34,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/188857/Srdjan-Grahovac",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10116,
+"player": {
+"row_id": 1606159,
+"title": "كوكافيكا",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17864478596248.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1606159/Ivan-Kukavica",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10116,
+"player": {
+"row_id": 182637,
+"title": "فرانيش",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/4951720436187.png",
+"age": 40,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/182637/Stojan-Vranjes",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10116,
+"player": {
+"row_id": 1659672,
+"title": "ملك",
+"player_number": 47,
+"image": "https://imgs.ysscores.com/player/64/17939009941996.png",
+"age": 20,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/1659672/Amar-Milak",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10116,
+"player": {
+"row_id": 752559,
+"title": "أوجرينيك",
+"player_number": 98,
+"image": "https://imgs.ysscores.com/player/64/9651719408351.png",
+"age": 28,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/752559/Sandi-Ogrinec",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 57,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 387727,
+"title": "يوجيك",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/5621721487282.png",
+"age": 34,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/387727/Milos-Jojic",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+}
+},
+{
+"team_id": 10116,
+"player": {
+"row_id": 510553,
+"title": "روميرا",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/17834279426861.png",
+"age": 31,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/510553/Dani-Romera",
+"team": {
+"row_id": 10116,
+"title": "بوراك",
+"short_title": "بوراك",
+"full_title": "بوراك بانيا لوكا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4851751838527.png",
+"link": "https://www.ysscores.com/ar/team/10116/FK-Borac-Banja-Luka"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"8524": {
+"sub": [
+{
+"team_id": 8524,
+"player": {
+"row_id": 1837500,
+"title": "سونزوجني",
+"player_number": 51,
+"image": "https://imgs.ysscores.com/player/64/17867370834479.png",
+"age": 17,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1837500/Mattia-Sonzogni",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 1692852,
+"title": "باردل",
+"player_number": 60,
+"image": "https://imgs.ysscores.com/player/64/17888589114345.png",
+"age": 21,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1692852/Piotr-Pardel",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 1692456,
+"title": "أوبريك",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/17888588175370.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1692456/Relja-Obrić",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 1190029,
+"title": "كريستنسن",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17888587206426.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1190029/Thomas-Kristensen",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 1050178,
+"title": "ساماردزيتش",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17888586144754.png",
+"age": 24,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1050178/Lazar-Samardžić",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 902651,
+"title": "بيلانوفا",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17888586397214.png",
+"age": 26,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/902651/Raoul-Bellanova",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1191093,
+"title": "بيرناسكوني",
+"player_number": 47,
+"image": "https://imgs.ysscores.com/player/64/17888585821351.png",
+"age": 23,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/1191093/Lorenzo-Bernasconi",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+}
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 1012842,
+"title": "جايتانو",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/17888586798706.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1012842/Gianluca-Gaetano",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 579747,
+"title": "كيسي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/4041690196896.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/579747/Franck-Kessié",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 957203,
+"title": "إيدرسون",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17888584815173.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/957203/Éderson",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+}
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 741049,
+"title": "إلماس",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/17888586519794.png",
+"age": 27,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/741049/Eljif-Elmas",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 78,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 446266,
+"title": "باساليتش",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17888584675560.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/446266/Mario-Pašalić",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+}
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 1130691,
+"title": "سليمانا",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17888587853820.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1130691/Kamaldeen-Sulemana",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 1095432,
+"title": "دي كيتيلير",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17888585985611.png",
+"age": 25,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1095432/Charles-De-Ketelaere",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 58,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 951743,
+"title": "راسبادوري",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17888586665609.png",
+"age": 26,
+"position": "مهاجم ثاني",
+"link": "https://www.ysscores.com/ar/player/951743/Giacomo-Raspadori",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+}
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 833638,
+"title": "كرستوفيتش",
+"player_number": 90,
+"image": "https://imgs.ysscores.com/player/64/7931692628856.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/833638/Nikola-Krstović",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 58,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 721089,
+"title": "سكاماكا",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888584076587.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/721089/Gianluca-Scamacca",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"8524": [
+{
+"team_id": 8524,
+"player": {
+"row_id": 939780,
+"title": "إيزاك هين",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17888586909443.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/939780/Isak-Hien",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 1014496,
+"title": "أوديلون كوسونو",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888587354800.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1014496/Odilon-Kossounou",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 2189043,
+"title": "توماس بومبي",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17888589226729.png",
+"age": 20,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/2189043/Thomas-Pompei",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كسر الإصبع"
+},
+{
+"label": "العودة المتوقعة",
+"value": "3 أشهر"
+}
+]
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 1013021,
+"title": "ماركو كارنيسيكي",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17888585198817.png",
+"age": 26,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1013021/Marco-Carnesecchi",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الغضروف الهلالي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "22/01/2027"
+}
+]
+}
+]
+}
+}

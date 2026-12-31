@@ -26,6 +26,8 @@ CREST = 'https://storage.lsmedia1.com/images/team/high/'
 COMPS = {
     'epl': {'cid': '65', 'path': 'anjltra/premier-league', 'name': 'الدوري الإنجليزي الممتاز'},
     'cl': {'cid': '60', 'path': 'awrwba/champions-league', 'name': 'دوري أبطال أوروبا'},
+    'seriea': {'cid': '77', 'path': 'aytalya/serie-a', 'name': 'الدوري الإيطالي'},
+    'laliga': {'cid': '75', 'path': 'asbanya/laliga', 'name': 'الدوري الإسباني'},
 }
 
 

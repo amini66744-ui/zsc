@@ -1,1 +1,164 @@
-{"name":"ليفربول U21","crest":"","upcoming":[],"finished":[],"squad":[{"id":"1692224","name":"رايت","num":"79","pos":"قلب الهجوم","img":"https://imgs.ysscores.com/player/64/17771230732860.png","nat":"","value":""}],"country":"","stats":{"p":0,"w":0,"d":0,"l":0,"gf":0,"ga":0,"pts":0},"table":null,"news":[{"t":"Will Wright - Liverpool U21 - Forward، الملف الشخصي والإحصائيات | بريميرليج - Premier League","u":"https://news.google.com/rss/articles/CBMid0FVX3lxTE1fUzRwOWRCekFEOXl6Q1I3bWJaNWhFQ2tLWFRRNm5SX2pJX3VkdGlwWFF5V28xbVBVVkpCZkNjaGNuX1Y2RGM1OTNJcUF1cm5TMWZMZ3Fna0VlQjJISTNDX0lxN1NIajZ2MWlONW9aX3l4cE8yX1Jv?oc=5","d":"13 يوليو 2026"},{"t":"Giovanni Leoni يعود للملاعب مع Liverpool بعد غياب 14 شهرًا بسبب إصابة ACL - 懂球帝","u":"https://news.google.com/rss/articles/CBMiT0FVX3lxTE43UEtudmdLZnEzRk1yM2FQRlF0U24zSWxFS3NycmJHSUhHaXRMWktuYlJiWnNrWHRjZUxIajA0Y0Z3bkI1bTVoQ1JlVlBsalk?oc=5","d":"3 ديسمبر 2026"},{"t":"Harvey Davies - Liverpool U21 - Goalkeeper، الملف الشخصي والإحصائيات | بريميرليج - Premier League","u":"https://news.google.com/rss/articles/CBMiekFVX3lxTE5zY0JHYWZ4V3NmM016MjBRRWZiYlpjQUZyWkJLN0N6ajRndFJYMGJIbElHYnlmaGM0SjJPZ3ZBdVdNWTNYWEdPQjdIaGtpSUd6LVdJZUVIUDNQNXQyUE01YlA0eWh4cTVEYTZHTGNSYUtVNGZHTzVoRDhR?oc=5","d":"27 يوليو 2026"},{"t":"Rio Ngumoha - Liverpool U21 - Forward، الملف الشخصي والإحصائيات | بريميرليج - Premier League","u":"https://news.google.com/rss/articles/CBMid0FVX3lxTE82eDh0UkIzaEphZ0FWR292clV0OF9jOWVsZ2k2TVQzeGRlRHp0MlhSdW5CR2hwSUpwY2h6OWNjUzRSZmY2b1hyckpwZDBIUmo5ejd1MmtqS250UUFIMlJ5UVI0ZU1EMHF6cnRsUk9WVjRkRGN0UGRr?oc=5","d":"13 يوليو 2026"},{"t":"Trey Nyoni - Liverpool U21 - Midfielder، الملف الشخصي والإحصائيات | بريميرليج - Premier League","u":"https://news.google.com/rss/articles/CBMidkFVX3lxTE9xSEZtalJ0aGxvX3luLUdxYWJiLVRhVFM2UWRWRElOSTI2dk1tTi1kbzhPQU81bGdScjM0SHpwcm9LWTFfX096cV9XOVlfS3B4akxXbzRnYVVFMGtQbWxvMnNEMmFlS09OUkZycjFFbGR6SFMxMVE?oc=5","d":"14 يوليو 2026"},{"t":"Luke Chambers - Liverpool U21 - Defender، الملف الشخصي والإحصائيات | بريميرليج - Premier League","u":"https://news.google.com/rss/articles/CBMiekFVX3lxTE1DbE1pODZlV3d1QXdlUC1aNVB3NDlnMi0xT1BEZW0xY19GMGk1cGdQaE5QTS1jSzhBQU8zcmxzbDlLeFREaEY2b1k1QWI3YTloLU13aTBGc1dtbmVjNExYU3c0WTBBY0lhc0dpWjZqWVlkQWpaTm9SS2d3?oc=5","d":"2 أغسطس 2026"}]}
+{
+"name": "ليفربول U21",
+"crest": "",
+"upcoming": [
+{
+"id": "1882749",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "الجولة 7",
+"date": "2027-01-19",
+"time": "22:00",
+"home": "إنتر ميلان",
+"away": "ليفربول",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/8636.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/teambadge/liverpool-2024.png"
+},
+{
+"id": "1882751",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "الجولة 8",
+"date": "2027-01-27",
+"time": "22:00",
+"home": "ليفربول",
+"away": "راسينج كلوب دي لنس",
+"hi": "https://storage.lsmedia1.com/images/team/high/teambadge/liverpool-2024.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/8588.png"
+}
+],
+"finished": [
+{
+"id": "1882745",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "الجولة 6",
+"date": "2026-12-09",
+"time": "22:00",
+"home": "ليفربول",
+"away": "اف سي بورتو",
+"hi": "https://storage.lsmedia1.com/images/team/high/teambadge/liverpool-2024.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/9773.png",
+"score": ""
+},
+{
+"id": "1882795",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "الجولة 5",
+"date": "2026-11-25",
+"time": "22:00",
+"home": "برووج",
+"away": "ليفربول",
+"hi": "https://storage.lsmedia1.com/images/team/high/teambadge/club-brugge.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/teambadge/liverpool-2024.png",
+"score": ""
+},
+{
+"id": "1882832",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "الجولة 4",
+"date": "2026-11-04",
+"time": "19:45",
+"home": "فينيرباخه",
+"away": "ليفربول",
+"hi": "https://storage.lsmedia1.com/images/team/high/teambadge/fenerbahce-120-years.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/teambadge/liverpool-2024.png",
+"score": ""
+},
+{
+"id": "1882746",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "الجولة 3",
+"date": "2026-10-20",
+"time": "21:00",
+"home": "ليفربول",
+"away": "فياريال",
+"hi": "https://storage.lsmedia1.com/images/team/high/teambadge/liverpool-2024.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/enet/10205.png",
+"score": ""
+},
+{
+"id": "1882862",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "الجولة 2",
+"date": "2026-10-14",
+"time": "18:45",
+"home": "طلقة",
+"away": "ليفربول",
+"hi": "https://storage.lsmedia1.com/images/team/high/enet/9977.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/teambadge/liverpool-2024.png",
+"score": ""
+},
+{
+"id": "1882748",
+"comp": "cl",
+"compName": "دوري أبطال أوروبا",
+"round": "الجولة 1",
+"date": "2026-09-09",
+"time": "21:00",
+"home": "ليفربول",
+"away": "اتلتيكو مدريد",
+"hi": "https://storage.lsmedia1.com/images/team/high/teambadge/liverpool-2024.png",
+"ai": "https://storage.lsmedia1.com/images/team/high/teambadge/atletico-madrid-2024.png",
+"score": ""
+}
+],
+"squad": [
+{
+"id": "1692224",
+"name": "رايت",
+"num": "79",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/64/17771230732860.png",
+"nat": "",
+"value": ""
+}
+],
+"country": "",
+"stats": {
+"p": 0,
+"w": 0,
+"d": 0,
+"l": 0,
+"gf": 0,
+"ga": 0,
+"pts": 0
+},
+"table": null,
+"news": [
+{
+"t": "Will Wright - Liverpool U21 - Forward، الملف الشخصي والإحصائيات | بريميرليج - Premier League",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fUzRwOWRCekFEOXl6Q1I3bWJaNWhFQ2tLWFRRNm5SX2pJX3VkdGlwWFF5V28xbVBVVkpCZkNjaGNuX1Y2RGM1OTNJcUF1cm5TMWZMZ3Fna0VlQjJISTNDX0lxN1NIajZ2MWlONW9aX3l4cE8yX1Jv?oc=5",
+"d": "13 يوليو 2026"
+},
+{
+"t": "Giovanni Leoni يعود للملاعب مع Liverpool بعد غياب 14 شهرًا بسبب إصابة ACL - 懂球帝",
+"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43UEtudmdLZnEzRk1yM2FQRlF0U24zSWxFS3NycmJHSUhHaXRMWktuYlJiWnNrWHRjZUxIajA0Y0Z3bkI1bTVoQ1JlVlBsalk?oc=5",
+"d": "3 ديسمبر 2026"
+},
+{
+"t": "Harvey Davies - Liverpool U21 - Goalkeeper، الملف الشخصي والإحصائيات | بريميرليج - Premier League",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zY0JHYWZ4V3NmM016MjBRRWZiYlpjQUZyWkJLN0N6ajRndFJYMGJIbElHYnlmaGM0SjJPZ3ZBdVdNWTNYWEdPQjdIaGtpSUd6LVdJZUVIUDNQNXQyUE01YlA0eWh4cTVEYTZHTGNSYUtVNGZHTzVoRDhR?oc=5",
+"d": "27 يوليو 2026"
+},
+{
+"t": "Rio Ngumoha - Liverpool U21 - Forward، الملف الشخصي والإحصائيات | بريميرليج - Premier League",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82eDh0UkIzaEphZ0FWR292clV0OF9jOWVsZ2k2TVQzeGRlRHp0MlhSdW5CR2hwSUpwY2h6OWNjUzRSZmY2b1hyckpwZDBIUmo5ejd1MmtqS250UUFIMlJ5UVI0ZU1EMHF6cnRsUk9WVjRkRGN0UGRr?oc=5",
+"d": "13 يوليو 2026"
+},
+{
+"t": "Trey Nyoni - Liverpool U21 - Midfielder، الملف الشخصي والإحصائيات | بريميرليج - Premier League",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xSEZtalJ0aGxvX3luLUdxYWJiLVRhVFM2UWRWRElOSTI2dk1tTi1kbzhPQU81bGdScjM0SHpwcm9LWTFfX096cV9XOVlfS3B4akxXbzRnYVVFMGtQbWxvMnNEMmFlS09OUkZycjFFbGR6SFMxMVE?oc=5",
+"d": "14 يوليو 2026"
+},
+{
+"t": "Luke Chambers - Liverpool U21 - Defender، الملف الشخصي والإحصائيات | بريميرليج - Premier League",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DbE1pODZlV3d1QXdlUC1aNVB3NDlnMi0xT1BEZW0xY19GMGk1cGdQaE5QTS1jSzhBQU8zcmxzbDlLeFREaEY2b1k1QWI3YTloLU13aTBGc1dtbmVjNExYU3c0WTBBY0lhc0dpWjZqWVlkQWpaTm9SS2d3?oc=5",
+"d": "2 أغسطس 2026"
+}
+]
+}

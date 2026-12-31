@@ -1,0 +1,2009 @@
+{
+"info": {
+"home_team": 10167,
+"away_team": 8535,
+"home_coach": {
+"id": 30881,
+"title": "ألبيرتو جيلاردينو",
+"image": "https://imgs.ysscores.com/coach/48/17794984031227.png",
+"link": "https://www.ysscores.com/ar/coach/30881/Alberto-Gilardino"
+},
+"away_coach": {
+"id": 42632,
+"title": "باولو فانولي",
+"image": "https://imgs.ysscores.com/coach/48/2101721320866.png",
+"link": "https://www.ysscores.com/ar/coach/42632/Paolo-Vanoli"
+},
+"home_r_coach": 6.8,
+"away_r_coach": 6.5,
+"home_formation": "3-5-2",
+"away_formation": "4-3-3",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"8535": {
+"D": {
+"4": {
+"team_id": 8535,
+"player": {
+"row_id": 1526689,
+"title": "خيمينيز",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17888591832093.png",
+"age": 21,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1526689/Álex-Jiménez",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8535,
+"player": {
+"row_id": 1203661,
+"title": "دراجوشين",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/4361696965169.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1203661/Radu-Drăgușin",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8535,
+"player": {
+"row_id": 935406,
+"title": "رانييري",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/4551690714153.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/935406/Luca-Ranieri",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8535,
+"player": {
+"row_id": 958421,
+"title": "ماريو",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/1031690384549.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/958421/João-Mário",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 8535,
+"player": {
+"row_id": 182917,
+"title": "دي خيا",
+"player_number": 43,
+"image": "https://imgs.ysscores.com/player/64/6941723220156.png",
+"age": 36,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/182917/David-de-Gea",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"3": {
+"team_id": 8535,
+"player": {
+"row_id": 1246009,
+"title": "ندور",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17888591391788.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1246009/Cher-Ndour",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8535,
+"player": {
+"row_id": 1666494,
+"title": "أولاي",
+"player_number": 42,
+"image": "https://imgs.ysscores.com/player/64/17888593707550.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1666494/Christ-Inao-Oulaï",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8535,
+"player": {
+"row_id": 950596,
+"title": "بريشيانيني",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/8431690779930.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/950596/Marco-Brescianini",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"3": {
+"team_id": 8535,
+"player": {
+"row_id": 1607566,
+"title": "ماستانتونو",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17913003321634.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1607566/Franco-Mastantuono",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "5.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8535,
+"player": {
+"row_id": 1224237,
+"title": "بيليجرينو",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17888593108733.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1224237/Mateo-Pellegrino",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8535,
+"player": {
+"row_id": 1428426,
+"title": "عطا",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17888591272739.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1428426/Arthur-Atta",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"10167": {
+"G": {
+"1": {
+"team_id": 10167,
+"player": {
+"row_id": 1519035,
+"title": "دافارا",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/9261690697479.png",
+"age": 22,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1519035/Giovanni-Daffara",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.6",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"2": {
+"team_id": 10167,
+"player": {
+"row_id": 1520184,
+"title": "ترويلو",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/17888713376110.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1520184/Mariano-Troilo",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10167,
+"player": {
+"row_id": 1053676,
+"title": "ندياي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/5021705269220.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1053676/Abdoulaye-Ndiaye",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10167,
+"player": {
+"row_id": 935380,
+"title": "ديل براتو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/2351719480084.png",
+"age": 27,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/935380/Enrico-Delprato",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.6",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"3": {
+"team_id": 10167,
+"player": {
+"row_id": 845994,
+"title": "نيكولوسي",
+"player_number": 41,
+"image": "https://imgs.ysscores.com/player/64/17888712786333.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/845994/Hans-Nicolussi-Caviglia",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10167,
+"player": {
+"row_id": 1239749,
+"title": "كييتا",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17888712972350.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1239749/Mandela-Keita",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10167,
+"player": {
+"row_id": 867789,
+"title": "فاليري",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/9901706982862.png",
+"age": 28,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/867789/Emanuele-Valeri",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"5": {
+"team_id": 10167,
+"player": {
+"row_id": 822589,
+"title": "ألمكفيست",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/3341690771819.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/822589/Pontus-Almqvist",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 5,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10167,
+"player": {
+"row_id": 951714,
+"title": "برنابي",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17888713101622.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/951714/Adrián-Bernabé",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 10167,
+"player": {
+"row_id": 1460253,
+"title": "نيستا",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17888714061659.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1460253/Nesta-Elphege",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "8.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10167,
+"player": {
+"row_id": 1190371,
+"title": "فريغان",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/4091696043138.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1190371/Matija-Frigan",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"8535": {
+"sub": [
+{
+"team_id": 8535,
+"player": {
+"row_id": 750734,
+"title": "دودو",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/2251690283149.png",
+"age": 28,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/750734/Dodô",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 65,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 958421,
+"title": "ماريو",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/1031690384549.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/958421/João-Mário",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+}
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 282059,
+"title": "ليزيريني",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/9361754228936.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/282059/Luca-Lezzerini",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 806972,
+"title": "كريستنسن",
+"player_number": 53,
+"image": "https://imgs.ysscores.com/player/64/17888592001802.png",
+"age": 27,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/806972/Oliver-Christensen",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 1079485,
+"title": "بيتو",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/4491690760619.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1079485/Beto",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 84,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1607566,
+"title": "ماستانتونو",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17913003321634.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1607566/Franco-Mastantuono",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+}
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 1107286,
+"title": "جنونتو",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17888592824802.png",
+"age": 23,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1107286/Wilfried-Gnonto",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 65,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1246009,
+"title": "ندور",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17888591391788.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1246009/Cher-Ndour",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+}
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 951712,
+"title": "فاجيولي",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/601726570767.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/951712/Nicolò-Fagioli",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 1607014,
+"title": "نجي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17888592484658.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1607014/Alieu-Njie",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1428426,
+"title": "عطا",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17888591272739.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1428426/Arthur-Atta",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+}
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 1501917,
+"title": "فرنانديز",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17888591643194.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1501917/Viery",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"10167": {
+"sub": [
+{
+"team_id": 10167,
+"player": {
+"row_id": 634310,
+"title": "سييرو",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/8491690622352.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/634310/Vincent-Sierro",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 83,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 845994,
+"title": "نيكولوسي",
+"player_number": 41,
+"image": "https://imgs.ysscores.com/player/64/17888712786333.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/845994/Hans-Nicolussi-Caviglia",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+}
+},
+{
+"team_id": 10167,
+"player": {
+"row_id": 823626,
+"title": "غيدوتي",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/2101721323645.png",
+"age": 26,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/823626/Simone-Ghidotti",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10167,
+"player": {
+"row_id": 1117310,
+"title": "كورفي",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/7291719480349.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1117310/Edoardo-Corvi",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10167,
+"player": {
+"row_id": 1054114,
+"title": "توريه",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17888712657844.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1054114/El-Bilal-Touré",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10167,
+"player": {
+"row_id": 1233748,
+"title": "روميرو",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888713487547.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1233748/David-Romero",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "5.9",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 58,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1190371,
+"title": "فريغان",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/4091696043138.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1190371/Matija-Frigan",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+}
+},
+{
+"team_id": 10167,
+"player": {
+"row_id": 1199360,
+"title": "كاربوني",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/9771690283036.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1199360/Franco-Carboni",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10167,
+"player": {
+"row_id": 1684415,
+"title": "ديالو",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17888714366301.png",
+"age": 19,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1684415/Ousmane-Diallo",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10167,
+"player": {
+"row_id": 1693531,
+"title": "بريتشجي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17888713562361.png",
+"age": 20,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1693531/Sascha-Britschgi",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 83,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 951714,
+"title": "برنابي",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17888713101622.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/951714/Adrián-Bernabé",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+}
+},
+{
+"team_id": 10167,
+"player": {
+"row_id": 1844134,
+"title": "كوناتي",
+"player_number": 47,
+"image": "https://imgs.ysscores.com/player/64/17888713883192.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1844134/Abdou-Salam-Konate",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10167,
+"player": {
+"row_id": 1891769,
+"title": "دروبنيك",
+"player_number": 72,
+"image": "https://imgs.ysscores.com/player/64/17888714492143.png",
+"age": 19,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1891769/Dominik-Drobnic",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10167,
+"player": {
+"row_id": 1354177,
+"title": "كرماسكي",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/561693972310.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1354177/Benja-Cremaschi",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 69,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 822589,
+"title": "ألمكفيست",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/3341690771819.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/822589/Pontus-Almqvist",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+}
+},
+{
+"team_id": 10167,
+"player": {
+"row_id": 1393542,
+"title": "أوردونيز",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/5511718607024.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1393542/Christian-Ordóñez",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 69,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1239749,
+"title": "كييتا",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17888712972350.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1239749/Mandela-Keita",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+}
+},
+{
+"team_id": 10167,
+"player": {
+"row_id": 1843609,
+"title": "لونطاني",
+"player_number": 76,
+"image": "https://imgs.ysscores.com/player/64/17888713794440.png",
+"age": 18,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1843609/Simone-Lontani",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"8535": [
+{
+"team_id": 8535,
+"player": {
+"row_id": 1093285,
+"title": "فابيانو باريزي",
+"player_number": 65,
+"image": "https://imgs.ysscores.com/player/64/9491690714126.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1093285/Fabiano-Parisi",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 1712399,
+"title": "فيكتور فالديبيناس",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17888593473757.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1712399/Víctor-Valdepeñas",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 933817,
+"title": "ريكاردو سوتيل",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/511690714556.png",
+"age": 27,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/933817/Riccardo-Sottil",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 831474,
+"title": "مارين بونغراتشيتش",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/8371690283282.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/831474/Marin-Pongracic",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8535,
+"player": {
+"row_id": 2018923,
+"title": "فيديريكو كروتشي",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/17888595618721.png",
+"age": 16,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/2018923/Federico-Croci",
+"team": {
+"row_id": 8535,
+"title": "فيورنتينا",
+"short_title": "فيورنتينا",
+"full_title": "فيورنتينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1231690283002.png",
+"link": "https://www.ysscores.com/ar/team/8535/ACF-Fiorentina"
+}
+},
+"type": 7,
+"type_name": "المشاركة مع المنتخب",
+"injury": []
+}
+],
+"10167": [
+{
+"team_id": 10167,
+"player": {
+"row_id": 1276505,
+"title": "جيوفاني فابيان",
+"player_number": 80,
+"image": "https://imgs.ysscores.com/player/64/2391690699142.png",
+"age": 23,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1276505/Giovanni-Fabbian",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+},
+{
+"team_id": 10167,
+"player": {
+"row_id": 968029,
+"title": "لاوتارو فالنتي",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17888713242292.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/968029/Lautaro-Valenti",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 10167,
+"player": {
+"row_id": 570434,
+"title": "دييغو كارلوس",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/3481690117536.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/570434/Diego-Carlos",
+"team": {
+"row_id": 10167,
+"title": "بارما",
+"short_title": "بارما",
+"full_title": "بارما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4061690823331.png",
+"link": "https://www.ysscores.com/ar/team/10167/Parma-Calcio-1913"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "05/01/2027"
+}
+]
+}
+]
+}
+}

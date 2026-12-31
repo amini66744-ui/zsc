@@ -132,8 +132,10 @@ var REG={'lge':{'n':'الدوري المصري','c':'https://imgs.ysscores.com/c
          'conf':{'n':'كأس الكونفدرالية','c':'https://imgs.ysscores.com/championship/128/17638085806160.png','f':'conf.json'},
          'super':{'n':'السوبر المصري','c':'','f':'super.json'},
          'epl':{'n':'الدوري الإنجليزي الممتاز','c':'https://imgs.ysscores.com/championship/150/3411694791422.png','f':'epl.json'},
+         'seriea':{'n':'الدوري الإيطالي','c':'https://imgs.ysscores.com/championship/150/6281692568873.png','f':'seriea.json'},
+         'laliga':{'n':'الدوري الإسباني','c':'https://imgs.ysscores.com/championship/150/8641690196626.png','f':'laliga.json'},
          'cl':{'n':'دوري أبطال أوروبا','c':'https://storage.lsmedia1.com/images/competition/high/2023-champions-league.png','f':'','w':1}};
-var LIVEK={'epl':'epl','cl':'cl'};
+var LIVEK={'epl':'epl','cl':'cl','seriea':'seriea','laliga':'laliga'};
 var LS=null,MT=[],LOADING=false,PH={},RES={};
 function phKey(x){return String(x||'').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^\w\u0600-\u06FF ]/g,' ').replace(/\s+/g,' ').trim()}
 function photoOf(n){return PH[phKey(n)]||''}

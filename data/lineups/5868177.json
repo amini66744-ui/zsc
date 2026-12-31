@@ -1,0 +1,1998 @@
+{
+"info": {
+"home_team": 8371,
+"away_team": 10205,
+"home_coach": {
+"id": 477367,
+"title": "جاغوبا اراستي",
+"image": "https://imgs.ysscores.com/coach/48/17799370232993.png",
+"link": "https://www.ysscores.com/ar/coach/477367/Jagoba-Arrasate"
+},
+"away_coach": {
+"id": 188060,
+"title": "إنيغو بيريز",
+"image": "https://imgs.ysscores.com/coach/48/17798349802407.png",
+"link": "https://www.ysscores.com/ar/coach/188060/Iñigo-Pérez"
+},
+"home_r_coach": 6.4,
+"away_r_coach": 6.9,
+"home_formation": "4-2-3-1",
+"away_formation": "4-4-2",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"8371": {
+"G": {
+"1": {
+"team_id": 8371,
+"player": {
+"row_id": 683762,
+"title": "هيريرا",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17868222222295.png",
+"age": 33,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/683762/Sergio-Herrera",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 8371,
+"player": {
+"row_id": 488718,
+"title": "ريكو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/1861690196866.png",
+"age": 33,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/488718/Diego-Rico",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8371,
+"player": {
+"row_id": 814663,
+"title": "كاتينا",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17868222393150.png",
+"age": 32,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/814663/Alejandro-Catena",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8371,
+"player": {
+"row_id": 1187734,
+"title": "بويومو",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17868223955526.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1187734/Enzo-Boyomo",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "5.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": 1,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8371,
+"player": {
+"row_id": 763970,
+"title": "روزر",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/3251690927863.png",
+"age": 30,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/763970/Valentin-Rosier",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8371,
+"player": {
+"row_id": 262592,
+"title": "غوميز",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/6021690196841.png",
+"age": 32,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/262592/Moi-Gómez",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8371,
+"player": {
+"row_id": 921825,
+"title": "مونكايولا",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/7911690287194.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/921825/Jon-Moncayola",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 8371,
+"player": {
+"row_id": 1169596,
+"title": "مورو",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/5771721321397.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1169596/Raúl-Moro",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8371,
+"player": {
+"row_id": 1054786,
+"title": "أوروز",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17868222562476.png",
+"age": 25,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1054786/Aimar-Oroz",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8371,
+"player": {
+"row_id": 384413,
+"title": "غارسيا",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/9141690286977.png",
+"age": 33,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/384413/Rubén-García",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8371,
+"player": {
+"row_id": 251269,
+"title": "بوديمير",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/8551723742525.png",
+"age": 35,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/251269/Ante-Budimir",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"10205": {
+"G": {
+"1": {
+"team_id": 10205,
+"player": {
+"row_id": 1187044,
+"title": "جونيور",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/4431690384053.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1187044/Luiz-Júnior",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 10205,
+"player": {
+"row_id": 1059657,
+"title": "كاردونا",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/5671690350958.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1059657/Sergi-Cardona",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10205,
+"player": {
+"row_id": 922877,
+"title": "كوستا",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17810458775872.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/922877/Logan-Costa",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10205,
+"player": {
+"row_id": 1407468,
+"title": "مورينيو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/9921719756712.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1407468/Santiago-Mouriño",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10205,
+"player": {
+"row_id": 1338696,
+"title": "فريمان",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/371694714783.png",
+"age": 22,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1338696/Alex-Freeman",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 10205,
+"player": {
+"row_id": 1395964,
+"title": "روميرو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/881694966002.png",
+"age": 25,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1395964/Carlos-Romero",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10205,
+"player": {
+"row_id": 844544,
+"title": "غايي",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/9821690285531.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/844544/Pape-Gueye",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10205,
+"player": {
+"row_id": 671865,
+"title": "كوميسانيا",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/4701690196973.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/671865/Santi-Comesaña",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.4",
+"captain": 1,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10205,
+"player": {
+"row_id": 575735,
+"title": "بيبي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/6231690117452.png",
+"age": 31,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/575735/Nicolas-Pépé",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 10205,
+"player": {
+"row_id": 1117069,
+"title": "ميكوتادزي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/3191690285511.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1117069/Georges-Mikautadze",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "9.0",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 2,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10205,
+"player": {
+"row_id": 1184694,
+"title": "موليرو",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/3711690358083.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1184694/Alberto-Moleiro",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"8371": {
+"sub": [
+{
+"team_id": 8371,
+"player": {
+"row_id": 1762938,
+"title": "فرنانديز",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/4321748110636.png",
+"age": 22,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1762938/Rafa-Fernández",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8371,
+"player": {
+"row_id": 1098365,
+"title": "هيراندو",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/6281690196845.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1098365/Jorge-Herrando",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 262592,
+"title": "غوميز",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/6021690196841.png",
+"age": 32,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/262592/Moi-Gómez",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+}
+},
+{
+"team_id": 8371,
+"player": {
+"row_id": 1323398,
+"title": "بريتونيس",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17868224156378.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1323398/Abel-Bretones",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8371,
+"player": {
+"row_id": 1603025,
+"title": "يبواه",
+"player_number": 48,
+"image": "https://imgs.ysscores.com/player/64/17868223695994.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1603025/Rockson-Yeboah",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8371,
+"player": {
+"row_id": 1431121,
+"title": "أوسامبيلا",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/2591710600397.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1431121/Asier-Osambela",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8371,
+"player": {
+"row_id": 1614872,
+"title": "أرغيبيدي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17868223477149.png",
+"age": 21,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1614872/Iñigo-Arguibide",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 83,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 921825,
+"title": "مونكايولا",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/7911690287194.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/921825/Jon-Moncayola",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+}
+},
+{
+"team_id": 8371,
+"player": {
+"row_id": 303879,
+"title": "تورو",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/8081690196841.png",
+"age": 32,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/303879/Lucas-Torró",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 71,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 384413,
+"title": "غارسيا",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/9141690286977.png",
+"age": 33,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/384413/Rubén-García",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+}
+},
+{
+"team_id": 8371,
+"player": {
+"row_id": 1242139,
+"title": "دوباسين",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17868223234982.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1242139/Jonathan-Dubasin",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8371,
+"player": {
+"row_id": 1323863,
+"title": "مونيوز",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/6251723742255.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1323863/Iker-Muñoz",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8371,
+"player": {
+"row_id": 1699317,
+"title": "ماورو",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/1451753894427.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1699317/Mauro-Echegoyen",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8371,
+"player": {
+"row_id": 574624,
+"title": "بارخا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/6661690286923.png",
+"age": 29,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/574624/Kike-Barja",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 71,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1169596,
+"title": "مورو",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/5771721321397.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1169596/Raúl-Moro",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+}
+},
+{
+"team_id": 8371,
+"player": {
+"row_id": 1094778,
+"title": "راؤول",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17868222773215.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1094778/Raúl-García",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 83,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 251269,
+"title": "بوديمير",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/8551723742525.png",
+"age": 35,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/251269/Ante-Budimir",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+}
+}
+]
+},
+"10205": {
+"sub": [
+{
+"team_id": 10205,
+"player": {
+"row_id": 151001,
+"title": "غولاتشي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/1601697304327.png",
+"age": 36,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/151001/Péter-Gulácsi",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10205,
+"player": {
+"row_id": 1408547,
+"title": "جوميز",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/1341729940621.png",
+"age": 24,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1408547/Rubén-Gómez",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10205,
+"player": {
+"row_id": 1531887,
+"title": "نافارو",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/9741722968383.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1531887/Pau-Navarro",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10205,
+"player": {
+"row_id": 833219,
+"title": "فويث",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/6381690196974.png",
+"age": 28,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/833219/Juan-Foyth",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 86,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1338696,
+"title": "فريمان",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/371694714783.png",
+"age": 22,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1338696/Alex-Freeman",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+}
+},
+{
+"team_id": 10205,
+"player": {
+"row_id": 1897470,
+"title": "الجميلي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17874934675683.png",
+"age": 22,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1897470/Nizar-El-Jmili",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 67,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1184694,
+"title": "موليرو",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/3711690358083.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1184694/Alberto-Moleiro",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+}
+},
+{
+"team_id": 10205,
+"player": {
+"row_id": 1841906,
+"title": "ماسيا",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17650266492516.png",
+"age": 18,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1841906/Carlos-Macià",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 67,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 671865,
+"title": "كوميسانيا",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/4701690196973.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/671865/Santi-Comesaña",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+}
+},
+{
+"team_id": 10205,
+"player": {
+"row_id": 2141015,
+"title": "تيام",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17868930366172.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/2141015/Cheikh-Tidiane-Thiam",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10205,
+"player": {
+"row_id": 1338740,
+"title": "أولواسي",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/8401695954352.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1338740/Tani-Oluwaseyi",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10205,
+"player": {
+"row_id": 479020,
+"title": "أيوزي",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/1221690196878.png",
+"age": 33,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/479020/Ayoze-Pérez",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 58,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1395964,
+"title": "روميرو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/881694966002.png",
+"age": 25,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1395964/Carlos-Romero",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+}
+},
+{
+"team_id": 10205,
+"player": {
+"row_id": 246438,
+"title": "مورينو",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/7431724438347.png",
+"age": 34,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/246438/Gerard-Moreno",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 58,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 575735,
+"title": "بيبي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/6231690117452.png",
+"age": 31,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/575735/Nicolas-Pépé",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"8371": [
+{
+"team_id": 8371,
+"player": {
+"row_id": 696263,
+"title": "رومان ديل كاستيو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/5661690285500.png",
+"age": 30,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/696263/Romain-Del-Castillo",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 8371,
+"player": {
+"row_id": 213471,
+"title": "آيتور فيرنانديز",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/17868221472660.png",
+"age": 35,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/213471/Aitor-Fernández",
+"team": {
+"row_id": 8371,
+"title": "أوساسونا",
+"short_title": "أوساسونا",
+"full_title": "أوساسونا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"link": "https://www.ysscores.com/ar/team/8371/CA-Osasuna"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة ربلة الساق"
+},
+{
+"label": "العودة المتوقعة",
+"value": "30/12/2026"
+}
+]
+}
+],
+"10205": [
+{
+"team_id": 10205,
+"player": {
+"row_id": 1695966,
+"title": "الحسن دياتا",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17650264805415.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1695966/Alassane-Diatta",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 10205,
+"player": {
+"row_id": 1343750,
+"title": "ريناتو فيجا",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17810957108373.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1343750/Renato-Veiga",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الركبة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "15/01/2027"
+}
+]
+},
+{
+"team_id": 10205,
+"player": {
+"row_id": 1026135,
+"title": "تاجون بوكانان",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/5431692797373.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1026135/Tajon-Buchanan",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+},
+{
+"team_id": 10205,
+"player": {
+"row_id": 1216798,
+"title": "ناثان ديلان صليبا",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17810989139863.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1216798/Nathan-Saliba",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+]
+}
+}

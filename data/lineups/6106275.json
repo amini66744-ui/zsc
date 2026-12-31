@@ -1,0 +1,1955 @@
+{
+"info": {
+"home_team": 8686,
+"away_team": 9768,
+"home_coach": {
+"id": 96945,
+"title": "جيان بييرو جاسبريني",
+"image": "https://imgs.ysscores.com/coach/48/17797443995210.png",
+"link": "https://www.ysscores.com/ar/coach/96945/Gian-Piero-Gasperini"
+},
+"away_coach": {
+"id": 361759,
+"title": "باولو فونسيكا",
+"image": "https://imgs.ysscores.com/coach/48/9021694302001.png",
+"link": "https://www.ysscores.com/ar/coach/361759/Paulo-Fonseca"
+},
+"home_r_coach": 6.7,
+"away_r_coach": 6.7,
+"home_formation": "3-4-2-1",
+"away_formation": "3-4-2-1",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"8686": {
+"G": {
+"1": {
+"team_id": 8686,
+"player": {
+"row_id": 768474,
+"title": "سفيلار",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/17888656277012.png",
+"age": 27,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/768474/Mile-Svilar",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 8686,
+"player": {
+"row_id": 671203,
+"title": "هيرموسو",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/1511690196949.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/671203/Mario-Hermoso",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": 1,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8686,
+"player": {
+"row_id": 787242,
+"title": "نديكا",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/3681690709556.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/787242/Evan-Ndicka",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8686,
+"player": {
+"row_id": 958464,
+"title": "باليردي",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/17888656813229.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/958464/Leonardo-Balerdi",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"4": {
+"team_id": 8686,
+"player": {
+"row_id": 1800491,
+"title": "لولي",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17888659629553.png",
+"age": 19,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1800491/Emanuele-Lulli",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8686,
+"player": {
+"row_id": 299799,
+"title": "كريستانتي",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/7041690283212.png",
+"age": 31,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/299799/Bryan-Cristante",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8686,
+"player": {
+"row_id": 1016132,
+"title": "كونيه",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/9631690543602.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1016132/Manu-Koné",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8686,
+"player": {
+"row_id": 726345,
+"title": "مولينا",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17888655718418.png",
+"age": 28,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/726345/Nahuel-Molina",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"2": {
+"team_id": 8686,
+"player": {
+"row_id": 1280082,
+"title": "سولي",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17888656679703.png",
+"age": 23,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1280082/Matías-Soulé",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8686,
+"player": {
+"row_id": 1525065,
+"title": "مورا",
+"player_number": 86,
+"image": "https://imgs.ysscores.com/player/64/7681722685383.png",
+"age": 19,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1525065/Rodrigo-Mora",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8686,
+"player": {
+"row_id": 660301,
+"title": "مالين",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17818736457408.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/660301/Donyell-Malen",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"9768": {
+"G": {
+"1": {
+"team_id": 9768,
+"player": {
+"row_id": 361717,
+"title": "روي",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17810956974885.png",
+"age": 32,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/361717/Rui-Silva",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 9768,
+"player": {
+"row_id": 1031656,
+"title": "أراوخو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17810435979641.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1031656/Maxi-Araújo",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 9768,
+"player": {
+"row_id": 1325998,
+"title": "فريسنيدا",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/2931694481068.png",
+"age": 22,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1325998/Iván-Fresneda",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9768,
+"player": {
+"row_id": 1425101,
+"title": "أندرسن",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/701690698984.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1425101/Silas-Andersen",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9768,
+"player": {
+"row_id": 1310480,
+"title": "ألتيميرا",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17888770705596.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1310480/Sergi-Altimira",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"3": {
+"team_id": 9768,
+"player": {
+"row_id": 1609327,
+"title": "با",
+"player_number": 55,
+"image": "https://imgs.ysscores.com/player/64/17888772449717.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1609327/Ibrahima-Ba",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 9768,
+"player": {
+"row_id": 1165710,
+"title": "إيناسيو",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17810424736908.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1165710/Gonçalo-Inácio",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9768,
+"player": {
+"row_id": 1648470,
+"title": "فيليسيسيمو",
+"player_number": 73,
+"image": "https://imgs.ysscores.com/player/64/6131734896548.png",
+"age": 19,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1648470/Eduardo-Felicíssimo",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 9768,
+"player": {
+"row_id": 1339345,
+"title": "دومبيا",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/521721332306.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1339345/Issa-Doumbia",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9768,
+"player": {
+"row_id": 1458757,
+"title": "غيلهيرم",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/2281692874632.png",
+"age": 20,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1458757/Luís-Guilherme",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 9768,
+"player": {
+"row_id": 792303,
+"title": "سواريز",
+"player_number": 97,
+"image": "https://imgs.ysscores.com/player/64/17810440136009.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/792303/Luis-Suárez",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"8686": {
+"sub": [
+{
+"team_id": 8686,
+"player": {
+"row_id": 1667016,
+"title": "دي مارزي",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/17888659136124.png",
+"age": 19,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1667016/Giorgio-De-Marzi",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 553849,
+"title": "جوليني",
+"player_number": 95,
+"image": "https://imgs.ysscores.com/player/64/17888655847180.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/553849/Pierluigi-Gollini",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 1337884,
+"title": "كوليراكيس",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888658407140.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1337884/Konstantinos-Koulierakis",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 1282008,
+"title": "كاسترو",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888658265996.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1282008/Santiago-Castro",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 198559,
+"title": "دي رون",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17818736234338.png",
+"age": 35,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/198559/Marten-de-Roon",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 56,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1016132,
+"title": "كونيه",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/9631690543602.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1016132/Manu-Koné",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+}
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 325916,
+"title": "ديبالا",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/371690710247.png",
+"age": 33,
+"position": "مهاجم ثاني",
+"link": "https://www.ysscores.com/ar/player/325916/Paulo-Dybala",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1525065,
+"title": "مورا",
+"player_number": 86,
+"image": "https://imgs.ysscores.com/player/64/7681722685383.png",
+"age": 19,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1525065/Rodrigo-Mora",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+}
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 588687,
+"title": "مانشيني",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17888656163463.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/588687/Gianluca-Mancini",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 88,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 958464,
+"title": "باليردي",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/17888656813229.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/958464/Leonardo-Balerdi",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+}
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 1451196,
+"title": "بيسيلي",
+"player_number": 61,
+"image": "https://imgs.ysscores.com/player/64/17888657579807.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1451196/Niccolò-Pisilli",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 56,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 299799,
+"title": "كريستانتي",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/7041690283212.png",
+"age": 31,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/299799/Bryan-Cristante",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+}
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 1386006,
+"title": "جيلاردي",
+"player_number": 87,
+"image": "https://imgs.ysscores.com/player/64/17888658056517.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1386006/Daniele-Ghilardi",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 83,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 726345,
+"title": "مولينا",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17888655718418.png",
+"age": 28,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/726345/Nahuel-Molina",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+}
+}
+]
+},
+"9768": {
+"sub": [
+{
+"team_id": 9768,
+"player": {
+"row_id": 1320169,
+"title": "بيريرا",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/2351692874777.png",
+"age": 23,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1320169/Kaique-Pereira",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9768,
+"player": {
+"row_id": 1232172,
+"title": "ديباست",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/7591696036505.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1232172/Zeno-Debast",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 75,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1648470,
+"title": "فيليسيسيمو",
+"player_number": 73,
+"image": "https://imgs.ysscores.com/player/64/6131734896548.png",
+"age": 19,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1648470/Eduardo-Felicíssimo",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+}
+},
+{
+"team_id": 9768,
+"player": {
+"row_id": 1663855,
+"title": "سيمويس",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/3721739302764.png",
+"age": 19,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1663855/João-Simões",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 85,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 792303,
+"title": "سواريز",
+"player_number": 97,
+"image": "https://imgs.ysscores.com/player/64/17810440136009.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/792303/Luis-Suárez",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+}
+},
+{
+"team_id": 9768,
+"player": {
+"row_id": 1525416,
+"title": "نيل",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/9541708016937.png",
+"age": 21,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1525416/Rafael-Nel",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9768,
+"player": {
+"row_id": 1088753,
+"title": "كاتامو",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/9481692719806.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1088753/Geny-Catamo",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 75,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1458757,
+"title": "غيلهيرم",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/2281692874632.png",
+"age": 20,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1458757/Luís-Guilherme",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+}
+},
+{
+"team_id": 9768,
+"player": {
+"row_id": 1119687,
+"title": "فاجيانيديس",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/941695290273.png",
+"age": 25,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1119687/Georgios-Vagiannidis",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9768,
+"player": {
+"row_id": 1070776,
+"title": "زالازار",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/8381691578728.png",
+"age": 27,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1070776/Rodrigo-Zalazar",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 85,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1339345,
+"title": "دومبيا",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/521721332306.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1339345/Issa-Doumbia",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+}
+},
+{
+"team_id": 9768,
+"player": {
+"row_id": 1327214,
+"title": "إيرانكوندا",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/2391717670056.png",
+"age": 20,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1327214/Nestory-Irankunda",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9768,
+"player": {
+"row_id": 1459257,
+"title": "ليما",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/1631692874660.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1459257/Pedro-Lima",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9768,
+"player": {
+"row_id": 1526704,
+"title": "ديري",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17710097775309.png",
+"age": 19,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1526704/Jesse-Derry",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9768,
+"player": {
+"row_id": 1691190,
+"title": "غونسالفيس",
+"player_number": 58,
+"image": "https://imgs.ysscores.com/player/64/5361761683226.png",
+"age": 19,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1691190/Flávio-Gonçalves",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9768,
+"player": {
+"row_id": 1156380,
+"title": "كواريزما",
+"player_number": 72,
+"image": "https://imgs.ysscores.com/player/64/6371690385199.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1156380/Eduardo-Quaresma",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"8686": [
+{
+"team_id": 8686,
+"player": {
+"row_id": 1180321,
+"title": "ديفين رينش",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/191691418988.png",
+"age": 23,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1180321/Devyne-Rensch",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "16/12/2026"
+}
+]
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 540307,
+"title": "لورينزو بيليغريني",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17888656031809.png",
+"age": 30,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/540307/Lorenzo-Pellegrini",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "25/12/2026"
+}
+]
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 1320176,
+"title": "ويسلي فرانكا",
+"player_number": 43,
+"image": "https://imgs.ysscores.com/player/64/17807786569813.png",
+"age": 23,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1320176/Wesley",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "شهران"
+}
+]
+}
+],
+"9768": [
+{
+"team_id": 9768,
+"player": {
+"row_id": 554283,
+"title": "نونو سانتوس",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/17978837543494.png",
+"age": 31,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/554283/Nuno-Santos",
+"team": {
+"image": "../../../images/unknown.svg",
+"row_id": 0,
+"title": "-",
+"short_title": "-",
+"link": "",
+"full_title": "-"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 9768,
+"player": {
+"row_id": 899701,
+"title": "فوتيس إيونيديس",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/5041695290164.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/899701/Fotis-Ioannidis",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "12/12/2026"
+}
+]
+},
+{
+"team_id": 9768,
+"player": {
+"row_id": 1093025,
+"title": "سوتيريس الكسندروبولوس",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/5411695301804.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1093025/Sotiris-Alexandropoulos",
+"team": {
+"row_id": 9768,
+"title": "سبورتينغ لشبونة",
+"short_title": "سبورتينغ لشبونة",
+"full_title": "سبورتينغ لشبونة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17829367926898.png",
+"link": "https://www.ysscores.com/ar/team/9768/Sporting-CP"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+]
+}
+}

@@ -1,0 +1,2039 @@
+{
+"info": {
+"home_team": 10260,
+"away_team": 8686,
+"home_coach": {
+"id": 34944,
+"title": "مايكل كاريك",
+"image": "https://imgs.ysscores.com/coach/48/17795640196236.png",
+"link": "https://www.ysscores.com/ar/coach/34944/Michael-Carrick"
+},
+"away_coach": {
+"id": 96945,
+"title": "جيان بييرو جاسبريني",
+"image": "https://imgs.ysscores.com/coach/48/17797443995210.png",
+"link": "https://www.ysscores.com/ar/coach/96945/Gian-Piero-Gasperini"
+},
+"home_r_coach": 6.8,
+"away_r_coach": 6.4,
+"home_formation": "4-2-3-1",
+"away_formation": "3-4-2-1",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"10260": {
+"G": {
+"1": {
+"team_id": 10260,
+"player": {
+"row_id": 1178602,
+"title": "لامنس",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/5321695085297.png",
+"age": 24,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1178602/Senne-Lammens",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 10260,
+"player": {
+"row_id": 751550,
+"title": "دالوت",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/381690117551.png",
+"age": 27,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/751550/Diogo-Dalot",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10260,
+"player": {
+"row_id": 1559639,
+"title": "هيفن",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/8321708550484.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1559639/Ayden-Heaven",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10260,
+"player": {
+"row_id": 255610,
+"title": "ماغواير",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/1501690117548.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/255610/Harry-Maguire",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10260,
+"player": {
+"row_id": 1358581,
+"title": "يورو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/1181721376375.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1358581/Leny-Yoro",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"2": {
+"team_id": 10260,
+"player": {
+"row_id": 1292810,
+"title": "ماينو",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/1291724504830.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1292810/Kobbie-Mainoo",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10260,
+"player": {
+"row_id": 1352713,
+"title": "باليبا",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/8681690611607.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1352713/Carlos-Baleba",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 10260,
+"player": {
+"row_id": 863098,
+"title": "كونيا",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/3861690253078.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/863098/Matheus-Cunha",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": 1,
+"goal": 2,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10260,
+"player": {
+"row_id": 422685,
+"title": "فيرنانديز",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/951693975656.png",
+"age": 32,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/422685/Bruno-Fernandes",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.8",
+"captain": 1,
+"man_match": 1,
+"yellow": 1,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10260,
+"player": {
+"row_id": 1070052,
+"title": "ديالو",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17707580649014.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1070052/Amad-Diallo",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 10260,
+"player": {
+"row_id": 923312,
+"title": "مبويمو",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17934036894521.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/923312/Bryan-Mbeumo",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"8686": {
+"G": {
+"1": {
+"team_id": 8686,
+"player": {
+"row_id": 1186685,
+"title": "فاسكيز",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17888657713445.png",
+"age": 28,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1186685/Devis-Vásquez",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "5.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 8686,
+"player": {
+"row_id": 671203,
+"title": "هيرموسو",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/1511690196949.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/671203/Mario-Hermoso",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8686,
+"player": {
+"row_id": 588687,
+"title": "مانشيني",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17888656163463.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/588687/Gianluca-Mancini",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8686,
+"player": {
+"row_id": 958464,
+"title": "باليردي",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/17888656813229.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/958464/Leonardo-Balerdi",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"3": {
+"team_id": 8686,
+"player": {
+"row_id": 299799,
+"title": "كريستانتي",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/7041690283212.png",
+"age": 31,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/299799/Bryan-Cristante",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.5",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8686,
+"player": {
+"row_id": 1320176,
+"title": "ويسلي",
+"player_number": 43,
+"image": "https://imgs.ysscores.com/player/64/17807786569813.png",
+"age": 23,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1320176/Wesley",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8686,
+"player": {
+"row_id": 198559,
+"title": "دي رون",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17818736234338.png",
+"age": 35,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/198559/Marten-de-Roon",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8686,
+"player": {
+"row_id": 1180321,
+"title": "رينش",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/191691418988.png",
+"age": 23,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1180321/Devyne-Rensch",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"2": {
+"team_id": 8686,
+"player": {
+"row_id": 1280082,
+"title": "سولي",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17888656679703.png",
+"age": 23,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1280082/Matías-Soulé",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8686,
+"player": {
+"row_id": 1525065,
+"title": "مورا",
+"player_number": 86,
+"image": "https://imgs.ysscores.com/player/64/7681722685383.png",
+"age": 19,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1525065/Rodrigo-Mora",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8686,
+"player": {
+"row_id": 660301,
+"title": "مالين",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17818736457408.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/660301/Donyell-Malen",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"10260": {
+"sub": [
+{
+"team_id": 10260,
+"player": {
+"row_id": 163604,
+"title": "دارلو",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/1141695350406.png",
+"age": 36,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/163604/Karl-Darlow",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 24155,
+"title": "هيتون",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/891690117546.png",
+"age": 40,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/24155/Tom-Heaton",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 775539,
+"title": "مزراوي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17937009555300.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/775539/Noussair-Mazraoui",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 769895,
+"title": "دي ليخت",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/1331690289075.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/769895/Matthijs-de-Ligt",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 88,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 255610,
+"title": "ماغواير",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/1501690117548.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/255610/Harry-Maguire",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+}
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 847983,
+"title": "مارتينيز",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/5121693752117.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/847983/Lisandro-Martínez",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 75,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1559639,
+"title": "هيفن",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/8321708550484.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1559639/Ayden-Heaven",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+}
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 750032,
+"title": "ماونت",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/3661690117551.png",
+"age": 27,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/750032/Mason-Mount",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 88,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 422685,
+"title": "فيرنانديز",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/951693975656.png",
+"age": 32,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/422685/Bruno-Fernandes",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+}
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 950830,
+"title": "زيركزي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/7721690761745.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/950830/Joshua-Zirkzee",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1372921,
+"title": "سانتوس",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/9421690117347.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1372921/Andrey-Santos",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 465960,
+"title": "تيليمانس",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/9801690117535.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/465960/Youri-Tielemans",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 51,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1352713,
+"title": "باليبا",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/8681690611607.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1352713/Carlos-Baleba",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+}
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1436260,
+"title": "لاسي",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17934038131852.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1436260/Shea-Lacey",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 75,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1070052,
+"title": "ديالو",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17707580649014.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1070052/Amad-Diallo",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+}
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1676985,
+"title": "فليتشر",
+"player_number": 39,
+"image": "https://imgs.ysscores.com/player/64/2171748436723.png",
+"age": 19,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1676985/Tyler-Fletcher",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1430832,
+"title": "أماس",
+"player_number": 41,
+"image": "https://imgs.ysscores.com/player/64/5371712500027.png",
+"age": 19,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1430832/Harry-Amass",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"8686": {
+"sub": [
+{
+"team_id": 8686,
+"player": {
+"row_id": 1337884,
+"title": "كوليراكيس",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888658407140.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1337884/Konstantinos-Koulierakis",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 787242,
+"title": "نديكا",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/3681690709556.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/787242/Evan-Ndicka",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 76,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 671203,
+"title": "هيرموسو",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/1511690196949.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/671203/Mario-Hermoso",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+}
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 1282008,
+"title": "كاسترو",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888658265996.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1282008/Santiago-Castro",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 78,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 660301,
+"title": "مالين",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17818736457408.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/660301/Donyell-Malen",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+}
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 726345,
+"title": "مولينا",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17888655718418.png",
+"age": 28,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/726345/Nahuel-Molina",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 1451196,
+"title": "بيسيلي",
+"player_number": 61,
+"image": "https://imgs.ysscores.com/player/64/17888657579807.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1451196/Niccolò-Pisilli",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1525065,
+"title": "مورا",
+"player_number": 86,
+"image": "https://imgs.ysscores.com/player/64/7681722685383.png",
+"age": 19,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1525065/Rodrigo-Mora",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+}
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 2026491,
+"title": "دي نونزيو",
+"player_number": 63,
+"image": "https://imgs.ysscores.com/player/64/17850838742703.png",
+"age": 19,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/2026491/Alessandro-Di-Nunzio",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 1800491,
+"title": "لولي",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17888659629553.png",
+"age": 19,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1800491/Emanuele-Lulli",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 21,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1180321,
+"title": "رينش",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/191691418988.png",
+"age": 23,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1180321/Devyne-Rensch",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+}
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 1386006,
+"title": "جيلاردي",
+"player_number": 87,
+"image": "https://imgs.ysscores.com/player/64/17888658056517.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1386006/Daniele-Ghilardi",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 75,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 588687,
+"title": "مانشيني",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17888656163463.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/588687/Gianluca-Mancini",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+}
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 1667016,
+"title": "دي مارزي",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/17888659136124.png",
+"age": 19,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1667016/Giorgio-De-Marzi",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"10260": [
+{
+"team_id": 10260,
+"player": {
+"row_id": 696365,
+"title": "ماركوس راشفورد",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/551690117550.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/696365/Marcus-Rashford",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 362694,
+"title": "لوك شاو",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17790183629535.png",
+"age": 31,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/362694/Luke-Shaw",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كدمة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "25/11/2026"
+}
+]
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1073977,
+"title": "بينجامين سيسكو",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/9781724316912.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1073977/Benjamin-Šeško",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "قصبة الساق"
+},
+{
+"label": "العودة المتوقعة",
+"value": "13/11/2026"
+}
+]
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1035614,
+"title": "مانويل أوجارتي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/7821690285646.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1035614/Manuel-Ugarte",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "05/04/2027"
+}
+]
+}
+],
+"8686": [
+{
+"team_id": 8686,
+"player": {
+"row_id": 325916,
+"title": "باولو ديبالا",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/371690710247.png",
+"age": 33,
+"position": "مهاجم ثاني",
+"link": "https://www.ysscores.com/ar/player/325916/Paulo-Dybala",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة ربلة الساق"
+},
+{
+"label": "العودة المتوقعة",
+"value": "17/11/2026"
+}
+]
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 1016132,
+"title": "مانو كونيه",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/9631690543602.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1016132/Manu-Koné",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "3 أسابيع"
+}
+]
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 553849,
+"title": "بييرلويجي جوليني",
+"player_number": 95,
+"image": "https://imgs.ysscores.com/player/64/17888655847180.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/553849/Pierluigi-Gollini",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الظهر"
+},
+{
+"label": "العودة المتوقعة",
+"value": "21/11/2026"
+}
+]
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 768474,
+"title": "ميل سفيلار",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/17888656277012.png",
+"age": 27,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/768474/Mile-Svilar",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كسر الإصبع"
+},
+{
+"label": "العودة المتوقعة",
+"value": "19/11/2026"
+}
+]
+}
+]
+}
+}

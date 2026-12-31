@@ -1,0 +1,2121 @@
+{
+"info": {
+"home_team": 8636,
+"away_team": 10269,
+"home_coach": {
+"id": 27692,
+"title": "كريستيان كيفو",
+"image": "https://imgs.ysscores.com/coach/48/17794876276698.png",
+"link": "https://www.ysscores.com/ar/coach/27692/Cristian-Chivu"
+},
+"away_coach": {
+"id": 36490,
+"title": "سيباستيان هونيس",
+"image": "https://imgs.ysscores.com/coach/48/17795726111961.png",
+"link": "https://www.ysscores.com/ar/coach/36490/Sebastian-Hoeness"
+},
+"home_r_coach": 6.9,
+"away_r_coach": 6.5,
+"home_formation": "3-5-2",
+"away_formation": "3-4-2-1",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"8636": {
+"G": {
+"1": {
+"team_id": 8636,
+"player": {
+"row_id": 772168,
+"title": "جوسيب",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/4081690283304.png",
+"age": 28,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/772168/Josep-Martínez",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"3": {
+"team_id": 8636,
+"player": {
+"row_id": 889535,
+"title": "بيسيك",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/381690699507.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/889535/Yann-Bisseck",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8636,
+"player": {
+"row_id": 521318,
+"title": "أكانجي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/3511692245377.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/521318/Manuel-Akanji",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8636,
+"player": {
+"row_id": 805451,
+"title": "باستوني",
+"player_number": 95,
+"image": "https://imgs.ysscores.com/player/64/4741690283202.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/805451/Alessandro-Bastoni",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"5": {
+"team_id": 8636,
+"player": {
+"row_id": 894803,
+"title": "سبينس",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/17888693555910.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/894803/Djed-Spence",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 5,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8636,
+"player": {
+"row_id": 541820,
+"title": "باريلا",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/2041690283200.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/541820/Nicolò-Barella",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "7.6",
+"captain": 1,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8636,
+"player": {
+"row_id": 940829,
+"title": "أوغوستو",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/6901690283034.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/940829/Carlos-Augusto",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8636,
+"player": {
+"row_id": 1382000,
+"title": "سوتشيتش",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17689408099040.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1382000/Petar-Sučić",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8636,
+"player": {
+"row_id": 73167,
+"title": "مخيتاريان",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/141690283198.png",
+"age": 37,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/73167/Henrikh-Mkhitaryan",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"2": {
+"team_id": 8636,
+"player": {
+"row_id": 1367618,
+"title": "إسبوزيتو",
+"player_number": 94,
+"image": "https://imgs.ysscores.com/player/64/17888696584499.png",
+"age": 21,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1367618/Pio-Esposito",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8636,
+"player": {
+"row_id": 621562,
+"title": "تورام",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/4531690283201.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/621562/Marcus-Thuram",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "5.9",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"10269": {
+"G": {
+"1": {
+"team_id": 10269,
+"player": {
+"row_id": 1478098,
+"title": "سيمين",
+"player_number": 41,
+"image": "https://imgs.ysscores.com/player/64/6671690548149.png",
+"age": 21,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1478098/Dennis-Seimen",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"3": {
+"team_id": 10269,
+"player": {
+"row_id": 1487877,
+"title": "جيلتش",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17885560513020.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1487877/Finn-Jeltsch",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10269,
+"player": {
+"row_id": 867080,
+"title": "شابوت",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/3821690289029.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/867080/Jeff-Chabot",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10269,
+"player": {
+"row_id": 1125187,
+"title": "هندريكس",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/3641690996027.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1125187/Ramon-Hendriks",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"3": {
+"team_id": 10269,
+"player": {
+"row_id": 869298,
+"title": "نارتي",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/2131690289110.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/869298/Nikolas-Nartey",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10269,
+"player": {
+"row_id": 1793638,
+"title": "سبالت",
+"player_number": 47,
+"image": "https://imgs.ysscores.com/player/64/17885561725900.png",
+"age": 19,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1793638/Yanik-Spalt",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10269,
+"player": {
+"row_id": 928454,
+"title": "فاجنومان",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/1791690547895.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/928454/Josha-Vagnoman",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10269,
+"player": {
+"row_id": 614384,
+"title": "ميتلشتيت",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/6771690547448.png",
+"age": 29,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/614384/Maximilian-Mittelstädt",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"2": {
+"team_id": 10269,
+"player": {
+"row_id": 1340895,
+"title": "الخنوس",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17885559144781.png",
+"age": 22,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1340895/Bilal-El-Khannouss",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10269,
+"player": {
+"row_id": 892679,
+"title": "فيهريش",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/1781690547516.png",
+"age": 28,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/892679/Chris-Führich",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 10269,
+"player": {
+"row_id": 840241,
+"title": "ديميروفيتش",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17811008316697.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/840241/Ermedin-Demirovic",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"8636": {
+"sub": [
+{
+"team_id": 8636,
+"player": {
+"row_id": 417743,
+"title": "دي جينارو",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/2761690699099.png",
+"age": 33,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/417743/Raffaele-Di-Gennaro",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 364822,
+"title": "بروفيديل",
+"player_number": 49,
+"image": "https://imgs.ysscores.com/player/64/4141690283160.png",
+"age": 32,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/364822/Ivan-Provedel",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 1410437,
+"title": "ستانكوفيتش",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/3621690699042.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1410437/Aleksandar-Stanković",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 86,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 541820,
+"title": "باريلا",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/2041690283200.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/541820/Nicolò-Barella",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+}
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 263653,
+"title": "ستونز",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17836961885187.png",
+"age": 32,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/263653/John-Stones",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 690230,
+"title": "لاوتارو",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17826019333594.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/690230/Lautaro-Martínez",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 68,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 621562,
+"title": "تورام",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/4531690283201.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/621562/Marcus-Thuram",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+}
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 1114635,
+"title": "هنريكي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17888694712529.png",
+"age": 25,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/1114635/Luis-Henrique",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 1254297,
+"title": "ضيوف",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/1951755954458.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1254297/Andy-Diouf",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 86,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1367618,
+"title": "إسبوزيتو",
+"player_number": 94,
+"image": "https://imgs.ysscores.com/player/64/17888696584499.png",
+"age": 21,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1367618/Pio-Esposito",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+}
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 933768,
+"title": "جونز",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17888693729752.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/933768/Curtis-Jones",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 68,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 73167,
+"title": "مخيتاريان",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/141690283198.png",
+"age": 37,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/73167/Henrikh-Mkhitaryan",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+}
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 611223,
+"title": "بافارد",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/2291690289075.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/611223/Benjamin-Pavard",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 605224,
+"title": "ديماركو",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17888693972336.png",
+"age": 29,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/605224/Federico-Dimarco",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 41,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 805451,
+"title": "باستوني",
+"player_number": 95,
+"image": "https://imgs.ysscores.com/player/64/4741690283202.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/805451/Alessandro-Bastoni",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+}
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 1661191,
+"title": "بوفو",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/2711755027132.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1661191/Leonardo-Bovo",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 1682320,
+"title": "لافيلي",
+"player_number": 53,
+"image": "https://imgs.ysscores.com/player/64/17888696854020.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1682320/Matteo-Lavelli",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"10269": {
+"sub": [
+{
+"team_id": 10269,
+"player": {
+"row_id": 522236,
+"title": "بريدلوو",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/1761690289107.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/522236/Fabian-Bredlow",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10269,
+"player": {
+"row_id": 1279764,
+"title": "الدخيل",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17885555635166.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1279764/Ameen-Al-Dakhil",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10269,
+"player": {
+"row_id": 1071186,
+"title": "شتيلر",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17819251266801.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1071186/Angelo-Stiller",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 71,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 869298,
+"title": "نارتي",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/2131690289110.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/869298/Nikolas-Nartey",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+}
+},
+{
+"team_id": 10269,
+"player": {
+"row_id": 1164506,
+"title": "توماس",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17885557887970.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1164506/Tiago-Tomás",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 84,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1340895,
+"title": "الخنوس",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17885559144781.png",
+"age": 22,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1340895/Bilal-El-Khannouss",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+}
+},
+{
+"team_id": 10269,
+"player": {
+"row_id": 1270002,
+"title": "جاكز",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17885560977959.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1270002/Luca-Jaquez",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 71,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1487877,
+"title": "جيلتش",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17885560513020.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1487877/Finn-Jeltsch",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+}
+},
+{
+"team_id": 10269,
+"player": {
+"row_id": 684983,
+"title": "كارازور",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17885558058878.png",
+"age": 30,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/684983/Atakan-Karazor",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10269,
+"player": {
+"row_id": 1366602,
+"title": "بييتشينوفيتش",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/9851690289021.png",
+"age": 21,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1366602/Dzenan-Pejcinovic",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10269,
+"player": {
+"row_id": 1074968,
+"title": "لويلينغ",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17885555893534.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1074968/Jamie-Leweling",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 63,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 928454,
+"title": "فاجنومان",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/1791690547895.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/928454/Josha-Vagnoman",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+}
+},
+{
+"team_id": 10269,
+"player": {
+"row_id": 625175,
+"title": "بورميل",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/7691690555145.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/625175/Grischa-Prömel",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10269,
+"player": {
+"row_id": 1192406,
+"title": "أسينيون",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17885555773758.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1192406/Lorenz-Assignon",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10269,
+"player": {
+"row_id": 661519,
+"title": "أونديف",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/8361690117521.png",
+"age": 30,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/661519/Deniz-Undav",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 64,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 892679,
+"title": "فيهريش",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/1781690547516.png",
+"age": 28,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/892679/Chris-Führich",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+}
+},
+{
+"team_id": 10269,
+"player": {
+"row_id": 1425998,
+"title": "ساور",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/17885559563214.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1425998/Leo-Sauer",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"8636": [
+{
+"team_id": 8636,
+"player": {
+"row_id": 362212,
+"title": "بيوتر زيلينسكي",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/8021690283245.png",
+"age": 32,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/362212/Piotr-Zielinski",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة القدم"
+},
+{
+"label": "العودة المتوقعة",
+"value": "27/11/2026"
+}
+]
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 1199383,
+"title": "أنجي يوان بوني",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17888694852904.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1199383/Ange-Yoan-Bonny",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "02/12/2026"
+}
+]
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 304733,
+"title": "هاكان تشالهان أوغلو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/3841719427542.png",
+"age": 32,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/304733/Hakan-Çalhanoğlu",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "شهر"
+}
+]
+}
+],
+"10269": [
+{
+"team_id": 10269,
+"player": {
+"row_id": 1175706,
+"title": "ستيفان درلياكا",
+"player_number": 46,
+"image": "https://imgs.ysscores.com/player/64/8341724317617.png",
+"age": 27,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1175706/Stefan-Drljaca",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 10269,
+"player": {
+"row_id": 1434478,
+"title": "جاستن ديهل",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17885556753463.png",
+"age": 22,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1434478/Justin-Diehl",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+},
+{
+"team_id": 10269,
+"player": {
+"row_id": 852347,
+"title": "دان أكسيل زاغادو",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17885559269487.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/852347/Dan-Axel-Zagadou",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 10269,
+"player": {
+"row_id": 1019947,
+"title": "ليونيداس ستيرجيو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/6051694310677.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1019947/Leonidas-Stergiou",
+"team": {
+"row_id": 10269,
+"title": "شتوتجارت",
+"short_title": "شتوتجارت",
+"full_title": "شتوتجارت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8731690288819.png",
+"link": "https://www.ysscores.com/ar/team/10269/VfB-Stuttgart"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "12/12/2026"
+}
+]
+}
+]
+}
+}

@@ -62,6 +62,13 @@ def main():
             continue
         # keep what the file already had, then add the CL rows without duplicating an id
         have = {str(x.get('id')) for x in (doc.get('upcoming') or [])} | {str(x.get('id')) for x in (doc.get('finished') or [])}
+        # the same tie can already sit on the page under the other source's id: the clubs and the
+        # day are what make it one match, and a page must not list it twice
+        def daykey(x):
+            return (str(x.get('home') or ''), str(x.get('away') or ''), str(x.get('date') or ''))
+        seen = {daykey(x) for x in (doc.get('upcoming') or [])} | {daykey(x) for x in (doc.get('finished') or [])}
+        up = [r for r in up if daykey(r) not in seen]
+        fin = [r for r in fin if daykey(r) not in seen]
         doc['upcoming'] = (doc.get('upcoming') or []) + [r for r in up if str(r['id']) not in have]
         doc['finished'] = (doc.get('finished') or []) + [r for r in fin if str(r['id']) not in have]
         doc['upcoming'].sort(key=lambda r: (r.get('date') or '', r.get('time') or ''))

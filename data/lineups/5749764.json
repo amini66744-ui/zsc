@@ -1,0 +1,2160 @@
+{
+"info": {
+"home_team": 8636,
+"away_team": 10233,
+"home_coach": {
+"id": 27692,
+"title": "كريستيان كيفو",
+"image": "https://imgs.ysscores.com/coach/48/17794876276698.png",
+"link": "https://www.ysscores.com/ar/coach/27692/Cristian-Chivu"
+},
+"away_coach": {
+"id": 30682,
+"title": "دانييلي دي روسي",
+"image": "https://imgs.ysscores.com/coach/48/17794964451491.png",
+"link": "https://www.ysscores.com/ar/coach/30682/Daniele-De-Rossi"
+},
+"home_r_coach": 7,
+"away_r_coach": 6.4,
+"home_formation": "3-5-2",
+"away_formation": "3-4-2-1",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"8636": {
+"F": {
+"1": {
+"team_id": 8636,
+"player": {
+"row_id": 690230,
+"title": "لاوتارو",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17826019333594.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/690230/Lautaro-Martínez",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "8.0",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8636,
+"player": {
+"row_id": 621562,
+"title": "تورام",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/4531690283201.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/621562/Marcus-Thuram",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "8.5",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 2,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 8636,
+"player": {
+"row_id": 364822,
+"title": "بروفيديل",
+"player_number": 49,
+"image": "https://imgs.ysscores.com/player/64/4141690283160.png",
+"age": 32,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/364822/Ivan-Provedel",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"3": {
+"team_id": 8636,
+"player": {
+"row_id": 889535,
+"title": "بيسيك",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/381690699507.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/889535/Yann-Bisseck",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8636,
+"player": {
+"row_id": 940829,
+"title": "أوغوستو",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/6901690283034.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/940829/Carlos-Augusto",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8636,
+"player": {
+"row_id": 521318,
+"title": "أكانجي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/3511692245377.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/521318/Manuel-Akanji",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"4": {
+"team_id": 8636,
+"player": {
+"row_id": 541820,
+"title": "باريلا",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/2041690283200.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/541820/Nicolò-Barella",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8636,
+"player": {
+"row_id": 933768,
+"title": "جونز",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17888693729752.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/933768/Curtis-Jones",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8636,
+"player": {
+"row_id": 1382000,
+"title": "سوتشيتش",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17689408099040.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1382000/Petar-Sučić",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"5": {
+"team_id": 8636,
+"player": {
+"row_id": 1254297,
+"title": "ضيوف",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/1951755954458.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1254297/Andy-Diouf",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 5,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8636,
+"player": {
+"row_id": 605224,
+"title": "ديماركو",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17888693972336.png",
+"age": 29,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/605224/Federico-Dimarco",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"10233": {
+"G": {
+"1": {
+"team_id": 10233,
+"player": {
+"row_id": 721533,
+"title": "بيلو",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/8861690996024.png",
+"age": 28,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/721533/Justin-Bijlow",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "5.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"4": {
+"team_id": 10233,
+"player": {
+"row_id": 586474,
+"title": "إهيزيبو",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888613665645.png",
+"age": 31,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/586474/Kingsley-Ehizibue",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10233,
+"player": {
+"row_id": 1184458,
+"title": "ميتاي",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17722254797445.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1184458/Mario-Mitaj",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10233,
+"player": {
+"row_id": 875672,
+"title": "تراوري",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17888613328479.png",
+"age": 26,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/875672/Hamed-Traoré",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10233,
+"player": {
+"row_id": 1902062,
+"title": "ويافي",
+"player_number": 71,
+"image": "https://imgs.ysscores.com/player/64/17888619372828.png",
+"age": 18,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1902062/Samuel-Wiafe",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"3": {
+"team_id": 10233,
+"player": {
+"row_id": 1436436,
+"title": "ماركاندالي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17888617939827.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1436436/Alessandro-Marcandalli",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "5.8",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10233,
+"player": {
+"row_id": 914103,
+"title": "فاسكيز",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17888614402386.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/914103/Johan-Vásquez",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10233,
+"player": {
+"row_id": 1404077,
+"title": "أوتوا",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/17888616584561.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1404077/Sebastian-Otoa",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 10233,
+"player": {
+"row_id": 936603,
+"title": "أوسماييتش",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17888616376658.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/936603/Milutin-Osmajic",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"2": {
+"team_id": 10233,
+"player": {
+"row_id": 1003368,
+"title": "ميسياس",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/7801690641953.png",
+"age": 35,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1003368/Junior-Messias",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10233,
+"player": {
+"row_id": 942193,
+"title": "إليرتسون",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17888616475385.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/942193/Mikael-Egill-Ellertsson",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"8636": {
+"sub": [
+{
+"team_id": 8636,
+"player": {
+"row_id": 417743,
+"title": "دي جينارو",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/2761690699099.png",
+"age": 33,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/417743/Raffaele-Di-Gennaro",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 1720485,
+"title": "تاهو",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/3301740250763.png",
+"age": 19,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1720485/Alain-Taho",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 1410437,
+"title": "ستانكوفيتش",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/3621690699042.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1410437/Aleksandar-Stanković",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 263653,
+"title": "ستونز",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17836961885187.png",
+"age": 32,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/263653/John-Stones",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 59,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 940829,
+"title": "أوغوستو",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/6901690283034.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/940829/Carlos-Augusto",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+}
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 362212,
+"title": "زيلينسكي",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/8021690283245.png",
+"age": 32,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/362212/Piotr-Zielinski",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 59,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 541820,
+"title": "باريلا",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/2041690283200.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/541820/Nicolò-Barella",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+}
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 1114635,
+"title": "هنريكي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17888694712529.png",
+"age": 25,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/1114635/Luis-Henrique",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 83,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 605224,
+"title": "ديماركو",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17888693972336.png",
+"age": 29,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/605224/Federico-Dimarco",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+}
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 73167,
+"title": "مخيتاريان",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/141690283198.png",
+"age": 37,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/73167/Henrikh-Mkhitaryan",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 611223,
+"title": "بافارد",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/2291690289075.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/611223/Benjamin-Pavard",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 1367618,
+"title": "إسبوزيتو",
+"player_number": 94,
+"image": "https://imgs.ysscores.com/player/64/17888696584499.png",
+"age": 21,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1367618/Pio-Esposito",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 59,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 690230,
+"title": "لاوتارو",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17826019333594.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/690230/Lautaro-Martínez",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+}
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 894803,
+"title": "سبينس",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/17888693555910.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/894803/Djed-Spence",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 1830575,
+"title": "بوفيو",
+"player_number": 46,
+"image": "https://imgs.ysscores.com/player/64/17888697263195.png",
+"age": 18,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1830575/Leonardo-Bovio",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 1682320,
+"title": "لافيلي",
+"player_number": 53,
+"image": "https://imgs.ysscores.com/player/64/17888696854020.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1682320/Matteo-Lavelli",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 83,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 621562,
+"title": "تورام",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/4531690283201.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/621562/Marcus-Thuram",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+}
+}
+]
+},
+"10233": {
+"sub": [
+{
+"team_id": 10233,
+"player": {
+"row_id": 951238,
+"title": "ستولز",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/17888618149541.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/951238/Franz-Stolz",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 577914,
+"title": "سوماريفا",
+"player_number": 39,
+"image": "https://imgs.ysscores.com/player/64/5011690764924.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/577914/Daniele-Sommariva",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1910652,
+"title": "دوكوري",
+"player_number": 74,
+"image": "https://imgs.ysscores.com/player/64/17717717007341.png",
+"age": 19,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1910652/Mamedi-Doucouré",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1405996,
+"title": "بوتشكا",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17888618644640.png",
+"age": 21,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1405996/David-Puczka",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 962046,
+"title": "درامي",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17888616119453.png",
+"age": 25,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/962046/Cody-Drameh",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 921543,
+"title": "فريندروب",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/6281690283305.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/921543/Morten-Frendrup",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 57,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 875672,
+"title": "تراوري",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17888613328479.png",
+"age": 26,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/875672/Hamed-Traoré",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+}
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1469120,
+"title": "أموريم",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17888616023409.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1469120/Amorim",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1677025,
+"title": "مايشتري",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17888618456176.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1677025/Franz-Ethan-Meichtry",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 66,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1184458,
+"title": "ميتاي",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17722254797445.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1184458/Mario-Mitaj",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+}
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 707970,
+"title": "سو",
+"player_number": 97,
+"image": "https://imgs.ysscores.com/player/64/17888615897588.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/707970/Djibril-Sow",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 364104,
+"title": "سابيلي",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17888614169563.png",
+"age": 33,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/364104/Stefano-Sabelli",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 161328,
+"title": "الشعراوي",
+"player_number": 92,
+"image": "https://imgs.ysscores.com/player/64/17888613792343.png",
+"age": 34,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/161328/Stephan-El-Shaarawy",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1215057,
+"title": "فيتينيها",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/541690607354.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1215057/Vitinha",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 57,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1003368,
+"title": "ميسياس",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/7801690641953.png",
+"age": 35,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1003368/Junior-Messias",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+}
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1707510,
+"title": "فينتورينو",
+"player_number": 76,
+"image": "https://imgs.ysscores.com/player/64/17888618242461.png",
+"age": 20,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1707510/Lorenzo-Venturino",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 66,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 936603,
+"title": "أوسماييتش",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17888616376658.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/936603/Milutin-Osmajic",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+}
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1231904,
+"title": "هافيل",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/6571695287183.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1231904/Elias-Havel",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 82,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 942193,
+"title": "إليرتسون",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17888616475385.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/942193/Mikael-Egill-Ellertsson",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"8636": [
+{
+"team_id": 8636,
+"player": {
+"row_id": 304733,
+"title": "هاكان تشالهان أوغلو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/3841719427542.png",
+"age": 32,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/304733/Hakan-Çalhanoğlu",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "شهر"
+}
+]
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 1199383,
+"title": "أنجي يوان بوني",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17888694852904.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1199383/Ange-Yoan-Bonny",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "02/12/2026"
+}
+]
+},
+{
+"team_id": 8636,
+"player": {
+"row_id": 805451,
+"title": "أليساندرو باستوني",
+"player_number": 95,
+"image": "https://imgs.ysscores.com/player/64/4741690283202.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/805451/Alessandro-Bastoni",
+"team": {
+"row_id": 8636,
+"title": "إنتر ميلان",
+"short_title": "إنتر ميلان",
+"full_title": "إنتر ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3101690283003.png",
+"link": "https://www.ysscores.com/ar/team/8636/Inter-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+],
+"10233": [
+{
+"team_id": 10233,
+"player": {
+"row_id": 740944,
+"title": "ليو أوستيجارد",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/1971690640307.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/740944/Leo-Østigård",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "مرض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1050163,
+"title": "لورينزو كولومبو",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/3381690283178.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1050163/Lorenzo-Colombo",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "25/05/2027"
+}
+]
+},
+{
+"team_id": 10233,
+"player": {
+"row_id": 1200591,
+"title": "توماسو بالدانزي",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/1761690775750.png",
+"age": 23,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1200591/Tommaso-Baldanzi",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "28/11/2026"
+}
+]
+}
+]
+}
+}

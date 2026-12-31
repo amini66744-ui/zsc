@@ -1,0 +1,1829 @@
+{
+"info": {
+"home_team": 10171,
+"away_team": 8563,
+"home_coach": {
+"id": 30613,
+"title": "سيسك فابريغاس",
+"image": "https://imgs.ysscores.com/coach/48/17794950296116.png",
+"link": "https://www.ysscores.com/ar/coach/30613/Cesc-Fàbregas"
+},
+"away_coach": {
+"id": 463539,
+"title": "ماركو نيكوليتش",
+"image": "https://imgs.ysscores.com/coach/48/5801694088410.png",
+"link": "https://www.ysscores.com/ar/coach/463539/Marko-Nikolic"
+},
+"home_r_coach": 6.9,
+"away_r_coach": 6.5,
+"home_formation": "4-2-3-1",
+"away_formation": "4-4-2",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"10171": {
+"G": {
+"1": {
+"team_id": 10171,
+"player": {
+"row_id": 789571,
+"title": "سانشيز",
+"player_number": 97,
+"image": "https://imgs.ysscores.com/player/64/2411690117522.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/789571/Robert-Sánchez",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 10171,
+"player": {
+"row_id": 1384881,
+"title": "فالي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888725459720.png",
+"age": 22,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1384881/Álex-Valle",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10171,
+"player": {
+"row_id": 1413963,
+"title": "رامون",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17888725554918.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1413963/Jacobo-Ramón",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10171,
+"player": {
+"row_id": 793907,
+"title": "تشالوباه",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/17821727456427.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/793907/Trevoh-Chalobah",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10171,
+"player": {
+"row_id": 1109171,
+"title": "كوتو",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/4021691928865.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1109171/Yan-Couto",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"2": {
+"team_id": 10171,
+"player": {
+"row_id": 1336582,
+"title": "بيروني",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/3171692870030.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1336582/Máximo-Perrone",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10171,
+"player": {
+"row_id": 638090,
+"title": "مييا",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17888716056247.png",
+"age": 32,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/638090/Luis-Milla",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "8.3",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 10171,
+"player": {
+"row_id": 1215064,
+"title": "باتورينا",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/3981696479292.png",
+"age": 23,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1215064/Martin-Baturina",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10171,
+"player": {
+"row_id": 1347574,
+"title": "باز",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17810510457984.png",
+"age": 22,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1347574/Nico-Paz",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10171,
+"player": {
+"row_id": 1076647,
+"title": "دا كونيا",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17888725907111.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1076647/Lucas-Da-Cunha",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.1",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 10171,
+"player": {
+"row_id": 873270,
+"title": "دوفيكاس",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17938298565884.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/873270/Anastasios-Douvikas",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"8563": {
+"G": {
+"1": {
+"team_id": 8563,
+"player": {
+"row_id": 403049,
+"title": "ستراكوشا",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/7181690117494.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/403049/Thomas-Strakosha",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 8563,
+"player": {
+"row_id": 1015750,
+"title": "بيليوس",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888761044234.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1015750/Stavro-Pilo",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8563,
+"player": {
+"row_id": 1285815,
+"title": "ريلفاس",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/7591690384384.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1285815/Filipe-Relvas",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8563,
+"player": {
+"row_id": 637737,
+"title": "موكودي",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/5741695297526.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/637737/Harold-Moukoudi",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.4",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8563,
+"player": {
+"row_id": 949866,
+"title": "روتا",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/1701695298311.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/949866/Lazaros-Rota",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8563,
+"player": {
+"row_id": 617396,
+"title": "كوتيسا",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/271690820113.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/617396/Dereck-Kutesa",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8563,
+"player": {
+"row_id": 574844,
+"title": "مارين",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/2311690283122.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/574844/Răzvan-Marin",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "5.9",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8563,
+"player": {
+"row_id": 1197823,
+"title": "فيتاليس",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/6581720898780.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1197823/Milán-Vitális",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8563,
+"player": {
+"row_id": 762721,
+"title": "ماير",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/7571690285669.png",
+"age": 28,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/762721/Lovro-Majer",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 8563,
+"player": {
+"row_id": 448859,
+"title": "غاسينوفيتش",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/151695298519.png",
+"age": 31,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/448859/Mijat-Gacinovic",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8563,
+"player": {
+"row_id": 463291,
+"title": "يوفيتش",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/3031690283147.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/463291/Luka-Jović",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"10171": {
+"sub": [
+{
+"team_id": 10171,
+"player": {
+"row_id": 560939,
+"title": "بوتيز",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/711695085362.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/560939/Jean-Butez",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 2209768,
+"title": "جينيلي",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17890631931909.png",
+"age": 17,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/2209768/Lorenzo-Luigi-Ginelli",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 355356,
+"title": "كيمب",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/9761720640699.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/355356/Marc-Oliver-Kempf",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 81,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 793907,
+"title": "تشالوباه",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/17821727456427.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/793907/Trevoh-Chalobah",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+}
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 822789,
+"title": "دوسينا",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/7741690777936.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/822789/Alberto-Dossena",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 1459564,
+"title": "كايكي",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/1671693920562.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1459564/Kaiki",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 80,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1215064,
+"title": "باتورينا",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/3981696479292.png",
+"age": 23,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1215064/Martin-Baturina",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+}
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 941656,
+"title": "ريتشي",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/4721690283225.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/941656/Samuele-Ricci",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 88,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1076647,
+"title": "دا كونيا",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17888725907111.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1076647/Lucas-Da-Cunha",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+}
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 1353289,
+"title": "سمولسيتش",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17888726096210.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1353289/Ivan-Smolcic",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 65,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1109171,
+"title": "كوتو",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/4021691928865.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1109171/Yan-Couto",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+}
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 1593861,
+"title": "ليبيرالي",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/9681721488556.png",
+"age": 19,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1593861/Mattia-Liberali",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 1817857,
+"title": "باباتشولي",
+"player_number": 54,
+"image": "https://imgs.ysscores.com/player/64/6581758737527.png",
+"age": 18,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1817857/Matteo-Papaccioli",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 2209533,
+"title": "مازارا",
+"player_number": 57,
+"image": "https://imgs.ysscores.com/player/64/17955462056197.png",
+"age": 19,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/2209533/Cristian-Mazzara",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"8563": {
+"sub": [
+{
+"team_id": 8563,
+"player": {
+"row_id": 1798250,
+"title": "بالاموتيس",
+"player_number": 41,
+"image": "https://imgs.ysscores.com/player/64/17888762325843.png",
+"age": 21,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1798250/Marios-Balamotis",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8563,
+"player": {
+"row_id": 299879,
+"title": "برينيولي",
+"player_number": 91,
+"image": "https://imgs.ysscores.com/player/64/6401695289788.png",
+"age": 35,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/299879/Alberto-Brignoli",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8563,
+"player": {
+"row_id": 547454,
+"title": "كايرينين",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/3411696437063.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/547454/Kaan-Kairinen",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 79,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 762721,
+"title": "ماير",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/7571690285669.png",
+"age": 28,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/762721/Lovro-Majer",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+}
+},
+{
+"team_id": 8563,
+"player": {
+"row_id": 796504,
+"title": "فارغا",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/1861696531251.png",
+"age": 32,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/796504/Barnabás-Varga",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 62,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 617396,
+"title": "كوتيسا",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/271690820113.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/617396/Dereck-Kutesa",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+}
+},
+{
+"team_id": 8563,
+"player": {
+"row_id": 184639,
+"title": "مانتالوس",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/1221695298436.png",
+"age": 35,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/184639/Petros-Mantalos",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 74,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 448859,
+"title": "غاسينوفيتش",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/151695298519.png",
+"age": 31,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/448859/Mijat-Gacinovic",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+}
+},
+{
+"team_id": 8563,
+"player": {
+"row_id": 115180,
+"title": "فيدا",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/4611695297587.png",
+"age": 37,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/115180/Domagoj-Vida",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8563,
+"player": {
+"row_id": 395914,
+"title": "ليكوجيانيس",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/7061690761174.png",
+"age": 33,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/395914/Charalampos-Lykogiannis",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8563,
+"player": {
+"row_id": 300916,
+"title": "ماريو",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/4081691516532.png",
+"age": 33,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/300916/João-Mário",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 79,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1197823,
+"title": "فيتاليس",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/6581720898780.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1197823/Milán-Vitális",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+}
+},
+{
+"team_id": 8563,
+"player": {
+"row_id": 1106943,
+"title": "زيني",
+"player_number": 90,
+"image": "https://imgs.ysscores.com/player/64/3051695298203.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1106943/Zini",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 74,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 463291,
+"title": "يوفيتش",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/3031690283147.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/463291/Luka-Jović",
+"team": {
+"row_id": 8563,
+"title": "أيك أثينا",
+"short_title": "أيك أثينا",
+"full_title": "أيك أثينا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6901694359099.png",
+"link": "https://www.ysscores.com/ar/team/8563/AEK-Athens"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"10171": [
+{
+"team_id": 10171,
+"player": {
+"row_id": 1624039,
+"title": "جيسوس رودريغيز",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17888727118400.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1624039/Jesús-Rodríguez",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 1434889,
+"title": "أساني دياو",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/1391694966050.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1434889/Assane-Diao",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 747926,
+"title": "مويس كين",
+"player_number": 90,
+"image": "https://imgs.ysscores.com/player/64/6251690283269.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/747926/Moise-Kean",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 846000,
+"title": "ماكسينس كاكيريت",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/1301690610489.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/846000/Maxence-Caqueret",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 362121,
+"title": "ادواردو غولدانيجا",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/9201690777985.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/362121/Edoardo-Goldaniga",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "26/11/2026"
+}
+]
+}
+]
+}
+}

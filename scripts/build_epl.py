@@ -74,8 +74,12 @@ def main():
 
     up, fin = [], []
     for m in merged.values():
-        # a team page lists that club's cup ties too; the league page carries league rounds only
-        if not re.match(r'^الجولة\s*\d+$', str(m.get('round') or '')):
+        # a team page lists that club's cup and European ties too, and a European round is also
+        # written «الجولة 5», so the competition the row was read under is what decides it
+        cid_row = str(m.get('comp_id') or '')
+        if cid_row and cid_row != str(CID):
+            continue
+        if not cid_row and not re.match(r'^الجولة\s*\d+$', str(m.get('round') or '')):
             continue
         item = {'id': m['id'], 'home': m['home'], 'away': m['away'],
                 'hi': m['hi'], 'ai': m['ai'], 'date': m.get('date') or '',

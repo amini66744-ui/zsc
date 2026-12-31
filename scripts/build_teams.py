@@ -20,7 +20,12 @@ INDEX = os.path.join(DATA, 'teams.js')
 
 COMPS = {'lge': 'الدوري المصري', 'cup': 'كأس مصر', 'lc': 'كأس الرابطة',
          'super': 'السوبر المصري', 'acl': 'دوري أبطال أفريقيا', 'conf': 'كأس الكونفدرالية',
-         'epl': 'الدوري الإنجليزي الممتاز'}
+         'epl': 'الدوري الإنجليزي الممتاز', 'seriea': 'الدوري الإيطالي',
+         'laliga': 'الدوري الإسباني'}
+
+# the European leagues each live in their own file, so their clubs, fixtures and tables come
+# from there and never touch the Egyptian feed
+EXTRA_COMPS = ('epl', 'seriea', 'laliga')
 
 
 ALIAS = {}
@@ -114,12 +119,12 @@ def main():
     news = (load('news.json', {}) or {}).get('items') or []
     club_news = load('club_news.json', {}) or {}
 
-    # the English Premier League lives in its own file, so its clubs come from there and
-    # never touch the Egyptian feed
-    epl = load(os.path.join('comps', 'epl.json'), {}) or {}
-    fixtures = fixtures + (epl.get('upcoming') or [])
-    results = results + (epl.get('finished') or [])
-    epl_table = ((epl.get('table') or {}).get('rows') or [])
+    comp_tables = {}
+    for ck in EXTRA_COMPS:
+        c = load(os.path.join('comps', ck + '.json'), {}) or {}
+        fixtures = fixtures + (c.get('upcoming') or [])
+        results = results + (c.get('finished') or [])
+        comp_tables[ck] = ((c.get('table') or {}).get('rows') or [])
 
     teams = {}
     # never lose a club that already has a page: the index we ship is the floor, so a rebuild can
@@ -231,8 +236,10 @@ def main():
         return rows
 
     def table_for(name):
-        if any(r.get('team') == name for r in epl_table):
-            return {'name': COMPS['epl'], 'rows': epl_table, 'highlight': name}
+        for ck in EXTRA_COMPS:
+            rows = comp_tables.get(ck) or []
+            if any(r.get('team') == name for r in rows):
+                return {'name': COMPS[ck], 'rows': rows, 'highlight': name}
         for row in (standings.get('league') or []):
             if row.get('team') == name:
                 return {'name': COMPS['lge'], 'rows': standings.get('league') or [], 'highlight': name}
@@ -243,7 +250,8 @@ def main():
                     return {'name': COMPS[comp] + ' - مجموعة ' + str(group.get('group') or ''),
                             'rows': rows, 'highlight': name}
         # the English and Champions League tables the source publishes, for every club in them
-        for ckey, label in (('epl', COMPS['epl']), ('cl', 'دوري أبطال أوروبا')):
+        for ckey, label in (('epl', COMPS['epl']), ('seriea', COMPS['seriea']),
+                            ('laliga', COMPS['laliga']), ('cl', 'دوري أبطال أوروبا')):
             rows = ls_rows(ckey)
             if any(r.get('team') == name for r in rows):
                 rows.sort(key=lambda r: (-(r.get('pts') or 0), -(r.get('gd') or 0), -(r.get('gf') or 0)))

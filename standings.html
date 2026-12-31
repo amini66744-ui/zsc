@@ -80,6 +80,8 @@ body{padding-top:env(safe-area-inset-top,0px)}
   <div class="tab" id="tabK" onclick="show('k')">الكونفدرالية</div>
   <div class="tab" id="tabE" onclick="show('e')">الإنجليزي</div>
   <div class="tab" id="tabL" onclick="show('l')">أبطال أوروبا</div>
+  <div class="tab" id="tabI" onclick="show('i')">الإيطالي</div>
+  <div class="tab" id="tabV" onclick="show('v')">الإسباني</div>
 </div>
 <div id="out"><div class="load">جاري التحميل…</div></div>
 <script src="zsc-net.js?v=1"></script>
@@ -100,7 +102,7 @@ var PL={'Mahmoud Mamdouh':'محمود ممدوح','Salah Mohsen':'صلاح مح�
 var D={standings:[],scorers:[],africa:null,cafscorers:[],updated:''},cur='s';
 var C={},LOADING={};
 function tr(t){return CLUB[t]||t}
-function show(w){if(w==='g')w='s';/* the scorers live under the table now, so an old link lands there */cur=w;['s','g','a','k','e','l'].forEach(function(k){var e=document.getElementById('tab'+k.toUpperCase());if(e)e.className='tab'+(k===w?' on':'');});if(w==='a')loadComp('acl');if(w==='k')loadComp('conf');if(w==='e'||w==='l'||w==='s')loadLs();render();}
+function show(w){if(w==='g')w='s';/* the scorers live under the table now, so an old link lands there */cur=w;['s','g','a','k','e','l','i','v'].forEach(function(k){var e=document.getElementById('tab'+k.toUpperCase());if(e)e.className='tab'+(k===w?' on':'');});if(w==='a')loadComp('acl');if(w==='k')loadComp('conf');if(w==='e'||w==='l'||w==='i'||w==='v'||w==='s')loadLs();render();}
 function nrm(s){return String(s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[\s\-_.·()]/g,'').replace(/^نادي/,'').replace(/^ال/,'')}
 var CI={},PI={};
 function buildIdx(){var k;for(k in (window.ZCREST||{})){CI[nrm(k)]=window.ZCREST[k]}for(k in (window.ZPHOTO||{})){PI[nrm(k)]=window.ZPHOTO[k]}}
@@ -178,7 +180,7 @@ return u}
    the tab and on the refresh interval; the stored file is only the fallback for a failed read */
 function lsFile(){
   return fetch('data/ls_tables.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
-    .then(function(r){return r.json()}).then(function(d){LS=d;try{document.body.setAttribute('data-ls','file')}catch(e){}if(cur==='e'||cur==='l'||cur==='s')render()})
+    .then(function(r){return r.json()}).then(function(d){LS=d;try{document.body.setAttribute('data-ls','file')}catch(e){}if(cur==='e'||cur==='l'||cur==='i'||cur==='v'||cur==='s')render()})
     .catch(function(){LS=LS||{}});
 }
 function loadLs(){
@@ -186,15 +188,15 @@ function loadLs(){
   LSBUSY=true;
   var done=function(){LSBUSY=false};
   if(window.ZSC_LS&&window.ZSC_LS.load){
-    window.ZSC_LS.load().then(function(d){LS=d;done();if(cur==='e'||cur==='l'||cur==='s')render()})
+    window.ZSC_LS.load().then(function(d){LS=d;done();if(cur==='e'||cur==='l'||cur==='i'||cur==='v'||cur==='s')render()})
       .catch(function(){done();lsFile()});
   }else{lsFile().then(done,done)}
 }
 function lsHTML(key){
   key=key||'e';
-  var ck=(key==='l')?'cl':'epl';
+  var ck=(key==='l')?'cl':(key==='i'?'seriea':(key==='v'?'laliga':'epl'));
   var en=((LS&&LS.comps)||{})[ck]||{};
-  var title=(key==='l')?'دوري أبطال أوروبا':'الدوري الإنجليزي';
+  var title=(key==='l')?'دوري أبطال أوروبا':(key==='i'?'الدوري الإيطالي':(key==='v'?'الدوري الإسباني':'الدوري الإنجليزي'));
   var rows=(en.table||[]).map(function(r){return {rank:r.rank,team:r.name,img:r.img||'',p:r.played,w:r.won,d:r.drawn,l:r.lost,gf:r.gf,ga:r.ga,gd:r.gd,pts:r.points}});
   rows.sort(function(a,b){return (b.pts-a.pts)||(b.gd-a.gd)||(b.gf-a.gf)||String(a.team).localeCompare(String(b.team),'ar')});
   rows.forEach(function(r,i){r.rank=i+1});
@@ -214,6 +216,8 @@ function render(){
   var o=document.getElementById('out');
   if(cur==='e') o.innerHTML=LS?lsHTML('e'):'<div class="load">بجيب جدول الدوري الإنجليزي…</div>';
   else if(cur==='l') o.innerHTML=LS?lsHTML('l'):'<div class="load">بجيب جدول دوري أبطال أوروبا…</div>';
+  else if(cur==='i') o.innerHTML=LS?lsHTML('i'):'<div class="load">بجيب جدول الدوري الإيطالي…</div>';
+  else if(cur==='v') o.innerHTML=LS?lsHTML('v'):'<div class="load">بجيب جدول الدوري الإسباني…</div>';
   else if(cur==='s'){
     var eg=(LS&&LS.comps&&LS.comps.eg)||null;
     var rows=eg?(eg.table||[]).map(function(r){return {rank:r.rank,team:r.name,img:r.img||'',p:r.played,w:r.won,d:r.drawn,l:r.lost,gf:r.gf,ga:r.ga,gd:r.gd,pts:r.points}}):((D&&D.standings)||[]);
@@ -319,7 +323,7 @@ function pullLive(){
 }
 fetch('data/player_photos.json?t='+Math.floor(Date.now()/3600000)).then(function(r){return r.json()})  .then(function(d){PH=d||{}}).catch(function(){});
 setInterval(pullLive,300000);
-setInterval(function(){if(cur==='e'||cur==='l'||cur==='s')loadLs()},300000);
+setInterval(function(){if(cur==='e'||cur==='l'||cur==='i'||cur==='v'||cur==='s')loadLs()},300000);
 /* everything on this screen comes from the repo's own data files */
 function loadStatic(){
   var t=Math.floor(Date.now()/300000);

@@ -1,0 +1,1940 @@
+{
+"info": {
+"home_team": 9875,
+"away_team": 8342,
+"home_coach": {
+"id": 129745,
+"title": "ماسيمليانو أليغري",
+"image": "https://imgs.ysscores.com/coach/48/5641694328832.png",
+"link": "https://www.ysscores.com/ar/coach/129745/Massimiliano-Allegri"
+},
+"away_coach": {
+"id": 30910,
+"title": "إيفان ليكو",
+"image": "https://imgs.ysscores.com/coach/48/17794987597463.png",
+"link": "https://www.ysscores.com/ar/coach/30910/Ivan-Leko"
+},
+"home_r_coach": 6.9,
+"away_r_coach": 6.5,
+"home_formation": "4-3-3",
+"away_formation": "4-2-3-1",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"9875": {
+"G": {
+"1": {
+"team_id": 9875,
+"player": {
+"row_id": 543021,
+"title": "سافيتش",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/2721690283223.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/543021/Vanja-Milinković-Savić",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 9875,
+"player": {
+"row_id": 215242,
+"title": "سبينازولا",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/6801744673686.png",
+"age": 33,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/215242/Leonardo-Spinazzola",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9875,
+"player": {
+"row_id": 955376,
+"title": "بادياشيل",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/5741690117343.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/955376/Benoît-Badiashile",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9875,
+"player": {
+"row_id": 873573,
+"title": "بوكيما",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/581690761600.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/873573/Sam-Beukema",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 9875,
+"player": {
+"row_id": 414906,
+"title": "دي لورينزو",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17888681355810.png",
+"age": 33,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/414906/Giovanni-Di-Lorenzo",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.0",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 9875,
+"player": {
+"row_id": 843099,
+"title": "مكتوميناي",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17971963548153.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/843099/Scott-McTominay",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9875,
+"player": {
+"row_id": 942549,
+"title": "جيلمور",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/6301690117523.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/942549/Billy-Gilmour",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9875,
+"player": {
+"row_id": 169200,
+"title": "دي بروين",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/331723991736.png",
+"age": 35,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/169200/Kevin-De-Bruyne",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 9875,
+"player": {
+"row_id": 837341,
+"title": "لانج",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/17818736109685.png",
+"age": 27,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/837341/Noa-Lang",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9875,
+"player": {
+"row_id": 1199272,
+"title": "هويلوند",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/4321690706950.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1199272/Rasmus-Højlund",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9875,
+"player": {
+"row_id": 415539,
+"title": "بوليتانو",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/6761690283245.png",
+"age": 33,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/415539/Matteo-Politano",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"8342": {
+"G": {
+"1": {
+"team_id": 8342,
+"player": {
+"row_id": 41618,
+"title": "سومير",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/2701690289071.png",
+"age": 38,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/41618/Yann-Sommer",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 8342,
+"player": {
+"row_id": 1489449,
+"title": "سيس",
+"player_number": 65,
+"image": "https://imgs.ysscores.com/player/64/7891716528383.png",
+"age": 21,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1489449/Joaquin-Seys",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8342,
+"player": {
+"row_id": 445873,
+"title": "ميشيل",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/1731692797371.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/445873/Brandon-Mechele",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8342,
+"player": {
+"row_id": 1232253,
+"title": "لي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888749105283.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1232253/Han-beom-Lee",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8342,
+"player": {
+"row_id": 1227590,
+"title": "ساب",
+"player_number": 64,
+"image": "https://imgs.ysscores.com/player/64/2931692797375.png",
+"age": 21,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1227590/Kyriani-Sabbe",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8342,
+"player": {
+"row_id": 203666,
+"title": "فاناكن",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/4831696126176.png",
+"age": 34,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/203666/Hans-Vanaken",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8342,
+"player": {
+"row_id": 1206287,
+"title": "بوتس",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/691719566287.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1206287/Freddie-Potts",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "5.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"2": {
+"team_id": 8342,
+"player": {
+"row_id": 1612843,
+"title": "تساوا",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17888749481303.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1612843/Cheveyo-Tsawa",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8342,
+"player": {
+"row_id": 1284071,
+"title": "ليماريشال",
+"player_number": 80,
+"image": "https://imgs.ysscores.com/player/64/6381696128837.png",
+"age": 23,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1284071/Félix-Lemaréchal",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8342,
+"player": {
+"row_id": 1186529,
+"title": "فوربس",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888748399236.png",
+"age": 22,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1186529/Carlos-Forbs",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8342,
+"player": {
+"row_id": 1334552,
+"title": "تريسولدي",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/761749752735.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1334552/Nicolò-Tresoldi",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "7.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"9875": {
+"sub": [
+{
+"team_id": 9875,
+"player": {
+"row_id": 1830797,
+"title": "بولييزي",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17859485384318.png",
+"age": 18,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1830797/Claudio-Pugliese",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9875,
+"player": {
+"row_id": 517068,
+"title": "كونتيني",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17888681618450.png",
+"age": 30,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/517068/Nikita-Contini",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9875,
+"player": {
+"row_id": 1403328,
+"title": "فافاسولي",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17888682999562.png",
+"age": 22,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1403328/Costantino-Favasuli",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 73,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 415539,
+"title": "بوليتانو",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/6761690283245.png",
+"age": 33,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/415539/Matteo-Politano",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+}
+},
+{
+"team_id": 9875,
+"player": {
+"row_id": 544693,
+"title": "رحماني",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17888681744292.png",
+"age": 32,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/544693/Amir-Rrahmani",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 88,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 955376,
+"title": "بادياشيل",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/5741690117343.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/955376/Benoît-Badiashile",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+}
+},
+{
+"team_id": 9875,
+"player": {
+"row_id": 1313884,
+"title": "مارين",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17888682438176.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1313884/Rafa-Marín",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9875,
+"player": {
+"row_id": 729093,
+"title": "أوليفيرا",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17888681934236.png",
+"age": 29,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/729093/Mathías-Olivera",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 90,
+"substitute_plus": 2,
+"player_lineup": {
+"row_id": 169200,
+"title": "دي بروين",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/331723991736.png",
+"age": 35,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/169200/Kevin-De-Bruyne",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+}
+},
+{
+"team_id": 9875,
+"player": {
+"row_id": 1212630,
+"title": "لوكا",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17888680873155.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1212630/Lorenzo-Lucca",
+"team": {
+"row_id": 10233,
+"title": "جنوى",
+"short_title": "جنوى",
+"full_title": "جنوى",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1891690283004.png",
+"link": "https://www.ysscores.com/ar/team/10233/Genoa-CFC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 88,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1199272,
+"title": "هويلوند",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/4321690706950.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1199272/Rasmus-Højlund",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+}
+},
+{
+"team_id": 9875,
+"player": {
+"row_id": 612863,
+"title": "أنغويسا",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/6571690640268.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/612863/Frank-Anguissa",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 73,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 837341,
+"title": "لانج",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/17818736109685.png",
+"age": 27,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/837341/Noa-Lang",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+}
+}
+]
+},
+"8342": {
+"sub": [
+{
+"team_id": 8342,
+"player": {
+"row_id": 526227,
+"title": "جاكيرز",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/6391696126407.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/526227/Nordin-Jackers",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8342,
+"player": {
+"row_id": 1553027,
+"title": "دريش",
+"player_number": 81,
+"image": "https://imgs.ysscores.com/player/64/17888749199012.png",
+"age": 19,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1553027/Argus-Vanden-Driessche",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8342,
+"player": {
+"row_id": 837064,
+"title": "فيتلسن",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/4121694112679.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/837064/Hugo-Vetlesen",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 82,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1206287,
+"title": "بوتس",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/691719566287.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1206287/Freddie-Potts",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+}
+},
+{
+"team_id": 8342,
+"player": {
+"row_id": 1690093,
+"title": "فيرجيلي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17888749858706.png",
+"age": 20,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1690093/Jan-Virgili",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8342,
+"player": {
+"row_id": 1178453,
+"title": "فيرمانت",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/8411696126095.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1178453/Romeo-Vermant",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8342,
+"player": {
+"row_id": 1315821,
+"title": "دامس",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/8931722785230.png",
+"age": 22,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1315821/Matteo-Dams",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8342,
+"player": {
+"row_id": 1355523,
+"title": "روبريشتس",
+"player_number": 39,
+"image": "https://imgs.ysscores.com/player/64/8051691490615.png",
+"age": 22,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1355523/Milan-Robberechts",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8342,
+"player": {
+"row_id": 1202888,
+"title": "سيكيه",
+"player_number": 41,
+"image": "https://imgs.ysscores.com/player/64/8521696128947.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1202888/Hugo-Siquet",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 82,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1227590,
+"title": "ساب",
+"player_number": 64,
+"image": "https://imgs.ysscores.com/player/64/2931692797375.png",
+"age": 21,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1227590/Kyriani-Sabbe",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+}
+},
+{
+"team_id": 8342,
+"player": {
+"row_id": 1233418,
+"title": "سبيليرز",
+"player_number": 58,
+"image": "https://imgs.ysscores.com/player/64/2021692797375.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1233418/Jorne-Spileers",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8342,
+"player": {
+"row_id": 1484998,
+"title": "دياخون",
+"player_number": 67,
+"image": "https://imgs.ysscores.com/player/64/17888749287994.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1484998/Mamadou-Diakhon",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 82,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1284071,
+"title": "ليماريشال",
+"player_number": 80,
+"image": "https://imgs.ysscores.com/player/64/6381696128837.png",
+"age": 23,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1284071/Félix-Lemaréchal",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+}
+},
+{
+"team_id": 8342,
+"player": {
+"row_id": 1691828,
+"title": "فاسوفيتش",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17888749748246.png",
+"age": 19,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1691828/Andrej-Vasovic",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 90,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1612843,
+"title": "تساوا",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17888749481303.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1612843/Cheveyo-Tsawa",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+}
+},
+{
+"team_id": 8342,
+"player": {
+"row_id": 1692880,
+"title": "كورين",
+"player_number": 85,
+"image": "https://imgs.ysscores.com/player/64/17888749974115.png",
+"age": 17,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1692880/Tian-Nai-Koren",
+"team": {
+"row_id": 8342,
+"title": "كلوب بروج",
+"short_title": "كلوب بروج",
+"full_title": "كلوب بروج",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/121690370520.png",
+"link": "https://www.ysscores.com/ar/team/8342/Club-Brugge-KV"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"9875": [
+{
+"team_id": 9875,
+"player": {
+"row_id": 823018,
+"title": "أليساندرو بونجيورنو",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/7521690729488.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/823018/Alessandro-Buongiorno",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الغضروف الهلالي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "01/01/2027"
+}
+]
+},
+{
+"team_id": 9875,
+"player": {
+"row_id": 1320863,
+"title": "أنطونيو فيرجارا",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/17888682605420.png",
+"age": 23,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1320863/Antonio-Vergara",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 9875,
+"player": {
+"row_id": 577912,
+"title": "أليكس ميريت",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/2561690283246.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/577912/Alex-Meret",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الظهر"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 9875,
+"player": {
+"row_id": 308517,
+"title": "ستانيسلاف لوبتكا",
+"player_number": 68,
+"image": "https://imgs.ysscores.com/player/64/17888681238310.png",
+"age": 32,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/308517/Stanislav-Lobotka",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 9875,
+"player": {
+"row_id": 1355552,
+"title": "أليسون سانتوس",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/2341751547735.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1355552/Alisson-Santos",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 9875,
+"player": {
+"row_id": 1529148,
+"title": "لوكا ماريانوتشي",
+"player_number": 35,
+"image": "https://imgs.ysscores.com/player/64/17888682517156.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1529148/Luca-Marianucci",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 9875,
+"player": {
+"row_id": 793066,
+"title": "ديفيد نيريس",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17888682052278.png",
+"age": 29,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/793066/David-Neres",
+"team": {
+"row_id": 9875,
+"title": "نابولي",
+"short_title": "نابولي",
+"full_title": "نابولي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9521720636634.png",
+"link": "https://www.ysscores.com/ar/team/9875/SSC-Napoli"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+}
+]
+}
+}

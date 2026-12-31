@@ -129,16 +129,22 @@ def main():
         print('%-5s %-22s badge=%s upcoming=%d finished=%d table=%s scorers=%d'
               % (key, name, 'yes' if crest else 'NO', len(up), len(fin), 'yes' if table else 'no', len(sc)))
 
-    # leagues built by their own script (the English Premier League) keep their entry and
-    # their file: this builder only owns the five Egyptian and African competitions
-    extra = os.path.join(OUTDIR, 'epl.json')
-    if os.path.exists(extra):
+    # leagues built by their own script (the English, Italian and Spanish ones) keep their
+    # entry and their file: this builder only owns the Egyptian and African competitions
+    for fn in sorted(os.listdir(OUTDIR)):
+        if not fn.endswith('.json'):
+            continue
+        k = fn[:-5]
+        if k in index:
+            continue
         try:
-            e = json.load(io.open(extra, encoding='utf-8'))
-            index['epl'] = {'n': e.get('name') or 'الدوري الإنجليزي الممتاز',
-                            'c': e.get('crest') or '', 'f': 'epl.json'}
+            e = json.load(io.open(os.path.join(OUTDIR, fn), encoding='utf-8'))
         except Exception as ex:
-            print('epl index kept out:', ex)
+            print(k, 'index kept out:', ex)
+            continue
+        if not e.get('name'):
+            continue
+        index[k] = {'n': e.get('name'), 'c': e.get('crest') or '', 'f': fn}
 
     body = 'window.ZCOMPS=%s;\n' % json.dumps(index, ensure_ascii=False, separators=(',', ':'))
     old = io.open(INDEX, encoding='utf-8').read() if os.path.exists(INDEX) else ''

@@ -1,0 +1,2198 @@
+{
+"info": {
+"home_team": 8638,
+"away_team": 8564,
+"home_coach": {
+"id": 930714,
+"title": "ايمانول الغواسيل",
+"image": "https://imgs.ysscores.com/coach/48/17805406061432.png",
+"link": "https://www.ysscores.com/ar/coach/930714/Imanol-Alguacil"
+},
+"away_coach": {
+"id": 11754,
+"title": "روبن أموريم",
+"image": "https://imgs.ysscores.com/coach/48/17793108152357.png",
+"link": "https://www.ysscores.com/ar/coach/11754/Rúben-Amorim"
+},
+"home_r_coach": 6.4,
+"away_r_coach": 7,
+"home_formation": "4-2-3-1",
+"away_formation": "3-4-2-1",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"8638": {
+"G": {
+"1": {
+"team_id": 8638,
+"player": {
+"row_id": 276729,
+"title": "أورتيجا",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/7771690117353.png",
+"age": 34,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/276729/Stefan-Ortega",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "5.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"4": {
+"team_id": 8638,
+"player": {
+"row_id": 719055,
+"title": "ريتسوس",
+"player_number": 45,
+"image": "https://imgs.ysscores.com/player/64/5701695300684.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/719055/Panagiotis-Retsos",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.1",
+"captain": 1,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8638,
+"player": {
+"row_id": 1457854,
+"title": "سمايلوفيتش",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/6441692635255.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1457854/Zinedin-Smajlović",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8638,
+"player": {
+"row_id": 1050165,
+"title": "بيرولا",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/6381690283022.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1050165/Lorenzo-Pirola",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8638,
+"player": {
+"row_id": 1287837,
+"title": "أونيمايتشي",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/4421691584053.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1287837/Bruno-Onyemaechi",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"2": {
+"team_id": 8638,
+"player": {
+"row_id": 201704,
+"title": "فريلير",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/6741690117505.png",
+"age": 34,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/201704/Remo-Freuler",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8638,
+"player": {
+"row_id": 1395482,
+"title": "غوستافو",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/9851690384054.png",
+"age": 22,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1395482/Gustavo-Sá",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"3": {
+"team_id": 8638,
+"player": {
+"row_id": 935622,
+"title": "بيدرسن",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/6521691420896.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/935622/Marcus-Pedersen",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8638,
+"player": {
+"row_id": 1114798,
+"title": "سيلفا",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/4141690384307.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1114798/Jota-Silva",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8638,
+"player": {
+"row_id": 575225,
+"title": "مارتينز",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/9741690606745.png",
+"age": 31,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/575225/Gelson-Martins",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8638,
+"player": {
+"row_id": 1456983,
+"title": "جونزاليس",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/7841719231307.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1456983/Armando-González",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"8564": {
+"G": {
+"1": {
+"team_id": 8564,
+"player": {
+"row_id": 466439,
+"title": "ماينان",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/6381690283173.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/466439/Mike-Maignan",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.2",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": 1,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"2": {
+"team_id": 8564,
+"player": {
+"row_id": 1200630,
+"title": "دي فينتر",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17888704561637.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1200630/Koni-De-Winter",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "5.9",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8564,
+"player": {
+"row_id": 1106074,
+"title": "جيلا",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/951690283164.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1106074/Mario-Gila",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8564,
+"player": {
+"row_id": 1669433,
+"title": "دياوارا",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17888707329129.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1669433/Sankhoun-Diawara",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8564,
+"player": {
+"row_id": 688278,
+"title": "إستوبينان",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/2981690117521.png",
+"age": 28,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/688278/Pervis-Estupiñán",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8564,
+"player": {
+"row_id": 1163219,
+"title": "جاشاري",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17888705173740.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1163219/Ardon-Jashari",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8564,
+"player": {
+"row_id": 352879,
+"title": "رابيو",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17888704372913.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/352879/Adrien-Rabiot",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8564,
+"player": {
+"row_id": 1342754,
+"title": "موريرا",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17836956549711.png",
+"age": 22,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/1342754/Diego-Moreira",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "8.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"2": {
+"team_id": 8564,
+"player": {
+"row_id": 1215652,
+"title": "هاتشينسون",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17888705072844.png",
+"age": 23,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1215652/Omari-Hutchinson",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "8.8",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": 2,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8564,
+"player": {
+"row_id": 1445650,
+"title": "سيسي",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/17888704988149.png",
+"age": 20,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1445650/Alphadjo-Cisse",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8564,
+"player": {
+"row_id": 940087,
+"title": "راموس",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/4501691431730.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/940087/Gonçalo-Ramos",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"8638": {
+"sub": [
+{
+"team_id": 8638,
+"player": {
+"row_id": 1818166,
+"title": "ستورناراس",
+"player_number": 91,
+"image": "https://imgs.ysscores.com/player/64/17858642369549.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1818166/Dimitrios-Stournaras",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8638,
+"player": {
+"row_id": 530197,
+"title": "سالياكاس",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/4771697220418.png",
+"age": 30,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/530197/Manolis-Saliakas",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 67,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 935622,
+"title": "بيدرسن",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/6521691420896.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/935622/Marcus-Pedersen",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+}
+},
+{
+"team_id": 8638,
+"player": {
+"row_id": 954962,
+"title": "كارمو",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/4931691518270.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/954962/David-Carmo",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8638,
+"player": {
+"row_id": 209430,
+"title": "فورتونيس",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/9251695301035.png",
+"age": 34,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/209430/Konstantinos-Fortounis",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 72,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 575225,
+"title": "مارتينز",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/9741690606745.png",
+"age": 31,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/575225/Gelson-Martins",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+}
+},
+{
+"team_id": 8638,
+"player": {
+"row_id": 643690,
+"title": "ياريمتشيوك",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/8411693566319.png",
+"age": 31,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/643690/Roman-Yaremchuk",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 67,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1456983,
+"title": "جونزاليس",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/7841719231307.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1456983/Armando-González",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+}
+},
+{
+"team_id": 8638,
+"player": {
+"row_id": 1639718,
+"title": "باكولاس",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/5671722697256.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1639718/Theofanis-Bakoulas",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8638,
+"player": {
+"row_id": 951976,
+"title": "تكنيزيان",
+"player_number": 71,
+"image": "https://imgs.ysscores.com/player/64/7051696819853.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/951976/Nair-Tiknizyan",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 82,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1287837,
+"title": "أونيمايتشي",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/4421691584053.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1287837/Bruno-Onyemaechi",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+}
+},
+{
+"team_id": 8638,
+"player": {
+"row_id": 1820535,
+"title": "فيليس",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17858642498804.png",
+"age": 19,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1820535/Christos-Filis",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8638,
+"player": {
+"row_id": 1690103,
+"title": "توفاكيس",
+"player_number": 89,
+"image": "https://imgs.ysscores.com/player/64/17938063882405.png",
+"age": 20,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1690103/Paschalis-Toufakis",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 82,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 719055,
+"title": "ريتسوس",
+"player_number": 45,
+"image": "https://imgs.ysscores.com/player/64/5701695300684.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/719055/Panagiotis-Retsos",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+}
+},
+{
+"team_id": 8638,
+"player": {
+"row_id": 1837468,
+"title": "جورجاكوبولوس",
+"player_number": 92,
+"image": "https://imgs.ysscores.com/player/64/17920910911605.png",
+"age": 19,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1837468/Iason-Georgakopoulos",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"8564": {
+"sub": [
+{
+"team_id": 8564,
+"player": {
+"row_id": 1642393,
+"title": "تورياني",
+"player_number": 96,
+"image": "https://imgs.ysscores.com/player/64/17888705376444.png",
+"age": 21,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1642393/Lorenzo-Torriani",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 688295,
+"title": "بوليسيتش",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/3291690283174.png",
+"age": 28,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/688295/Christian-Pulisic",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "8.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 940087,
+"title": "راموس",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/4501691431730.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/940087/Gonçalo-Ramos",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+}
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 749662,
+"title": "توموري",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/7651690283175.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/749662/Fikayo-Tomori",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 53,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1200630,
+"title": "دي فينتر",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17888704561637.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1200630/Koni-De-Winter",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+}
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1787535,
+"title": "كوموتو",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17888705875291.png",
+"age": 18,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1787535/Christian-Comotto",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 85,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1445650,
+"title": "سيسي",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/17888704988149.png",
+"age": 20,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1445650/Alphadjo-Cisse",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+}
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1988780,
+"title": "فلاديميروف",
+"player_number": 35,
+"image": "https://imgs.ysscores.com/player/64/17888706423991.png",
+"age": 18,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1988780/Valeri-Vladimirov",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1163501,
+"title": "تيراتشيانو",
+"player_number": 42,
+"image": "https://imgs.ysscores.com/player/64/5041690283261.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1163501/Filippo-Terracciano",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 67,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1669433,
+"title": "دياوارا",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17888707329129.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1669433/Sankhoun-Diawara",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+}
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1137272,
+"title": "موسى",
+"player_number": 80,
+"image": "https://imgs.ysscores.com/player/64/2581690196984.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1137272/Yunus-Musah",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 688278,
+"title": "إستوبينان",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/2981690117521.png",
+"age": 28,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/688278/Pervis-Estupiñán",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+}
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1787536,
+"title": "بيتاريللا",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/17888706286565.png",
+"age": 18,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1787536/Matteo-Pittarella",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1689732,
+"title": "أوسولا",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/17888706518959.png",
+"age": 19,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1689732/Lorenzo-Ossola",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"8638": [
+{
+"team_id": 8638,
+"player": {
+"row_id": 884382,
+"title": "أيوب الكعبي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/4021695301627.png",
+"age": 33,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/884382/Ayoub-El-Kaabi",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كسر الساق"
+},
+{
+"label": "العودة المتوقعة",
+"value": "05/04/2027"
+}
+]
+},
+{
+"team_id": 8638,
+"player": {
+"row_id": 566644,
+"title": "شيكينهو ليما",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/8881690384534.png",
+"age": 31,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/566644/Chiquinho",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "عدم ارتياح بدني"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+},
+{
+"team_id": 8638,
+"player": {
+"row_id": 1331597,
+"title": "غوستافو بويرتا",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/3581690490447.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1331597/Gustavo-Puerta",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الركبة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "15/01/2027"
+}
+]
+},
+{
+"team_id": 8638,
+"player": {
+"row_id": 1131349,
+"title": "سانتياغو هيزي",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/2041695301975.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1131349/Santiago-Hezze",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الركبة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "10/12/2026"
+}
+]
+},
+{
+"team_id": 8638,
+"player": {
+"row_id": 711559,
+"title": "يوسف يازيجي",
+"player_number": 97,
+"image": "https://imgs.ysscores.com/player/64/3221690285540.png",
+"age": 29,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/711559/Yusuf-Yazıcı",
+"team": {
+"row_id": 8638,
+"title": "أولمبياكوس",
+"short_title": "أولمبياكوس",
+"full_title": "أولمبياكوس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1401690370533.png",
+"link": "https://www.ysscores.com/ar/team/8638/Olympiacos-Piraeus"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "31/12/2026"
+}
+]
+}
+],
+"8564": [
+{
+"team_id": 8564,
+"player": {
+"row_id": 1048023,
+"title": "ستراهينيا بافلوفيتش",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17888704875764.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1048023/Strahinja-Pavlović",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "26/11/2026"
+}
+]
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 281762,
+"title": "بيترو تيراتشيانو",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/8171690283145.png",
+"age": 36,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/281762/Pietro-Terracciano",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1209987,
+"title": "وارين بوندو",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/5491690283036.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1209987/Warren-Bondo",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "05/12/2026"
+}
+]
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 688300,
+"title": "صامويل تشوكويزي",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/3431722498735.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/688300/Samuel-Chukwueze",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الورك"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 604982,
+"title": "روبن لوفتوس تشيك",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/3091690643069.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/604982/Ruben-Loftus-Cheek",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "أسبوعان"
+}
+]
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 844996,
+"title": "ماتيو غابيا",
+"player_number": 46,
+"image": "https://imgs.ysscores.com/player/64/1281690283176.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/844996/Matteo-Gabbia",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة وترية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "11/02/2027"
+}
+]
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 921341,
+"title": "أليكسيس ساليمايكيرس",
+"player_number": 56,
+"image": "https://imgs.ysscores.com/player/64/7351690283177.png",
+"age": 27,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/921341/Alexis-Saelemaekers",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "29/03/2027"
+}
+]
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 31097,
+"title": "لوكا مودريتش",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/7711724179712.png",
+"age": 41,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/31097/Luka-Modrić",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1385856,
+"title": "دافيد بارتيساغي",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17888704687316.png",
+"age": 21,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1385856/Davide-Bartesaghi",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة وترية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8564,
+"player": {
+"row_id": 1554575,
+"title": "فرانشيسكو كاماردا",
+"player_number": 73,
+"image": "https://imgs.ysscores.com/player/64/17888705298190.png",
+"age": 18,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1554575/Francesco-Camarda",
+"team": {
+"row_id": 8564,
+"title": "ميلان",
+"short_title": "ميلان",
+"full_title": "ميلان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"link": "https://www.ysscores.com/ar/team/8564/AC-Milan"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+]
+}
+}

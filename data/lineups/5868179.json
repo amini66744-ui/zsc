@@ -1,0 +1,2189 @@
+{
+"info": {
+"home_team": 8302,
+"away_team": 8696,
+"home_coach": {
+"id": 242474,
+"title": "لويس غارسيا",
+"image": "https://imgs.ysscores.com/coach/48/5891694088897.png",
+"link": "https://www.ysscores.com/ar/coach/242474/Luis-García"
+},
+"away_coach": {
+"id": 1145162,
+"title": "خوسيه ألبرتو لوبيز",
+"image": "https://imgs.ysscores.com/coach/48/17685037952971.png",
+"link": "https://www.ysscores.com/ar/coach/1145162/José-Alberto-López"
+},
+"home_r_coach": 7.2,
+"away_r_coach": 6.3,
+"home_formation": "4-2-3-1",
+"away_formation": "4-2-3-1",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"8302": {
+"G": {
+"1": {
+"team_id": 8302,
+"player": {
+"row_id": 304355,
+"title": "فلاكوديموس",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/5591691515832.png",
+"age": 32,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/304355/Odysseas-Vlachodimos",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"4": {
+"team_id": 8302,
+"player": {
+"row_id": 1102289,
+"title": "إغليسياس",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/9471690196798.png",
+"age": 28,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1102289/Juan-Iglesias",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8302,
+"player": {
+"row_id": 1334767,
+"title": "كاسترين",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/8991754333687.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1334767/Andrés-Castrín",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8302,
+"player": {
+"row_id": 1327489,
+"title": "سالاس",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/3341690196788.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1327489/Kike-Salas",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8302,
+"player": {
+"row_id": 659490,
+"title": "سوازو",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/3891752334884.png",
+"age": 29,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/659490/Gabriel-Suazo",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.8",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8302,
+"player": {
+"row_id": 971790,
+"title": "آغومي",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/2941690283203.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/971790/Lucien-Agoumé",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8302,
+"player": {
+"row_id": 954621,
+"title": "فوفانا",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/1291690285598.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/954621/Youssouf-Fofana",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8302,
+"player": {
+"row_id": 1399218,
+"title": "يور",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/4641716528993.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1399218/Robbie-Ure",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"3": {
+"team_id": 8302,
+"player": {
+"row_id": 860752,
+"title": "فارجاس",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/3831690288994.png",
+"age": 28,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/860752/Rubén-Vargas",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "8.2",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8302,
+"player": {
+"row_id": 678192,
+"title": "غوريدي",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/2361690196938.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/678192/Jon-Guridi",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "8.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8302,
+"player": {
+"row_id": 942358,
+"title": "كوريا",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/601694476376.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/942358/Félix-Correia",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"8696": {
+"G": {
+"1": {
+"team_id": 8696,
+"player": {
+"row_id": 1280020,
+"title": "أغيريزابالا",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/7351690260761.png",
+"age": 26,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1280020/Julen-Agirrezabala",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"3": {
+"team_id": 8696,
+"player": {
+"row_id": 1644302,
+"title": "فيليبي",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/6141755102144.png",
+"age": 22,
+"position": "مدافع",
+"link": "https://www.ysscores.com/ar/player/1644302/Pedro-Felipe",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8696,
+"player": {
+"row_id": 1212179,
+"title": "جونزاليس",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/9181719761080.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1212179/Facundo-González",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8696,
+"player": {
+"row_id": 1670161,
+"title": "ساليناس",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17685046122440.png",
+"age": 19,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1670161/Jorge-Salinas",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "5.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8696,
+"player": {
+"row_id": 1329406,
+"title": "بيلوشيان",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/8931690285673.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1329406/Jeanuël-Belocian",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"2": {
+"team_id": 8696,
+"player": {
+"row_id": 967871,
+"title": "مارتين",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17718279031742.png",
+"age": 27,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/967871/Iván-Martín",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "5.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8696,
+"player": {
+"row_id": 777028,
+"title": "ألميدا",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/5641690284684.png",
+"age": 26,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/777028/André-Almeida",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"3": {
+"team_id": 8696,
+"player": {
+"row_id": 1586390,
+"title": "لوكي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17675528406645.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1586390/Iker-Luque",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8696,
+"player": {
+"row_id": 150649,
+"title": "كاناليس",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/6021712800174.png",
+"age": 35,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/150649/Sergio-Canales",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8696,
+"player": {
+"row_id": 889229,
+"title": "فيسنتي",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/531733346971.png",
+"age": 28,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/889229/Iñigo-Vicente",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.2",
+"captain": 1,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8696,
+"player": {
+"row_id": 1640985,
+"title": "الزبيري",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17964727944636.png",
+"age": 21,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1640985/Yassir-Zabiri",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"8302": {
+"sub": [
+{
+"team_id": 8302,
+"player": {
+"row_id": 1484851,
+"title": "غونزاليس",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/361692627741.png",
+"age": 21,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1484851/Fran-González",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 1244272,
+"title": "سانغانتي",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/4341690628511.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1244272/Arouna-Sangante",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 1447089,
+"title": "دياز",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/801759068637.png",
+"age": 21,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1447089/Julio-Díaz",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 953958,
+"title": "كوشوراشفيلي",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/2671694188343.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/953958/Giorgi-Kochorashvili",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "8.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 73,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 678192,
+"title": "غوريدي",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/2361690196938.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/678192/Jon-Guridi",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+}
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 1428849,
+"title": "بوينو",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17868204208686.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1428849/Manu-Bueno",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 85,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 971790,
+"title": "آغومي",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/2941690283203.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/971790/Lucien-Agoumé",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+}
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 837270,
+"title": "إيجوكي",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/9181695084692.png",
+"age": 28,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/837270/Chidera-Ejuke",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 73,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 860752,
+"title": "فارجاس",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/3831690288994.png",
+"age": 28,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/860752/Rubén-Vargas",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+}
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 2471682,
+"title": "كبيبان",
+"player_number": 45,
+"image": "https://imgs.ysscores.com/player/64/17952794668207.png",
+"age": 20,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/2471682/Tamiou-Kpebane",
+"team": {
+"row_id": 91431,
+"title": "إشبيلية أتلتيكو",
+"short_title": "إشبيلية أتلتيكو",
+"full_title": "إشبيلية أتلتيكو",
+"status": 0,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "javascript:void(0)"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 1130991,
+"title": "روميرو",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/2231723740552.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1130991/Isaac-Romero",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 66,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1399218,
+"title": "يور",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/4641716528993.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1399218/Robbie-Ure",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+}
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 1398377,
+"title": "ستاسين",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/7851696043097.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1398377/Lucas-Stassin",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 2337307,
+"title": "بيريز",
+"player_number": 48,
+"image": "https://imgs.ysscores.com/player/64/17959791589698.png",
+"age": 19,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/2337307/Adrián-Pérez",
+"team": {
+"row_id": 91431,
+"title": "إشبيلية أتلتيكو",
+"short_title": "إشبيلية أتلتيكو",
+"full_title": "إشبيلية أتلتيكو",
+"status": 0,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "javascript:void(0)"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 1413945,
+"title": "مونيوز",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/17868239684649.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1413945/Iker-Muñoz",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 2429394,
+"title": "سكوري",
+"player_number": 46,
+"image": "https://imgs.ysscores.com/player/64/17952791909936.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/2429394/Marc-Scuri",
+"team": {
+"row_id": 91431,
+"title": "إشبيلية أتلتيكو",
+"short_title": "إشبيلية أتلتيكو",
+"full_title": "إشبيلية أتلتيكو",
+"status": 0,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "javascript:void(0)"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 85,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 942358,
+"title": "كوريا",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/601694476376.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/942358/Félix-Correia",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+}
+}
+]
+},
+"8696": {
+"sub": [
+{
+"team_id": 8696,
+"player": {
+"row_id": 1441736,
+"title": "إريكسون",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17867766668535.png",
+"age": 20,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1441736/Simon-Eriksson",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8696,
+"player": {
+"row_id": 684981,
+"title": "مارتين",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/5061690765001.png",
+"age": 29,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/684981/Aarón-Martín",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1212179,
+"title": "جونزاليس",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/9181719761080.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1212179/Facundo-González",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+}
+},
+{
+"team_id": 8696,
+"player": {
+"row_id": 863169,
+"title": "هيرناندو",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17659747498320.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/863169/Manu-Hernando",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8696,
+"player": {
+"row_id": 1168852,
+"title": "ساينز مازا",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17659748731128.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1168852/Íñigo-Sainz-Maza",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8696,
+"player": {
+"row_id": 1065640,
+"title": "جولياشفيلي",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/1701720653852.png",
+"age": 25,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/1065640/Giorgi-Guliashvili",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8696,
+"player": {
+"row_id": 1225417,
+"title": "أرانيا",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17659750455356.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1225417/Juan-Carlos-Arana",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 85,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1640985,
+"title": "الزبيري",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17964727944636.png",
+"age": 21,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1640985/Yassir-Zabiri",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+}
+},
+{
+"team_id": 8696,
+"player": {
+"row_id": 670031,
+"title": "فيلاليبري",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/2111723746967.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/670031/Asier-Villalibre",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 58,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 150649,
+"title": "كاناليس",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/6021712800174.png",
+"age": 35,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/150649/Sergio-Canales",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+}
+},
+{
+"team_id": 8696,
+"player": {
+"row_id": 1396089,
+"title": "براتي",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/1641692635645.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1396089/Matteo-Prati",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 75,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 889229,
+"title": "فيسنتي",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/531733346971.png",
+"age": 28,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/889229/Iñigo-Vicente",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+}
+},
+{
+"team_id": 8696,
+"player": {
+"row_id": 2156233,
+"title": "بيريز",
+"player_number": 38,
+"image": "https://imgs.ysscores.com/player/64/17875040559414.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/2156233/Hugo-Perez",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8696,
+"player": {
+"row_id": 1553409,
+"title": "كاستيانوس",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17868930052046.png",
+"age": 21,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1553409/Jorge-Castellanos",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1586390,
+"title": "لوكي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17675528406645.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1586390/Iker-Luque",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"8302": [
+{
+"team_id": 8302,
+"player": {
+"row_id": 1797904,
+"title": "ميغيل سييرا",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/9661755448552.png",
+"age": 22,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1797904/Miguel-Sierra",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الترقوة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "31/12/2026"
+}
+]
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 753593,
+"title": "ماركاو",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/4571690196786.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/753593/Marcão",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 1281461,
+"title": "خوسيه أنخيل كارمونا",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/7471690196787.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1281461/José-Ángel-Carmona",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كسر الساق"
+},
+{
+"label": "العودة المتوقعة",
+"value": "حتى نهاية الموسم"
+}
+]
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 926643,
+"title": "ألفون جونزاليس",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/4411690285152.png",
+"age": 27,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/926643/Alfon-González",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "تمزق الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "حتى نهاية الموسم"
+}
+]
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 1132607,
+"title": "بيكيه فرنانديز",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17868205291921.png",
+"age": 24,
+"position": "مهاجم ثاني",
+"link": "https://www.ysscores.com/ar/player/1132607/Peque-Fernández",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "حتى نهاية الموسم"
+}
+]
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 1783498,
+"title": "نيكو غولن",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/2271752355104.png",
+"age": 18,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1783498/Nico-Guillén",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 361751,
+"title": "فابيو كاردوسو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/6831690384545.png",
+"age": 32,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/361751/Fábio-Cardoso",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+],
+"8696": [
+{
+"team_id": 8696,
+"player": {
+"row_id": 1662379,
+"title": "بابلو غارسيا",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/1181737816925.png",
+"age": 20,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1662379/Pablo-García",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 8696,
+"player": {
+"row_id": 982734,
+"title": "بابلو رامون",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/2891723658617.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/982734/Pablo-Ramón",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 8696,
+"player": {
+"row_id": 899195,
+"title": "أندريس مارتين",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/321719659152.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/899195/Andrés-Martín",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "05/01/2027"
+}
+]
+},
+{
+"team_id": 8696,
+"player": {
+"row_id": 1199649,
+"title": "ألفارو مانتييا",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/991736090003.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1199649/Álvaro-Mantilla",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "حتى نهاية الموسم"
+}
+]
+},
+{
+"team_id": 8696,
+"player": {
+"row_id": 1363232,
+"title": "ماجيت غاي",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17685045459249.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1363232/Maguette-Gueye",
+"team": {
+"row_id": 8696,
+"title": "راسينغ",
+"short_title": "راسينغ",
+"full_title": "راسينغ سانتاندير",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"link": "https://www.ysscores.com/ar/team/8696/Racing-Santander"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+}
+]
+}
+}

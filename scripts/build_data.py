@@ -587,6 +587,23 @@ def build_lastxi():
         results = {}
     for m in results.get('matches', []):
         meta.setdefault(str(m.get('id')), m)
+    # the European leagues live in their own files: their clubs need a last known XI too, or
+    # their match page draws an empty pitch until the source publishes that day's lineup
+    for fn in os.listdir(os.path.join(DATA, 'comps')):
+        if not fn.endswith('.json'):
+            continue
+        try:
+            c = json.load(open(os.path.join(DATA, 'comps', fn), encoding='utf-8'))
+        except Exception:
+            continue
+        for m in (c.get('upcoming') or []) + (c.get('finished') or []):
+            meta.setdefault(str(m.get('id')), m)
+        for m in (c.get('upcoming') or []):
+            want.add(m.get('home') or '')
+            want.add(m.get('away') or '')
+        for m in (c.get('finished') or []):
+            want.add(m.get('home') or '')
+            want.add(m.get('away') or '')
     best = {}
     for fn in os.listdir(d):
         if not fn.endswith('.json'):

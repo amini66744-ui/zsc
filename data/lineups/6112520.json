@@ -1,0 +1,1949 @@
+{
+"info": {
+"home_team": 624924,
+"away_team": 8524,
+"home_coach": {
+"id": 1927384,
+"title": "ديدييه زانيتي",
+"image": "https://imgs.ysscores.com/coach/48/17848250643725.png",
+"link": "https://www.ysscores.com/ar/coach/1927384/Didier-Zanetti"
+},
+"away_coach": {
+"id": 557567,
+"title": "ماوريسيو ساري",
+"image": "https://imgs.ysscores.com/coach/48/721694328365.png",
+"link": "https://www.ysscores.com/ar/coach/557567/Maurizio-Sarri"
+},
+"home_r_coach": 6.3,
+"away_r_coach": 7.2,
+"home_formation": "4-1-4-1",
+"away_formation": "4-2-3-1",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"8524": {
+"G": {
+"1": {
+"team_id": 8524,
+"player": {
+"row_id": 212630,
+"title": "سبورتيلو",
+"player_number": 57,
+"image": "https://imgs.ysscores.com/player/64/6001690283171.png",
+"age": 34,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/212630/Marco-Sportiello",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"4": {
+"team_id": 8524,
+"player": {
+"row_id": 244811,
+"title": "زاباكوستا",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17888584255724.png",
+"age": 34,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/244811/Davide-Zappacosta",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8524,
+"player": {
+"row_id": 1202358,
+"title": "سكالفيني",
+"player_number": 42,
+"image": "https://imgs.ysscores.com/player/64/17888585564194.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1202358/Giorgio-Scalvini",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8524,
+"player": {
+"row_id": 304345,
+"title": "كولاسيناك",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17888584937567.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/304345/Sead-Kolasinac",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8524,
+"player": {
+"row_id": 1191093,
+"title": "بيرناسكوني",
+"player_number": 47,
+"image": "https://imgs.ysscores.com/player/64/17888585821351.png",
+"age": 23,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/1191093/Lorenzo-Bernasconi",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"2": {
+"team_id": 8524,
+"player": {
+"row_id": 1012842,
+"title": "جايتانو",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/17888586798706.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1012842/Gianluca-Gaetano",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8524,
+"player": {
+"row_id": 957203,
+"title": "إيدرسون",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17888584815173.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/957203/Éderson",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "8.7",
+"captain": 1,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 2,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"3": {
+"team_id": 8524,
+"player": {
+"row_id": 741049,
+"title": "إلماس",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/17888586519794.png",
+"age": 27,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/741049/Eljif-Elmas",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8524,
+"player": {
+"row_id": 1095432,
+"title": "دي كيتيلير",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17888585985611.png",
+"age": 25,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1095432/Charles-De-Ketelaere",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "8.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": 2,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8524,
+"player": {
+"row_id": 1113694,
+"title": "رووي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/1491695232216.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1113694/Jonathan-Rowe",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "8.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 2,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8524,
+"player": {
+"row_id": 721089,
+"title": "سكاماكا",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888584076587.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/721089/Gianluca-Scamacca",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "7.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"624924": {
+"G": {
+"1": {
+"team_id": 624924,
+"player": {
+"row_id": 1650721,
+"title": "أورولز",
+"player_number": 91,
+"image": "https://imgs.ysscores.com/player/64/3021717850398.png",
+"age": 26,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1650721/Frenks-Orols",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "4.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"4": {
+"team_id": 624924,
+"player": {
+"row_id": 1197671,
+"title": "طونيشيفس",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/501696817062.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1197671/Maksims-Tonisevs",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 624924,
+"player": {
+"row_id": 1267274,
+"title": "إدواردو",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17834370001187.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1267274/Paulo-Eduardo",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 624924,
+"player": {
+"row_id": 1657945,
+"title": "واسوم",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17948344223968.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1657945/Karl-Gameni-Wassom",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 624924,
+"player": {
+"row_id": 1343324,
+"title": "سالازار",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/8891720079134.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1343324/Andrés-Salazar",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 624924,
+"player": {
+"row_id": 1318685,
+"title": "أنكراه",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/351753395515.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1318685/Ahmed-Ankrah",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"4": {
+"team_id": 624924,
+"player": {
+"row_id": 1384399,
+"title": "ديوب",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17852347185861.png",
+"age": 23,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1384399/Meïssa-Diop",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 4,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 624924,
+"player": {
+"row_id": 1187287,
+"title": "صلاح",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/9341721888660.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1187287/Salah-Oulad",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "5.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 624924,
+"player": {
+"row_id": 988815,
+"title": "جالو",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/7281711526371.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/988815/Orlando-Galo",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.4",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 624924,
+"player": {
+"row_id": 1079219,
+"title": "بيدرو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17867640516160.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1079219/Samuel-Pedro",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 624924,
+"player": {
+"row_id": 892662,
+"title": "باداموسي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/5431694471995.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/892662/Mohamed-Badamosi",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"8524": {
+"sub": [
+{
+"team_id": 8524,
+"player": {
+"row_id": 1837500,
+"title": "سونزوجني",
+"player_number": 51,
+"image": "https://imgs.ysscores.com/player/64/17867370834479.png",
+"age": 17,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1837500/Mattia-Sonzogni",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 1014496,
+"title": "كوسونو",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888587354800.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1014496/Odilon-Kossounou",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 76,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1202358,
+"title": "سكالفيني",
+"player_number": 42,
+"image": "https://imgs.ysscores.com/player/64/17888585564194.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1202358/Giorgio-Scalvini",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+}
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 1130691,
+"title": "سليمانا",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17888587853820.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1130691/Kamaldeen-Sulemana",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 446266,
+"title": "باساليتش",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17888584675560.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/446266/Mario-Pašalić",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 1050178,
+"title": "ساماردزيتش",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17888586144754.png",
+"age": 24,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1050178/Lazar-Samardžić",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "8.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 67,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 721089,
+"title": "سكاماكا",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888584076587.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/721089/Gianluca-Scamacca",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+}
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 902651,
+"title": "بيلانوفا",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17888586397214.png",
+"age": 26,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/902651/Raoul-Bellanova",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 57,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 244811,
+"title": "زاباكوستا",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17888584255724.png",
+"age": 34,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/244811/Davide-Zappacosta",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+}
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 1190029,
+"title": "كريستنسن",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17888587206426.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1190029/Thomas-Kristensen",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 1692456,
+"title": "أوبريك",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/17888588175370.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1692456/Relja-Obrić",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 1053714,
+"title": "زاليفسكي",
+"player_number": 59,
+"image": "https://imgs.ysscores.com/player/64/17888586288867.png",
+"age": 24,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/1053714/Nicola-Zalewski",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 57,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 741049,
+"title": "إلماس",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/17888586519794.png",
+"age": 27,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/741049/Eljif-Elmas",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+}
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 833638,
+"title": "كرستوفيتش",
+"player_number": 90,
+"image": "https://imgs.ysscores.com/player/64/7931692628856.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/833638/Nikola-Krstović",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 76,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1095432,
+"title": "دي كيتيلير",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17888585985611.png",
+"age": 25,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1095432/Charles-De-Ketelaere",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+}
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 1692852,
+"title": "باردل",
+"player_number": 60,
+"image": "https://imgs.ysscores.com/player/64/17888589114345.png",
+"age": 21,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1692852/Piotr-Pardel",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"624924": {
+"sub": [
+{
+"team_id": 624924,
+"player": {
+"row_id": 1785512,
+"title": "كازاينيس",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/17840485124220.png",
+"age": 19,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1785512/Marcis-Kazainis",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 624924,
+"player": {
+"row_id": 1419539,
+"title": "ساكو",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/6511720897542.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1419539/Coli-Saco",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 80,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1384399,
+"title": "ديوب",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17852347185861.png",
+"age": 23,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1384399/Meïssa-Diop",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+}
+},
+{
+"team_id": 624924,
+"player": {
+"row_id": 1364542,
+"title": "العواني",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/8611692204359.png",
+"age": 22,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1364542/Raki-Aouani",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 624924,
+"player": {
+"row_id": 1263849,
+"title": "راميريس",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17852347013635.png",
+"age": 25,
+"position": "مهاجم",
+"link": "https://www.ysscores.com/ar/player/1263849/Reginaldo-Ramires",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 57,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1197671,
+"title": "طونيشيفس",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/501696817062.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1197671/Maksims-Tonisevs",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+}
+},
+{
+"team_id": 624924,
+"player": {
+"row_id": 1670494,
+"title": "كايو",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17834342788772.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1670494/Caio",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 624924,
+"player": {
+"row_id": 632243,
+"title": "جوركوفسكيس",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/3361700345506.png",
+"age": 30,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/632243/Raivis-Jurkovskis",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 80,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 988815,
+"title": "جالو",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/7281711526371.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/988815/Orlando-Galo",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+}
+},
+{
+"team_id": 624924,
+"player": {
+"row_id": 1273606,
+"title": "موسى",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/3811721487057.png",
+"age": 27,
+"position": "مدافع",
+"link": "https://www.ysscores.com/ar/player/1273606/Baba-Musah",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 65,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 630039,
+"title": "تشيرنومورديز",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/17852347495471.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/630039/Antonijs-Cernomordijs",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+}
+},
+{
+"team_id": 624924,
+"player": {
+"row_id": 630039,
+"title": "تشيرنومورديز",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/17852347495471.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/630039/Antonijs-Cernomordijs",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": 57,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1318685,
+"title": "أنكراه",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/351753395515.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1318685/Ahmed-Ankrah",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"8524": [
+{
+"team_id": 8524,
+"player": {
+"row_id": 579747,
+"title": "فرانك كيسي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/4041690196896.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/579747/Franck-Kessié",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الظهر"
+},
+{
+"label": "العودة المتوقعة",
+"value": "10/12/2026"
+}
+]
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 939780,
+"title": "إيزاك هين",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17888586909443.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/939780/Isak-Hien",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 951743,
+"title": "جياكومو راسبادوري",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17888586665609.png",
+"age": 26,
+"position": "مهاجم ثاني",
+"link": "https://www.ysscores.com/ar/player/951743/Giacomo-Raspadori",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "17/12/2026"
+}
+]
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 1013021,
+"title": "ماركو كارنيسيكي",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17888585198817.png",
+"age": 26,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1013021/Marco-Carnesecchi",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الغضروف الهلالي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "22/01/2027"
+}
+]
+}
+],
+"624924": [
+{
+"team_id": 624924,
+"player": {
+"row_id": 1516214,
+"title": "ياغو سيكيرا",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17852347305355.png",
+"age": 26,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1516214/Iago-Siqueira",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+},
+{
+"team_id": 624924,
+"player": {
+"row_id": 559272,
+"title": "كنان بيريتش",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/7061696990230.png",
+"age": 32,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/559272/Kenan-Piric",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+},
+{
+"team_id": 624924,
+"player": {
+"row_id": 766781,
+"title": "كريسجانيس زفيدريس",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/6271720611218.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/766781/Krisjanis-Zviedris",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 624924,
+"player": {
+"row_id": 1463350,
+"title": "أبنر ساليس دا سيلفا",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/2631719440862.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1463350/Abner",
+"team": {
+"row_id": 624924,
+"title": "ريغا",
+"short_title": "ريغا",
+"full_title": "ريغا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9601722539340.png",
+"link": "https://www.ysscores.com/ar/team/624924/Riga-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+]
+}
+}

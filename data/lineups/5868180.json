@@ -1,0 +1,2077 @@
+{
+"info": {
+"home_team": 10267,
+"away_team": 8558,
+"home_coach": {
+"id": 78642,
+"title": "خافيير أجيري",
+"image": "https://imgs.ysscores.com/coach/48/17797332866198.png",
+"link": "https://www.ysscores.com/ar/coach/78642/Javier-Aguirre"
+},
+"away_coach": {
+"id": 1381560,
+"title": "إيدير سارابيا",
+"image": "https://imgs.ysscores.com/coach/48/17807149496229.png",
+"link": "https://www.ysscores.com/ar/coach/1381560/Eder-Sarabia"
+},
+"home_r_coach": 6.4,
+"away_r_coach": 7,
+"home_formation": "4-4-2",
+"away_formation": "3-4-3",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"10267": {
+"G": {
+"1": {
+"team_id": 10267,
+"player": {
+"row_id": 254241,
+"title": "ديميتريفسكي",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/4441697239787.png",
+"age": 33,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/254241/Stole-Dimitrievski",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 10267,
+"player": {
+"row_id": 391058,
+"title": "غايا",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/6311690196980.png",
+"age": 31,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/391058/José-Gayà",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10267,
+"player": {
+"row_id": 896402,
+"title": "كوبيتي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/6021690196911.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/896402/José-Copete",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "5.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": 1,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10267,
+"player": {
+"row_id": 1311985,
+"title": "تاريغا",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/2941692018796.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1311985/César-Tárrega",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10267,
+"player": {
+"row_id": 673356,
+"title": "مافيو",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/2631690196909.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/673356/Pablo-Maffeo",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 10267,
+"player": {
+"row_id": 704151,
+"title": "دانجوما",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/9851690196973.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/704151/Arnaut-Danjuma",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10267,
+"player": {
+"row_id": 800615,
+"title": "أوجرينيك",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/5281695077991.png",
+"age": 27,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/800615/Filip-Ugrinic",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10267,
+"player": {
+"row_id": 586768,
+"title": "غيدو",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/8261690196878.png",
+"age": 32,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/586768/Guido-Rodríguez",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10267,
+"player": {
+"row_id": 638070,
+"title": "ريوخا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/4271690196938.png",
+"age": 33,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/638070/Luis-Rioja",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 10267,
+"player": {
+"row_id": 590494,
+"title": "صادق",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/4841690254834.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/590494/Umar-Sadiq",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10267,
+"player": {
+"row_id": 1284429,
+"title": "غيرا",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/9541692018127.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1284429/Javi-Guerra",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"8558": {
+"G": {
+"1": {
+"team_id": 8558,
+"player": {
+"row_id": 1184772,
+"title": "فورتونيو",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/4061721326943.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1184772/Ángel-Fortuño",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "7.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 8558,
+"player": {
+"row_id": 1393669,
+"title": "هارتمان",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/4591690996028.png",
+"age": 25,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1393669/Quilindschy-Hartman",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8558,
+"player": {
+"row_id": 955204,
+"title": "دركوسيتش",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17870887946363.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/955204/Vanja-Drkusic",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8558,
+"player": {
+"row_id": 1279557,
+"title": "ريدل",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/1281690288974.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1279557/Clemens-Riedel",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8558,
+"player": {
+"row_id": 1727689,
+"title": "هينوجو",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/4101741633287.png",
+"age": 21,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1727689/Roger-Hinojo",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8558,
+"player": {
+"row_id": 750031,
+"title": "لوزانو",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/881721326307.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/750031/Pol-Lozano",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.0",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8558,
+"player": {
+"row_id": 837089,
+"title": "إكسبوسيتو",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/2091721326680.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/837089/Edu-Expósito",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "7.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8558,
+"player": {
+"row_id": 1427828,
+"title": "هيرنانديز",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/7431735995856.png",
+"age": 22,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1427828/Javi-Hernández",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 8558,
+"player": {
+"row_id": 1202525,
+"title": "زاراجوزا",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/9991723742141.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1202525/Bryan-Zaragoza",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "8.0",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8558,
+"player": {
+"row_id": 1252373,
+"title": "روبرتو",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/2501721581252.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1252373/Roberto-Fernández",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "7.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8558,
+"player": {
+"row_id": 1208708,
+"title": "الهلالي",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/4791721326995.png",
+"age": 23,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1208708/Omar-El-Hilali",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"10267": {
+"sub": [
+{
+"team_id": 10267,
+"player": {
+"row_id": 1348497,
+"title": "فان أوفلين",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/2841690995899.png",
+"age": 23,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1348497/Kayne-van-Oevelen",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10267,
+"player": {
+"row_id": 969711,
+"title": "دي هاس",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/7641692016401.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/969711/Justin-de-Haas",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10267,
+"player": {
+"row_id": 1220187,
+"title": "فاسكيز",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/8781690196984.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1220187/Jesús-Vázquez",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 75,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 586768,
+"title": "غيدو",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/8261690196878.png",
+"age": 32,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/586768/Guido-Rodríguez",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+}
+},
+{
+"team_id": 10267,
+"player": {
+"row_id": 561198,
+"title": "دياخابي",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/751690196981.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/561198/Mouctar-Diakhaby",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10267,
+"player": {
+"row_id": 261609,
+"title": "فولكييه",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/4421690196980.png",
+"age": 33,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/261609/Dimitri-Foulquier",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10267,
+"player": {
+"row_id": 1194892,
+"title": "أرناو",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17717961963610.png",
+"age": 23,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1194892/Arnau-Martínez",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 57,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 673356,
+"title": "مافيو",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/2631690196909.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/673356/Pablo-Maffeo",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+}
+},
+{
+"team_id": 10267,
+"player": {
+"row_id": 1905203,
+"title": "مايول",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17711747778563.png",
+"age": 18,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1905203/Aaron-Mayol",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10267,
+"player": {
+"row_id": 963964,
+"title": "إليوت",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/391690117393.png",
+"age": 23,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/963964/Harvey-Elliott",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 75,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 391058,
+"title": "غايا",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/6311690196980.png",
+"age": 31,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/391058/José-Gayà",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+}
+},
+{
+"team_id": 10267,
+"player": {
+"row_id": 673689,
+"title": "بيبيليو",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/411690196981.png",
+"age": 28,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/673689/Pepelu",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 64,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 896402,
+"title": "كوبيتي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/6021690196911.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/896402/José-Copete",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+}
+},
+{
+"team_id": 10267,
+"player": {
+"row_id": 1793871,
+"title": "بلازكيز",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/3641755370820.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1793871/Aimar-Blázquez",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10267,
+"player": {
+"row_id": 1600732,
+"title": "أوتوربي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/1431756046916.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1600732/David-Otorbi",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 57,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 638070,
+"title": "ريوخا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/4271690196938.png",
+"age": 33,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/638070/Luis-Rioja",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+}
+},
+{
+"team_id": 10267,
+"player": {
+"row_id": 784246,
+"title": "رابا",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/4541721320081.png",
+"age": 31,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/784246/Dani-Raba",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"8558": {
+"sub": [
+{
+"team_id": 8558,
+"player": {
+"row_id": 280818,
+"title": "دميتروفيتش",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/2001690196783.png",
+"age": 34,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/280818/Marko-Dmitrovic",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8558,
+"player": {
+"row_id": 169586,
+"title": "كابريرا",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/4291721326370.png",
+"age": 35,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/169586/Leandro-Cabrera",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 84,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 955204,
+"title": "دركوسيتش",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17870887946363.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/955204/Vanja-Drkusic",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+}
+},
+{
+"team_id": 8558,
+"player": {
+"row_id": 805352,
+"title": "أوناي",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17947953253020.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/805352/Unai-Núñez",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8558,
+"player": {
+"row_id": 1609364,
+"title": "باوزا",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/7121724084111.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1609364/Rafel-Bauzà",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8558,
+"player": {
+"row_id": 1187767,
+"title": "غونزاليس",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/5791690254331.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1187767/Urko-González-de-Zárate",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 73,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1202525,
+"title": "زاراجوزا",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/9991723742141.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1202525/Bryan-Zaragoza",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+}
+},
+{
+"team_id": 8558,
+"player": {
+"row_id": 1184777,
+"title": "كاريراس",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/6731719670566.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1184777/Jofre-Carreras",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8558,
+"player": {
+"row_id": 846966,
+"title": "بوادو",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/6571719670605.png",
+"age": 28,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/846966/Javi-Puado",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8558,
+"player": {
+"row_id": 1181101,
+"title": "دولان",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/5801695348098.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1181101/Tyrhys-Dolan",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8558,
+"player": {
+"row_id": 593129,
+"title": "ميلا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/2901721326562.png",
+"age": 34,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/593129/Pere-Milla",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 80,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1427828,
+"title": "هيرنانديز",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/7431735995856.png",
+"age": 22,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1427828/Javi-Hernández",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+}
+},
+{
+"team_id": 8558,
+"player": {
+"row_id": 1813700,
+"title": "سانتياغو",
+"player_number": 36,
+"image": "https://imgs.ysscores.com/player/64/17933863204323.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1813700/Alejandro-Santiago",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 73,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 837089,
+"title": "إكسبوسيتو",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/2091721326680.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/837089/Edu-Expósito",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+}
+},
+{
+"team_id": 8558,
+"player": {
+"row_id": 2470065,
+"title": "كوتوفشيكوف",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/17952015674642.png",
+"age": 18,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/2470065/Makar-Kotovshchikov",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8558,
+"player": {
+"row_id": 1407741,
+"title": "فرنانديز",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17897551079018.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1407741/Marcos-Fernández",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 80,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1252373,
+"title": "روبرتو",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/2501721581252.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1252373/Roberto-Fernández",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+}
+}
+]
+}
+},
+"lineup_injureds": {
+"10267": [
+{
+"team_id": 10267,
+"player": {
+"row_id": 929838,
+"title": "هوغو دورو",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17656374256304.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/929838/Hugo-Duro",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+},
+{
+"team_id": 10267,
+"player": {
+"row_id": 723148,
+"title": "أليو ديانج",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17690783699233.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/723148/Aliou-Dieng",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 10267,
+"player": {
+"row_id": 1284434,
+"title": "دييجو لوبيز",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/2431690284503.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1284434/Diego-López",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "01/03/2027"
+}
+]
+},
+{
+"team_id": 10267,
+"player": {
+"row_id": 673937,
+"title": "سيرجي كانوس",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/5751690117496.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/673937/Sergi-Canós",
+"team": {
+"row_id": 10267,
+"title": "فالنسيا",
+"short_title": "فالنسيا",
+"full_title": "فالنسيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"link": "https://www.ysscores.com/ar/team/10267/Valencia-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "01/01/2027"
+}
+]
+}
+],
+"8558": [
+{
+"team_id": 8558,
+"player": {
+"row_id": 1503655,
+"title": "غابرييل موسكاردو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/8631692892642.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1503655/Gabriel-Moscardo",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "تمزق الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "حتى نهاية الموسم"
+}
+]
+},
+{
+"team_id": 8558,
+"player": {
+"row_id": 1300457,
+"title": "أليكس كالاترافا",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/4331719395175.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1300457/Alex-Calatrava",
+"team": {
+"row_id": 8558,
+"title": "إسبانيول",
+"short_title": "إسبانيول",
+"full_title": "إسبانيول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"link": "https://www.ysscores.com/ar/team/8558/RCD-Espanyol-Barcelona"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "حتى نهاية الموسم"
+}
+]
+}
+]
+}
+}

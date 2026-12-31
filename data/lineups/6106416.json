@@ -1,0 +1,1900 @@
+{
+"info": {
+"home_team": 8588,
+"away_team": 10171,
+"home_coach": {
+"id": 46243,
+"title": "يانيك كاهوزاك",
+"image": "https://imgs.ysscores.com/coach/48/17897545184631.png",
+"link": "https://www.ysscores.com/ar/coach/46243/Yannick-Cahuzac"
+},
+"away_coach": {
+"id": 30613,
+"title": "سيسك فابريغاس",
+"image": "https://imgs.ysscores.com/coach/48/17794950296116.png",
+"link": "https://www.ysscores.com/ar/coach/30613/Cesc-Fàbregas"
+},
+"home_r_coach": 6.3,
+"away_r_coach": 7.4,
+"home_formation": "3-4-2-1",
+"away_formation": "4-2-3-1",
+"type_formation": 0,
+"match_status": 4
+},
+"lineup": {
+"8588": {
+"G": {
+"1": {
+"team_id": 8588,
+"player": {
+"row_id": 1390336,
+"title": "ريسر",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/9631721675960.png",
+"age": 22,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1390336/Robin-Risser",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "4.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 8588,
+"player": {
+"row_id": 660326,
+"title": "أودول",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/4201690631900.png",
+"age": 30,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/660326/Matthieu-Udol",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "5.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8588,
+"player": {
+"row_id": 1276626,
+"title": "بايدو",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17885009816267.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1276626/Samson-Baidoo",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "5.7",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8588,
+"player": {
+"row_id": 1685514,
+"title": "أنطونيو",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17885012507654.png",
+"age": 18,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1685514/Kyllian-Antonio",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "5.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8588,
+"player": {
+"row_id": 954190,
+"title": "سكوراس",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/9031692797373.png",
+"age": 26,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/954190/Michał-Skóraś",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8588,
+"player": {
+"row_id": 688830,
+"title": "هايدارا",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/591690289136.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/688830/Amadou-Haidara",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8588,
+"player": {
+"row_id": 861445,
+"title": "كويزانس",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17885011347488.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/861445/Michaël-Cuisance",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8588,
+"player": {
+"row_id": 561046,
+"title": "أغويلار",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/3041690606487.png",
+"age": 33,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/561046/Ruben-Aguilar",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "8.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"2": {
+"team_id": 8588,
+"player": {
+"row_id": 254308,
+"title": "توفان",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/9161690760641.png",
+"age": 33,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/254308/Florian-Thauvin",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.8",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8588,
+"player": {
+"row_id": 264190,
+"title": "هازارد",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/8441696036099.png",
+"age": 33,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/264190/Thorgan-Hazard",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8588,
+"player": {
+"row_id": 1406419,
+"title": "ايفانوفيتش",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17885010694550.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1406419/Franjo-Ivanović",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"10171": {
+"G": {
+"1": {
+"team_id": 10171,
+"player": {
+"row_id": 560939,
+"title": "بوتيز",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/711695085362.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/560939/Jean-Butez",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 10171,
+"player": {
+"row_id": 1384881,
+"title": "فالي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888725459720.png",
+"age": 22,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1384881/Álex-Valle",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "7.1",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10171,
+"player": {
+"row_id": 355356,
+"title": "كيمب",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/9761720640699.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/355356/Marc-Oliver-Kempf",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "7.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10171,
+"player": {
+"row_id": 1413963,
+"title": "رامون",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17888725554918.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1413963/Jacobo-Ramón",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "7.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10171,
+"player": {
+"row_id": 1109171,
+"title": "كوتو",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/4021691928865.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1109171/Yan-Couto",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 10171,
+"player": {
+"row_id": 1336582,
+"title": "بيروني",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/3171692870030.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1336582/Máximo-Perrone",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10171,
+"player": {
+"row_id": 638090,
+"title": "مييا",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17888716056247.png",
+"age": 32,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/638090/Luis-Milla",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "8.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 10171,
+"player": {
+"row_id": 846000,
+"title": "كاكيريت",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/1301690610489.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/846000/Maxence-Caqueret",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10171,
+"player": {
+"row_id": 1347574,
+"title": "باز",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17810510457984.png",
+"age": 22,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1347574/Nico-Paz",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "8.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": 2,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10171,
+"player": {
+"row_id": 1076647,
+"title": "دا كونيا",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17888725907111.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1076647/Lucas-Da-Cunha",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": "8.0",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 10171,
+"player": {
+"row_id": 873270,
+"title": "دوفيكاس",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17938298565884.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/873270/Anastasios-Douvikas",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "9.9",
+"captain": 0,
+"man_match": 1,
+"yellow": null,
+"red": null,
+"goal": 3,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"8588": {
+"sub": [
+{
+"team_id": 8588,
+"player": {
+"row_id": 26427,
+"title": "جورتنر",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17959049638986.png",
+"age": 40,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/26427/Régis-Gurtner",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8588,
+"player": {
+"row_id": 186811,
+"title": "غورغلين",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17959049232098.png",
+"age": 36,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/186811/Mathieu-Gorgelin",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8588,
+"player": {
+"row_id": 1657810,
+"title": "سيليك",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17727383781578.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1657810/Nidal-Celik",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8588,
+"player": {
+"row_id": 1634789,
+"title": "بولاتوفيتش",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17885010468210.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1634789/Andrija-Bulatovic",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.3",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 70,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 688830,
+"title": "هايدارا",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/591690289136.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/688830/Amadou-Haidara",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+}
+},
+{
+"team_id": 8588,
+"player": {
+"row_id": 612699,
+"title": "سوتوكا",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/3711690285519.png",
+"age": 36,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/612699/Florian-Sotoca",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8588,
+"player": {
+"row_id": 1288907,
+"title": "تيطراوي",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17885010134604.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1288907/Yacine-Titraoui",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8588,
+"player": {
+"row_id": 955214,
+"title": "توديبو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/9531690608887.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/955214/Jean-Clair-Todibo",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8588,
+"player": {
+"row_id": 1002617,
+"title": "عبدالحميد",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/2771690954564.png",
+"age": 27,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1002617/Saud-Abdulhamid",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 954190,
+"title": "سكوراس",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/9031692797373.png",
+"age": 26,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/954190/Michał-Skóraś",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+}
+},
+{
+"team_id": 8588,
+"player": {
+"row_id": 513072,
+"title": "جراديت",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/7731690285518.png",
+"age": 34,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/513072/Jonathan-Gradit",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8588,
+"player": {
+"row_id": 1334534,
+"title": "كاديلي",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/7001719419582.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1334534/Junior-Kadile",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 70,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 254308,
+"title": "توفان",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/9161690760641.png",
+"age": 33,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/254308/Florian-Thauvin",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+}
+},
+{
+"team_id": 8588,
+"player": {
+"row_id": 1727044,
+"title": "ساغنان",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17885011722290.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1727044/Souleymane-Sagnan",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8588,
+"player": {
+"row_id": 1980586,
+"title": "ميزيان",
+"player_number": 38,
+"image": "https://imgs.ysscores.com/player/64/17782638862241.png",
+"age": 17,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1980586/Mezian-Mesloub",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1406419,
+"title": "ايفانوفيتش",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17885010694550.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1406419/Franjo-Ivanović",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+}
+}
+]
+},
+"10171": {
+"sub": [
+{
+"team_id": 10171,
+"player": {
+"row_id": 2209768,
+"title": "جينيلي",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17890631931909.png",
+"age": 17,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/2209768/Lorenzo-Luigi-Ginelli",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 789571,
+"title": "سانشيز",
+"player_number": 97,
+"image": "https://imgs.ysscores.com/player/64/2411690117522.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/789571/Robert-Sánchez",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 822789,
+"title": "دوسينا",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/7741690777936.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/822789/Alberto-Dossena",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 1459564,
+"title": "كايكي",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/1671693920562.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1459564/Kaiki",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 1215064,
+"title": "باتورينا",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/3981696479292.png",
+"age": 23,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1215064/Martin-Baturina",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 58,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1347574,
+"title": "باز",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17810510457984.png",
+"age": 22,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1347574/Nico-Paz",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+}
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 941656,
+"title": "ريتشي",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/4721690283225.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/941656/Samuele-Ricci",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 58,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 638090,
+"title": "مييا",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17888716056247.png",
+"age": 32,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/638090/Luis-Milla",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+}
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 1353289,
+"title": "سمولسيتش",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17888726096210.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1353289/Ivan-Smolcic",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 72,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 355356,
+"title": "كيمب",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/9761720640699.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/355356/Marc-Oliver-Kempf",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+}
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 1593861,
+"title": "ليبيرالي",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/9681721488556.png",
+"age": 19,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1593861/Mattia-Liberali",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "8.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": 2,
+"substitute": null,
+"substitute_time": 58,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1076647,
+"title": "دا كونيا",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17888725907111.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1076647/Lucas-Da-Cunha",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+}
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 1817857,
+"title": "باباتشولي",
+"player_number": 54,
+"image": "https://imgs.ysscores.com/player/64/6581758737527.png",
+"age": 18,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1817857/Matteo-Papaccioli",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 61,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 873270,
+"title": "دوفيكاس",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17938298565884.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/873270/Anastasios-Douvikas",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+}
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 2424419,
+"title": "غريلي",
+"player_number": 52,
+"image": "https://imgs.ysscores.com/player/64/17938183568167.png",
+"age": 19,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/2424419/Federico-Grilli",
+"team": {
+"row_id": 609987,
+"title": "كومو للشباب",
+"short_title": "كومو للشباب",
+"full_title": "كومو للشباب",
+"status": 0,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "javascript:void(0)"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": null,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"8588": [
+{
+"team_id": 8588,
+"player": {
+"row_id": 637746,
+"title": "اودسون ادوارد",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/4421690117465.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/637746/Odsonne-Édouard",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة العضلة الضامة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8588,
+"player": {
+"row_id": 1189856,
+"title": "عبد الله ديبو سيما",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/9231690820049.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1189856/Abdallah-Sima",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "19/11/2026"
+}
+]
+},
+{
+"team_id": 8588,
+"player": {
+"row_id": 1053713,
+"title": "مايك ناوروكي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17885009969652.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1053713/Maik-Nawrocki",
+"team": {
+"row_id": 8588,
+"title": "لانس",
+"short_title": "لانس",
+"full_title": "لانس",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1281690287063.png",
+"link": "https://www.ysscores.com/ar/team/8588/RC-Lens"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "15/05/2027"
+}
+]
+}
+]
+}
+}
