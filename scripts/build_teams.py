@@ -209,7 +209,18 @@ def main():
         if p.get('crest'):
             put_crest(club, p['crest'])
 
-    # the table: the league row, or the African group he is in
+    # the table: the league row, the African group he is in, or the source's own league table
+    ls_tables = load(os.path.join(DATA, 'ls_tables.json'), {}) or {}
+    def ls_rows(ckey):
+        c = ((ls_tables.get('comps') or {}).get(ckey) or {})
+        rows = []
+        for r in (c.get('table') or []):
+            rows.append({'rank': r.get('rank'), 'team': r.get('name'), 'img': r.get('img') or '',
+                         'p': r.get('played'), 'w': r.get('won'), 'd': r.get('drawn'),
+                         'l': r.get('lost'), 'gf': r.get('gf'), 'ga': r.get('ga'),
+                         'gd': r.get('gd'), 'pts': r.get('points')})
+        return rows
+
     def table_for(name):
         if any(r.get('team') == name for r in epl_table):
             return {'name': COMPS['epl'], 'rows': epl_table, 'highlight': name}
@@ -222,6 +233,14 @@ def main():
                 if any(r.get('team') == name for r in rows):
                     return {'name': COMPS[comp] + ' - مجموعة ' + str(group.get('group') or ''),
                             'rows': rows, 'highlight': name}
+        # the English and Champions League tables the source publishes, for every club in them
+        for ckey, label in (('epl', COMPS['epl']), ('cl', 'دوري أبطال أوروبا')):
+            rows = ls_rows(ckey)
+            if any(r.get('team') == name for r in rows):
+                rows.sort(key=lambda r: (-(r.get('pts') or 0), -(r.get('gd') or 0), -(r.get('gf') or 0)))
+                for i, r in enumerate(rows, 1):
+                    r['rank'] = i
+                return {'name': label, 'rows': rows, 'highlight': name}
         return None
 
     index = {}
@@ -235,6 +254,21 @@ def main():
             os.remove(os.path.join(OUTDIR, key(junk) + '.json'))
         except OSError:
             pass
+    # a crest belongs to one club: where two clubs ended up with the same badge, the one with
+    # fewer fixtures behind it loses the crest rather than showing another club's badge
+    by_crest = {}
+    for nm, t in teams.items():
+        c = t.get('crest') or ''
+        if not c:
+            continue
+        by_crest.setdefault(c, []).append(nm)
+    for c, names in by_crest.items():
+        if len(names) < 2:
+            continue
+        names.sort(key=lambda n: len(teams[n].get('upcoming') or []) + len(teams[n].get('finished') or []), reverse=True)
+        for n in names[1:]:
+            teams[n]['crest'] = ''
+
     for name, t in teams.items():
         squad = dedupe_squad(t['squad'])
         squad = sorted(squad, key=lambda p: (int(p['num']) if str(p.get('num') or '').isdigit() else 99, p['name']))
