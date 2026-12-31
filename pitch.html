@@ -1280,6 +1280,43 @@ function applyLsStats(){
       return true;
     }).catch(function(){return false});
 }
+/* ---------- statistics from the source's own match page ----------
+   livescore's statistics endpoint carries nothing for these cup matches, but the source's match
+   page prints the numbers itself, one row per stat: the home value, the stat's name, the away
+   value. Every row it prints is shown and nothing is estimated - a stat the page does not carry
+   is simply not there. A number livescore already gave is never overwritten, so the card cannot
+   flicker between two providers' readings. */
+var YSST={mid:'',at:0};
+function parseYssStats(doc){
+  var rows={},items=doc?doc.querySelectorAll('.stats-text-item'):[];
+  for(var i=0;i<items.length;i++){
+    var sp=items[i].querySelectorAll('span');
+    if(sp.length<3)continue;
+    var h=sp[0].textContent.replace(/\s+/g,'').trim();
+    var a=sp[2].textContent.replace(/\s+/g,'').trim();
+    var t=items[i].querySelector('.title');
+    var k=(t?t.textContent:sp[1].textContent).replace(/\s+/g,' ').trim();
+    if(!k||(!h&&!a))continue;
+    if(rows[k])continue;
+    rows[k]=[h,a];
+  }
+  return rows;
+}
+function applyYssStats(){
+  if(!S.mid)return Promise.resolve(false);
+  if(YSST.mid===S.mid&&Date.now()-YSST.at<30000)return Promise.resolve(!!Object.keys(S.stats||{}).length);
+  return get(J+'https://www.ysscores.com/ar/match/'+S.mid+'/x',true).then(function(h){
+    if(!h)return false;
+    var rows=parseYssStats(parse(h));
+    if(!Object.keys(rows).length)return false;
+    YSST={mid:S.mid,at:Date.now()};
+    var cur=S.stats||{};
+    for(var k in rows)if(!cur[k])cur[k]=rows[k];
+    S.stats=cur;
+    return true;
+  }).catch(function(){return false});
+}
+
 /* The events list from livescore. The incident codes are the ones the research agent decoded
    across 424 matches: 36 goal, 63 assist (a child of its goal), 43 yellow, 44 second yellow,
    45 straight red, 37 penalty scored, 38 penalty not scored, 39 own goal, 62 goal disallowed.
@@ -1431,7 +1468,8 @@ function tickLive(){
   var a=liveStatic(true).catch(function(){return false});
   var b=S.staticOnly?Promise.resolve(false):refreshMatch(true).catch(function(){return false});
   var c=(window.ZSC_SRC&&ZSC_SRC.poll)?ZSC_SRC.poll().catch(function(){return false}):Promise.resolve(false);
-  return Promise.all([a,b,c]).then(function(){
+  var d=((S.phase==='live'||S.phase==='ht')?applyYssStats():Promise.resolve(false)).catch(function(){return false});
+  return Promise.all([a,b,c,d]).then(function(){
     applyLivescore();
     return Promise.all([applyLsStats(),applyLsEvents()]);
   }).then(function(){
