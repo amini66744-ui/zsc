@@ -2,9 +2,28 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<script>/* The app used to open on the news list. It opens on المباريات now: only a cold start that
-   lands here is sent on, so tapping الأخبار in the bottom bar still shows the news. */
-try{if(!sessionStorage.getItem('zsc_session')){location.replace('matches.html'+location.search)}}catch(e){}</script>
+<script>/* The app opens on المباريات now, but the news page must still render when someone opens
+   it directly or follows a link to it. So the redirect only fires when all three hold: the page
+   is running inside the app shell (its ZSC bridge or an Android WebView), it is the first page
+   of this app run (no session mark yet), and it was not reached from this site. A normal browser
+   visit, or a tap on الأخبار in the bottom bar, has none of those and stays on the news. */
+(function(){
+  function cold(){try{return !sessionStorage.getItem('zsc_session')}catch(e){return false}}
+  function inShell(){
+    if(window.ZSC||window.ZSCBridge||window.AndroidBridge)return true;
+    var ua=navigator.userAgent||'';
+    return /;\s*wv\)/i.test(ua)||/ZSCApp/i.test(ua);
+  }
+  function fromSite(){return !!document.referrer&&document.referrer.indexOf(location.host)>=0}
+  function go(){
+    if(!cold()||fromSite()||!inShell())return false;
+    try{sessionStorage.setItem('zsc_session','1')}catch(e){}
+    location.replace('matches.html'+location.search);
+    return true;
+  }
+  if(go())return;
+  document.addEventListener('DOMContentLoaded',go);
+})();</script>
 <script>(function(){var d=document.documentElement;try{var m=(location.search.match(/[?&]theme=(dark|light)/)||[])[1];if(m){try{localStorage.setItem("zsc-theme",m)}catch(e){}}else{try{m=localStorage.getItem("zsc-theme")}catch(e){}}if(!m){m=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}if(m==="dark")d.className=(d.className?d.className+" ":"")+"theme-dark";}catch(e){}})();</script>
 <meta name="color-scheme" content="light dark">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
