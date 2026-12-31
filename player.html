@@ -140,7 +140,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
 .top{top:env(safe-area-inset-top,0px)}
 </style>
 <script src="zsc-back.js?v=1"></script>
-<meta name="zsc-build" content="20261231094202">
+<meta name="zsc-build" content="20261231224800">
 </head>
 <body>
 <div id="app"></div>
@@ -203,8 +203,7 @@ function heroHTML(p){
   var h='<section class="phero">';
   if(p.crest)h+='<img class="pmark" src="'+esc0(p.crest)+'" alt="">';
   if(p.img)h+='<div class="pglow"></div>';
-  h+='<div class="phbar"><button class="phb" onclick="goBack()" aria-label="رجوع">'+IC_BACK+'</button>'
-    +'</div>';
+
   var row='';
   if(p.img)row+='<span class="pface"><img src="'+esc0(p.img)+'" alt="" onerror="this.style.display=\'none\';var b=this.parentNode;if(b&&!b.querySelector(\'.pinit\')){var s=document.createElement(\'span\');s.className=\'pinit\';s.textContent='+JSON.stringify((p.name||'?').slice(0,2))+';b.appendChild(s)}"></span>';
   if(p.crest)row+='<span class="pcrest"><img src="'+esc0(p.crest)+'" alt="">'+(p.num?'<b>'+esc0(p.num)+'</b>':'')+'</span>';
