@@ -74,6 +74,10 @@ html.theme-dark{--red:#ff5c72;--red-d:#ff8496;--red-bg:#a3122a;--maroon:#c2183a;
 .stab img{flex:none}
 .stab img{width:15px;height:15px;object-fit:contain}
 .stab.on{background:#7d0e1e;border-color:#c8102e;color:#fff}
+/* a white plate under the competition logo keeps it legible in both themes */
+.stab.haslogo{flex:0 0 auto;padding:5px 9px}
+.stab .clogo{display:flex;align-items:center;justify-content:center;background:#fff;border-radius:9px;padding:4px 8px;min-height:26px;flex:1 1 auto;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.stab .clogo img{height:20px;max-width:78px;width:auto;object-fit:contain;display:block}
 .tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px}
 .tile{background:#241a1d;border:1px solid #3a2429;border-radius:11px;padding:8px 3px;text-align:center}
 .tile .tn{font-size:17px;font-weight:800;color:#fff;line-height:1.15}
@@ -236,6 +240,18 @@ function pensHTML(c){
     +'<div class="pv"><span>ناجحة '+sc+'</span><span>ضائعة '+ms+'</span></div>'
     +'<div class="pbar"><i style="width:'+w+'%"></i></div></div>';
 }
+/* the pill shows the competition's own logo; the name is kept as its title and read out by
+   screen readers, and a competition we have no logo for keeps the plain name */
+function logoOf(c){
+  var e=(window.ZCLOGO&&window.ZCLOGO[c.name])||null;
+  var u=e&&e.u||'';
+  if(!u)return '<span>'+esc0(c.name)+'</span>';
+  /* the plate takes the opposite tone of the artwork, so a white badge and a black badge both read */
+  var bg=e.bg||'#ffffff';
+  return '<span class="clogo" style="background:'+bg+'" title="'+esc0(c.name)+'" aria-label="'+esc0(c.name)+'">'
+    +'<img src="'+esc0(u)+'" alt="'+esc0(c.name)+'" loading="lazy" '
+    +'onerror="this.parentNode.className=\'\';this.parentNode.innerHTML=\'\'+this.alt"></span>';
+}
 function statsCard(p){
   var comps=p.comps||[];
   if(!comps.length){
@@ -244,8 +260,8 @@ function statsCard(p){
   if(PCUR>=comps.length)PCUR=0;
   var h='<div class="scard"><div class="shdr">إحصائيات</div><div class="stabs">';
   comps.forEach(function(c,i){
-    h+='<div class="stab'+(i===PCUR?' on':'')+'" onclick="pickTab('+i+')">'
-      +(c.crest?'<img src="'+esc0(c.crest)+'" alt="">':'')+'<span>'+esc0(c.name)+'</span></div>';
+    h+='<div class="stab'+(i===PCUR?' on':'')+((window.ZCLOGO&&window.ZCLOGO[c.name]&&window.ZCLOGO[c.name].u)?' haslogo':'')+'" onclick="pickTab('+i+')">'
+      +logoOf(c)+'</div>';
   });
   h+='</div><div id="stbody">'+bodyFor(PCUR)+'</div></div>';
   return h;
@@ -318,6 +334,7 @@ if(PID){
 }
 function fmt(v){if(!v)return '-';if(v>=1000000)return (Math.round(v/100000)/10)+' مليون يورو';if(v>=1000)return Math.round(v/1000)+' ألف يورو';return v+' يورو';}
 </script>
+<script src="data/comp_logos.js?v=1"></script>
 <script src="theme.js"></script>
 </body>
 </html>
