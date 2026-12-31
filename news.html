@@ -84,6 +84,17 @@ var lastLoad=0, sig='', refreshTimer=null, tickTimer=null, busy=false;
 
 function two(n){return (n<10?'0':'')+n}
 function clock(d){var h=d.getHours(),ap=h<12?'ص':'م',hh=h%12;if(hh===0)hh=12;return hh+':'+two(d.getMinutes())+' '+ap}
+/* the feed dates a story by day, not by the minute, so an age is counted in days for those:
+   «النهارده» / «امبارح» / «من N أيام», never a fake hour count since midnight */
+function dayAge(ts){
+  if(!ts)return '';
+  var d0=new Date(ts), n=new Date();
+  var a=Math.floor((new Date(n.getFullYear(),n.getMonth(),n.getDate())-new Date(d0.getFullYear(),d0.getMonth(),d0.getDate()))/86400000);
+  if(a<=0)return 'النهارده';
+  if(a===1)return 'امبارح';
+  if(a<7)return 'من '+a+' أيام';
+  return '';
+}
 function age(ts){
   if(!ts)return '';
   var mins=Math.floor((Date.now()-ts)/60000);
@@ -109,7 +120,7 @@ function tick(){
   var cards=document.querySelectorAll('#out .d[data-ts]');
   for(var i=0;i<cards.length;i++){
     var t=+cards[i].getAttribute('data-ts');
-    var a=age(t);
+    var a=cards[i].getAttribute('data-day')==='1'?dayAge(t):age(t);
     var txt=a||cards[i].getAttribute('data-date')||'';
     if(cards[i].textContent!==txt)cards[i].textContent=txt;
   }
@@ -121,7 +132,7 @@ function render(items){
     var src=(parts.length>1?parts.pop():'').trim();
     var title=parts.join(' - ');
     h+='<div class="card" onclick="open_('+i+')"><div class="src">'+src+'</div><div class="t">'+title+'</div>'
-      +((x.ts||x.d)?('<div class="d"'+(x.ts?(' data-ts="'+x.ts+'"'):'')+' data-date="'+(x.d||'')+'">'+(age(x.ts)||x.d||'')+'</div>'):'')
+      +((x.ts||x.d)?('<div class="d"'+(x.ts?(' data-ts="'+x.ts+'"'):'')+' data-day="'+(x.dayOnly?'1':'0')+'" data-date="'+(x.d||'')+'">'+((x.dayOnly?dayAge(x.ts):age(x.ts))||x.d||'')+'</div>'):'')
       +'</div>';
   });
   var out=document.getElementById('out');
@@ -138,7 +149,7 @@ function load(silent){
     lines.forEach(function(l){
       var m=l.match(/^###\s*\[(.+?)\]\((.+?)\)\s*$/);
       if(m){ if(cur)items.push(cur); cur={t:m[1],u:m[2],d:''}; return; }
-      if(cur&&!cur.d){ var d=l.match(/(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4})/); if(d){var pp=d[1].split(/\s+/);cur.d=pp[0]+' '+(MON[pp[1]]||pp[1])+' '+pp[2];cur.ts=Date.parse(pp[0]+' '+pp[1]+' '+pp[2])||0;} }
+      if(cur&&!cur.d){ var d=l.match(/(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4})/); if(d){var pp=d[1].split(/\s+/);cur.d=pp[0]+' '+(MON[pp[1]]||pp[1])+' '+pp[2];cur.ts=Date.parse(pp[0]+' '+pp[1]+' '+pp[2])||0;cur.dayOnly=true;} }
     });
     if(cur)items.push(cur);
     items.sort(function(a,b){
