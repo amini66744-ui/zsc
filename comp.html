@@ -217,7 +217,8 @@ function tableHTML(t){
   function rowsHTML(rows){
     var h='<table class="tb2">'+head+'<tbody>';
     (rows||[]).forEach(function(r){
-      h+='<tr><td>'+esc(r.rank||'')+'</td><td class="tm"><span>'+crestImg(r.img,r.team)+esc(r.team||'')+'</span></td>'
+      var _u='team.html?t='+encodeURIComponent(r.team||'');
+      h+='<tr onclick="location.href=\''+_u+'\'" style="cursor:pointer"><td>'+esc(r.rank||'')+'</td><td class="tm"><span>'+crestImg(r.img,r.team)+esc(r.team||'')+'</span></td>'
         +'<td>'+esc(r.p||'')+'</td><td>'+esc(r.w||'')+'</td><td>'+esc(r.d||'')+'</td><td>'+esc(r.l||'')+'</td>'
         +'<td dir="ltr">'+esc(r.gd||'')+'</td><td><b>'+esc(r.pts||'')+'</b></td></tr>';
     });
