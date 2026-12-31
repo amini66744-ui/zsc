@@ -784,7 +784,10 @@ function loadStaticAux(){
 }
 function staticLineup(mid){
   if(!LU[String(mid)])return Promise.resolve(null);
-  return fetch('data/lineups/'+encodeURIComponent(mid)+'.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null});
+  /* the lineup file changes once, and a phone that read the file before it was published can
+     hold an old copy of that address: the read carries a minute stamp so it cannot */
+  return fetch('data/lineups/'+encodeURIComponent(mid)+'.json?t='+Math.floor(Date.now()/60000))
+    .then(function(r){return r.ok?r.json():null}).catch(function(){return null});
 }
 function headHTML(){
   /* the header follows his reference: the name above the crest on each side, the score either
