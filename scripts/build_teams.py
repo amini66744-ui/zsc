@@ -50,6 +50,52 @@ def alias_map():
         return {}
 
 
+def _nk(s):
+    s = str(s or '')
+    s = re.sub(r'[\u064B-\u0652\u0640]', '', s)
+    for a, b in (('أ', 'ا'), ('إ', 'ا'), ('آ', 'ا'), ('ى', 'ي'), ('ة', 'ه')):
+        s = s.replace(a, b)
+    return re.sub(r'\s+', ' ', re.sub(r'[^\w\u0600-\u06FF ]', ' ', s)).strip()
+
+
+def dedupe_squad(rows):
+    """One row per player, and one player per shirt number.
+
+    A squad is assembled from more than one source (lineups, the source's squad page, the player
+    files), so the same man can arrive twice - once by id and once by name - and two men can end up
+    on one number. The row we keep is the one with a page and a photo behind it.
+    """
+    def score(p):
+        return (1 if str(p.get('id') or '').startswith('ls-') else 0,
+                1 if str(p.get('img') or '').startswith('data/photos/') else 0,
+                1 if p.get('num') else 0,
+                1 if re.search(r'[\u0600-\u06FF]', str(p.get('name') or '')) else 0)
+    by_id, by_name, out = {}, {}, []
+    for p in sorted(rows, key=score, reverse=True):
+        pid = str(p.get('id') or '')
+        nm = _nk(p.get('name'))
+        if pid and pid in by_id:
+            continue
+        if nm and nm in by_name:
+            continue
+        if pid:
+            by_id[pid] = 1
+        if nm:
+            by_name[nm] = 1
+        out.append(p)
+    # a shirt number belongs to one player: the better row keeps it, the other loses the number
+    seen = {}
+    for p in out:
+        num = ''.join(ch for ch in str(p.get('num') or '') if ch.isdigit())
+        if not num:
+            continue
+        if num in seen:
+            p['num'] = ''
+        else:
+            seen[num] = p.get('name')
+    return out
+
+
 def main():
     global ALIAS
     ALIAS = alias_map()
@@ -190,7 +236,8 @@ def main():
         except OSError:
             pass
     for name, t in teams.items():
-        squad = sorted(t['squad'], key=lambda p: (int(p['num']) if str(p.get('num') or '').isdigit() else 99, p['name']))
+        squad = dedupe_squad(t['squad'])
+        squad = sorted(squad, key=lambda p: (int(p['num']) if str(p.get('num') or '').isdigit() else 99, p['name']))
         t['squad'] = squad
         counts = nats.get(name) or {}
         country = ''
@@ -201,6 +248,21 @@ def main():
         t['country'] = country
         t['upcoming'].sort(key=lambda m: (m['date'], m['time']))
         t['finished'].sort(key=lambda m: (m['date'], m['time']), reverse=True)
+        # one row per fixture, and a played match cannot also be upcoming: the same match arrives
+        # from more than one feed and used to be listed twice on the club page
+        for fld in ('upcoming', 'finished'):
+            best = {}
+            for m in t.get(fld) or []:
+                # the same fixture can arrive with a kickoff time from one feed and without it from
+                # another, so the fixture is keyed on the clubs and the day, and the fuller row wins
+                k = (_nk(m.get('home')), _nk(m.get('away')), str(m.get('date') or ''))
+                score = sum(1 for f in ('time', 'score', 'round', 'id') if m.get(f))
+                if k not in best or score > best[k][0]:
+                    best[k] = (score, m)
+            t[fld] = [v[1] for v in best.values()]
+        done = {str(m.get('id')) for m in (t.get('finished') or []) if m.get('id')}
+        if done:
+            t['upcoming'] = [m for m in (t.get('upcoming') or []) if str(m.get('id')) not in done]
         played = [m for m in t['finished'] if m['result']]
         stats = {'p': len(played),
                  'w': sum(1 for m in played if m['result'] == 'w'),
