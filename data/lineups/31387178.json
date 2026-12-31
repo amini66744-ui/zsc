@@ -1,0 +1,936 @@
+{
+"info": {
+"home_team": 8153,
+"away_team": 102107,
+"home_coach": {
+"id": 1702871,
+"title": "بابلو فرانكو",
+"image": "https://imgs.ysscores.com/coach/48/17977195239100.png",
+"link": "https://www.ysscores.com/ar/coach/1702871/Pablo-Franco"
+},
+"away_coach": {
+"id": 1988382,
+"title": "محمد عزيز",
+"image": "https://imgs.ysscores.com/coach/48/17874976916725.png",
+"link": "https://www.ysscores.com/ar/coach/1988382/Mohamed-Azaiez"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "4-3-3",
+"away_formation": "4-2-3-1",
+"type_formation": 2,
+"match_status": 0
+},
+"lineup": {
+"8153": {
+"D": {
+"1": {
+"team_id": 8153,
+"player": {
+"row_id": 5303636680,
+"title": "العيفي",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17816256533060.png",
+"age": 28,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/5303636680/Nidhal-Laifi",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8153,
+"player": {
+"row_id": 1721242,
+"title": "الشيخاوي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17986243658153.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1721242/Raed-Chikhaoui",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8153,
+"player": {
+"row_id": 1131912,
+"title": "عليلات",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17974916285465.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1131912/Adem-Alilet",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8153,
+"player": {
+"row_id": 673428,
+"title": "دراغر",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/8621697537644.png",
+"age": 30,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/673428/Mohamed-Dräger",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8153,
+"player": {
+"row_id": 1093766,
+"title": "رفيعة",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/9651690283284.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1093766/Hamza-Rafia",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8153,
+"player": {
+"row_id": 1496951,
+"title": "كوناتي",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17977184778514.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1496951/Abdramane-Konaté",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8153,
+"player": {
+"row_id": 1131896,
+"title": "بلحاج",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17977180311726.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1131896/Mohamed-Belhadj",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 8153,
+"player": {
+"row_id": 535523,
+"title": "بلايلي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17977174048319.png",
+"age": 34,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/535523/Youcef-Belaïli",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8153,
+"player": {
+"row_id": 1311408,
+"title": "مستوري",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17977191021619.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1311408/Hazem-Mastouri",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8153,
+"player": {
+"row_id": 959416,
+"title": "ريبيرو",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17977162754798.png",
+"age": 28,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/959416/Lucas-Ribeiro",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 8153,
+"player": {
+"row_id": 1293713,
+"title": "بن سعيد",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/5551692794955.png",
+"age": 34,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1293713/Bechir-Ben-Said",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"102107": {
+"D": {
+"1": {
+"team_id": 102107,
+"player": {
+"row_id": 1529916,
+"title": "رحيمي",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/7451758729231.png",
+"age": 21,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1529916/Rayane-Rehimi",
+"team": {
+"row_id": 102107,
+"title": "البنزرتي",
+"short_title": "البنزرتي",
+"full_title": "النادي البنزرتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2171692796264.png",
+"link": "https://www.ysscores.com/ar/team/102107/Club-Athlétique-Bizertin"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102107,
+"player": {
+"row_id": 845339,
+"title": "عمامو",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/7871692204385.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/845339/Hani-Amamou",
+"team": {
+"row_id": 102107,
+"title": "البنزرتي",
+"short_title": "البنزرتي",
+"full_title": "النادي البنزرتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2171692796264.png",
+"link": "https://www.ysscores.com/ar/team/102107/Club-Athlétique-Bizertin"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102107,
+"player": {
+"row_id": 6387336774,
+"title": "علالة",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/7721746628819.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/6387336774/Mohamed-Amine-Allela",
+"team": {
+"row_id": 102107,
+"title": "البنزرتي",
+"short_title": "البنزرتي",
+"full_title": "النادي البنزرتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2171692796264.png",
+"link": "https://www.ysscores.com/ar/team/102107/Club-Athlétique-Bizertin"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102107,
+"player": {
+"row_id": 3527536776,
+"title": "قاسمي",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/2881758728887.png",
+"age": 25,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/3527536776/Mohamd-Aziz-Gasmi",
+"team": {
+"row_id": 102107,
+"title": "البنزرتي",
+"short_title": "البنزرتي",
+"full_title": "النادي البنزرتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2171692796264.png",
+"link": "https://www.ysscores.com/ar/team/102107/Club-Athlétique-Bizertin"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 102107,
+"player": {
+"row_id": 7663140844,
+"title": "العوني",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17916436746724.png",
+"age": 24,
+"position": "وسط",
+"link": "https://www.ysscores.com/ar/player/7663140844/Bilel-Ouni",
+"team": {
+"row_id": 102107,
+"title": "البنزرتي",
+"short_title": "البنزرتي",
+"full_title": "النادي البنزرتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2171692796264.png",
+"link": "https://www.ysscores.com/ar/team/102107/Club-Athlétique-Bizertin"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102107,
+"player": {
+"row_id": 1520015,
+"title": "الدريدي",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/8911751075021.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1520015/Alaeddine-Dridi",
+"team": {
+"row_id": 102107,
+"title": "البنزرتي",
+"short_title": "البنزرتي",
+"full_title": "النادي البنزرتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2171692796264.png",
+"link": "https://www.ysscores.com/ar/team/102107/Club-Athlétique-Bizertin"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 102107,
+"player": {
+"row_id": 1700531,
+"title": "التيمي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17816298962891.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1700531/Wahid-Timi",
+"team": {
+"row_id": 102107,
+"title": "البنزرتي",
+"short_title": "البنزرتي",
+"full_title": "النادي البنزرتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2171692796264.png",
+"link": "https://www.ysscores.com/ar/team/102107/Club-Athlétique-Bizertin"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102107,
+"player": {
+"row_id": 4290522570,
+"title": "الشيحي",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17816298528741.png",
+"age": 25,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/4290522570/Wassim-Chihi",
+"team": {
+"row_id": 102107,
+"title": "البنزرتي",
+"short_title": "البنزرتي",
+"full_title": "النادي البنزرتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2171692796264.png",
+"link": "https://www.ysscores.com/ar/team/102107/Club-Athlétique-Bizertin"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102107,
+"player": {
+"row_id": 164072349,
+"title": "عمر",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17792881238602.png",
+"age": 20,
+"position": "مهاجم ثاني",
+"link": "https://www.ysscores.com/ar/player/164072349/Omar-Faty",
+"team": {
+"row_id": 102107,
+"title": "البنزرتي",
+"short_title": "البنزرتي",
+"full_title": "النادي البنزرتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2171692796264.png",
+"link": "https://www.ysscores.com/ar/team/102107/Club-Athlétique-Bizertin"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 102107,
+"player": {
+"row_id": 4411436788,
+"title": "أولاميلكان",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/7211756307418.png",
+"age": 21,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/4411436788/Olamilekan-Nurudeen-Ayinde",
+"team": {
+"row_id": 102107,
+"title": "البنزرتي",
+"short_title": "البنزرتي",
+"full_title": "النادي البنزرتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2171692796264.png",
+"link": "https://www.ysscores.com/ar/team/102107/Club-Athlétique-Bizertin"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 102107,
+"player": {
+"row_id": 958265163,
+"title": "مقطوف",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17816298454375.png",
+"age": 24,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/958265163/Youssef-Maktouf",
+"team": {
+"row_id": 102107,
+"title": "البنزرتي",
+"short_title": "البنزرتي",
+"full_title": "النادي البنزرتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2171692796264.png",
+"link": "https://www.ysscores.com/ar/team/102107/Club-Athlétique-Bizertin"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"lineup_injureds": {
+"8153": [
+{
+"team_id": 8153,
+"player": {
+"row_id": 724071842,
+"title": "أرقم الطبوبي",
+"player_number": 36,
+"image": "https://imgs.ysscores.com/player/64/17680561051566.png",
+"age": 20,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/724071842/Arkem-Taboubi",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "تمزق الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "حتى نهاية الموسم"
+}
+]
+},
+{
+"team_id": 8153,
+"player": {
+"row_id": 664150,
+"title": "مروان صحراوي",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/6121729436535.png",
+"age": 30,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/664150/Marouane-Sahraoui",
+"team": {
+"row_id": 8153,
+"title": "الترجي",
+"short_title": "الترجي",
+"full_title": "الترجي التونسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9451695299186.png",
+"link": "https://www.ysscores.com/ar/team/8153/Esperance-Tunis"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "06/04/2027"
+}
+]
+}
+],
+"102107": [
+{
+"team_id": 102107,
+"player": {
+"row_id": 1031208,
+"title": "زياد بريمة",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17816298893670.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1031208/Zied-Berrima",
+"team": {
+"row_id": 102107,
+"title": "البنزرتي",
+"short_title": "البنزرتي",
+"full_title": "النادي البنزرتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2171692796264.png",
+"link": "https://www.ysscores.com/ar/team/102107/Club-Athlétique-Bizertin"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+}
+]
+}
+}

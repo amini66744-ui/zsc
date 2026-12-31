@@ -1,0 +1,903 @@
+{
+"info": {
+"home_team": 102104,
+"away_team": 102102,
+"home_coach": {
+"id": 1686044,
+"title": "طارق جراية",
+"image": "https://imgs.ysscores.com/coach/48/1471729509850.png",
+"link": "https://www.ysscores.com/ar/coach/1686044/Tareq-Jaraya"
+},
+"away_coach": {
+"id": 535889,
+"title": "ماهر كنزاري",
+"image": "https://imgs.ysscores.com/coach/48/17799408288436.png",
+"link": "https://www.ysscores.com/ar/coach/535889/Maher-Kanzari"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "4-2-3-1",
+"away_formation": "4-3-3",
+"type_formation": 2,
+"match_status": 0
+},
+"lineup": {
+"102104": {
+"D": {
+"1": {
+"team_id": 102104,
+"player": {
+"row_id": 1105886,
+"title": "بن راجح",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17981167862645.png",
+"age": 30,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1105886/Mehrez-Ben-Rajeh",
+"team": {
+"row_id": 102104,
+"title": "الأولمبي الباجي",
+"short_title": "الأولمبي الباجي",
+"full_title": "الأولمبي الباجي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/821692795939.png",
+"link": "https://www.ysscores.com/ar/team/102104/Olympique-Beja"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102104,
+"player": {
+"row_id": 9135426139,
+"title": "المبروك",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/1291725613827.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/9135426139/Hamza-Mabrouk",
+"team": {
+"row_id": 102104,
+"title": "الأولمبي الباجي",
+"short_title": "الأولمبي الباجي",
+"full_title": "الأولمبي الباجي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/821692795939.png",
+"link": "https://www.ysscores.com/ar/team/102104/Olympique-Beja"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102104,
+"player": {
+"row_id": 887674,
+"title": "كامارا",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17981137814215.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/887674/Chérif-Camara",
+"team": {
+"row_id": 102104,
+"title": "الأولمبي الباجي",
+"short_title": "الأولمبي الباجي",
+"full_title": "الأولمبي الباجي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/821692795939.png",
+"link": "https://www.ysscores.com/ar/team/102104/Olympique-Beja"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102104,
+"player": {
+"row_id": 9027322675,
+"title": "الهمامي",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17981145347948.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/9027322675/Khaled-Hammami",
+"team": {
+"row_id": 102104,
+"title": "الأولمبي الباجي",
+"short_title": "الأولمبي الباجي",
+"full_title": "الأولمبي الباجي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/821692795939.png",
+"link": "https://www.ysscores.com/ar/team/102104/Olympique-Beja"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 102104,
+"player": {
+"row_id": 943664998,
+"title": "سيديبي",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/9691755270861.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/943664998/Alpha-Sidibé",
+"team": {
+"row_id": 102104,
+"title": "الأولمبي الباجي",
+"short_title": "الأولمبي الباجي",
+"full_title": "الأولمبي الباجي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/821692795939.png",
+"link": "https://www.ysscores.com/ar/team/102104/Olympique-Beja"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102104,
+"player": {
+"row_id": 8277322586,
+"title": "فضلي",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/1201729952333.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/8277322586/Firas-Fadhli",
+"team": {
+"row_id": 102104,
+"title": "الأولمبي الباجي",
+"short_title": "الأولمبي الباجي",
+"full_title": "الأولمبي الباجي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/821692795939.png",
+"link": "https://www.ysscores.com/ar/team/102104/Olympique-Beja"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 102104,
+"player": {
+"row_id": 981982474,
+"title": "الصياري",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17916435763223.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/981982474/Oussama-Sayari",
+"team": {
+"row_id": 102104,
+"title": "الأولمبي الباجي",
+"short_title": "الأولمبي الباجي",
+"full_title": "الأولمبي الباجي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/821692795939.png",
+"link": "https://www.ysscores.com/ar/team/102104/Olympique-Beja"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102104,
+"player": {
+"row_id": 1417077,
+"title": "عمار",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/2041708871157.png",
+"age": 26,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1417077/Mohamed-Amine-Ammar",
+"team": {
+"row_id": 102104,
+"title": "الأولمبي الباجي",
+"short_title": "الأولمبي الباجي",
+"full_title": "الأولمبي الباجي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/821692795939.png",
+"link": "https://www.ysscores.com/ar/team/102104/Olympique-Beja"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102104,
+"player": {
+"row_id": 946435033,
+"title": "هدوشي",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17816262279079.png",
+"age": 23,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/946435033/Mohamed-Hedi-Hadouchi",
+"team": {
+"row_id": 102104,
+"title": "الأولمبي الباجي",
+"short_title": "الأولمبي الباجي",
+"full_title": "الأولمبي الباجي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/821692795939.png",
+"link": "https://www.ysscores.com/ar/team/102104/Olympique-Beja"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 102104,
+"player": {
+"row_id": 4093269967,
+"title": "جوميكو",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17699456121735.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/4093269967/Ravel-Djoumekou",
+"team": {
+"row_id": 102104,
+"title": "الأولمبي الباجي",
+"short_title": "الأولمبي الباجي",
+"full_title": "الأولمبي الباجي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/821692795939.png",
+"link": "https://www.ysscores.com/ar/team/102104/Olympique-Beja"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 102104,
+"player": {
+"row_id": 4809036838,
+"title": "السماوي",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17816261487143.png",
+"age": 23,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/4809036838/Chahine-Smaoui",
+"team": {
+"row_id": 102104,
+"title": "الأولمبي الباجي",
+"short_title": "الأولمبي الباجي",
+"full_title": "الأولمبي الباجي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/821692795939.png",
+"link": "https://www.ysscores.com/ar/team/102104/Olympique-Beja"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"102102": {
+"D": {
+"1": {
+"team_id": 102102,
+"player": {
+"row_id": 9370336887,
+"title": "محرصي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/3141761482883.png",
+"age": 25,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/9370336887/Ghassen-Mahersi",
+"team": {
+"row_id": 102102,
+"title": "الإفريقي",
+"short_title": "الإفريقي",
+"full_title": "النادي الإفريقي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5191692795665.png",
+"link": "https://www.ysscores.com/ar/team/102102/Club-Africain"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102102,
+"player": {
+"row_id": 240983381,
+"title": "دياتا",
+"player_number": 38,
+"image": "https://imgs.ysscores.com/player/64/17896558646708.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/240983381/Mamadou-Diatta",
+"team": {
+"row_id": 102102,
+"title": "الإفريقي",
+"short_title": "الإفريقي",
+"full_title": "النادي الإفريقي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5191692795665.png",
+"link": "https://www.ysscores.com/ar/team/102102/Club-Africain"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102102,
+"player": {
+"row_id": 1604224862,
+"title": "سيمبارا",
+"player_number": 36,
+"image": "https://imgs.ysscores.com/player/64/1631708799734.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1604224862/Ismaïla-Simpara",
+"team": {
+"row_id": 102102,
+"title": "الإفريقي",
+"short_title": "الإفريقي",
+"full_title": "النادي الإفريقي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5191692795665.png",
+"link": "https://www.ysscores.com/ar/team/102102/Club-Africain"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102102,
+"player": {
+"row_id": 1583065,
+"title": "زعلوني",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/2381725088772.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1583065/Ghaith-Zaalouni",
+"team": {
+"row_id": 102102,
+"title": "الإفريقي",
+"short_title": "الإفريقي",
+"full_title": "النادي الإفريقي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5191692795665.png",
+"link": "https://www.ysscores.com/ar/team/102102/Club-Africain"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 102102,
+"player": {
+"row_id": 1882689,
+"title": "الجبالي",
+"player_number": 35,
+"image": "https://imgs.ysscores.com/player/64/17675419636666.png",
+"age": 21,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1882689/Rayan-El-Djebali",
+"team": {
+"row_id": 102102,
+"title": "الإفريقي",
+"short_title": "الإفريقي",
+"full_title": "النادي الإفريقي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5191692795665.png",
+"link": "https://www.ysscores.com/ar/team/102102/Club-Africain"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102102,
+"player": {
+"row_id": 1178864,
+"title": "زدام",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17825782399200.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1178864/Mootez-Zaddem",
+"team": {
+"row_id": 102102,
+"title": "الإفريقي",
+"short_title": "الإفريقي",
+"full_title": "النادي الإفريقي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5191692795665.png",
+"link": "https://www.ysscores.com/ar/team/102102/Club-Africain"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102102,
+"player": {
+"row_id": 2337170,
+"title": "كانتي",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/17910729517334.png",
+"age": 20,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/2337170/Alain-Kanté",
+"team": {
+"row_id": 102102,
+"title": "الإفريقي",
+"short_title": "الإفريقي",
+"full_title": "النادي الإفريقي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5191692795665.png",
+"link": "https://www.ysscores.com/ar/team/102102/Club-Africain"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 102102,
+"player": {
+"row_id": 1003318,
+"title": "الخضراوي",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/6461694948777.png",
+"age": 27,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1003318/Hamza-Khadhraoui",
+"team": {
+"row_id": 102102,
+"title": "الإفريقي",
+"short_title": "الإفريقي",
+"full_title": "النادي الإفريقي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5191692795665.png",
+"link": "https://www.ysscores.com/ar/team/102102/Club-Africain"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102102,
+"player": {
+"row_id": 1485176,
+"title": "قديدة",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/17983743389555.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1485176/Sadok-Kadida",
+"team": {
+"row_id": 102102,
+"title": "الإفريقي",
+"short_title": "الإفريقي",
+"full_title": "النادي الإفريقي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5191692795665.png",
+"link": "https://www.ysscores.com/ar/team/102102/Club-Africain"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102102,
+"player": {
+"row_id": 1238382,
+"title": "كينزومبي",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/8741725089374.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1238382/Phillippe-Kinzumbi",
+"team": {
+"row_id": 102102,
+"title": "الإفريقي",
+"short_title": "الإفريقي",
+"full_title": "النادي الإفريقي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5191692795665.png",
+"link": "https://www.ysscores.com/ar/team/102102/Club-Africain"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 102102,
+"player": {
+"row_id": 1718458,
+"title": "الشامخ",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17814828425835.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1718458/Abdelmouhib-Chamakh",
+"team": {
+"row_id": 102102,
+"title": "الإفريقي",
+"short_title": "الإفريقي",
+"full_title": "النادي الإفريقي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5191692795665.png",
+"link": "https://www.ysscores.com/ar/team/102102/Club-Africain"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"lineup_injureds": {
+"102104": [
+{
+"team_id": 102104,
+"player": {
+"row_id": 959975797,
+"title": "إبراهيم أوجولولا",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/17786921868585.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/959975797/Ibrahim-Ogoulola",
+"team": {
+"row_id": 102104,
+"title": "الأولمبي الباجي",
+"short_title": "الأولمبي الباجي",
+"full_title": "الأولمبي الباجي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/821692795939.png",
+"link": "https://www.ysscores.com/ar/team/102104/Olympique-Beja"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+}
+],
+"102102": [
+{
+"team_id": 102102,
+"player": {
+"row_id": 336781353,
+"title": "عمار عبد الحق",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/17880822877188.png",
+"age": null,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/336781353/Ammar-Abdelhak",
+"team": {
+"row_id": 102102,
+"title": "الإفريقي",
+"short_title": "الإفريقي",
+"full_title": "النادي الإفريقي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5191692795665.png",
+"link": "https://www.ysscores.com/ar/team/102102/Club-Africain"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+]
+}
+}

@@ -1,0 +1,842 @@
+{
+"info": {
+"home_team": 10203,
+"away_team": 9879,
+"home_coach": {
+"id": 43009,
+"title": "أوليفر جلاسنر",
+"image": "https://imgs.ysscores.com/coach/48/17796749754528.png",
+"link": "https://www.ysscores.com/ar/coach/43009/Oliver-Glasner"
+},
+"away_coach": {
+"id": 37442,
+"title": "ألفارو أربيلوا",
+"image": "https://imgs.ysscores.com/coach/48/17787748226511.png",
+"link": "https://www.ysscores.com/ar/coach/37442/Álvaro-Arbeloa"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "3-4-2-1",
+"away_formation": "4-2-3-1",
+"type_formation": 2,
+"match_status": 0
+},
+"lineup": {
+"10203": {
+"S": {
+"1": {
+"team_id": 10203,
+"player": {
+"row_id": 1113903,
+"title": "ديلاب",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/4931695564530.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1113903/Liam-Delap",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 10203,
+"player": {
+"row_id": 181069,
+"title": "سيلس",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/4561690285653.png",
+"age": 34,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/181069/Matz-Sels",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"2": {
+"team_id": 10203,
+"player": {
+"row_id": 1425182,
+"title": "ديوماندي",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/7281690385203.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1425182/Ousmane-Diomande",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10203,
+"player": {
+"row_id": 766611,
+"title": "ميلينكوفيتش",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/9881690714179.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/766611/Nikola-Milenković",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10203,
+"player": {
+"row_id": 1458711,
+"title": "موريلو",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/5491692892161.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1458711/Murillo",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"3": {
+"team_id": 10203,
+"player": {
+"row_id": 795371,
+"title": "سنغاري",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/9171691422477.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/795371/Ibrahim-Sangaré",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10203,
+"player": {
+"row_id": 1155130,
+"title": "نيتز",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/8461690289041.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1155130/Luca-Netz",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10203,
+"player": {
+"row_id": 859282,
+"title": "مونيوز",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17810434875017.png",
+"age": 30,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/859282/Daniel-Muñoz",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10203,
+"player": {
+"row_id": 620027,
+"title": "شلاجر",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17811156401690.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/620027/Xaver-Schlager",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"2": {
+"team_id": 10203,
+"player": {
+"row_id": 1022649,
+"title": "ندوي",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/5481692640904.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1022649/Dan-Ndoye",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10203,
+"player": {
+"row_id": 789502,
+"title": "جيبس وايت",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/2451724698157.png",
+"age": 26,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/789502/Morgan-Gibbs-White",
+"team": {
+"row_id": 10203,
+"title": "نوتينغهام",
+"short_title": "نوتينغهام",
+"full_title": "نوتينغهام فورست",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7741690119007.png",
+"link": "https://www.ysscores.com/ar/team/10203/Nottingham-Forest"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"9879": {
+"D": {
+"1": {
+"team_id": 9879,
+"player": {
+"row_id": 465750,
+"title": "كاستاني",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17836956348494.png",
+"age": 31,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/465750/Timothy-Castagne",
+"team": {
+"row_id": 9879,
+"title": "فولهام",
+"short_title": "فولهام",
+"full_title": "فولهام",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4711690118927.png",
+"link": "https://www.ysscores.com/ar/team/9879/Fulham-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 9879,
+"player": {
+"row_id": 469804,
+"title": "تيتي",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/9791690117475.png",
+"age": 31,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/469804/Kenny-Tete",
+"team": {
+"row_id": 9879,
+"title": "فولهام",
+"short_title": "فولهام",
+"full_title": "فولهام",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4711690118927.png",
+"link": "https://www.ysscores.com/ar/team/9879/Fulham-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9879,
+"player": {
+"row_id": 1073980,
+"title": "أفينغروبر",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/8521690820195.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1073980/David-Affengruber",
+"team": {
+"row_id": 9879,
+"title": "فولهام",
+"short_title": "فولهام",
+"full_title": "فولهام",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4711690118927.png",
+"link": "https://www.ysscores.com/ar/team/9879/Fulham-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9879,
+"player": {
+"row_id": 877401,
+"title": "باسي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/9711690903320.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/877401/Calvin-Bassey",
+"team": {
+"row_id": 9879,
+"title": "فولهام",
+"short_title": "فولهام",
+"full_title": "فولهام",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4711690118927.png",
+"link": "https://www.ysscores.com/ar/team/9879/Fulham-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 9879,
+"player": {
+"row_id": 215168,
+"title": "لينو",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/7501690117473.png",
+"age": 34,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/215168/Bernd-Leno",
+"team": {
+"row_id": 9879,
+"title": "فولهام",
+"short_title": "فولهام",
+"full_title": "فولهام",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4711690118927.png",
+"link": "https://www.ysscores.com/ar/team/9879/Fulham-FC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"2": {
+"team_id": 9879,
+"player": {
+"row_id": 540963,
+"title": "بيرج",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17836959507316.png",
+"age": 28,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/540963/Sander-Berge",
+"team": {
+"row_id": 9879,
+"title": "فولهام",
+"short_title": "فولهام",
+"full_title": "فولهام",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4711690118927.png",
+"link": "https://www.ysscores.com/ar/team/9879/Fulham-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 9879,
+"player": {
+"row_id": 502420,
+"title": "ريد",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/8091690117475.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/502420/Harrison-Reed",
+"team": {
+"row_id": 9879,
+"title": "فولهام",
+"short_title": "فولهام",
+"full_title": "فولهام",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4711690118927.png",
+"link": "https://www.ysscores.com/ar/team/9879/Fulham-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 9879,
+"player": {
+"row_id": 604785,
+"title": "إيوبي",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/5541690117434.png",
+"age": 30,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/604785/Alex-Iwobi",
+"team": {
+"row_id": 9879,
+"title": "فولهام",
+"short_title": "فولهام",
+"full_title": "فولهام",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4711690118927.png",
+"link": "https://www.ysscores.com/ar/team/9879/Fulham-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9879,
+"player": {
+"row_id": 1508427,
+"title": "أنخيل",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17684162914190.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1508427/Manuel-Ángel",
+"team": {
+"row_id": 9879,
+"title": "فولهام",
+"short_title": "فولهام",
+"full_title": "فولهام",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4711690118927.png",
+"link": "https://www.ysscores.com/ar/team/9879/Fulham-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9879,
+"player": {
+"row_id": 1631628,
+"title": "زيبا",
+"player_number": 35,
+"image": "https://imgs.ysscores.com/player/64/17852558114511.png",
+"age": 18,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1631628/Macauley-Zepa",
+"team": {
+"row_id": 357213,
+"title": "فولهام U23",
+"short_title": "فولهام U23",
+"full_title": "فولهام U23",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4711690118927.png",
+"link": "https://www.ysscores.com/ar/team/357213/Fulham-FC-U23"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 9879,
+"player": {
+"row_id": 1128945,
+"title": "مونيز",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/7901690117477.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1128945/Rodrigo-Muniz",
+"team": {
+"row_id": 9879,
+"title": "فولهام",
+"short_title": "فولهام",
+"full_title": "فولهام",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4711690118927.png",
+"link": "https://www.ysscores.com/ar/team/9879/Fulham-FC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+}
+}

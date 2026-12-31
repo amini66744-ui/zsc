@@ -1,0 +1,879 @@
+{
+"info": {
+"home_team": 8678,
+"away_team": 10252,
+"home_coach": {
+"id": 27493,
+"title": "ماركو روزه",
+"image": "https://imgs.ysscores.com/coach/48/3141692977262.png",
+"link": "https://www.ysscores.com/ar/coach/27493/Marco-Rose"
+},
+"away_coach": {
+"id": 96940,
+"title": "أوناي إيمري",
+"image": "https://imgs.ysscores.com/coach/48/17797442656357.png",
+"link": "https://www.ysscores.com/ar/coach/96940/Unai-Emery"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "4-2-3-1",
+"away_formation": "4-2-3-1",
+"type_formation": 2,
+"match_status": 0
+},
+"lineup": {
+"8678": {
+"M": {
+"1": {
+"team_id": 8678,
+"player": {
+"row_id": 1233655,
+"title": "سكوت",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/4041692624903.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1233655/Alex-Scott",
+"team": {
+"row_id": 8678,
+"title": "بورنموث",
+"short_title": "بورنموث",
+"full_title": "بورنموث",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7651690118769.png",
+"link": "https://www.ysscores.com/ar/team/8678/AFC-Bournemouth"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8678,
+"player": {
+"row_id": 729769,
+"title": "آدمز",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/9381694222571.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/729769/Tyler-Adams",
+"team": {
+"row_id": 8678,
+"title": "بورنموث",
+"short_title": "بورنموث",
+"full_title": "بورنموث",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7651690118769.png",
+"link": "https://www.ysscores.com/ar/team/8678/AFC-Bournemouth"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 8678,
+"player": {
+"row_id": 1067256,
+"title": "بيتروفيتش",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/781693127065.png",
+"age": 27,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1067256/Djordje-Petrović",
+"team": {
+"row_id": 8678,
+"title": "بورنموث",
+"short_title": "بورنموث",
+"full_title": "بورنموث",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7651690118769.png",
+"link": "https://www.ysscores.com/ar/team/8678/AFC-Bournemouth"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"4": {
+"team_id": 8678,
+"player": {
+"row_id": 160447,
+"title": "سميث",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17910527375436.png",
+"age": 35,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/160447/Adam-Smith",
+"team": {
+"row_id": 8678,
+"title": "بورنموث",
+"short_title": "بورنموث",
+"full_title": "بورنموث",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7651690118769.png",
+"link": "https://www.ysscores.com/ar/team/8678/AFC-Bournemouth"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8678,
+"player": {
+"row_id": 959407,
+"title": "هيل",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/7041695348616.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/959407/James-Hill",
+"team": {
+"row_id": 8678,
+"title": "بورنموث",
+"short_title": "بورنموث",
+"full_title": "بورنموث",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7651690118769.png",
+"link": "https://www.ysscores.com/ar/team/8678/AFC-Bournemouth"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8678,
+"player": {
+"row_id": 1292092,
+"title": "سيلفا",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/4721691516028.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1292092/António-Silva",
+"team": {
+"row_id": 8678,
+"title": "بورنموث",
+"short_title": "بورنموث",
+"full_title": "بورنموث",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7651690118769.png",
+"link": "https://www.ysscores.com/ar/team/8678/AFC-Bournemouth"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8678,
+"player": {
+"row_id": 1177358,
+"title": "تروفير",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/5871690285672.png",
+"age": 25,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1177358/Adrien-Truffert",
+"team": {
+"row_id": 8678,
+"title": "بورنموث",
+"short_title": "بورنموث",
+"full_title": "بورنموث",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7651690118769.png",
+"link": "https://www.ysscores.com/ar/team/8678/AFC-Bournemouth"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"3": {
+"team_id": 8678,
+"player": {
+"row_id": 789630,
+"title": "تافيرنييه",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/3991690117443.png",
+"age": 27,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/789630/Marcus-Tavernier",
+"team": {
+"row_id": 8678,
+"title": "بورنموث",
+"short_title": "بورنموث",
+"full_title": "بورنموث",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7651690118769.png",
+"link": "https://www.ysscores.com/ar/team/8678/AFC-Bournemouth"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8678,
+"player": {
+"row_id": 794253,
+"title": "كلويفرت",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17818734359607.png",
+"age": 27,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/794253/Justin-Kluivert",
+"team": {
+"row_id": 8678,
+"title": "بورنموث",
+"short_title": "بورنموث",
+"full_title": "بورنموث",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7651690118769.png",
+"link": "https://www.ysscores.com/ar/team/8678/AFC-Bournemouth"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8678,
+"player": {
+"row_id": 1460534,
+"title": "كروبي",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17792184019290.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1460534/Junior-Kroupi",
+"team": {
+"row_id": 8678,
+"title": "بورنموث",
+"short_title": "بورنموث",
+"full_title": "بورنموث",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7651690118769.png",
+"link": "https://www.ysscores.com/ar/team/8678/AFC-Bournemouth"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8678,
+"player": {
+"row_id": 1478295,
+"title": "ريان",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/3131693829750.png",
+"age": 20,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1478295/Rayan",
+"team": {
+"row_id": 8678,
+"title": "بورنموث",
+"short_title": "بورنموث",
+"full_title": "بورنموث",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7651690118769.png",
+"link": "https://www.ysscores.com/ar/team/8678/AFC-Bournemouth"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"10252": {
+"G": {
+"1": {
+"team_id": 10252,
+"player": {
+"row_id": 1053679,
+"title": "سوزوكي",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17818727718922.png",
+"age": 24,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1053679/Zion-Suzuki",
+"team": {
+"row_id": 10252,
+"title": "أستون فيلا",
+"short_title": "أستون فيلا",
+"full_title": "أستون فيلا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9921723414870.png",
+"link": "https://www.ysscores.com/ar/team/10252/Aston-Villa"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"2": {
+"team_id": 10252,
+"player": {
+"row_id": 419664,
+"title": "مينغز",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/2481690117534.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/419664/Tyrone-Mings",
+"team": {
+"row_id": 10252,
+"title": "أستون فيلا",
+"short_title": "أستون فيلا",
+"full_title": "أستون فيلا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9921723414870.png",
+"link": "https://www.ysscores.com/ar/team/10252/Aston-Villa"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10252,
+"player": {
+"row_id": 966026,
+"title": "ماتسين",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/7891690466259.png",
+"age": 24,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/966026/Ian-Maatsen",
+"team": {
+"row_id": 10252,
+"title": "أستون فيلا",
+"short_title": "أستون فيلا",
+"full_title": "أستون فيلا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9921723414870.png",
+"link": "https://www.ysscores.com/ar/team/10252/Aston-Villa"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10252,
+"player": {
+"row_id": 966021,
+"title": "هاروود",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/5921695421220.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/966021/Taylor-Harwood-Bellis",
+"team": {
+"row_id": 10252,
+"title": "أستون فيلا",
+"short_title": "أستون فيلا",
+"full_title": "أستون فيلا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9921723414870.png",
+"link": "https://www.ysscores.com/ar/team/10252/Aston-Villa"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10252,
+"player": {
+"row_id": 729731,
+"title": "كاش",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/3471690117538.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/729731/Matty-Cash",
+"team": {
+"row_id": 10252,
+"title": "أستون فيلا",
+"short_title": "أستون فيلا",
+"full_title": "أستون فيلا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9921723414870.png",
+"link": "https://www.ysscores.com/ar/team/10252/Aston-Villa"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"3": {
+"team_id": 10252,
+"player": {
+"row_id": 356406,
+"title": "ماكجين",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/5651690117534.png",
+"age": 32,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/356406/John-McGinn",
+"team": {
+"row_id": 10252,
+"title": "أستون فيلا",
+"short_title": "أستون فيلا",
+"full_title": "أستون فيلا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9921723414870.png",
+"link": "https://www.ysscores.com/ar/team/10252/Aston-Villa"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10252,
+"player": {
+"row_id": 610184,
+"title": "بوينديا",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/2081690117536.png",
+"age": 30,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/610184/Emiliano-Buendía",
+"team": {
+"row_id": 10252,
+"title": "أستون فيلا",
+"short_title": "أستون فيلا",
+"full_title": "أستون فيلا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9921723414870.png",
+"link": "https://www.ysscores.com/ar/team/10252/Aston-Villa"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10252,
+"player": {
+"row_id": 1520063,
+"title": "مانزامبي",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/17810980654126.png",
+"age": 21,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1520063/Johan-Manzambi",
+"team": {
+"row_id": 10252,
+"title": "أستون فيلا",
+"short_title": "أستون فيلا",
+"full_title": "أستون فيلا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9921723414870.png",
+"link": "https://www.ysscores.com/ar/team/10252/Aston-Villa"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 10252,
+"player": {
+"row_id": 1197347,
+"title": "جاكسون",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/2471724627123.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1197347/Nicolas-Jackson",
+"team": {
+"row_id": 10252,
+"title": "أستون فيلا",
+"short_title": "أستون فيلا",
+"full_title": "أستون فيلا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9921723414870.png",
+"link": "https://www.ysscores.com/ar/team/10252/Aston-Villa"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"2": {
+"team_id": 10252,
+"player": {
+"row_id": 816325,
+"title": "كامارا",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/5721690117538.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/816325/Boubacar-Kamara",
+"team": {
+"row_id": 10252,
+"title": "أستون فيلا",
+"short_title": "أستون فيلا",
+"full_title": "أستون فيلا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9921723414870.png",
+"link": "https://www.ysscores.com/ar/team/10252/Aston-Villa"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 10252,
+"player": {
+"row_id": 215384,
+"title": "باركلي",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/5771693051269.png",
+"age": 33,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/215384/Ross-Barkley",
+"team": {
+"row_id": 10252,
+"title": "أستون فيلا",
+"short_title": "أستون فيلا",
+"full_title": "أستون فيلا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9921723414870.png",
+"link": "https://www.ysscores.com/ar/team/10252/Aston-Villa"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"lineup_injureds": {
+"10252": [
+{
+"team_id": 10252,
+"player": {
+"row_id": 258269,
+"title": "فيكتور لينديلوف",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17819355564610.png",
+"age": 32,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/258269/Victor-Lindelöf",
+"team": {
+"row_id": 10252,
+"title": "أستون فيلا",
+"short_title": "أستون فيلا",
+"full_title": "أستون فيلا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9921723414870.png",
+"link": "https://www.ysscores.com/ar/team/10252/Aston-Villa"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+]
+}
+}

@@ -1,0 +1,842 @@
+{
+"info": {
+"home_team": 8472,
+"away_team": 8667,
+"home_coach": {
+"id": 1381583,
+"title": "ريجيس لي بري",
+"image": "https://imgs.ysscores.com/coach/48/17807151812251.png",
+"link": "https://www.ysscores.com/ar/coach/1381583/Regis-Le-Bris"
+},
+"away_coach": {
+"id": 9012,
+"title": "سيرجي جاكيروفيتش",
+"image": "https://imgs.ysscores.com/coach/48/17792298127526.png",
+"link": "https://www.ysscores.com/ar/coach/9012/Sergej-Jakirovic"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "3-4-2-1",
+"away_formation": "4-2-3-1",
+"type_formation": 2,
+"match_status": 0
+},
+"lineup": {
+"8472": {
+"D": {
+"3": {
+"team_id": 8472,
+"player": {
+"row_id": 602304,
+"title": "موكيلي",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/9431726755523.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/602304/Nordi-Mukiele",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8472,
+"player": {
+"row_id": 754126,
+"title": "دانسو",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/8821690285520.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/754126/Kevin-Danso",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8472,
+"player": {
+"row_id": 480253,
+"title": "أونين",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/7251695510339.png",
+"age": 32,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/480253/Luke-ONien",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 8472,
+"player": {
+"row_id": 1125720,
+"title": "روفس",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17818732322219.png",
+"age": 23,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1125720/Robin-Roefs",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"2": {
+"team_id": 8472,
+"player": {
+"row_id": 1359649,
+"title": "صادقي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/4171695293853.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1359649/Noah-Sadiki",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8472,
+"player": {
+"row_id": 1067763,
+"title": "هيوم",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/791697241207.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1067763/Trai-Hume",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8472,
+"player": {
+"row_id": 600524,
+"title": "ماندافا",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/1761690252624.png",
+"age": 32,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/600524/Reinildo-Mandava",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8472,
+"player": {
+"row_id": 1811265,
+"title": "أهوجا",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17863005046903.png",
+"age": 20,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1811265/Jules-Ahoka",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 8472,
+"player": {
+"row_id": 1421003,
+"title": "توتيروف",
+"player_number": 57,
+"image": "https://imgs.ysscores.com/player/64/2941725110869.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1421003/Timur-Tuterov",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8472,
+"player": {
+"row_id": 1690655,
+"title": "تا بي",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/17698077382254.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1690655/Jocelin-Ta-Bi",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8472,
+"player": {
+"row_id": 887703,
+"title": "إيسيدور",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/3821725110900.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/887703/Wilson-Isidor",
+"team": {
+"row_id": 8472,
+"title": "سندرلاند",
+"short_title": "سندرلاند",
+"full_title": "سندرلاند",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"link": "https://www.ysscores.com/ar/team/8472/Sunderland-AFC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"8667": {
+"M": {
+"2": {
+"team_id": 8667,
+"player": {
+"row_id": 807930,
+"title": "سلاتر",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/4341695595027.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/807930/Regan-Slater",
+"team": {
+"row_id": 8667,
+"title": "هال سيتي",
+"short_title": "هال سيتي",
+"full_title": "هال سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3801690370535.png",
+"link": "https://www.ysscores.com/ar/team/8667/Hull-City"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8667,
+"player": {
+"row_id": 280507,
+"title": "كروكس",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/631695411313.png",
+"age": 32,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/280507/Matt-Crooks",
+"team": {
+"row_id": 8667,
+"title": "هال سيتي",
+"short_title": "هال سيتي",
+"full_title": "هال سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3801690370535.png",
+"link": "https://www.ysscores.com/ar/team/8667/Hull-City"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 8667,
+"player": {
+"row_id": 1072068,
+"title": "تزولاكيس",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/3321695301056.png",
+"age": 24,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1072068/Konstantinos-Tzolakis",
+"team": {
+"row_id": 8667,
+"title": "هال سيتي",
+"short_title": "هال سيتي",
+"full_title": "هال سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3801690370535.png",
+"link": "https://www.ysscores.com/ar/team/8667/Hull-City"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"3": {
+"team_id": 8667,
+"player": {
+"row_id": 410836,
+"title": "أجاي",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17810958348007.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/410836/Semi-Ajayi",
+"team": {
+"row_id": 8667,
+"title": "هال سيتي",
+"short_title": "هال سيتي",
+"full_title": "هال سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3801690370535.png",
+"link": "https://www.ysscores.com/ar/team/8667/Hull-City"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8667,
+"player": {
+"row_id": 295062,
+"title": "إيغان",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/3541690117424.png",
+"age": 34,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/295062/John-Egan",
+"team": {
+"row_id": 8667,
+"title": "هال سيتي",
+"short_title": "هال سيتي",
+"full_title": "هال سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3801690370535.png",
+"link": "https://www.ysscores.com/ar/team/8667/Hull-City"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8667,
+"player": {
+"row_id": 933635,
+"title": "جايلز",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/541690117380.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/933635/Ryan-Giles",
+"team": {
+"row_id": 8667,
+"title": "هال سيتي",
+"short_title": "هال سيتي",
+"full_title": "هال سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3801690370535.png",
+"link": "https://www.ysscores.com/ar/team/8667/Hull-City"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8667,
+"player": {
+"row_id": 575780,
+"title": "ماكنر",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/3921695418540.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/575780/Paddy-McNair",
+"team": {
+"row_id": 8667,
+"title": "هال سيتي",
+"short_title": "هال سيتي",
+"full_title": "هال سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3801690370535.png",
+"link": "https://www.ysscores.com/ar/team/8667/Hull-City"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"3": {
+"team_id": 8667,
+"player": {
+"row_id": 1231090,
+"title": "بلومي",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17896551077254.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1231090/Mohamed-Belloumi",
+"team": {
+"row_id": 8667,
+"title": "هال سيتي",
+"short_title": "هال سيتي",
+"full_title": "هال سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3801690370535.png",
+"link": "https://www.ysscores.com/ar/team/8667/Hull-City"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"1": {
+"team_id": 8667,
+"player": {
+"row_id": 812982,
+"title": "توماس",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/5511695609704.png",
+"age": 27,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/812982/Sorba-Thomas",
+"team": {
+"row_id": 8667,
+"title": "هال سيتي",
+"short_title": "هال سيتي",
+"full_title": "هال سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3801690370535.png",
+"link": "https://www.ysscores.com/ar/team/8667/Hull-City"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8667,
+"player": {
+"row_id": 956161,
+"title": "جيلهارت",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/171695349401.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/956161/Joe-Gelhardt",
+"team": {
+"row_id": 8667,
+"title": "هال سيتي",
+"short_title": "هال سيتي",
+"full_title": "هال سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3801690370535.png",
+"link": "https://www.ysscores.com/ar/team/8667/Hull-City"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8667,
+"player": {
+"row_id": 1515977,
+"title": "انساه",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/3381720884306.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1515977/Ilyas-Ansah",
+"team": {
+"row_id": 8667,
+"title": "هال سيتي",
+"short_title": "هال سيتي",
+"full_title": "هال سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3801690370535.png",
+"link": "https://www.ysscores.com/ar/team/8667/Hull-City"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+}
+}
