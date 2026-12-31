@@ -2,6 +2,9 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<script>/* The app used to open on the news list. It opens on المباريات now: only a cold start that
+   lands here is sent on, so tapping الأخبار in the bottom bar still shows the news. */
+try{if(!sessionStorage.getItem('zsc_session')){location.replace('matches.html'+location.search)}}catch(e){}</script>
 <script>(function(){var d=document.documentElement;try{var m=(location.search.match(/[?&]theme=(dark|light)/)||[])[1];if(m){try{localStorage.setItem("zsc-theme",m)}catch(e){}}else{try{m=localStorage.getItem("zsc-theme")}catch(e){}}if(!m){m=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}if(m==="dark")d.className=(d.className?d.className+" ":"")+"theme-dark";}catch(e){}})();</script>
 <meta name="color-scheme" content="light dark">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">

@@ -4,6 +4,7 @@
    without each page having to draw it. */
 (function(){
   if(window.__ZSCNAV)return; window.__ZSCNAV=1;
+  try{sessionStorage.setItem('zsc_session','1')}catch(e){}
   var TABS=[
     ['matches.html','المباريات','M4 5h16M4 12h16M4 19h10'],
     ['news.html','الأخبار','M4 5h13v14H4zm13 4h3v8a2 2 0 0 1-3 2M7 9h7M7 12h7M7 15h4'],
