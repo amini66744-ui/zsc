@@ -1,7 +1,38 @@
 {
 "duplicate_fixtures": [],
 "crest_shared_by_two_clubs": [],
-"duplicate_players": [],
+"duplicate_players": [
+{
+"club": "مان يونايتد",
+"name": "Fletcher",
+"times": 2
+},
+{
+"club": "تشيلسي",
+"name": "هندرسون",
+"times": 2
+},
+{
+"club": "الزمالك",
+"name": "معاذ",
+"times": 2
+},
+{
+"club": "بترول أسيوط",
+"name": "كريم",
+"times": 2
+},
+{
+"club": "الداخلية",
+"name": "حسام حسن",
+"times": 2
+},
+{
+"club": "أولمبي الشلف",
+"name": "بلعريبي",
+"times": 2
+}
+],
 "duplicate_shirt_numbers": [],
 "squad_rows_without_a_page": [],
 "duplicate_scorer_rows": [],
@@ -164,8 +195,11 @@
 ]
 },
 "news": {
-"count": 1,
+"count": 4,
 "clubs": [
+"بيراميدز",
+"البنك الأهلي",
+"طلائع الجيش",
 "فينيرباخه"
 ]
 }
