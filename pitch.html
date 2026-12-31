@@ -163,7 +163,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
 .scline .snum{font-size:26px;font-weight:800;color:var(--text);font-variant-numeric:tabular-nums;min-width:16px;text-align:center}
 .scline .cclock{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;
   background:var(--red);color:#fff;font-size:12px;font-weight:800;font-variant-numeric:tabular-nums;padding:0 2px;text-align:center;line-height:1.1}
-.scline .cclock.ft{font-size:10px;background:#3a1f24;color:#ffc2cb}
+.scline .cclock.ft{font-size:10.5px;background:#3a1f24;color:#ffc2cb;width:auto;min-width:44px;border-radius:14px;padding:0 9px}
 .scline .kick{font-size:13px;font-weight:700;color:#8c0d22;background:#f7ebee;border-radius:10px;padding:3px 10px;line-height:1.4}
 html.theme-dark .scline .kick{background:#3a1f24;color:#ffc2cb}
 .head .phase{font-size:11px;color:var(--muted);margin-top:5px}
@@ -1410,11 +1410,12 @@ function evMerge(id,fresh){
     var m=String(it.min||'').match(/^(\d+)(?:\+(\d+))?/);
     return m?(parseInt(m[1],10)*60+(m[2]?parseInt(m[2],10):0)):null;
   }
-  out.sort(function(a,b){
-    var x=mins(a),y=mins(b);
-    if(x===null||y===null)return 0;
-    return y-x;
-  });
+  /* the phase rows (half time, the whistle) keep their place; everything with a minute is
+     ordered newest first among the slots those events already occupy */
+  var slots=[];
+  for(var i=0;i<out.length;i++)if(mins(out[i])!==null)slots.push(i);
+  var ordered=slots.map(function(i){return out[i]}).sort(function(a,b){return mins(b)-mins(a)});
+  for(var j=0;j<slots.length;j++)out[slots[j]]=ordered[j];
   evSave(id,out);
   return out;
 }
