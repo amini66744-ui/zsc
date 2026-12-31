@@ -817,6 +817,9 @@ function applyLsBoard(d){
   if(rnd&&rnd!==comp)put('الجولة',rnd);
   else if(!rnd)put('الجولة','مش منشورة عند المصدر');
   put('ملعب المباراة',v&&v.Vnm?(v.Vnm+(v.Vcy?(' · '+v.Vcy):'')):'مش منشور عند المصدر');
+  /* kept on their own as well: the Egyptian source's team page can come back empty for a
+     Champions League id and reset the shared list, and these rows must survive that */
+  S.lsInfoRows=S.info.slice();
   return true;
 }
 /* one read of the source's scoreboard for any match we have an id for: it carries the venue,
@@ -872,8 +875,9 @@ function detailsHTML(){
   var h='<div class="card"><h2>التفاصيل</h2>'+stadiumPhoto();
   h+=row('وقت المباراة',S.kickText||WHEN||PKT);
   var seen={ch:false,cm:false,rf:false};
-  for(var i=0;i<S.info.length;i++){
-    var it=S.info[i];
+  var info=(S.info&&S.info.length)?S.info:(S.lsInfoRows||[]);
+  for(var i=0;i<info.length;i++){
+    var it=info[i];
     if(/وقت|تاريخ/.test(it.k))continue;
     if(/قناة/.test(it.k))seen.ch=true;
     else if(/معلق/.test(it.k))seen.cm=true;
