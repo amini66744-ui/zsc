@@ -186,11 +186,6 @@
     if(plus){
       /* the source printed the stoppage minute itself: keep it as printed */
       r.text=base+'+'+plus;
-    }else if(extra>=60&&(base===45||base===90)){
-      /* the record sat on the last minute of a half for over a minute: that is stoppage, and
-         it is printed as 45+1, 90+2 - never as 46 or 91 */
-      r.stoppage=Math.floor(extra/60);
-      r.text=base+'+'+r.stoppage;
     }else{
       r.text=String(base);
     }
@@ -248,7 +243,13 @@
        counting through stoppage. The only thing that stops a match being live is the source
        saying it is over, or the settle rule for a kickoff hours in the past */
     var lim=(r.half==='2'||base>=90)?90:45;
-    if(m>lim)return lim+'+'+(m-lim);
+    if(m>lim){
+      /* the source prints the added minutes itself, 45+2 or 90+3. Count through the minute it
+         printed and no further: when it does not print one, the clock holds at the end of the
+         half rather than inventing a number */
+      if(r.stoppage>0)return lim+'+'+r.stoppage;
+      return String(lim);
+    }
     return m+':'+secs;
   }
 
