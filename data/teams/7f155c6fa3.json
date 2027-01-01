@@ -1,8 +1,69 @@
 {
 "name": "لاسك",
 "crest": "https://imgs.ysscores.com/teams/64/5301690370548.png",
-"upcoming": [],
-"finished": [],
+"upcoming": [
+{
+"id": "6106245",
+"home": "ريال مدريد",
+"away": "لاسك",
+"hi": "https://imgs.ysscores.com/teams/64/1871690196746.png",
+"ai": "https://imgs.ysscores.com/teams/64/5301690370548.png",
+"date": "2027-01-19",
+"round": "الجولة 7",
+"comp": "cl",
+"time": "22:00",
+"ts": "2027-01-19T22:00:00+02:00",
+"venue": "ملعب سانتياغو برنابيو"
+},
+{
+"id": "6106406",
+"home": "لاسك",
+"away": "بورتو",
+"hi": "https://imgs.ysscores.com/teams/64/5301690370548.png",
+"ai": "https://imgs.ysscores.com/teams/64/4801690385949.png",
+"date": "2027-01-27",
+"round": "الجولة 8",
+"comp": "cl",
+"time": "22:00",
+"ts": "2027-01-27T22:00:00+02:00",
+"venue": "رايفيسن أرينا"
+}
+],
+"finished": [
+{
+"id": "6106407",
+"home": "لاسك",
+"away": "فنربخشة",
+"hi": "https://imgs.ysscores.com/teams/64/5301690370548.png",
+"ai": "https://imgs.ysscores.com/teams/64/681690127723.png",
+"date": "2026-12-09",
+"round": "الجولة 6",
+"comp": "cl",
+"score": "2 - 2"
+},
+{
+"id": "6106317",
+"home": "بودو/غليمت",
+"away": "لاسك",
+"hi": "https://imgs.ysscores.com/teams/64/8781690370522.png",
+"ai": "https://imgs.ysscores.com/teams/64/5301690370548.png",
+"date": "2026-11-24",
+"round": "الجولة 5",
+"comp": "cl",
+"score": "1 - 0"
+},
+{
+"id": "6106408",
+"home": "لاسك",
+"away": "براتيسلافا",
+"hi": "https://imgs.ysscores.com/teams/64/5301690370548.png",
+"ai": "https://imgs.ysscores.com/teams/64/9611690821406.png",
+"date": "2026-11-03",
+"round": "الجولة 4",
+"comp": "cl",
+"score": "4 - 0"
+}
+],
 "squad": [
 {
 "id": "1156883",
@@ -11,8 +72,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/3341695287011.png",
 "nat": "النمسا",
-"age": "22",
-"inj": "",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/1156883/Lukas-Jungwirth"
 },
@@ -23,8 +82,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/17871624585152.png",
 "nat": "النمسا",
-"age": "29",
-"inj": "",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/557349/Tobias-Schützenauer"
 },
@@ -35,8 +92,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/17888788126178.png",
 "nat": "النمسا",
-"age": "19",
-"inj": "",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/1671273/Fabian-Schillinger"
 },
@@ -47,8 +102,6 @@
 "pos": "الظهير الأيسر",
 "img": "https://imgs.ysscores.com/player/48/9961695287035.png",
 "nat": "أمريكا",
-"age": "24",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/953995/George-Bello"
 },
@@ -59,8 +112,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/431721417485.png",
 "nat": "جامايكا",
-"age": "23",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1420822/Miguel-Freckleton"
 },
@@ -71,8 +122,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/17888786964001.png",
 "nat": "هولندا",
-"age": "25",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/979963/Xavier-Mbuyamba"
 },
@@ -83,8 +132,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/17810472055362.png",
 "nat": "بنما",
-"age": "28",
-"inj": "إصابة الكاحل",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/688449/Andrés-Andrade"
 },
@@ -95,8 +142,6 @@
 "pos": "الظهير الأيمن",
 "img": "https://imgs.ysscores.com/player/48/5651719670087.png",
 "nat": "الدنمارك",
-"age": "27",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1029360/Kasper-Jørgensen"
 },
@@ -107,8 +152,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/17888788398811.png",
 "nat": "جمهورية الكونغو الديمقراطية",
-"age": "18",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1863042/Manoël-Verhaeghe"
 },
@@ -119,8 +162,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/4751719827894.png",
 "nat": "ليبيا",
-"age": "29",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1383070/Daniel-Elfadli"
 },
@@ -131,8 +172,6 @@
 "pos": "الظهير الأيسر",
 "img": "https://imgs.ysscores.com/player/48/17888788258769.png",
 "nat": "الكاميرون",
-"age": "24",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1254266/Yvan-Dibango"
 },
@@ -143,8 +182,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/17888786447268.png",
 "nat": "البرازيل",
-"age": "24",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1437941/João-Tornich"
 },
@@ -155,8 +192,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/17883532173124.png",
 "nat": "مالي",
-"age": "21",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1833178/Cheikne-Kébé"
 },
@@ -167,8 +202,6 @@
 "pos": "مدافع",
 "img": "https://imgs.ysscores.com/player/48/17952735752245.png",
 "nat": "النمسا",
-"age": "18",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1922879/Ibrahim"
 },
@@ -179,8 +212,6 @@
 "pos": "خط وسط مدافع",
 "img": "https://imgs.ysscores.com/player/48/7471717604842.png",
 "nat": "كوسوفو",
-"age": "23",
-"inj": "",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/1510970/Art-Smakaj"
 },
@@ -191,8 +222,6 @@
 "pos": "خط وسط مدافع",
 "img": "https://imgs.ysscores.com/player/48/6251690288866.png",
 "nat": "سورينام",
-"age": "24",
-"inj": "",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/1108604/Melayro-Bogarde"
 },
@@ -203,8 +232,6 @@
 "pos": "خط وسط مهاجم",
 "img": "https://imgs.ysscores.com/player/48/17888786852941.png",
 "nat": "التشيك",
-"age": "23",
-"inj": "",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/1118147/Krystof-Danek"
 },
@@ -215,8 +242,6 @@
 "pos": "خط وسط",
 "img": "https://imgs.ysscores.com/player/48/17888786766825.png",
 "nat": "كرواتيا",
-"age": "27",
-"inj": "",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/939430/Robert-Ljubicic"
 },
@@ -227,8 +252,6 @@
 "pos": "خط وسط",
 "img": "https://imgs.ysscores.com/player/48/3931695770048.png",
 "nat": "النمسا",
-"age": "32",
-"inj": "",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/461357/Alessandro-Schöpf"
 },
@@ -239,8 +262,6 @@
 "pos": "خط الوسط الأيسر",
 "img": "https://imgs.ysscores.com/player/48/4881695286835.png",
 "nat": "النمسا",
-"age": "31",
-"inj": "",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/619687/Florian-Flecker"
 },
@@ -251,8 +272,6 @@
 "pos": "خط وسط",
 "img": "https://imgs.ysscores.com/player/48/6061695286866.png",
 "nat": "النمسا",
-"age": "30",
-"inj": "",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/426726/Sascha-Horvath"
 },
@@ -263,8 +282,6 @@
 "pos": "قلب الهجوم",
 "img": "https://imgs.ysscores.com/player/48/17888787199843.png",
 "nat": "أمريكا",
-"age": "28",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1188855/Samuel-Adeniran"
 },
@@ -275,8 +292,6 @@
 "pos": "قلب الهجوم",
 "img": "https://imgs.ysscores.com/player/48/3091695286585.png",
 "nat": "نيجيريا",
-"age": "24",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1366348/Moses-Usor"
 },
@@ -287,8 +302,6 @@
 "pos": "قلب الهجوم",
 "img": "https://imgs.ysscores.com/player/48/7311690117379.png",
 "nat": "النمسا",
-"age": "29",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/858198/Sasa-Kalajdzic"
 },
@@ -299,8 +312,6 @@
 "pos": "قلب الهجوم",
 "img": "https://imgs.ysscores.com/player/48/17888788505192.png",
 "nat": "فرنسا",
-"age": "24",
-"inj": "إصابة الركبة",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1667728/Ramiz-Harakaté"
 },
@@ -311,21 +322,20 @@
 "pos": "قلب الهجوم",
 "img": "https://imgs.ysscores.com/player/48/17888786665923.png",
 "nat": "النمسا",
-"age": "24",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1232205/Christoph-Lang"
 }
 ],
 "country": "",
 "stats": {
-"p": 0,
-"w": 0,
-"d": 0,
-"l": 0,
-"gf": 0,
-"ga": 0,
-"pts": 0
+"p": "",
+"w": "",
+"d": "",
+"l": "",
+"gf": "",
+"ga": "",
+"gd": "",
+"pts": ""
 },
 "table": null,
 "news": [],
@@ -335,5 +345,6 @@
 "name": "دياتمار كوباور",
 "img": "https://imgs.ysscores.com/coach/48/17796751752499.png",
 "link": "https://www.ysscores.com/ar/coach/43051/Dietmar-Kühbauer"
-}
+},
+"tableRank": ""
 }

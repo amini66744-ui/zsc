@@ -1,23 +1,58 @@
 {
-"name": "بريستول",
-"crest": "https://imgs.ysscores.com/teams/64/4621690370523.png",
+"name": "أستون فيلا",
+"crest": "https://imgs.ysscores.com/teams/64/9921723414870.png",
 "upcoming": [
 {
-"id": "6861551",
-"comp": "epl",
-"compName": "الدوري الإنجليزي الممتاز",
-"round": "الدور الثالث",
-"date": "2027-01-09",
-"time": "19:45",
+"id": "6106283",
 "home": "أستون فيلا",
-"away": "بريستول",
+"away": "دورتموند",
 "hi": "https://imgs.ysscores.com/teams/64/9921723414870.png",
-"ai": "https://imgs.ysscores.com/teams/64/4621690370523.png",
-"venue": "فيلا بارك",
-"side": "away"
+"ai": "https://imgs.ysscores.com/teams/64/4201690288818.png",
+"date": "2027-01-19",
+"round": "الجولة 7",
+"comp": "cl",
+"time": "22:00",
+"ts": "2027-01-19T22:00:00+02:00",
+"venue": "فيلا بارك"
+},
+{
+"id": "6106390",
+"home": "سلافيا براغ",
+"away": "أستون فيلا",
+"hi": "https://imgs.ysscores.com/teams/64/9621690370507.png",
+"ai": "https://imgs.ysscores.com/teams/64/9921723414870.png",
+"date": "2027-01-27",
+"round": "الجولة 8",
+"comp": "cl",
+"time": "22:00",
+"ts": "2027-01-27T22:00:00+02:00",
+"venue": "إيدن أرينا"
 }
 ],
-"finished": [],
+"finished": [
+{
+"id": "6106282",
+"home": "أستون فيلا",
+"away": "باريس",
+"hi": "https://imgs.ysscores.com/teams/64/9921723414870.png",
+"ai": "https://imgs.ysscores.com/teams/64/4461690287785.png",
+"date": "2026-12-08",
+"round": "الجولة 6",
+"comp": "cl",
+"score": "1 - 1"
+},
+{
+"id": "6106339",
+"home": "غلطة سراي",
+"away": "أستون فيلا",
+"hi": "https://imgs.ysscores.com/teams/64/2081756067376.png",
+"ai": "https://imgs.ysscores.com/teams/64/9921723414870.png",
+"date": "2026-11-24",
+"round": "الجولة 5",
+"comp": "cl",
+"score": "1 - 0"
+}
+],
 "squad": [
 {
 "id": "1053679",
@@ -26,7 +61,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/17818727718922.png",
 "nat": "اليابان",
-"age": "24",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/1053679/Zion-Suzuki"
 },
@@ -37,7 +71,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/2121690285498.png",
 "nat": "هولندا",
-"age": "35",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/195782/Marco-Bizot"
 },
@@ -48,7 +81,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/191706297428.png",
 "nat": "إنجلترا",
-"age": "22",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/1340673/James-Wright"
 },
@@ -59,7 +91,6 @@
 "pos": "الظهير الأيمن",
 "img": "https://imgs.ysscores.com/player/48/3471690117538.png",
 "nat": "بولندا",
-"age": "29",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/729731/Matty-Cash"
 },
@@ -70,7 +101,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/17819355564610.png",
 "nat": "السويد",
-"age": "32",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/258269/Victor-Lindelöf"
 },
@@ -81,7 +111,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/5921695421220.png",
 "nat": "إنجلترا",
-"age": "24",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/966021/Taylor-Harwood-Bellis"
 },
@@ -92,7 +121,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/2481690117534.png",
 "nat": "إنجلترا",
-"age": "33",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/419664/Tyrone-Mings"
 },
@@ -103,7 +131,6 @@
 "pos": "الظهير الأيسر",
 "img": "https://imgs.ysscores.com/player/48/17690188488002.png",
 "nat": "إيطاليا",
-"age": "24",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1051097/Matteo-Ruggeri"
 },
@@ -114,7 +141,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/2531690117538.png",
 "nat": "إسبانيا",
-"age": "29",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/792645/Pau-Torres"
 },
@@ -125,7 +151,6 @@
 "pos": "الظهير الأيسر",
 "img": "https://imgs.ysscores.com/player/48/7891690466259.png",
 "nat": "هولندا",
-"age": "24",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/966026/Ian-Maatsen"
 },
@@ -136,7 +161,6 @@
 "pos": "الظهير الأيمن",
 "img": "https://imgs.ysscores.com/player/48/8181690117551.png",
 "nat": "جمهورية الكونغو الديمقراطية",
-"age": "29",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/760320/Aaron-Wan-Bissaka"
 },
@@ -147,7 +171,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/17846583089701.png",
 "nat": "السنغال",
-"age": "21",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1714552/Modou-Kéba-Cissé"
 },
@@ -158,7 +181,6 @@
 "pos": "خط وسط",
 "img": "https://imgs.ysscores.com/player/48/5771693051269.png",
 "nat": "إنجلترا",
-"age": "33",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/215384/Ross-Barkley"
 },
@@ -169,7 +191,6 @@
 "pos": "خط الوسط الأيسر",
 "img": "https://imgs.ysscores.com/player/48/5651690117534.png",
 "nat": "إسكتلندا",
-"age": "32",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/356406/John-McGinn"
 },
@@ -180,7 +201,6 @@
 "pos": "خط وسط مدافع",
 "img": "https://imgs.ysscores.com/player/48/5721690117538.png",
 "nat": "فرنسا",
-"age": "27",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/816325/Boubacar-Kamara"
 },
@@ -191,7 +211,6 @@
 "pos": "خط وسط مهاجم",
 "img": "https://imgs.ysscores.com/player/48/2081690117536.png",
 "nat": "الأرجنتين",
-"age": "30",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/610184/Emiliano-Buendía"
 },
@@ -202,7 +221,6 @@
 "pos": "خط وسط مدافع",
 "img": "https://imgs.ysscores.com/player/48/6811690117436.png",
 "nat": "بلجيكا",
-"age": "25",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/1185748/Amadou-Onana"
 },
@@ -213,7 +231,6 @@
 "pos": "خط وسط مدافع",
 "img": "https://imgs.ysscores.com/player/48/6291719478689.png",
 "nat": "هولندا",
-"age": "22",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/1190033/Lamare-Bogarde"
 },
@@ -224,7 +241,6 @@
 "pos": "خط وسط",
 "img": "https://imgs.ysscores.com/player/48/2781690289072.png",
 "nat": "ألمانيا",
-"age": "31",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/343748/Leon-Goretzka"
 },
@@ -235,7 +251,6 @@
 "pos": "خط وسط",
 "img": "https://imgs.ysscores.com/player/48/1661690117383.png",
 "nat": "البرازيل",
-"age": "25",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/1174672/João-Gomes"
 },
@@ -246,7 +261,6 @@
 "pos": "خط وسط مهاجم",
 "img": "https://imgs.ysscores.com/player/48/17810980654126.png",
 "nat": "سويسرا",
-"age": "21",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/1520063/Johan-Manzambi"
 },
@@ -257,7 +271,6 @@
 "pos": "قلب الهجوم",
 "img": "https://imgs.ysscores.com/player/48/2471724627123.png",
 "nat": "السنغال",
-"age": "25",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1197347/Nicolas-Jackson"
 },
@@ -268,7 +281,6 @@
 "pos": "الجناح الأيسر",
 "img": "https://imgs.ysscores.com/player/48/17684256604756.png",
 "nat": "الأرجنتين",
-"age": "22",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1203665/Alejandro-Garnacho"
 },
@@ -279,7 +291,6 @@
 "pos": "قلب الهجوم",
 "img": "https://imgs.ysscores.com/player/48/17865269066438.png",
 "nat": "إنجلترا",
-"age": "29",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/749661/Tammy-Abraham"
 },
@@ -290,7 +301,6 @@
 "pos": "الجناح الأيمن",
 "img": "https://imgs.ysscores.com/player/48/17705862818989.png",
 "nat": "السنغال",
-"age": "18",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1593857/Ibrahim-Mbaye"
 },
@@ -301,7 +311,6 @@
 "pos": "قلب الهجوم",
 "img": "https://imgs.ysscores.com/player/48/4011742660879.png",
 "nat": "إنجلترا",
-"age": "17",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1729841/Brian-Madjo"
 },
@@ -312,7 +321,6 @@
 "pos": "الجناح الأيمن",
 "img": "https://imgs.ysscores.com/player/48/17971856487070.png",
 "nat": "البرازيل",
-"age": "20",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1656860/Alysson"
 },
@@ -323,20 +331,20 @@
 "pos": "الجناح الأيسر",
 "img": "https://imgs.ysscores.com/player/48/17874884822627.png",
 "nat": "إنجلترا",
-"age": "19",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1607333/George-Hemmings"
 }
 ],
 "country": "",
 "stats": {
-"p": 0,
-"w": 0,
-"d": 0,
-"l": 0,
-"gf": 0,
-"ga": 0,
-"pts": 0
+"p": "6",
+"w": "3",
+"d": "1",
+"l": "2",
+"gf": "",
+"ga": "",
+"gd": "5",
+"pts": "10"
 },
 "table": null,
 "news": [
@@ -377,5 +385,6 @@
 "name": "أوناي إيمري",
 "img": "https://imgs.ysscores.com/coach/48/17797442656357.png",
 "link": "https://www.ysscores.com/ar/coach/96940/Unai-Emery"
-}
+},
+"tableRank": "10"
 }

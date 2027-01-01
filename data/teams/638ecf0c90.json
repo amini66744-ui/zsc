@@ -1,112 +1,67 @@
 {
-"name": "صباح",
-"crest": "https://storage.lsmedia1.com/images/team/high/teambadge/sabah-fk-2024-updated.png",
+"name": "أرسنال",
+"crest": "https://imgs.ysscores.com/teams/64/1701690118820.png",
 "upcoming": [
 {
-"id": "1882878",
-"comp": "cl",
-"compName": "دوري أبطال أوروبا",
-"round": "الجولة 7",
+"id": "6106298",
+"home": "ريال بيتيس",
+"away": "أرسنال",
+"hi": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"ai": "https://imgs.ysscores.com/teams/64/1701690118820.png",
 "date": "2027-01-20",
-"time": "19:45",
-"home": "صباح",
-"away": "نادي نابولي",
-"hi": "https://storage.lsmedia1.com/images/team/high/teambadge/sabah-fk-2024-updated.png",
-"ai": "https://storage.lsmedia1.com/images/team/high/enet/9875.png"
+"round": "الجولة 7",
+"comp": "cl",
+"time": "22:00",
+"ts": "2027-01-20T22:00:00+02:00",
+"venue": "لا كارتوخا"
 },
 {
 "id": "6106261",
-"comp": "cl",
-"compName": "cl",
-"round": "الجولة 8",
-"date": "2027-01-27",
-"time": "22:00",
 "home": "أرسنال",
 "away": "صباح",
 "hi": "https://imgs.ysscores.com/teams/64/1701690118820.png",
 "ai": "https://imgs.ysscores.com/teams/64/17956289473588.png",
-"venue": "استاد الإمارات",
-"side": "away"
+"date": "2027-01-27",
+"round": "الجولة 8",
+"comp": "cl",
+"time": "22:00",
+"ts": "2027-01-27T22:00:00+02:00",
+"venue": "استاد الإمارات"
 }
 ],
 "finished": [
 {
-"id": "1882831",
-"comp": "cl",
-"compName": "دوري أبطال أوروبا",
+"id": "6106258",
+"home": "أرسنال",
+"away": "ريال مدريد",
+"hi": "https://imgs.ysscores.com/teams/64/1701690118820.png",
+"ai": "https://imgs.ysscores.com/teams/64/1871690196746.png",
+"date": "2026-12-09",
 "round": "الجولة 6",
-"date": "2026-12-08",
-"time": "19:45",
-"home": "فياريال",
-"away": "صباح",
-"hi": "https://storage.lsmedia1.com/images/team/high/enet/10205.png",
-"ai": "https://storage.lsmedia1.com/images/team/high/teambadge/sabah-fk-2024-updated.png",
-"score": ""
+"comp": "cl",
+"score": "2 - 4"
 },
 {
-"id": "1882877",
-"comp": "cl",
-"compName": "دوري أبطال أوروبا",
+"id": "6106259",
+"home": "أرسنال",
+"away": "دورتموند",
+"hi": "https://imgs.ysscores.com/teams/64/1701690118820.png",
+"ai": "https://imgs.ysscores.com/teams/64/4201690288818.png",
+"date": "2026-11-24",
 "round": "الجولة 5",
-"date": "2026-11-25",
-"time": "19:45",
-"home": "صباح",
-"away": "برشلونة",
-"hi": "https://storage.lsmedia1.com/images/team/high/teambadge/sabah-fk-2024-updated.png",
-"ai": "https://storage.lsmedia1.com/images/team/high/enet/8634.png",
-"score": ""
+"comp": "cl",
+"score": "1 - 1"
 },
 {
-"id": "1882876",
-"comp": "cl",
-"compName": "دوري أبطال أوروبا",
-"round": "الجولة 4",
+"id": "6106389",
+"home": "سلافيا براغ",
+"away": "أرسنال",
+"hi": "https://imgs.ysscores.com/teams/64/9621690370507.png",
+"ai": "https://imgs.ysscores.com/teams/64/1701690118820.png",
 "date": "2026-11-04",
-"time": "22:00",
-"home": "الفايكنج",
-"away": "صباح",
-"hi": "https://storage.lsmedia1.com/images/team/high/enet/8478.png",
-"ai": "https://storage.lsmedia1.com/images/team/high/teambadge/sabah-fk-2024-updated.png",
-"score": ""
-},
-{
-"id": "1882871",
+"round": "الجولة 4",
 "comp": "cl",
-"compName": "دوري أبطال أوروبا",
-"round": "الجولة 3",
-"date": "2026-10-20",
-"time": "18:45",
-"home": "صباح",
-"away": "بوروسيا دورتموند",
-"hi": "https://storage.lsmedia1.com/images/team/high/teambadge/sabah-fk-2024-updated.png",
-"ai": "https://storage.lsmedia1.com/images/team/high/enet/9789.png",
-"score": ""
-},
-{
-"id": "1882879",
-"comp": "cl",
-"compName": "دوري أبطال أوروبا",
-"round": "الجولة 2",
-"date": "2026-10-13",
-"time": "18:45",
-"home": "صباح",
-"away": "سلافيا براغ",
-"hi": "https://storage.lsmedia1.com/images/team/high/teambadge/sabah-fk-2024-updated.png",
-"ai": "https://storage.lsmedia1.com/images/team/high/enet/7787.png",
-"score": ""
-},
-{
-"id": "1882794",
-"comp": "cl",
-"compName": "دوري أبطال أوروبا",
-"round": "الجولة 1",
-"date": "2026-09-10",
-"time": "21:00",
-"home": "مانشستر يونايتيد",
-"away": "صباح",
-"hi": "https://storage.lsmedia1.com/images/team/high/enet/10260.png",
-"ai": "https://storage.lsmedia1.com/images/team/high/teambadge/sabah-fk-2024-updated.png",
-"score": ""
+"score": "1 - 2"
 }
 ],
 "squad": [
@@ -117,7 +72,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/1531723797160.png",
 "nat": "إسبانيا",
-"age": "31",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/562727/David-Raya"
 },
@@ -128,7 +82,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/5181690117340.png",
 "nat": "إسبانيا",
-"age": "32",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/317564/Kepa-Arrizabalaga"
 },
@@ -139,7 +92,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/5121695350489.png",
 "nat": "فرنسا",
-"age": "26",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/952029/Illan-Meslier"
 },
@@ -150,7 +102,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/17928898035993.png",
 "nat": "فرنسا",
-"age": "25",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/955406/William-Saliba"
 },
@@ -161,7 +112,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/8801690284329.png",
 "nat": "إسبانيا",
-"age": "22",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1298907/Cristhian-Mosquera"
 },
@@ -172,7 +122,6 @@
 "pos": "الظهير الأيمن",
 "img": "https://imgs.ysscores.com/player/48/1601724686355.png",
 "nat": "إنجلترا",
-"age": "29",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/776151/Ben-White"
 },
@@ -183,7 +132,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/6651697048423.png",
 "nat": "الاكوادور",
-"age": "24",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1137667/Piero-Hincapié"
 },
@@ -194,7 +142,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/17685985914249.png",
 "nat": "البرازيل",
-"age": "29",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/795179/Gabriel"
 },
@@ -205,7 +152,6 @@
 "pos": "الظهير الأيمن",
 "img": "https://imgs.ysscores.com/player/48/2651724686312.png",
 "nat": "هولندا",
-"age": "25",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/942381/Jurriën-Timber"
 },
@@ -216,7 +162,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/17947766259595.png",
 "nat": "إنجلترا",
-"age": "29",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/710159/Ezri-Konsa"
 },
@@ -227,7 +172,6 @@
 "pos": "الظهير الأيسر",
 "img": "https://imgs.ysscores.com/player/48/8991722270574.png",
 "nat": "إيطاليا",
-"age": "24",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1105912/Riccardo-Calafiori"
 },
@@ -238,7 +182,6 @@
 "pos": "خط وسط مهاجم",
 "img": "https://imgs.ysscores.com/player/48/17836959427303.png",
 "nat": "النرويج",
-"age": "28",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/534670/Martin-Ødegaard"
 },
@@ -249,7 +192,6 @@
 "pos": "خط وسط مهاجم",
 "img": "https://imgs.ysscores.com/player/48/17836961982405.png",
 "nat": "إنجلترا",
-"age": "28",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/818975/Eberechi-Eze"
 },
@@ -260,7 +202,6 @@
 "pos": "خط وسط",
 "img": "https://imgs.ysscores.com/player/48/9021709388560.png",
 "nat": "إسبانيا",
-"age": "30",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/574645/Mikel-Merino"
 },
@@ -271,7 +212,6 @@
 "pos": "خط وسط مدافع",
 "img": "https://imgs.ysscores.com/player/48/17684257318733.png",
 "nat": "إسبانيا",
-"age": "27",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/1031325/Martín-Zubimendi"
 },
@@ -282,7 +222,6 @@
 "pos": "خط وسط",
 "img": "https://imgs.ysscores.com/player/48/17961100254585.png",
 "nat": "البرازيل",
-"age": "29",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/850354/Bruno-Guimarães"
 },
@@ -293,7 +232,6 @@
 "pos": "خط وسط",
 "img": "https://imgs.ysscores.com/player/48/17800885898965.png",
 "nat": "إنجلترا",
-"age": "27",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/654096/Declan-Rice"
 },
@@ -304,7 +242,6 @@
 "pos": "خط وسط مدافع",
 "img": "https://imgs.ysscores.com/player/48/4341762686230.png",
 "nat": "إنجلترا",
-"age": "20",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/1406436/Myles-Lewis-Skelly"
 },
@@ -315,7 +252,6 @@
 "pos": "الجناح الأيمن",
 "img": "https://imgs.ysscores.com/player/48/17898270026676.png",
 "nat": "إنجلترا",
-"age": "25",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/961995/Bukayo-Saka"
 },
@@ -326,7 +262,6 @@
 "pos": "قلب الهجوم",
 "img": "https://imgs.ysscores.com/player/48/17819362673530.png",
 "nat": "السويد",
-"age": "28",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/664500/Viktor-Gyökeres"
 },
@@ -337,7 +272,6 @@
 "pos": "الجناح الأيسر",
 "img": "https://imgs.ysscores.com/player/48/17882009733373.png",
 "nat": "اليونان",
-"age": "24",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1157237/Christos-Tzolis"
 },
@@ -348,7 +282,6 @@
 "pos": "الجناح الأيمن",
 "img": "https://imgs.ysscores.com/player/48/3461724596140.png",
 "nat": "إنجلترا",
-"age": "24",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1084981/Noni-Madueke"
 },
@@ -359,7 +292,6 @@
 "pos": "قلب الهجوم",
 "img": "https://imgs.ysscores.com/player/48/4251721340604.png",
 "nat": "ألمانيا",
-"age": "27",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/749736/Kai-Havertz"
 },
@@ -370,20 +302,20 @@
 "pos": "الجناح الأيمن",
 "img": "https://imgs.ysscores.com/player/48/17983957233091.png",
 "nat": "إنجلترا",
-"age": "17",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1635773/Max-Dowman"
 }
 ],
 "country": "",
 "stats": {
-"p": 0,
-"w": 0,
-"d": 0,
-"l": 0,
-"gf": 0,
-"ga": 0,
-"pts": 0
+"p": "6",
+"w": "3",
+"d": "2",
+"l": "1",
+"gf": "",
+"ga": "",
+"gd": "3",
+"pts": "11"
 },
 "table": null,
 "news": [
@@ -424,5 +356,6 @@
 "name": "ميكل أرتيتا",
 "img": "https://imgs.ysscores.com/coach/48/17793912026985.png",
 "link": "https://www.ysscores.com/ar/coach/24011/Mikel-Arteta"
-}
+},
+"tableRank": "9"
 }

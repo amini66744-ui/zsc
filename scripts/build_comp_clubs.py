@@ -34,6 +34,9 @@ COMPS = {
     'laliga': {'cid': '1933', 'country': 'إسبانيا'},
     'seriea': {'cid': '3734', 'country': 'إيطاليا'},
     'epl': {'cid': '6811', 'country': 'إنجلترا'},
+    # a European competition has no single country: each club keeps the country its own page
+    # already carries from its league, and a club with no page yet simply has no country line
+    'cl': {'cid': '12048', 'country': ''},
 }
 SPECIAL = {('saudi', 'الاتحاد'): 'اتحاد جدة', ('saudi', 'النصر'): 'النصر السعودي'}
 
@@ -142,7 +145,7 @@ def build(key):
         clash = [r for r in pages.get(nm, []) if r[2] != str(tid) and r[1] != ck(crest)]
         elsewhere = {c for c in other.get(nm, set()) if c and c != ck(crest)}
         shared = bool(elsewhere) or bool(clash)
-        display = SPECIAL.get((key, nm)) or ((nm + ' ' + cfg['country']) if shared else nm)
+        display = SPECIAL.get((key, nm)) or ((nm + ' ' + cfg['country']).strip() if (shared and cfg.get('country')) else nm)
         keys = {nm, display}
         up = [m for m in (comp.get('upcoming') or []) if keys & {m.get('home'), m.get('away')}]
         fin = [m for m in (comp.get('finished') or []) if keys & {m.get('home'), m.get('away')}]
@@ -170,7 +173,8 @@ def build(key):
                                int(r['num']) if r['num'].isdigit() else 99, r['name']))
         old = load(os.path.join(TEAMS, page[1]), {}) if page else {}
         t = dict(old)
-        t.update({'name': display, 'srcId': str(tid), 'crest': crest, 'country': cfg['country'],
+        t.update({'name': display, 'srcId': str(tid), 'crest': crest,
+                  'country': cfg.get('country') or old.get('country') or '',
                   'upcoming': up, 'finished': fin, 'squad': sq,
                   'stats': {'p': row.get('p', ''), 'w': row.get('w', ''), 'd': row.get('d', ''),
                             'l': row.get('l', ''), 'gf': '', 'ga': '', 'gd': row.get('gd', ''),

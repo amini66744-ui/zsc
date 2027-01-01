@@ -1,8 +1,69 @@
 {
 "name": "فنربخشة",
 "crest": "https://imgs.ysscores.com/teams/64/681690127723.png",
-"upcoming": [],
-"finished": [],
+"upcoming": [
+{
+"id": "6106332",
+"home": "فنربخشة",
+"away": "فياريال",
+"hi": "https://imgs.ysscores.com/teams/64/681690127723.png",
+"ai": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"date": "2027-01-20",
+"round": "الجولة 7",
+"comp": "cl",
+"time": "19:45",
+"ts": "2027-01-20T19:45:00+02:00",
+"venue": "مجمع شكري سراج أوغلو الرياضي"
+},
+{
+"id": "6106268",
+"home": "أتلتيكو مدريد",
+"away": "فنربخشة",
+"hi": "https://imgs.ysscores.com/teams/64/1431719588699.png",
+"ai": "https://imgs.ysscores.com/teams/64/681690127723.png",
+"date": "2027-01-27",
+"round": "الجولة 8",
+"comp": "cl",
+"time": "22:00",
+"ts": "2027-01-27T22:00:00+02:00",
+"venue": "طيران الرياض ميتروبوليتانو"
+}
+],
+"finished": [
+{
+"id": "6106407",
+"home": "لاسك",
+"away": "فنربخشة",
+"hi": "https://imgs.ysscores.com/teams/64/5301690370548.png",
+"ai": "https://imgs.ysscores.com/teams/64/681690127723.png",
+"date": "2026-12-09",
+"round": "الجولة 6",
+"comp": "cl",
+"score": "2 - 2"
+},
+{
+"id": "6106336",
+"home": "شاختار دونيتسك",
+"away": "فنربخشة",
+"hi": "https://imgs.ysscores.com/teams/64/6191751838320.png",
+"ai": "https://imgs.ysscores.com/teams/64/681690127723.png",
+"date": "2026-11-25",
+"round": "الجولة 5",
+"comp": "cl",
+"score": "0 - 1"
+},
+{
+"id": "6106330",
+"home": "فنربخشة",
+"away": "ليفربول",
+"hi": "https://imgs.ysscores.com/teams/64/681690127723.png",
+"ai": "https://imgs.ysscores.com/teams/64/4081724601375.png",
+"date": "2026-11-04",
+"round": "الجولة 4",
+"comp": "cl",
+"score": "3 - 2"
+}
+],
 "squad": [
 {
 "id": "903995",
@@ -11,8 +72,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/681690927724.png",
 "nat": "تركيا",
-"age": "29",
-"inj": "",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/903995/Tarık-Çetin"
 },
@@ -23,8 +82,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/1351690117354.png",
 "nat": "البرازيل",
-"age": "33",
-"inj": "",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/363364/Ederson"
 },
@@ -35,8 +92,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/3991690927860.png",
 "nat": "تركيا",
-"age": "37",
-"inj": "",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/150372/Mert-Günok"
 },
@@ -47,8 +102,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/17864697082654.png",
 "nat": "تركيا",
-"age": "18",
-"inj": "",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/2133064/Kuzey-Sapaz"
 },
@@ -59,8 +112,6 @@
 "pos": "الظهير الأيسر",
 "img": "https://imgs.ysscores.com/player/48/2571696125008.png",
 "nat": "إنجلترا",
-"age": "24",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1113704/Archie-Brown"
 },
@@ -71,8 +122,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/2541690927804.png",
 "nat": "تركيا",
-"age": "22",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1414040/Yiğit-Efe-Demir"
 },
@@ -83,8 +132,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/17818733521373.png",
 "nat": "هولندا",
-"age": "31",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/417068/Nathan-Aké"
 },
@@ -95,8 +142,6 @@
 "pos": "الظهير الأيمن",
 "img": "https://imgs.ysscores.com/player/48/9721690283046.png",
 "nat": "تركيا",
-"age": "27",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/904098/Mert-Müldür"
 },
@@ -107,8 +152,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/17810478897888.png",
 "nat": "غانا",
-"age": "22",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1429607/Kojo-Oppong"
 },
@@ -119,8 +162,6 @@
 "pos": "الظهير الأيسر",
 "img": "https://imgs.ysscores.com/player/48/6201690927713.png",
 "nat": "تركيا",
-"age": "26",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1080172/Levent-Mercan"
 },
@@ -131,8 +172,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/17869369548995.png",
 "nat": "هولندا",
-"age": "25",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1174351/Jayden-Oosterwolde"
 },
@@ -143,8 +182,6 @@
 "pos": "الظهير الأيمن",
 "img": "https://imgs.ysscores.com/player/48/17810425738593.png",
 "nat": "البرتغال",
-"age": "33",
-"inj": "مرض",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/470834/Nélson-Semedo"
 },
@@ -155,8 +192,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/2051696991376.png",
 "nat": "سلوفاكيا",
-"age": "31",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/309328/Milan-Škriniar"
 },
@@ -167,8 +202,6 @@
 "pos": "الظهير الأيمن",
 "img": "https://imgs.ysscores.com/player/48/17869370175234.png",
 "nat": "صربيا",
-"age": "22",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1666975/Ognjen-Mimović"
 },
@@ -179,8 +212,6 @@
 "pos": "خط وسط مدافع",
 "img": "https://imgs.ysscores.com/player/48/301691244392.png",
 "nat": "تركيا",
-"age": "27",
-"inj": "",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/1183589/İsmail-Yüksek"
 },
@@ -191,8 +222,6 @@
 "pos": "خط وسط",
 "img": "https://imgs.ysscores.com/player/48/8021690285531.png",
 "nat": "فرنسا",
-"age": "27",
-"inj": "",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/800609/Mattéo-Guendouzi"
 },
@@ -203,8 +232,6 @@
 "pos": "خط وسط مهاجم",
 "img": "https://imgs.ysscores.com/player/48/5791690927801.png",
 "nat": "تركيا",
-"age": "32",
-"inj": "إصابة في الفخذ",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/796006/Mert-Hakan-Yandaş"
 },
@@ -215,8 +242,6 @@
 "pos": "خط وسط مهاجم",
 "img": "https://imgs.ysscores.com/player/48/6041690605415.png",
 "nat": "إسبانيا",
-"age": "30",
-"inj": "إصابة الركبة",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/498033/Marco-Asensio"
 },
@@ -227,8 +252,6 @@
 "pos": "خط وسط مدافع",
 "img": "https://imgs.ysscores.com/player/48/17869369643866.png",
 "nat": "تركيا",
-"age": "23",
-"inj": "",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/1216728/Bartuğ-Elmaz"
 },
@@ -239,8 +262,6 @@
 "pos": "خط وسط مدافع",
 "img": "https://imgs.ysscores.com/player/48/17806401732378.png",
 "nat": "فرنسا",
-"age": "35",
-"inj": "",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/319300/NGolo-Kanté"
 },
@@ -251,8 +272,6 @@
 "pos": "الجناح الأيسر",
 "img": "https://imgs.ysscores.com/player/48/1281691232467.png",
 "nat": "تركيا",
-"age": "28",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1117570/Kerem-Aktürkoğlu"
 },
@@ -263,8 +282,6 @@
 "pos": "قلب الهجوم",
 "img": "https://imgs.ysscores.com/player/48/9411690117339.png",
 "nat": "بلجيكا",
-"age": "33",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/181276/Romelu-Lukaku"
 },
@@ -275,8 +292,6 @@
 "pos": "الجناح الأيمن",
 "img": "https://imgs.ysscores.com/player/48/17869368199785.png",
 "nat": "إنجلترا",
-"age": "25",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/950473/Mason-Greenwood"
 },
@@ -287,8 +302,6 @@
 "pos": "الجناح الأيمن",
 "img": "https://imgs.ysscores.com/player/48/2711691234550.png",
 "nat": "تركيا",
-"age": "31",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/316544/İrfan-Can-Kahveci"
 },
@@ -299,8 +312,6 @@
 "pos": "قلب الهجوم",
 "img": "https://imgs.ysscores.com/player/48/8141690196908.png",
 "nat": "كوسوفو",
-"age": "32",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/517052/Vedat-Muriqi"
 },
@@ -311,8 +322,6 @@
 "pos": "الجناح الأيمن",
 "img": "https://imgs.ysscores.com/player/48/3351695095839.png",
 "nat": "مالي",
-"age": "24",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1230287/Dorgeles-Nene"
 },
@@ -323,8 +332,6 @@
 "pos": "الجناح الأيسر",
 "img": "https://imgs.ysscores.com/player/48/17693576291375.png",
 "nat": "تركيا",
-"age": "18",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1897567/Alaettin-Ekici"
 },
@@ -335,8 +342,6 @@
 "pos": "الجناح الأيسر",
 "img": "https://imgs.ysscores.com/player/48/221690927752.png",
 "nat": "تركيا",
-"age": "26",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1092015/Oğuz-Aydın"
 },
@@ -347,8 +352,6 @@
 "pos": "الجناح الأيسر",
 "img": "https://imgs.ysscores.com/player/48/17869369809542.png",
 "nat": "السنغال",
-"age": "18",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1537000/Amara-Diouf"
 },
@@ -359,21 +362,20 @@
 "pos": "قلب الهجوم",
 "img": "https://imgs.ysscores.com/player/48/4241739473488.png",
 "nat": "تركيا",
-"age": "18",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1716433/Çağrı-Balta"
 }
 ],
 "country": "",
 "stats": {
-"p": 0,
-"w": 0,
-"d": 0,
-"l": 0,
-"gf": 0,
-"ga": 0,
-"pts": 0
+"p": "6",
+"w": "2",
+"d": "3",
+"l": "1",
+"gf": "",
+"ga": "",
+"gd": "-4",
+"pts": "9"
 },
 "table": null,
 "news": [],
@@ -383,5 +385,6 @@
 "name": "ايمري بيلوزوغلو",
 "img": "https://imgs.ysscores.com/coach/48/17793928676709.png",
 "link": "https://www.ysscores.com/ar/coach/24217/Emre-Belözoğlu"
-}
+},
+"tableRank": "17"
 }
