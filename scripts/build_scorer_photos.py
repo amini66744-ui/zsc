@@ -17,7 +17,7 @@ import re
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, 'data')
-COMPS = ('laliga', 'seriea', 'cl')
+COMPS = ('laliga', 'seriea', 'cl', 'epl')
 
 
 def nrm(s):

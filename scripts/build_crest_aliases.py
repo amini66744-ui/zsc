@@ -139,6 +139,28 @@ def main():
             else:
                 ambiguous += 1
     # the aliases read off a shared match stay: they are evidence of the same kind
+    # the badge's own file name is the club's source id on our side too, so when the feed's
+    # badge id equals exactly one of our pages' source ids, the two fields agree and the label
+    # is linked. Exactly one: a shared id links nothing.
+    srcids = {}
+    for f in sorted(os.listdir(TEAMS)):
+        if not f.endswith('.json'):
+            continue
+        t = load(os.path.join(TEAMS, f))
+        sid = str(t.get('srcId') or '')
+        nm = t.get('name') or ''
+        if sid and nm:
+            srcids.setdefault(sid, []).append(nm)
+    for key, comp in tables.items():
+        for r in (comp.get('table') or []):
+            nm = (r.get('name') or '').strip()
+            m = re.search(r'/(\d+)\.png', r.get('img') or '')
+            if not nm or not m or nm in out:
+                continue
+            ours = srcids.get(m.group(1)) or []
+            if len(ours) == 1 and ours[0] != nm:
+                out[nm] = ours[0]
+
     # the scorer row itself is evidence: a man's name is unique enough that when exactly one of
     # our players carries it, his club is the club that row means, whatever each feed calls it
     def words(v):
