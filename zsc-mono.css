@@ -59,3 +59,6 @@ html.theme-dark .mc .cc .cdot.run{background:#ffffff!important;color:#0f0f10!imp
 /* the live row's own labels: the score line is white in dark, ink in light */
 html.theme-dark .m.lv .cnm{color:#f2f2f3!important}
 html:not(.theme-dark) .m.lv .cnm{color:#111111!important}
+
+/* the score pill in dark: white background with the white ink made the digits invisible */
+html.theme-dark .mid .tm.sc{background:#232326!important;color:#ffffff!important}
