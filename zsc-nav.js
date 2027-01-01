@@ -49,6 +49,7 @@
   }
   /* the header's search button: last child in a right-to-left flex row, so it lands on the left */
   function searchBtn(){
+    if(window.ZSC_NO_SEARCH)return;   /* a page that asks for no magnifier gets none */
     var hosts=['.top','.thero .bar','.chero .bar','.bar'],top=null;
     for(var i=0;i<hosts.length;i++){var el=document.querySelector(hosts[i]);if(el){top=el;break}}
     if(!top){

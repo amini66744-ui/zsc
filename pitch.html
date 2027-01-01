@@ -21,7 +21,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'ZSC',system-ui,
 .top h1{font-size:15px;margin:0;font-weight:700;flex:1;text-align:center}
 /* the bell says, at a glance, whether this match will notify him: a plain white outline when it
    is off with a stroke through it, a solid gold bell when it is on */
-.bell{width:36px;height:36px;border-radius:50%;border:1px solid var(--stroke);background:transparent;color:var(--muted);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;flex:0 0 auto}
+.bell{width:36px;height:36px;border-radius:50%;border:1px solid var(--stroke);background:transparent;color:var(--muted);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;flex:0 0 auto;margin-inline-start:auto}
 .bell svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .bell .bx{opacity:1}
 .bell.on{background:rgba(217,154,0,.14);border-color:#e0a419;color:#d99a00}
@@ -220,7 +220,7 @@ html.theme-dark thead th{background:#b8122f}
 <div class="wrap" id="out"><div class="loading">بجيب بيانات الماتش…</div></div>
 <script>document.write('<scr'+'ipt src="standings_data.js?t='+Math.floor(Date.now()/3600000)+'"><\/scr'+'ipt>')</script>
 <script>document.write('<scr'+'ipt src="standings-live.js?t='+Math.floor(Date.now()/86400000)+'"><\/scr'+'ipt>')</script>
-<script>window.ZSC_NO_SOUND_BTN=1;</script>
+<script>window.ZSC_NO_SOUND_BTN=1;window.ZSC_NO_SEARCH=1;</script>
 <script>document.write('<scr'+'ipt src="eventfeed.js?v=20270101132000"><\/scr'+'ipt>')</script>
 <script>
 try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/pitch.html"+location.search);}}catch(e){}
@@ -1984,7 +1984,7 @@ boot();
 })();
 </script>
 <script src="ver.js?v=20261231131600"></script>
-<script src="zsc-nav.js?v=12"></script>
+<script src="zsc-nav.js?v=13"></script>
 <script src="zsc-fav.js?v=4"></script>
 </body>
 </html>
