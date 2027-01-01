@@ -135,7 +135,8 @@ function tableHTML(rows,note){
     var nm=tr(r.team);
     var isZ=/زمالك/.test(nm);
     var cls='rank'+(r.rank===1?' r1':r.rank===2?' r2':r.rank===3?' r3':'');
-    h+='<tr class="'+(isZ?'zsc':'')+'"><td><span class="'+cls+'">'+r.rank+'</span></td><td class="team">'+crestHTML(nm,r.img)+nm+'</td><td>'+r.p+'</td><td>'+r.w+'</td><td>'+r.d+'</td><td>'+r.l+'</td><td dir="ltr" style="unicode-bidi:isolate">'+r.gd+'</td><td><b>'+r.pts+'</b></td></tr>';
+    var tlink='team.html?t='+encodeURIComponent(nm)+(r.img?('&cr='+encodeURIComponent(r.img)):'');
+    h+='<tr class="'+(isZ?'zsc':'')+'" onclick="location.href=\''+tlink+'\'" style="cursor:pointer"><td><span class="'+cls+'">'+r.rank+'</span></td><td class="team">'+crestHTML(nm,r.img)+nm+'</td><td>'+r.p+'</td><td>'+r.w+'</td><td>'+r.d+'</td><td>'+r.l+'</td><td dir="ltr" style="unicode-bidi:isolate">'+r.gd+'</td><td><b>'+r.pts+'</b></td></tr>';
   });
   return h+'</tbody></table></div>';
 }
@@ -151,7 +152,8 @@ function scHTML(list){
     var cru=(s&&s.crest)||look(CI,club);
     var plink='player.html?'+(pid?('id='+encodeURIComponent(pid)+'&'):'')+'n='+encodeURIComponent(pn)
       +'&t='+encodeURIComponent(club)+(cru?('&cr='+encodeURIComponent(cru)):'');
-    h+='<div class="item'+(isZ?' zsc':'')+'" onclick="location.href=\''+plink+'\'"><div class="pos">'+(i+1)+'</div>'+avHTML(pn,s.img,1)+'<div class="nm">'+pn+'<small>'+(cru?'<img class="scl" src="'+cru+'" alt="" loading="lazy">':'')+club+'</small></div><div class="g">'+s.goals+'</div></div>';
+    var clink=club?('team.html?t='+encodeURIComponent(club)+(cru?('&cr='+encodeURIComponent(cru)):'')):'';
+    h+='<div class="item'+(isZ?' zsc':'')+'" onclick="location.href=\''+plink+'\'"><div class="pos">'+(i+1)+'</div>'+avHTML(pn,s.img,1)+'<div class="nm">'+pn+'<small'+(clink?(' onclick="event.stopPropagation();location.href=\''+clink+'\'" style="cursor:pointer"'):'')+'>'+(cru?'<img class="scl" src="'+cru+'" alt="" loading="lazy">':'')+club+'</small></div><div class="g">'+s.goals+'</div></div>';
   });
   return h+'</div>';
 }

@@ -304,6 +304,12 @@ function head(){
   document.getElementById('tabs').innerHTML=h;
 }
 function pick(k){CUR=k;head();render()}
+/* the club a scorer plays for opens its own page, with the crest in the link so the club page
+   resolves the badge it belongs to rather than a name two clubs may share */
+function clubGo(ev,nm,cr){
+  if(ev){ev.preventDefault();ev.stopPropagation()}
+  location.href='team.html?t='+encodeURIComponent(nm||'')+(cr?('&cr='+encodeURIComponent(cr)):'');
+}
 function empty(m){return '<div class="card"><div class="note">'+m+'</div></div>'}
 function matchRow(m,finished){
   var mid;
@@ -336,7 +342,7 @@ function tableHTML(t){
     var h='<table class="tb2">'+head+'<tbody>';
     (rows||[]).forEach(function(r){
       var _t=(r.link!==undefined?r.link:(r.team||''));
-      var _u=_t?('team.html?t='+encodeURIComponent(_t)):'';
+      var _u=_t?('team.html?t='+encodeURIComponent(_t)+(r.img?('&cr='+encodeURIComponent(r.img)):'')):'';
       h+='<tr'+(_u?' onclick="location.href=\''+_u+'\'" style="cursor:pointer"':'')+'><td>'+esc(r.rank||'')+'</td><td class="tm"><span>'+crestImg(r.img,r.team)+esc(r.team||'')+'</span></td>'
         +'<td>'+esc(r.p||'')+'</td><td>'+esc(r.w||'')+'</td><td>'+esc(r.d||'')+'</td><td>'+esc(r.l||'')+'</td>'
         +'<td dir="ltr">'+esc(r.gd||'')+'</td><td><b>'+esc(r.pts||'')+'</b></td></tr>';
@@ -390,7 +396,7 @@ function render(){
       var pu=s.img||photoOf(s.player)||'';
       h+='<a class="srow" href="player.html?'+(s.id?('id='+encodeURIComponent(s.id)+'&'):'')+'n='+encodeURIComponent(s.player||'')+'&t='+encodeURIComponent(s.club||'')+'">'
         +(pu?'<img src="'+esc(pu)+'" alt="" loading="lazy" onerror="this.onerror=null;this.replaceWith(Object.assign(document.createElement(\'span\'),{className:\'noimg\',textContent:\''+esc((s.player||'').slice(0,2))+'\'}))">':'<span class="noimg">'+esc((s.player||'').slice(0,2))+'</span>')
-        +'<span class="nm"><b>'+esc(s.player||'')+'</b><span>'+(crestOf[s.club]?'<img class="scl" src="'+esc(crestOf[s.club])+'" alt="" loading="lazy">':'')+esc(s.club||'')+'</span></span><span class="g">'+esc(s.goals||'')+'</span></a>';
+        +'<span class="nm"><b>'+esc(s.player||'')+'</b><span'+(s.club?(' class="clk" onclick="clubGo(event,\''+esc(s.club).replace(/'/g,'')+'\',\''+esc(s.crest||crestOf[s.club]||'').replace(/'/g,'')+'\')"'):'')+'>'+(crestOf[s.club]?'<img class="scl" src="'+esc(crestOf[s.club])+'" alt="" loading="lazy">':'')+esc(s.club||'')+'</span></span><span class="g">'+esc(s.goals||'')+'</span></a>';
     });
     b.innerHTML=h+'</div>';return;
   }
