@@ -215,8 +215,12 @@
     btn.type = 'button'; btn.className = 'zsc-snd';
     btn.onclick = function(e){ e.stopPropagation(); toggle(); };
     st.btn = btn;
-    if (top) top.appendChild(btn); else { btn.style.position='fixed'; btn.style.top='10px'; btn.style.left='10px'; btn.style.zIndex='98'; document.body.appendChild(btn); }
-    paintBtn();
+    /* the match page replaced this control with its own per-match bell, so it draws no button
+       of its own there; the sound itself keeps working as it always has */
+    if (!g.ZSC_NO_SOUND_BTN) {
+      if (top) top.appendChild(btn); else { btn.style.position='fixed'; btn.style.top='10px'; btn.style.left='10px'; btn.style.zIndex='98'; document.body.appendChild(btn); }
+      paintBtn();
+    }
     var once = function(){ unlock(); document.removeEventListener('pointerdown', once, true); document.removeEventListener('touchstart', once, true); };
     document.addEventListener('pointerdown', once, true);
     document.addEventListener('touchstart', once, true);
@@ -256,7 +260,18 @@
     /* a match he favorites reports to the phone itself, whether or not the in-page sound is on:
        the favorites screen is the only place this is set up, so nothing else has to be asked */
     try {
-      if (g.ZSCFAV) { var _t = bannerText(it, ctx); g.ZSCFAV.eventNotify(ctx, _t.head, _t.who, _t.score); }
+      if (g.ZSCFAV) {
+        var _t = bannerText(it, ctx);
+        if (g.ZSCFAV.bellOn && g.ZSCFAV.bellOn(ctx && ctx.id)) {
+          var _h = (ctx && (ctx.home || '')) + ' × ' + (ctx && (ctx.away || ''));
+          var _b = [];
+          if (_t.head) _b.push(_t.who ? (_t.head + ' · ' + _t.who) : _t.head);
+          if (_t.score) _b.push('النتيجة ' + _t.score);
+          g.ZSCFAV.notify(_h, _b.join(' · '), 'bell' + (ctx && ctx.id));
+        } else {
+          g.ZSCFAV.eventNotify(ctx, _t.head, _t.who, _t.score);
+        }
+      }
     } catch (e) {}
     if (st.muted) return;
     st.q.push({it:it, ctx:ctx});

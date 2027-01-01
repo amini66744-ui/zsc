@@ -38,6 +38,26 @@
     return { c: c, t: t };
   }
 
+  /* ---------- the per-match bell ----------
+     One key, one shape: {"<match id>": 1}. It is separate from favorites on purpose: a favorite
+     is a standing subscription, the bell is about the match in front of him right now. */
+  var BKEY = 'zsc-bell';
+  function bells() {
+    try { return JSON.parse(localStorage.getItem(BKEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+  function bellOn(id) { return !!(id && bells()[String(id)]); }
+  function toggleBell(id) {
+    id = String(id || '');
+    if (!id) return false;
+    var b = bells();
+    if (b[id]) delete b[id]; else { b[id] = 1; ask(); }
+    /* keep it small: only the matches he has touched lately */
+    var ks = Object.keys(b);
+    if (ks.length > 60) for (var i = 0; i < ks.length - 60; i++) delete b[ks[i]];
+    try { localStorage.setItem(BKEY, JSON.stringify(b)); } catch (e) {}
+    return !!b[id];
+  }
+
   function read() {
     if (st.d) return st.d;
     var o = null;
@@ -255,6 +275,7 @@
       return function () { var i = st.subs.indexOf(cb); if (i >= 0) st.subs.splice(i, 1); };
     },
     ask: ask, notify: notify, scan: scan, eventNotify: eventNotify,
+    bellOn: bellOn, toggleBell: toggleBell, bells: bells,
     count: function () { var d = read(); return d.t.length + d.c.length; }
   };
 
