@@ -140,6 +140,27 @@ function tableHTML(rows,note){
   });
   return h+'</tbody></table></div>';
 }
+/* The face on a scorer row. The other feed sends no picture with its scorer list, so the row
+   looks itself up in data/scorer_photos.json, where a face is filed under the player's club AND
+   his name. A row that finds no exact pair keeps the neutral mark: a face borrowed from another
+   player with the same name is worse than no face at all. */
+var SP={};
+function faceFor(club,name,src){
+  var u=src||'';
+  if(!u){
+    var k=nrm(club)+'|'+nrm(name);
+    u=SP[k]||'';
+  }
+  if(u&&(/\/teams\//.test(u)||/\/crest/.test(u)))u='';
+  if(!u)return '<span class="av"><img src="'+NEUTRAL+'" alt=""></span>';
+  return '<span class="av"><img src="'+u+'" alt="" loading="lazy" onerror="this.onerror=null;this.src=NEUTRAL"></span>';
+}
+function loadScorerPhotos(){
+  return fetch('data/scorer_photos.json?t='+Math.floor(Date.now()/3600000),{cache:'no-store'})
+    .then(function(r){return r.json()})
+    .then(function(d){SP=d||{};return SP})
+    .catch(function(){return SP});
+}
 function scHTML(list){
   if(!list.length) return '<div class="load">مفيش بيانات دلوقتي.</div>';
   var h='<div class="wrap sc">';
@@ -153,7 +174,7 @@ function scHTML(list){
     var plink='player.html?'+(pid?('id='+encodeURIComponent(pid)+'&'):'')+'n='+encodeURIComponent(pn)
       +'&t='+encodeURIComponent(club)+(cru?('&cr='+encodeURIComponent(cru)):'');
     var clink=club?('team.html?t='+encodeURIComponent(club)+(cru?('&cr='+encodeURIComponent(cru)):'')):'';
-    h+='<div class="item'+(isZ?' zsc':'')+'" onclick="location.href=\''+plink+'\'"><div class="pos">'+(i+1)+'</div>'+avHTML(pn,s.img,1)+'<div class="nm">'+pn+'<small'+(clink?(' onclick="event.stopPropagation();location.href=\''+clink+'\'" style="cursor:pointer"'):'')+'>'+(cru?'<img class="scl" src="'+cru+'" alt="" loading="lazy">':'')+club+'</small></div><div class="g">'+s.goals+'</div></div>';
+    h+='<div class="item'+(isZ?' zsc':'')+'" onclick="location.href=\''+plink+'\'"><div class="pos">'+(i+1)+'</div>'+faceFor(club,pn,s.img)+'<div class="nm">'+pn+'<small'+(clink?(' onclick="event.stopPropagation();location.href=\''+clink+'\'" style="cursor:pointer"'):'')+'>'+(cru?'<img class="scl" src="'+cru+'" alt="" loading="lazy">':'')+club+'</small></div><div class="g">'+s.goals+'</div></div>';
   });
   return h+'</div>';
 }
@@ -386,6 +407,7 @@ function loadStatic(){
   }).catch(function(){return false});
 }
 buildIdx();
+loadScorerPhotos().then(function(){render()});
 loadStatic().then(function(ok){ if(!ok)boot();
   var m=/[?&]tab=([a-z])/.exec(location.search);
   if(m&&'sgakel'.indexOf(m[1])>=0)show(m[1]);
