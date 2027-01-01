@@ -188,6 +188,23 @@ function loadClubAliases(){
     .then(function(d){CA=d||{};return CA})
     .catch(function(){return CA});
 }
+/* one letter apart, and only that: the two feeds spell some names with a single different
+   letter (دونييل against دونيايل). Two letters apart is a different name and stays neutral. */
+function near(a,b){
+  if(!a||!b)return false;
+  if(a===b)return true;
+  if(Math.abs(a.length-b.length)>1)return false;
+  var i=0,j=0,diff=0;
+  while(i<a.length&&j<b.length){
+    if(a[i]===b[j]){i++;j++;continue}
+    if(++diff>1)return false;
+    if(a.length>b.length){i++}
+    else if(a.length<b.length){j++}
+    else{i++;j++}
+  }
+  if(i<a.length||j<b.length)diff++;
+  return diff<=1;
+}
 function faceFor(club,name,src){
   /* the other feed names a club its own way (مانشستر سيتي, كومو 1907). The alias is read off a
      match both feeds agree on, never guessed from the letters, and it is applied before the
@@ -201,6 +218,7 @@ function faceFor(club,name,src){
       u=pick(list,function(x){return x.nc===nc});
       if(!u&&nc)u=pick(list,function(x){return x.nc.indexOf(nc)===0||nc.indexOf(x.nc)===0});
       if(!u&&wc)u=pick(list,function(x){return x.w===wc});
+      if(!u&&nc)u=pick(list,function(x){return near(x.nc,nc)});
     }
   }
   if(u&&(/\/teams?\//.test(u)||/\/crest/.test(u)||/images\/team\//.test(u)))u='';
