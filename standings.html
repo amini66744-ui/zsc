@@ -94,6 +94,11 @@ html.theme-dark thead th{background:#b8122f}
   <div class="tab" id="tabI" onclick="show('i')">الإيطالي</div>
   <div class="tab" id="tabV" onclick="show('v')">الإسباني</div>
   <div class="tab" id="tabSA" onclick="show('sa')">السعودي</div>
+  <div class="tab" id="tabBL" onclick="show('bl')">الألماني</div>
+  <div class="tab" id="tabF1" onclick="show('f1')">الفرنسي</div>
+  <div class="tab" id="tabP1" onclick="show('p1')">البرتغالي</div>
+  <div class="tab" id="tabEU" onclick="show('eu')">الأوروبي</div>
+  <div class="tab" id="tabAS" onclick="show('as')">أبطال آسيا</div>
 </div>
 <div id="out"><div class="load">جاري التحميل…</div></div>
 <script src="zsc-net.js?v=1"></script>
@@ -114,7 +119,7 @@ var PL={'Mahmoud Mamdouh':'محمود ممدوح','Salah Mohsen':'صلاح مح�
 var D={standings:[],scorers:[],africa:null,cafscorers:[],updated:''},cur='s',LST=null;
 var C={},LOADING={};
 function tr(t){return CLUB[t]||t}
-function show(w){if(w==='g')w='s';/* the scorers live under the table now, so an old link lands there */cur=w;['s','g','a','k','e','l','i','v','sa'].forEach(function(k){var e=document.getElementById('tab'+k.toUpperCase());if(e)e.className='tab'+(k===w?' on':'');});if(w==='a')loadComp('acl');if(w==='k')loadComp('conf');if(w==='e'||w==='l'||w==='i'||w==='v'||w==='s')loadLs();if(w==='sa')loadSaudi();render();}
+function show(w){if(w==='g')w='s';/* the scorers live under the table now, so an old link lands there */cur=w;['s','g','a','k','e','l','i','v','sa','bl','f1','p1','eu','as'].forEach(function(k){var e=document.getElementById('tab'+k.toUpperCase());if(e)e.className='tab'+(k===w?' on':'');});if(w==='a')loadComp('acl');if(w==='k')loadComp('conf');if(w==='e'||w==='l'||w==='i'||w==='v'||w==='s')loadLs();if(w==='sa')loadSaudi();if(CFKEY[w])loadCompFile(w);render();}
 function nrm(s){return String(s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[\s\-_.·()]/g,'').replace(/^نادي/,'').replace(/^ال/,'')}
 var CI={},PI={};
 function buildIdx(){var k;for(k in (window.ZCREST||{})){CI[nrm(k)]=window.ZCREST[k]}for(k in (window.ZPHOTO||{})){PI[nrm(k)]=window.ZPHOTO[k]}}
@@ -213,14 +218,14 @@ function loadScorerIds(){
     .then(function(d){SPID=d||{};return SPID})
     .catch(function(){return SPID});
 }
-function faceFor(club,name,src,id){
+function faceFor(club,name,src,id,noStore){
   /* the other feed names a club its own way (مانشستر سيتي, كومو 1907). The alias is read off a
      match both feeds agree on, never guessed from the letters, and it is applied before the
      club is compared */
   club=CA[club]||club;
   var u=(id&&SPID[id])||src||'';
   if(/\/teams?\//.test(u)||/\/crest/.test(u)||/images\/team\//.test(u))u='';
-  if(!u){
+  if(!u&&!noStore){
     var c=nrm(club),nc=nrm(name),wc=wkey(name),list=SPC[c]||[];
     if(!list.length){u=''}else{
       u=pick(list,function(x){return x.nc===nc});
@@ -239,7 +244,7 @@ function loadScorerPhotos(){
     .then(function(d){SP=(d&&d.length)?d:[];buildSPC();return SP})
     .catch(function(){return SP});
 }
-function scHTML(list){
+function scHTML(list,noStore){
   if(!list.length) return '<div class="load">مفيش بيانات دلوقتي.</div>';
   var h='<div class="wrap sc">';
   h+='<div class="item hdr"><div class="pos" style="background:transparent;color:#fff;font-size:11px">#</div><div class="nm" style="font-size:11px;color:#fff;font-weight:700">اللاعب</div><div class="g" style="font-size:11px;color:#fff;font-weight:700">الأهداف</div></div>';
@@ -252,7 +257,7 @@ function scHTML(list){
     var plink='player.html?'+(pid?('id='+encodeURIComponent(pid)+'&'):'')+'n='+encodeURIComponent(pn)
       +'&t='+encodeURIComponent(club)+(cru?('&cr='+encodeURIComponent(cru)):'');
     var clink=club?('team.html?t='+encodeURIComponent(club)+(cru?('&cr='+encodeURIComponent(cru)):'')):'';
-    h+='<div class="item'+(isZ?' zsc':'')+'" onclick="location.href=\''+plink+'\'"><div class="pos">'+(i+1)+'</div>'+faceFor(club,pn,s.img,s.id)+'<div class="nm">'+pn+'<small'+(clink?(' onclick="event.stopPropagation();location.href=\''+clink+'\'" style="cursor:pointer"'):'')+'>'+(cru?'<img class="scl" src="'+cru+'" alt="" loading="lazy">':'')+club+'</small></div><div class="g">'+s.goals+'</div></div>';
+    h+='<div class="item'+(isZ?' zsc':'')+'" onclick="location.href=\''+plink+'\'"><div class="pos">'+(i+1)+'</div>'+faceFor(club,pn,s.img,s.id,noStore)+'<div class="nm">'+pn+'<small'+(clink?(' onclick="event.stopPropagation();location.href=\''+clink+'\'" style="cursor:pointer"'):'')+'>'+(cru?'<img class="scl" src="'+cru+'" alt="" loading="lazy">':'')+club+'</small></div><div class="g">'+s.goals+'</div></div>';
   });
   return h+'</div>';
 }
@@ -334,6 +339,41 @@ function lsHTML(key){
   }
   return h;
 }
+/* Five more competitions read their own file, the same way the Saudi tab does: the table and
+   the scorers are the source's own, and a scorer's face is the picture filed on his own row.
+   The name-keyed crop store is not consulted here, so a row the source prints no picture for
+   keeps the neutral mark rather than another man's face. */
+var CFKEY={bl:'bundesliga',f1:'ligue1',p1:'primeira',eu:'uel',as:'acl_asia'};
+var CFD={},CFBUSY={};
+function loadCompFile(k){
+  if(!CFKEY[k]||CFBUSY[k])return;
+  CFBUSY[k]=true;
+  fetch('data/comps/'+CFKEY[k]+'.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
+    .then(function(r){return r.json()})
+    .then(function(d){CFD[k]=d;CFBUSY[k]=false;if(cur===k)render()})
+    .catch(function(){CFBUSY[k]=false;if(cur===k)render()});
+}
+function cfHTML(k){
+  var d=CFD[k];
+  if(!d) return '<div class="load">بجيب بيانات البطولة…</div>';
+  var h='', t=d.table||null;
+  function rowsOf(list){
+    return (list||[]).map(function(r){return {rank:r.rank,team:r.team,img:r.img||'',p:r.p,w:r.w,d:r.d,l:r.l,gf:r.gf,ga:r.ga,gd:r.gd,pts:r.pts}});
+  }
+  if(t&&(t.groups||[]).length){
+    /* a competition the source prints in two sections keeps both, each under its own heading */
+    t.groups.forEach(function(g){
+      h+='<div class="sect"><div class="sh">'+esc(g.group||'')+'</div>'+tableHTML(rowsOf(g.rows),'')+'</div>';
+    });
+  } else if(t&&(t.rows||[]).length){
+    h+=tableHTML(rowsOf(t.rows),'');
+  }
+  var sc=(d.scorers||[]).map(function(s){
+    return {player:s.player,club:s.club,goals:s.goals,id:s.id,img:s.img||''};
+  });
+  if(sc.length) h+='<div class="sect"><div class="sh">هدافي '+esc(d.name||'البطولة')+'</div>'+scHTML(sc,1)+'</div>';
+  return h||'<div class="load">مفيش بيانات للبطولة دي دلوقتي.</div>';
+}
 /* the Saudi league keeps its own competition file, table and scorers included, so this tab
    reads that file rather than the livescore feed the European tabs use */
 var SAD=null,SADBUSY=false;
@@ -372,6 +412,7 @@ function render(){
   }
 
   else if(cur==='sa') o.innerHTML=saudiHTML();
+  else if(CFKEY[cur]) o.innerHTML=cfHTML(cur);
   else if(cur==='a') o.innerHTML=compHTML('acl');
   else o.innerHTML=compHTML('conf');
 }
