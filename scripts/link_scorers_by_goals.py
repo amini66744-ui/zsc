@@ -63,6 +63,10 @@ def main():
         for r in (comp.get('scorers') or []):
             img = r.get('img') or ''
             if img.startswith('data/photos/') and os.path.exists(img):
+                # the row already carries a face filed under its own id: keep that link, so a
+                # live row with the same id finds the same face without any name comparison
+                if r.get('id'):
+                    out[str(r.get('id'))] = img
                 continue
             club = (r.get('team') or '').strip()
             club = aliases.get(club, club)
