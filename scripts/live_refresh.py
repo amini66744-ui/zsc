@@ -13,6 +13,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_data as B
@@ -20,6 +21,7 @@ import build_data as B
 BEFORE = datetime.timedelta(minutes=15)
 AFTER = datetime.timedelta(minutes=210)
 KEEP = datetime.timedelta(hours=30)
+MAIN_EVERY = 30 * 60
 
 
 def stamp():
@@ -222,10 +224,27 @@ def main():
     if out != old:
         json.dump(payload, open(path, 'w'), ensure_ascii=False, indent=0)
         print('wrote', path, 'with', len(out), 'matches')
+    # Every commit to main costs a GitHub Pages build, and Pages stops serving new builds
+    # after about ten an hour - which a match in play would hit in fifty minutes and then the
+    # site would stop updating for everyone. So the live file is only committed to main every
+    # half hour, as the fallback copy; the data branch, which Pages does not build, carries
+    # every refresh and is what the app reads.
+    root = os.path.dirname(B.DATA)
+    since = 0
+    try:
+        lg = subprocess.run(['git', 'log', '-1', '--format=%ct', '--', 'data/live.json'],
+                            cwd=root, capture_output=True, text=True)
+        since = int((lg.stdout or '0').strip() or 0)
+    except Exception:
+        since = 0
+    if since and time.time() - since < MAIN_EVERY:
+        print('main copy %d min old, data branch carries this refresh'
+              % ((time.time() - since) // 60))
+        return 0
     msg = 'data: live state %s' % stamp()
     push = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'push_data.py')
     r = subprocess.run([sys.executable, push, msg, 'data/live.json', 'data/live_today.json'],
-                       cwd=os.path.dirname(B.DATA), capture_output=True, text=True)
+                       cwd=root, capture_output=True, text=True)
     print((r.stdout or '').strip())
     return r.returncode
 
