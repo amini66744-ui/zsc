@@ -49,7 +49,21 @@ def fixtures():
             continue
         for m in (d.get('upcoming') or []):
             if isinstance(m, dict) and m.get('id'):
+                if not m.get('comp') and d.get('key'):
+                    m = dict(m)
+                    m['comp'] = d.get('key')
                 out.append(m)
+    return out
+
+
+def fixture_map():
+    """The same fixtures by match id, so the live record can carry the two clubs' names and
+    crests with it. The live screen then needs nothing but live.json to draw a match."""
+    out = {}
+    for m in fixtures():
+        mid = str(m.get('id') or '')
+        if mid and mid not in out:
+            out[mid] = m
     return out
 
 
@@ -102,6 +116,7 @@ def main():
             out.pop(mid)
 
     ids = live_window(now)
+    fmap = fixture_map()
     if not ids:
         print('no match in its live window')
     kept = 0
@@ -138,6 +153,16 @@ def main():
             'ts': d.get('ts') or (old.get(mid) or {}).get('ts') or '',
             'updated': stamp(),
         }
+        # the fixture's own identity, so a match carried only by its competition file still
+        # has its clubs and crests on the live screen
+        fx = fmap.get(mid) or {}
+        for k_src, k_dst in (('home', 'home'), ('away', 'away'), ('hi', 'hi'), ('ai', 'ai'),
+                             ('comp', 'comp'), ('round', 'round'), ('time', 'time')):
+            v = fx.get(k_src)
+            if v:
+                rec[k_dst] = v
+            elif (old.get(mid) or {}).get(k_dst):
+                rec[k_dst] = old[mid][k_dst]
         if not rec['events'] and (old.get(mid) or {}).get('events'):
             rec['events'] = old[mid]['events']
             print(mid, 'no events in the fetch, keeping the %d already stored' % len(rec['events']))

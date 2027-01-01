@@ -78,6 +78,11 @@ h2{font-size:13px;margin:0 0 10px;color:var(--red);font-weight:700}
 .tolink{float:left;font-size:11px;color:var(--red);font-weight:700;text-decoration:none}
 .otherbtn{position:fixed;left:14px;bottom:16px;z-index:20;background:#fff;color:var(--red);border:1px solid var(--red);text-decoration:none;padding:9px 15px;border-radius:99px;font-family:inherit;font-size:12.5px;font-weight:700;box-shadow:0 3px 10px rgba(0,0,0,.08)}
 .mid .clock{font-size:22px;font-weight:800;color:var(--red);line-height:1.1;direction:ltr;font-variant-numeric:tabular-nums}
+/* the clock and, under it, the added time of the half: 45+2 is never folded into the minute */
+.clk{display:inline-flex;flex-direction:column;align-items:center;line-height:1.15;text-decoration:none;color:var(--red);font-variant-numeric:tabular-nums}
+.clk .ct{font-size:13px;font-weight:800;direction:ltr}
+.clk .ca{font-size:10px;font-weight:700;color:var(--mut);direction:ltr;min-height:0}
+.clk .ca:empty{display:none}
 .ev .bdg{width:19px;height:19px;border-radius:6px;flex:none;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:700;color:#fff;font-style:normal}
 .bdg.g{background:#1e9e4a}.bdg.y{background:#d8a800}.bdg.r{background:#d32020}.bdg.s{background:#2b7fd4}.bdg.n{background:#8e8e93}
 </style>
@@ -114,6 +119,7 @@ html.theme-dark thead th{background:#b8122f}
 <div class="wrap" id="out"><div class="card"><div class="note">بجيب بيانات المباراة…</div></div></div>
 <div class="note" id="stamp"></div>
 <a class="otherbtn" href="matches.html?tab=other" onclick="return nav(event,this)">مباريات أخرى</a>
+<script src="zsc-clock.js?v=16"></script>
 <script>document.write('<scr'+'ipt src="eventfeed.js?v=20261231114908"><\/scr'+'ipt>')</script>
 <script>
 try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/live.html"+location.search);}}catch(e){}
@@ -171,27 +177,60 @@ function stateText(e){
   if(e.state==='ht')return 'بين الشوطين';
   return 'مباشر';
 }
-function clockText(e){
-  if(!e)return '';
-  if(e.state==='ht')return 'بين الشوطين';
-  if(e.state!=='live')return '';
-  /* the match's own clock: the source's minute when it has one, otherwise the time elapsed
-     since kick-off. It must never be an event's minute, or the clock freezes on the goal. */
-  if(e.minute&&String(e.minute)!=='0')return 'د '+e.minute;
-  try{
-    var k=new Date(e.ts).getTime(), m=Math.floor((Date.now()-k)/60000);
-    if(m>=0&&m<=140){
-      if(m<45)return 'د '+(m+1);
-      if(m<60)return 'بين الشوطين';
-      if(m<105)return 'د '+(m-14);
-      return '90+'+Math.min(m-104,12);
+/* The clock is never worked out here. zsc-clock owns it, the same file the match page and the
+   match list read, so the live screen cannot disagree with either of them: the source's own
+   minute with the seconds counted on, and the added time of the half printed under it rather
+   than folded into the minute. Only when the record carries no minute at all does the clock
+   fall back to the kick-off instant the record itself holds. */
+function clockParts(x){
+  var e=x&&x.e||{};
+  var r=null;
+  try{if(window.ZSC_CLOCK&&ZSC_CLOCK.read)r=ZSC_CLOCK.read(x.id,e)}catch(err){}
+  if(r){
+    if(r.finished)return {t:'انتهت',add:''};
+    if(r.half==='ht')return {t:'استراحة',add:''};
+    if(r.live){
+      var t='';
+      try{if(window.ZSC_CLOCK&&ZSC_CLOCK.liveText)t=ZSC_CLOCK.liveText(r)||''}catch(err){}
+      if(!t)t=r.text||'';
+      var add='';
+      if(r.stoppage)add=String(r.minute||(r.half==='2'?90:45))+(r.stoppage?'+'+r.stoppage:'');
+      return {t:t,add:add};
     }
-  }catch(x){}
-  return '';
+  }
+  try{
+    var k=Date.parse(e.ts||'');
+    if(k&&window.ZSC_CLOCK&&ZSC_CLOCK.counted){
+      var c=ZSC_CLOCK.counted(k);
+      if(c&&c.phase==='live')return {t:c.text,add:''};
+      if(c&&c.phase==='ht')return {t:'استراحة',add:''};
+    }
+  }catch(err){}
+  return {t:'',add:''};
+}
+function clockText(e){return clockParts({e:e}).t}
+/* the seconds move between polls: a clock that only steps every twenty-five seconds reads as
+   a frozen screen, and the minute is the one thing a fan watches */
+var CUR=[];
+function tickClocks(){
+  var nodes=document.querySelectorAll('[data-clk]');
+  for(var i=0;i<nodes.length;i++){
+    var id=nodes[i].getAttribute('data-clk'),x=null;
+    for(var j=0;j<CUR.length;j++){if(String(CUR[j].id)===String(id)){x=CUR[j];break}}
+    if(!x)continue;
+    var cp=clockParts(x);
+    var t=nodes[i].querySelector('.ct'),a=nodes[i].querySelector('.ca');
+    if(t&&cp.t)t.textContent=cp.t;
+    if(a)a.textContent=cp.add||'';
+  }
 }
 
 function matchCard(x){
   var e=x.e,m=x.m;
+  /* the live record carries the two clubs and their crests itself, so a match that only its
+     competition file knows about still draws with the right names and badges */
+  if(e&&(e.home||e.away))m={home:e.home||m.home||'',away:e.away||m.away||'',hi:e.hi||m.hi||'',ai:e.ai||m.ai||'',date:m.date||'',time:e.time||m.time||'',comp:e.comp||m.comp||'',round:e.round||m.round||''};
+  x.m=m;
   var href='pitch.html?m='+encodeURIComponent(x.id)+'&h='+encodeURIComponent(m.home||'')+'&a='+encodeURIComponent(m.away||'')
     +'&ch='+encodeURIComponent(m.hi||'')+'&ca='+encodeURIComponent(m.ai||'')+'&dt=e';
   var h='<div class="card">';
@@ -206,7 +245,7 @@ function matchCard(x){
     +'<b style="font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(m.home||'')+'</b></div>'
     +'<div style="flex:none;text-align:center">'
     +'<div class="mono" style="font-size:16px;font-weight:800;direction:ltr">'+esc(e.score||'-')+'</div>'
-    +((clockText(e))?('<a class="clk" href="'+href+'&tab=e" onclick="return nav(event,this)">'+esc(clockText(e))+'</a>'):'')
+    +((clockParts(x).t)?('<a class="clk" data-clk="'+esc(x.id)+'" href="'+href+'&tab=e" onclick="return nav(event,this)"><span class="ct">'+esc(clockParts(x).t)+'</span><span class="ca">'+esc(clockParts(x).add||'')+'</span></a>'):'')
     +'</div>'
     +'<div style="flex:1;display:flex;align-items:center;gap:7px;justify-content:flex-end;min-width:0">'
     +'<b style="font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(m.away||'')+'</b>'
@@ -230,6 +269,7 @@ function render(){
   var out=document.getElementById('out');
   if(!S.built){out.innerHTML='<div class="card"><div class="note">بجيب بيانات المباراة…</div></div>';return}
   var list=inPlay();
+  CUR=list;
   if(!list.length){
     out.innerHTML='<div class="card"><div class="err">مفيش مباريات دلوقتي</div><div style="text-align:center;margin-top:8px"><a href="matches.html" style="color:var(--red);font-weight:700;text-decoration:none">شوف مباريات النهارده ›</a></div>'
       +(S.fail?'<div class="note">المصدر مش رادّ دلوقتي، وبنجرب تاني لوحده.</div>':'')+'</div>';
@@ -262,6 +302,7 @@ function load(){
   loadMeta().then(loadLive).then(function(){render();loop()});
 }
 load();
+setInterval(tickClocks,1000);
 document.addEventListener('visibilitychange',function(){
   if(document.hidden)return;
   loadLive().then(render);
