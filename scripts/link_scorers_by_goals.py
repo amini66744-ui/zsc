@@ -65,9 +65,12 @@ def main():
             if img.startswith('data/photos/') and os.path.exists(img):
                 # the row already carries a face filed under its own id: keep that link, so a
                 # live row with the same id finds the same face without any name comparison
-                if r.get('id'):
-                    out[str(r.get('id'))] = img
-                continue
+                # a crop from the photo store is not trusted on its own: it is filed under a
+                # name, and a name cannot prove the face. Only a tie to one of our own players,
+                # whose squad photo the club page already shows, is used.
+                # the goal count can still tie him to one of our own players, and his own squad
+                # photo is the better face: it is the same picture the club page shows for him
+                img = ''
             club = (r.get('team') or '').strip()
             club = aliases.get(club, club)
             page = pages.get(club)
