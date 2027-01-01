@@ -352,7 +352,9 @@ function tableHTML(t){
   }
   if(t.groups){
     var h='<div class="card">';
-    t.groups.forEach(function(g){h+='<div class="grp">المجموعة '+esc(g.group||'')+'</div>'+rowsHTML(g.rows)});
+    /* a section the source names itself (القسم الشرقي) is printed as it named it; a lettered
+       group keeps the word in front of it */
+    t.groups.forEach(function(g){var lb=esc(g.group||'');h+='<div class="grp">'+(/^(المجموعة|القسم)/.test(lb)?lb:'المجموعة '+lb)+'</div>'+rowsHTML(g.rows)});
     return h+'</div>';
   }
   return '<div class="card">'+rowsHTML(t.rows)+'</div>';

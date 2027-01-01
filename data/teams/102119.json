@@ -1,0 +1,435 @@
+{
+"name": "شباب الأهلي",
+"srcId": "102119",
+"crest": "https://imgs.ysscores.com/teams/64/5261690300570.png",
+"country": "",
+"upcoming": [
+{
+"id": "6050117",
+"home": "القوة الجوية",
+"away": "شباب الأهلي",
+"hi": "https://imgs.ysscores.com/teams/64/4301729966980.png",
+"ai": "https://imgs.ysscores.com/teams/64/5261690300570.png",
+"date": "2027-02-08",
+"round": "الجولة 7",
+"comp": "acl_asia",
+"time": "20:15",
+"ts": "2027-02-08T20:15:00+02:00"
+},
+{
+"id": "6050126",
+"home": "شباب الأهلي",
+"away": "النصر السعودي",
+"hi": "https://imgs.ysscores.com/teams/64/5261690300570.png",
+"ai": "https://imgs.ysscores.com/teams/64/17936673963456.png",
+"date": "2027-02-15",
+"round": "الجولة 8",
+"comp": "acl_asia",
+"time": "20:15",
+"ts": "2027-02-15T20:15:00+02:00"
+}
+],
+"finished": [
+{
+"id": "6050111",
+"home": "الأهلي السعودي",
+"away": "شباب الأهلي",
+"hi": "https://imgs.ysscores.com/teams/64/9091751485160.png",
+"ai": "https://imgs.ysscores.com/teams/64/5261690300570.png",
+"date": "2026-12-08",
+"round": "الجولة 6",
+"comp": "acl_asia",
+"score": "4 - 0"
+},
+{
+"id": "6050102",
+"home": "شباب الأهلي",
+"away": "القادسية",
+"hi": "https://imgs.ysscores.com/teams/64/5261690300570.png",
+"ai": "https://imgs.ysscores.com/teams/64/6611724280721.png",
+"date": "2026-11-24",
+"round": "الجولة 5",
+"comp": "acl_asia",
+"score": "1 - 5"
+},
+{
+"id": "6050095",
+"home": "الهلال السعودي",
+"away": "شباب الأهلي",
+"hi": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"ai": "https://imgs.ysscores.com/teams/64/5261690300570.png",
+"date": "2026-11-03",
+"round": "الجولة 4",
+"comp": "acl_asia",
+"score": "2 - 0"
+}
+],
+"squad": [
+{
+"id": "1333238",
+"name": "ركان المنهالي",
+"num": "1",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/2681692248142.png",
+"nat": "الإمارات",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1333238/Rakaan-Al-Menhali"
+},
+{
+"id": "173075",
+"name": "خالد السناني",
+"num": "17",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17827517124755.png",
+"nat": "الإمارات",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/173075/Khaled-Al-Senani"
+},
+{
+"id": "1138507",
+"name": "حمد عبد الله",
+"num": "22",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17827503162234.png",
+"nat": "الإمارات",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1138507/Hamad-Al-Meqbaali"
+},
+{
+"id": "1173549",
+"name": "ماثيوس دونيلي",
+"num": "33",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/1971743373206.png",
+"nat": "البرازيل",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1173549/Matheus-Donelli"
+},
+{
+"id": "1830677",
+"name": "بلال لورندون",
+"num": "",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17777315365249.png",
+"nat": "المغرب",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1830677/Bilal-Laurendon"
+},
+{
+"id": "1279037",
+"name": "إيغور غوميز",
+"num": "3",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/8361693819433.png",
+"nat": "البرازيل",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1279037/Igor-Gomes"
+},
+{
+"id": "693678",
+"name": "فوت فايس",
+"num": "4",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/701695167958.png",
+"nat": "بلجيكا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/693678/Wout-Faes"
+},
+{
+"id": "1186365",
+"name": "رينان",
+"num": "13",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17827504194664.png",
+"nat": "البرازيل",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1186365/Renan"
+},
+{
+"id": "1236703",
+"name": "كايكي فيرنانديز",
+"num": "15",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17827503542541.png",
+"nat": "البرازيل",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1236703/Kaiky"
+},
+{
+"id": "1257049",
+"name": "ريكلمي",
+"num": "16",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17827503457142.png",
+"nat": "البرازيل",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1257049/Rikelme"
+},
+{
+"id": "1553035",
+"name": "مرساد سيفي",
+"num": "23",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/8481696330477.png",
+"nat": "إيران",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1553035/Mersad-Seifi"
+},
+{
+"id": "1526865",
+"name": "عمر كيتا",
+"num": "30",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/7041692732177.png",
+"nat": "غينيا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1526865/Oumar-Keita"
+},
+{
+"id": "1560056",
+"name": "كاوان سانتوس",
+"num": "31",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/2841722948381.png",
+"nat": "البرازيل",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1560056/Kauan-Santos"
+},
+{
+"id": "668727",
+"name": "خورخي فرنانديز",
+"num": "44",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/1451690384303.png",
+"nat": "البرتغال",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/668727/Jorge-Fernandes"
+},
+{
+"id": "1458813",
+"name": "ماتيوس هنريك",
+"num": "75",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/901693934066.png",
+"nat": "البرازيل",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1458813/Mateus-Henrique"
+},
+{
+"id": "894189359",
+"name": "أحمد مال الله يادو",
+"num": "",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17867253738064.png",
+"nat": "الإمارات",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/894189359/Ahmed-Malalla-Yadoo"
+},
+{
+"id": "1378855",
+"name": "إليان إيرالا",
+"num": "5",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/6801714724864.png",
+"nat": "الأرجنتين",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1378855/Elián-Irala"
+},
+{
+"id": "505281",
+"name": "سعيد عزت اللهي",
+"num": "6",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/3851692776626.png",
+"nat": "إيران",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/505281/Saeed-Ezatolahi"
+},
+{
+"id": "1448067",
+"name": "داميان غارسيا",
+"num": "14",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/4381714801526.png",
+"nat": "أوروغواي",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1448067/Damián-García"
+},
+{
+"id": "882306",
+"name": "عيد خميس",
+"num": "26",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/3761692213247.png",
+"nat": "الإمارات",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/882306/Eid-Khamis"
+},
+{
+"id": "1476485",
+"name": "برينو كاسكاردو",
+"num": "80",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/3351722957896.png",
+"nat": "البرازيل",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1476485/Breno-Lemos"
+},
+{
+"id": "495962",
+"name": "نيمانيا ماكسيموفيتش",
+"num": "88",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/791690196794.png",
+"nat": "صربيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/495962/Nemanja-Maksimovic"
+},
+{
+"id": "9187982893",
+"name": "هنريكي بنكو",
+"num": "",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "البرازيل",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/9187982893/Henrique-Benko"
+},
+{
+"id": "1650394",
+"name": "محمد جمعة",
+"num": "8",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/5591725043957.png",
+"nat": "الإمارات",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1650394/Mohammad-Juma"
+},
+{
+"id": "1533785",
+"name": "رضا قنديبور",
+"num": "9",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/4121722875231.png",
+"nat": "إيران",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1533785/Reza-Ghandipour"
+},
+{
+"id": "474680",
+"name": "فيديريكو كارتابيا",
+"num": "10",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/3111692212890.png",
+"nat": "الأرجنتين",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/474680/Fede-Cartabia"
+},
+{
+"id": "1320954",
+"name": "ماتيوساو",
+"num": "19",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17827503972489.png",
+"nat": "البرازيل",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1320954/Mateusão"
+},
+{
+"id": "441309",
+"name": "سردار أزمون",
+"num": "20",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/5761690288843.png",
+"nat": "إيران",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/441309/Sardar-Azmoun"
+},
+{
+"id": "1197090",
+"name": "سلطان عادل",
+"num": "21",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/7921692285969.png",
+"nat": "الإمارات",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1197090/Sultan-Adil"
+},
+{
+"id": "1334842",
+"name": "جاهنواه ماركيلو",
+"num": "24",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/5991690995890.png",
+"nat": "سورينام",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1334842/Jahnoah-Markelo"
+},
+{
+"id": "1556281",
+"name": "خوان بيزيرا",
+"num": "55",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17945279361490.png",
+"nat": "البرازيل",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1556281/Juan-Bezerra"
+},
+{
+"id": "1173652",
+"name": "يوري سيزار",
+"num": "57",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17827504304674.png",
+"nat": "الإمارات",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1173652/Yuri-César"
+},
+{
+"id": "1835026",
+"name": "تياغو سكاربينو",
+"num": "70",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17867177075762.png",
+"nat": "البرازيل",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1835026/Thiago-Scarpino"
+},
+{
+"id": "1174676",
+"name": "غويليرمي بالا",
+"num": "77",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17827507023543.png",
+"nat": "الإمارات",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1174676/Guilherme-Bala"
+},
+{
+"id": "1694848",
+"name": "جواو مارسيلو",
+"num": "79",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/1841743283527.png",
+"nat": "البرازيل",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1694848/João-Marcelo"
+}
+],
+"stats": {
+"p": "6",
+"w": "3",
+"d": "0",
+"l": "3",
+"gf": "",
+"ga": "",
+"gd": "-6",
+"pts": "9"
+},
+"tableRank": "8",
+"coach": {
+"name": "ميشيل جونزاليس",
+"img": "https://imgs.ysscores.com/coach/48/2561722319320.png",
+"link": "https://www.ysscores.com/ar/coach/171340/Míchel"
+}
+}

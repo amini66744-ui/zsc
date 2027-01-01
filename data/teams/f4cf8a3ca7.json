@@ -1,19 +1,301 @@
 {
 "name": "مارسيليا",
-"crest": "",
+"crest": "https://imgs.ysscores.com/teams/64/17816370094121.png",
 "upcoming": [],
-"finished": [],
-"squad": [],
-"country": "",
+"finished": [
+{
+"id": "6112277",
+"home": "مارسيليا",
+"away": "ليفسكي",
+"hi": "https://imgs.ysscores.com/teams/64/17816370094121.png",
+"ai": "https://imgs.ysscores.com/teams/64/8501717488667.png",
+"date": "2026-11-26",
+"round": "الجولة 5",
+"comp": "uel",
+"score": "1 - 0"
+},
+{
+"id": "6112242",
+"home": "باير ليفركوزن",
+"away": "مارسيليا",
+"hi": "https://imgs.ysscores.com/teams/64/7151690288816.png",
+"ai": "https://imgs.ysscores.com/teams/64/17816370094121.png",
+"date": "2026-11-05",
+"round": "الجولة 4",
+"comp": "uel",
+"score": "0 - 1"
+}
+],
+"squad": [
+{
+"id": "687868",
+"name": "جيفري دي لانج",
+"num": "1",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/1951690995885.png",
+"nat": "هولندا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/687868/Jeffrey-de-Lange"
+},
+{
+"id": "1347785",
+"name": "جيل فان نيك",
+"num": "40",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17885017398167.png",
+"nat": "بلجيكا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1347785/Jelle-Van-Neck"
+},
+{
+"id": "1078904",
+"name": "ثيو فيرموت",
+"num": "92",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17885018976878.png",
+"nat": "فرنسا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1078904/Théo-Vermot"
+},
+{
+"id": "1187227",
+"name": "كونراد ايغان ريلي",
+"num": "4",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17885014469353.png",
+"nat": "إنجلترا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1187227/CJ-Egan-Riley"
+},
+{
+"id": "847629",
+"name": "ديريك كورنيليوس",
+"num": "13",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17885020872717.png",
+"nat": "كندا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/847629/Derek-Cornelius"
+},
+{
+"id": "1287489",
+"name": "بامو ميتي",
+"num": "18",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/3491690285556.png",
+"nat": "ساحل العاج",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1287489/Bamo-Meïté"
+},
+{
+"id": "617310",
+"name": "نايف أكرد",
+"num": "21",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17885014773923.png",
+"nat": "المغرب",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/617310/Nayef-Aguerd"
+},
+{
+"id": "889536",
+"name": "تيموتي وياه",
+"num": "22",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/5661690698060.png",
+"nat": "أمريكا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/889536/Timothy-Weah"
+},
+{
+"id": "520979",
+"name": "يوليسيس جارسيا",
+"num": "25",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/2941695079432.png",
+"nat": "سويسرا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/520979/Ulisses-Garcia"
+},
+{
+"id": "267371",
+"name": "إميرسون بالميري",
+"num": "33",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/5941690221318.png",
+"nat": "إيطاليا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/267371/Emerson"
+},
+{
+"id": "1669618",
+"name": "أليكسي كوم",
+"num": "46",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17896693753416.png",
+"nat": "الكاميرون",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1669618/Alexi-Koum"
+},
+{
+"id": "1843428",
+"name": "كيليان بيزهاف",
+"num": "74",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17885025374001.png",
+"nat": "الجزائر",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1843428/Kelyann-Bezahaf"
+},
+{
+"id": "1353104",
+"name": "توكيشو نادي",
+"num": "6",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/17885018482361.png",
+"nat": "نيجيريا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1353104/Tochukwu-Nnadi"
+},
+{
+"id": "848667",
+"name": "أنخيل جوميز",
+"num": "7",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/17885015422737.png",
+"nat": "إنجلترا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/848667/Angel-Gomes"
+},
+{
+"id": "956659",
+"name": "حيماد عبدلي",
+"num": "8",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/7531694119653.png",
+"nat": "الجزائر",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/956659/Himad-Abdelli"
+},
+{
+"id": "214972",
+"name": "جيفري كوندوجبيا",
+"num": "19",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/5501690285528.png",
+"nat": "جمهورية أفريقيا الوسطى",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/214972/Geoffrey-Kondogbia"
+},
+{
+"id": "266523",
+"name": "بيير إيميل هويبيرغ",
+"num": "23",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/9461690213525.png",
+"nat": "الدنمارك",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/266523/Pierre-Emile-Højbjerg"
+},
+{
+"id": "1698484",
+"name": "نوحوم كاميسوكو",
+"num": "42",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/17885024003356.png",
+"nat": "مالي",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1698484/Nouhoum-Kamissoko"
+},
+{
+"id": "844437",
+"name": "أمين غويري",
+"num": "9",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17885016305862.png",
+"nat": "الجزائر",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/844437/Amine-Gouiri"
+},
+{
+"id": "391064",
+"name": "نيال موباي",
+"num": "11",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/2581690117433.png",
+"nat": "فرنسا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/391064/Neal-Maupay"
+},
+{
+"id": "1265963",
+"name": "إيغور بايشاو",
+"num": "14",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/9401690996028.png",
+"nat": "البرازيل",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1265963/Igor-Paixão"
+},
+{
+"id": "952325",
+"name": "فارس مومبانيه",
+"num": "29",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17885017278286.png",
+"nat": "الكاميرون",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/952325/Faris-Moumbagna"
+},
+{
+"id": "1814264",
+"name": "تاج الدين ممادي",
+"num": "43",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17885021128574.png",
+"nat": "فرنسا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1814264/Tadjidine-Mmadi"
+},
+{
+"id": "1638922",
+"name": "كيلين عبدالله",
+"num": "48",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/9791757981667.png",
+"nat": "فرنسا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1638922/Keyliane-Abdallah"
+},
+{
+"id": "780815",
+"name": "أمين حارث",
+"num": "77",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17885015576982.png",
+"nat": "المغرب",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/780815/Amine-Harit"
+}
+],
+"country": "فرنسا",
 "stats": {
-"p": 0,
-"w": 0,
-"d": 0,
-"l": 0,
-"gf": 0,
-"ga": 0,
-"pts": 0
+"p": "6",
+"w": "2",
+"d": "1",
+"l": "3",
+"gf": "",
+"ga": "",
+"gd": "-3",
+"pts": "7"
 },
 "table": null,
-"news": []
+"news": [],
+"srcId": "8592",
+"tableRank": "24",
+"coach": {
+"name": "برونو جينيسيو",
+"img": "https://imgs.ysscores.com/coach/48/17805313642697.png",
+"link": "https://www.ysscores.com/ar/coach/712734/Bruno-Genesio"
+}
 }

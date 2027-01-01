@@ -29,6 +29,19 @@ LEAGUES = {
            'badge': ''},
     'saudi': {'cid': '7167', 'slug': 'Saudi-Pro-League', 'name': 'الدوري السعودي للمحترفين',
               'badge': 'https://imgs.ysscores.com/championship/150/3421703719071.png'},
+    # the league-stage competitions print more than twenty clubs, so their table is not cut at
+    # twenty; the AFC elite league prints its two halves as two tables, not one
+    'uel': {'cid': '89249', 'slug': 'UEFA-Europa-League', 'name': 'الدوري الأوروبي',
+            'badge': 'https://imgs.ysscores.com/championship/150/8221723403400.png', 'cap': 40},
+    'bundesliga': {'cid': '2606', 'slug': 'Bundesliga', 'name': 'الدوري الألماني',
+                   'badge': 'https://imgs.ysscores.com/championship/150/6171690288722.png'},
+    'ligue1': {'cid': '1985', 'slug': 'Ligue-1', 'name': 'الدوري الفرنسي',
+               'badge': 'https://imgs.ysscores.com/championship/150/9551719862665.png'},
+    'primeira': {'cid': '54416', 'slug': 'Liga-Portugal', 'name': 'الدوري البرتغالي الممتاز',
+                 'badge': 'https://imgs.ysscores.com/championship/150/7301690383928.png'},
+    'acl_asia': {'cid': '855126', 'slug': 'AFC-Champions-League-Elite',
+                 'name': 'دوري أبطال آسيا للنخبة', 'zones': True,
+                 'badge': 'https://imgs.ysscores.com/championship/150/7731723924630.png'},
 }
 
 OUTDIR = os.path.join(ROOT, 'data', 'comps')
@@ -41,7 +54,7 @@ def badge_from(page, fallback):
     return (found[0] if found else '') or fallback
 
 
-def table(cid, slug, crests, name):
+def table(cid, slug, crests, name, cap=20):
     """The league table. The rank page carries more than one ranked block (scorers, cards),
     so only rows with a numeric rank and a real team name survive, de-duplicated by name."""
     h = bd.get('championship/%s/%s-rank' % (cid, slug))
@@ -62,7 +75,46 @@ def table(cid, slug, crests, name):
                      'l': cell('lose'), 'gd': cell('diff'), 'pts': cell('points')})
     if crests:
         bd.crest_fill(rows, crests)
-    return rows[:20]
+    return rows[:cap]
+
+
+def table_zones(cid, slug, crests):
+    """A competition the source splits into sections prints one table per section, each under
+    its own heading. Every section is read once, from the overall copy of it; the home and away
+    copies the page also carries are skipped by taking each section the first time it appears."""
+    h = bd.get('championship/%s/%s-rank' % (cid, slug))
+    scope = h[h.find('standing_rank0'):] if 'standing_rank0' in h else h
+    marks = []
+    for m in re.finditer(r'id="group_([A-Za-z0-9]+)"', scope):
+        marks.append((m.start(), m.group(1)))
+    out, seen = [], set()
+    for i, (pos, gid) in enumerate(marks):
+        if gid in seen:
+            continue
+        seen.add(gid)
+        nxt = marks[i + 1][0] if i + 1 < len(marks) else len(scope)
+        title = ''
+        t = re.search(r'<div class="title">\s*<span>([^<]*)</span>', scope[max(0, pos - 900):pos])
+        if t:
+            title = bd.clean(t.group(1))
+        rows, names = [], set()
+        for blk in re.split(r'<div class="rank-row', scope[pos:nxt])[1:]:
+            def cell(cls):
+                mm = re.search(r'class="rank-col ' + cls + r'[^"]*">(.*?)</div>', blk, re.S)
+                return bd.clean(mm.group(1)) if mm else ''
+            team, rank = cell('name'), cell('number')
+            if not team or not re.match(r'^\d+$', rank) or team in names:
+                continue
+            names.add(team)
+            crest = re.search(r'<img src="([^"]+)"', blk)
+            rows.append({'rank': rank, 'team': team, 'img': crest.group(1) if crest else '',
+                         'p': cell('played'), 'w': cell('win'), 'd': cell('equal'),
+                         'l': cell('lose'), 'gd': cell('diff'), 'pts': cell('points')})
+        if crests:
+            bd.crest_fill(rows, crests)
+        if rows:
+            out.append({'group': title, 'rows': rows})
+    return out
 
 
 def build(key):
@@ -129,7 +181,13 @@ def build(key):
 
     bd.COMPS[key] = (cid, slug)
     sc = bd.scorers(key)
-    tbl = table(cid, slug, crests, name)
+    if cfg.get('zones'):
+        groups = table_zones(cid, slug, crests)
+        tbl = [r for g in groups for r in g['rows']]
+        table_block = {'name': name, 'groups': groups, 'highlight': ''} if groups else None
+    else:
+        tbl = table(cid, slug, crests, name, cfg.get('cap', 20))
+        table_block = {'name': name, 'rows': tbl, 'highlight': ''} if tbl else None
     badge = badge_from(h, cfg['badge'])
 
     # a knockout competition prints a status chip inside the name cell ("تأهل رسمياً"),
@@ -139,7 +197,7 @@ def build(key):
 
     payload = {'key': key, 'name': name, 'crest': badge,
                'upcoming': up, 'finished': fin,
-               'table': ({'name': name, 'rows': tbl, 'highlight': ''} if tbl else None),
+               'table': table_block,
                'scorers': sc, 'news': [], 'transfers': []}
     os.makedirs(OUTDIR, exist_ok=True)
     json.dump(payload, io.open(os.path.join(OUTDIR, key + '.json'), 'w', encoding='utf-8'),

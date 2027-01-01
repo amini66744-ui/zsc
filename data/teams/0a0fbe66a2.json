@@ -1,28 +1,374 @@
 {
 "name": "آرارات أرمينيا",
-"crest": "https://imgs.ysscores.com/teams/128/3161723108818.png",
-"upcoming": [],
-"finished": [],
+"crest": "https://imgs.ysscores.com/teams/64/3161723108818.png",
+"upcoming": [
+{
+"id": "6112384",
+"home": "آرارات أرمينيا",
+"away": "سيليي",
+"hi": "https://imgs.ysscores.com/teams/64/3161723108818.png",
+"ai": "https://imgs.ysscores.com/teams/64/5451690370497.png",
+"date": "2027-01-21",
+"round": "الجولة 7",
+"comp": "uel",
+"time": "19:45",
+"ts": "2027-01-21T19:45:00+02:00",
+"venue": "فازكين سركيسيان"
+},
+{
+"id": "6112257",
+"home": "ميلان",
+"away": "آرارات أرمينيا",
+"hi": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"ai": "https://imgs.ysscores.com/teams/64/3161723108818.png",
+"date": "2027-01-28",
+"round": "الجولة 8",
+"comp": "uel",
+"time": "22:00",
+"ts": "2027-01-28T22:00:00+02:00",
+"venue": "سان سيرو"
+}
+],
+"finished": [
+{
+"id": "6112385",
+"home": "آرارات أرمينيا",
+"away": "نيميخن",
+"hi": "https://imgs.ysscores.com/teams/64/3161723108818.png",
+"ai": "https://imgs.ysscores.com/teams/64/2531690996921.png",
+"date": "2026-12-10",
+"round": "الجولة 6",
+"comp": "uel",
+"score": "2 - 3"
+},
+{
+"id": "6112297",
+"home": "سالزبورج",
+"away": "آرارات أرمينيا",
+"hi": "https://imgs.ysscores.com/teams/64/3591690370551.png",
+"ai": "https://imgs.ysscores.com/teams/64/3161723108818.png",
+"date": "2026-11-26",
+"round": "الجولة 5",
+"comp": "uel",
+"score": "2 - 0"
+},
+{
+"id": "6112361",
+"home": "تورينسي",
+"away": "آرارات أرمينيا",
+"hi": "https://imgs.ysscores.com/teams/64/3251717500838.png",
+"ai": "https://imgs.ysscores.com/teams/64/3161723108818.png",
+"date": "2026-11-05",
+"round": "الجولة 4",
+"comp": "uel",
+"score": "3 - 2"
+},
+{
+"id": "6112382",
+"home": "آرارات أرمينيا",
+"away": "ألكمار",
+"hi": "https://imgs.ysscores.com/teams/64/3161723108818.png",
+"ai": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"date": "2026-10-22",
+"round": "الجولة 3",
+"comp": "uel",
+"score": "0 - 4"
+},
+{
+"id": "6112341",
+"home": "بياليستوك",
+"away": "آرارات أرمينيا",
+"hi": "https://imgs.ysscores.com/teams/64/7871722374006.png",
+"ai": "https://imgs.ysscores.com/teams/64/3161723108818.png",
+"date": "2026-10-15",
+"round": "الجولة 2",
+"comp": "uel",
+"score": "3 - 1"
+},
+{
+"id": "6112383",
+"home": "آرارات أرمينيا",
+"away": "سبارتا براغ",
+"hi": "https://imgs.ysscores.com/teams/64/3161723108818.png",
+"ai": "https://imgs.ysscores.com/teams/64/451690370558.png",
+"date": "2026-09-16",
+"round": "الجولة 1",
+"comp": "uel",
+"score": "1 - 4"
+}
+],
 "squad": [
+{
+"id": "1070819",
+"name": "آرمان نيرسيسيان",
+"num": "1",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/2251721662786.png",
+"nat": "أرمينيا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1070819/Arman-Nersesyan"
+},
+{
+"id": "1185314",
+"name": "جواو برافيم",
+"num": "98",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/8901754665506.png",
+"nat": "البرازيل",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1185314/João-Bravim"
+},
+{
+"id": "1387367",
+"name": "هايك خاتشاتريان",
+"num": "",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/5741720658568.png",
+"nat": "أرمينيا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1387367/Hayk-Khachatryan"
+},
+{
+"id": "1213413",
+"name": "هوغو أوليفيرا",
+"num": "2",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/1411692013861.png",
+"nat": "البرتغال",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1213413/Hugo-Oliveira"
+},
+{
+"id": "1211626",
+"name": "خوسيه خوليو",
+"num": "3",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/3571720658513.png",
+"nat": "أرمينيا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1211626/Junior-Julio"
+},
+{
+"id": "1180286",
+"name": "لويس فيليبي",
+"num": "5",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17834339957641.png",
+"nat": "البرازيل",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1180286/Luis-Felipe"
+},
+{
+"id": "388021",
+"name": "كامو هوفهانيسيان",
+"num": "13",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/9051696819688.png",
+"nat": "أرمينيا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/388021/Kamo-Hovhannisyan"
+},
+{
+"id": "1525191",
+"name": "برونو بيريرا",
+"num": "14",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/761719586432.png",
+"nat": "البرتغال",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1525191/Bruno-Pereira"
+},
+{
+"id": "1190510",
+"name": "إدغار غريغوريان",
+"num": "16",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/7041717514838.png",
+"nat": "أرمينيا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1190510/Edgar-Grigoryan"
+},
+{
+"id": "540414",
+"name": "برونو ويلسون",
+"num": "43",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/7981690384059.png",
+"nat": "موزمبيق",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/540414/Bruno-Wilson"
+},
+{
+"id": "784878",
+"name": "ألكسندروس ماليس",
+"num": "47",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/3101753377313.png",
+"nat": "اليونان",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/784878/Alexandros-Malis"
+},
+{
+"id": "1512721",
+"name": "ميشيل أيفازيان",
+"num": "6",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/6931720658699.png",
+"nat": "أرمينيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1512721/Michel-Ayvazyan"
+},
+{
+"id": "739736",
+"name": "خوان بالانتا",
+"num": "8",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/4541753376978.png",
+"nat": "كولومبيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/739736/Balanta-Jr."
+},
+{
+"id": "488184",
+"name": "أرمين أمبارتسوميان",
+"num": "10",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/17840485695400.png",
+"nat": "أرمينيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/488184/Armen-Ambartsumyan"
+},
+{
+"id": "824659",
+"name": "زيدان باناجاكي",
+"num": "11",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/8801720167699.png",
+"nat": "غينيا بيساو",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/824659/Zidane-Banjaqui"
+},
+{
+"id": "864840",
+"name": "ماكسنس كارلييه",
+"num": "17",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/17834371913084.png",
+"nat": "فرنسا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/864840/Maxence-Carlier"
+},
+{
+"id": "453044",
+"name": "كارين مراديان",
+"num": "19",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/5661731544962.png",
+"nat": "أرمينيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/453044/Karen-Muradyan"
+},
+{
+"id": "837885",
+"name": "ألوين تيرا",
+"num": "20",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/911720658285.png",
+"nat": "كينيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/837885/Alwyn-Tera"
+},
 {
 "id": "783643",
 "name": "بيني",
 "num": "70",
 "pos": "خط وسط مهاجم",
-"img": "https://imgs.ysscores.com/player/original/17872418096783.png",
+"img": "https://imgs.ysscores.com/player/48/17872418096783.png",
 "nat": "البرتغال",
-"value": "€ 250K"
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/783643/Benny"
+},
+{
+"id": "1065537",
+"name": "زهير شاغويان",
+"num": "7",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/761717514660.png",
+"nat": "أرمينيا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1065537/Zhirayr-Shaghoyan"
+},
+{
+"id": "1457735",
+"name": "أرايك إلويا",
+"num": "9",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/1441742735941.png",
+"nat": "أرمينيا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1457735/Arayik-Eloyan"
+},
+{
+"id": "854130",
+"name": "أليون ندور",
+"num": "25",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17872420261704.png",
+"nat": "السنغال",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/854130/Alioune-Ndour"
+},
+{
+"id": "1300497",
+"name": "أرتور سيروبيان",
+"num": "77",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/6541694853152.png",
+"nat": "أرمينيا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1300497/Artur-Serobyan"
+},
+{
+"id": "707832",
+"name": "باول أيونغو",
+"num": "90",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/4471719729987.png",
+"nat": "غانا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/707832/Paul-Ayongo"
+},
+{
+"id": "477205",
+"name": "ساندرو ليما",
+"num": "91",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/7261754664886.png",
+"nat": "البرازيل",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/477205/Sandro-Lima"
+},
+{
+"id": "988846",
+"name": "كارلوس فرانسا",
+"num": "95",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17834338449679.png",
+"nat": "البرازيل",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/988846/Carlos-França"
 }
 ],
 "country": "",
 "stats": {
-"p": 0,
-"w": 0,
-"d": 0,
-"l": 0,
-"gf": 0,
-"ga": 0,
-"pts": 0
+"p": "6",
+"w": "0",
+"d": "0",
+"l": "6",
+"gf": "",
+"ga": "",
+"gd": "-13",
+"pts": "0"
 },
 "table": null,
 "news": [
@@ -56,5 +402,12 @@
 "u": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQMWk4N1F4VTF1U2JXNnU5WTM2T3ZuTEtWbC1tZ0dUYXlyOXhIc2R6UGtUNWhJUnNDeXdqUjltR1BnTkJXMG1QWl95TXFTcnNETW1kR1hWOTE5c1lhcmxzVFJSRVFtUHpDaTFibHItaE9aUDViSE5pbnB1clJBTGdUVFRLN1dMdmp5bWVnV2dyUnpRZXBybERXZmY1ek03UlM2UjVzUVRWTXR0TnlPRERMdUI2YnlJcjdNRF9JUVlrdjF0TUFqY0w1LVZDd1g2VkdJX2FJdTdjMEZab0tvQmhEVlF4Sk1oOWluOWo5VDlOU0R3d2tqamFRQWZnNmFqbFVPdlV3M0VyRmppdjFBSlBkM3hNRTlwSWhfYlBTcDBhRm04REtHeDhYaWNqVUJqNHZTZE1Jcm90bTh6aTZYdG5ZeHExSG9PaG95SjJjVjBMT0tValQ0SkVYNWIxRF9MYnJMQnhnMEFLeEhNQk9CeERJLWpmZFY2SHN4OXV1aHpYTm1neW5YQTB4NktDN1FfYjRhamI3aWZENlhnY05NT1o5eVhCc1R0WF93RlNTS05yTkVNWUp4NFpJ?oc=5",
 "d": "4 أغسطس 2026"
 }
-]
+],
+"srcId": "866109",
+"tableRank": "36",
+"coach": {
+"name": "توليبا",
+"img": "https://imgs.ysscores.com/coach/48/2301753383896.png",
+"link": "https://www.ysscores.com/ar/coach/1426076/Tulipa"
+}
 }

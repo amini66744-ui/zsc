@@ -1,0 +1,386 @@
+{
+"name": "القوة الجوية",
+"srcId": "101656",
+"crest": "https://imgs.ysscores.com/teams/64/4301729966980.png",
+"country": "",
+"upcoming": [
+{
+"id": "6050117",
+"home": "القوة الجوية",
+"away": "شباب الأهلي",
+"hi": "https://imgs.ysscores.com/teams/64/4301729966980.png",
+"ai": "https://imgs.ysscores.com/teams/64/5261690300570.png",
+"date": "2027-02-08",
+"round": "الجولة 7",
+"comp": "acl_asia",
+"time": "20:15",
+"ts": "2027-02-08T20:15:00+02:00"
+},
+{
+"id": "6050127",
+"home": "الشمال",
+"away": "القوة الجوية",
+"hi": "https://imgs.ysscores.com/teams/64/2961722879498.png",
+"ai": "https://imgs.ysscores.com/teams/64/4301729966980.png",
+"date": "2027-02-15",
+"round": "الجولة 8",
+"comp": "acl_asia",
+"time": "20:15",
+"ts": "2027-02-15T20:15:00+02:00"
+}
+],
+"finished": [
+{
+"id": "6050109",
+"home": "السد",
+"away": "القوة الجوية",
+"hi": "https://imgs.ysscores.com/teams/64/6901727693223.png",
+"ai": "https://imgs.ysscores.com/teams/64/4301729966980.png",
+"date": "2026-12-07",
+"round": "الجولة 6",
+"comp": "acl_asia",
+"score": "6 - 1"
+},
+{
+"id": "6050101",
+"home": "القوة الجوية",
+"away": "الغرافة",
+"hi": "https://imgs.ysscores.com/teams/64/4301729966980.png",
+"ai": "https://imgs.ysscores.com/teams/64/3761719156653.png",
+"date": "2026-11-23",
+"round": "الجولة 5",
+"comp": "acl_asia",
+"score": "2 - 1"
+},
+{
+"id": "6050085",
+"home": "القوة الجوية",
+"away": "باختاكور",
+"hi": "https://imgs.ysscores.com/teams/64/4301729966980.png",
+"ai": "https://imgs.ysscores.com/teams/64/8861693169409.png",
+"date": "2026-10-26",
+"round": "الجولة 3",
+"comp": "acl_asia",
+"score": "1 - 0"
+},
+{
+"id": "6050064",
+"home": "نيفتشي",
+"away": "القوة الجوية",
+"hi": "https://imgs.ysscores.com/teams/64/17935444999079.png",
+"ai": "https://imgs.ysscores.com/teams/64/4301729966980.png",
+"date": "2026-09-14",
+"round": "الجولة 1",
+"comp": "acl_asia",
+"score": "1 - 0"
+}
+],
+"squad": [
+{
+"id": "2199808",
+"name": "زين العابدين نصيف",
+"num": "22",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17825821399358.png",
+"nat": "العراق",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/2199808/Zainulabdeen-Nassif"
+},
+{
+"id": "2199807",
+"name": "محمد رحيم",
+"num": "31",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17983078074122.png",
+"nat": "العراق",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/2199807/Mohammed-Raheem-Ziyadi"
+},
+{
+"id": "1625676",
+"name": "محمد صالح مجبل",
+"num": "95",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17892917667076.png",
+"nat": "العراق",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1625676/Mohammed-Salih"
+},
+{
+"id": "1346919",
+"name": "رسلان حنون",
+"num": "2",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17869450779905.png",
+"nat": "العراق",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1346919/Ruslan-Hanoon"
+},
+{
+"id": "1478239",
+"name": "مسلم موسى",
+"num": "3",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17897668625481.png",
+"nat": "العراق",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1478239/Muslim-Mousa"
+},
+{
+"id": "1179369",
+"name": "سعد الروسان",
+"num": "5",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17810415232118.png",
+"nat": "الأردن",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1179369/Saed-Al-Rousan"
+},
+{
+"id": "772089",
+"name": "مهند جعاز",
+"num": "6",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/1781735061491.png",
+"nat": "العراق",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/772089/Mohanad-Jeahze"
+},
+{
+"id": "2199815",
+"name": "مجتبى محسن",
+"num": "13",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17825821859687.png",
+"nat": "العراق",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/2199815/Mujtaba-Mohsen-Aeel"
+},
+{
+"id": "985338436",
+"name": "عباس عادل نعمة",
+"num": "17",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17825821613915.png",
+"nat": "العراق",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/985338436/Abbas-Adel"
+},
+{
+"id": "1310092",
+"name": "أشرف بودرامة",
+"num": "19",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17820972239418.png",
+"nat": "الجزائر",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1310092/Achref-Boudrama"
+},
+{
+"id": "1757334",
+"name": "رمضان صديق",
+"num": "21",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17962844075251.png",
+"nat": "العراق",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1757334/Sipan-Sediq"
+},
+{
+"id": "1880569",
+"name": "كرار علاء حسن",
+"num": "90",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17825821536307.png",
+"nat": "العراق",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1880569/Karar-Ali-Hassan"
+},
+{
+"id": "1698953867",
+"name": "محمد صادق",
+"num": "15",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/8221734705591.png",
+"nat": "العراق",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1698953867/Mohammad-Sadeq"
+},
+{
+"id": "533232",
+"name": "موزيس أوركوما",
+"num": "16",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/1431747436046.png",
+"nat": "نيجيريا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/533232/Moses-Orkuma"
+},
+{
+"id": "3045277799",
+"name": "توماس أندرادي",
+"num": "23",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/17979638184041.png",
+"nat": "الأرجنتين",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/3045277799/Tomás-Andrade"
+},
+{
+"id": "204954141",
+"name": "عباس فوزي",
+"num": "24",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/17869449503971.png",
+"nat": "العراق",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/204954141/Abbas-Fawzi"
+},
+{
+"id": "508590",
+"name": "سعد عبد الأمير",
+"num": "25",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/17983077879611.png",
+"nat": "العراق",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/508590/Saad-Abdulameer"
+},
+{
+"id": "846494129",
+"name": "أحمد غسان مهيوف",
+"num": "26",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/17986433494881.png",
+"nat": "العراق",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/846494129/Ahmed-Ghassan"
+},
+{
+"id": "540894130",
+"name": "محمد ياسر",
+"num": "40",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/17986436892989.png",
+"nat": "العراق",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/540894130/Mohammed-Yasser"
+},
+{
+"id": "9942154137",
+"name": "علي سعد",
+"num": "73",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/9191752702486.png",
+"nat": "العراق",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/9942154137/Ali-Saad"
+},
+{
+"id": "859573",
+"name": "أنتوني أوكبوتو",
+"num": "7",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/3241695035292.png",
+"nat": "نيجيريا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/859573/Anthony-Okpotu"
+},
+{
+"id": "1704824",
+"name": "الحارث حاتم",
+"num": "8",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/6651750906010.png",
+"nat": "العراق",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1704824/Al-Hareth-Hatam"
+},
+{
+"id": "535525",
+"name": "هيثم الجويني",
+"num": "9",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17872692918427.png",
+"nat": "تونس",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/535525/Haythem-Jouini"
+},
+{
+"id": "1719279",
+"name": "محمد جواد",
+"num": "10",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17797461566224.png",
+"nat": "العراق",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1719279/Mohammed-Jawad"
+},
+{
+"id": "1185678",
+"name": "مراد محمد",
+"num": "11",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17825822195625.png",
+"nat": "العراق",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1185678/Murad-Mohammed"
+},
+{
+"id": "1780202",
+"name": "علي أكبر طاهر",
+"num": "18",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17897674655706.png",
+"nat": "العراق",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1780202/Ali-Akbar-Taher"
+},
+{
+"id": "1013028",
+"name": "تيسيلا كيسيندا",
+"num": "29",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17872693789479.png",
+"nat": "جمهورية الكونغو الديمقراطية",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1013028/Tuisila-Kisinda"
+},
+{
+"id": "1780192",
+"name": "محمد سامي",
+"num": "77",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/9791754420412.png",
+"nat": "العراق",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1780192/Mohammed-Sami"
+},
+{
+"id": "674332",
+"name": "أيمن حسين",
+"num": "",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/3971754783178.png",
+"nat": "العراق",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/674332/Aymen-Hussein"
+}
+],
+"stats": {
+"p": "6",
+"w": "2",
+"d": "0",
+"l": "4",
+"gf": "",
+"ga": "",
+"gd": "-8",
+"pts": "6"
+},
+"tableRank": "12",
+"coach": {
+"name": "رشيد جابر",
+"img": "https://imgs.ysscores.com/coach/48/1131758294408.png",
+"link": "https://www.ysscores.com/ar/coach/1683234/Rashid-Jaber"
+}
+}

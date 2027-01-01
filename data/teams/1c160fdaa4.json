@@ -1,227 +1,377 @@
 {
 "name": "ألكمار",
-"crest": "",
-"upcoming": [],
-"finished": [],
+"crest": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"upcoming": [
+{
+"id": "6112246",
+"home": "بنفيكا",
+"away": "ألكمار",
+"hi": "https://imgs.ysscores.com/teams/64/4491690386690.png",
+"ai": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"date": "2027-01-28",
+"round": "الجولة 8",
+"comp": "uel",
+"time": "22:00",
+"ts": "2027-01-28T22:00:00+02:00",
+"venue": "ملعب النور"
+}
+],
+"finished": [
+{
+"id": "6112264",
+"home": "ألكمار",
+"away": "شتورم غراتس",
+"hi": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"ai": "https://imgs.ysscores.com/teams/64/2931738149991.png",
+"date": "2026-12-10",
+"round": "الجولة 6",
+"comp": "uel",
+"score": "1 - 0"
+},
+{
+"id": "6112302",
+"home": "سبارتا براغ",
+"away": "ألكمار",
+"hi": "https://imgs.ysscores.com/teams/64/451690370558.png",
+"ai": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"date": "2026-11-26",
+"round": "الجولة 5",
+"comp": "uel",
+"score": "2 - 4"
+},
+{
+"id": "6112262",
+"home": "ألكمار",
+"away": "يوفنتوس",
+"hi": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"ai": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"date": "2026-11-05",
+"round": "الجولة 4",
+"comp": "uel",
+"score": "1 - 2"
+},
+{
+"id": "6112382",
+"home": "آرارات أرمينيا",
+"away": "ألكمار",
+"hi": "https://imgs.ysscores.com/teams/64/3161723108818.png",
+"ai": "https://imgs.ysscores.com/teams/64/7771690996316.png",
+"date": "2026-10-22",
+"round": "الجولة 3",
+"comp": "uel",
+"score": "0 - 4"
+}
+],
 "squad": [
 {
 "id": "1321124",
-"name": "أودورو",
+"name": "روما جادن أوسو أودورو",
 "num": "1",
 "pos": "حارس المرمى",
-"img": "https://imgs.ysscores.com/player/64/17865003117837.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "1134723",
-"name": "ماكوما",
-"num": "2",
-"pos": "الظهير الأيمن",
-"img": "https://imgs.ysscores.com/player/64/17865001328935.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "1307387",
-"name": "خوس",
-"num": "3",
-"pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/64/17865002992835.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "1329774",
-"name": "شوتين",
-"num": "4",
-"pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/64/17865003374511.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "1432212",
-"name": "شافيز",
-"num": "5",
-"pos": "الظهير الأيسر",
-"img": "https://imgs.ysscores.com/player/64/17865004602069.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "915415",
-"name": "كوبماينرز",
-"num": "6",
-"pos": "خط وسط مدافع",
-"img": "https://imgs.ysscores.com/player/64/17865001559219.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "209384",
-"name": "كلاسي",
-"num": "8",
-"pos": "خط وسط مدافع",
-"img": "https://imgs.ysscores.com/player/64/17865002713471.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "1321125",
-"name": "ميردينك",
-"num": "9",
-"pos": "قلب الهجوم",
-"img": "https://imgs.ysscores.com/player/64/17865003254083.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "1417581",
-"name": "سميت",
-"num": "10",
-"pos": "خط وسط مهاجم",
-"img": "https://imgs.ysscores.com/player/64/1971716121660.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "1352213",
-"name": "دال",
-"num": "11",
-"pos": "الجناح الأيسر",
-"img": "https://imgs.ysscores.com/player/64/17865005084793.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/17865003117837.png",
+"nat": "هولندا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1321124/Rome-Jayden-Owusu-Oduro"
 },
 {
 "id": "212521",
-"name": "فيرهوست",
+"name": "هوبي فيرهوست",
 "num": "12",
 "pos": "حارس المرمى",
-"img": "https://imgs.ysscores.com/player/64/17865002183466.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "800624",
-"name": "ستينجز",
-"num": "14",
-"pos": "وسط",
-"img": "https://imgs.ysscores.com/player/64/17865003519654.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "1332217",
-"name": "بيسكوف",
-"num": "17",
-"pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/64/3541722968665.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "1835054",
-"name": "كوفاتش",
-"num": "18",
-"pos": "قلب الهجوم",
-"img": "https://imgs.ysscores.com/player/64/17741924237777.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "1389199",
-"name": "كواكمان",
-"num": "21",
-"pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/64/3321692716583.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "1466557",
-"name": "ديكسترا",
-"num": "22",
-"pos": "الظهير الأيمن",
-"img": "https://imgs.ysscores.com/player/64/17865005465044.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "1656600",
-"name": "أوفقير",
-"num": "24",
-"pos": "الجناح الأيمن",
-"img": "https://imgs.ysscores.com/player/64/17865004379015.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "1574200",
-"name": "بوزيان",
-"num": "27",
-"pos": "الجناح الأيسر",
-"img": "https://imgs.ysscores.com/player/64/17865005745667.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/17865002183466.png",
+"nat": "هولندا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/212521/Hobie-Verhulst"
 },
 {
 "id": "824747",
-"name": "دي بوسر",
+"name": "جاري دي بوسر",
 "num": "28",
 "pos": "حارس المرمى",
-"img": "https://imgs.ysscores.com/player/64/17865004757996.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/17865004757996.png",
+"nat": "بلجيكا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/824747/Jari-De-Busser"
+},
+{
+"id": "150236",
+"name": "جيرون زوت",
+"num": "41",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/2351723105738.png",
+"nat": "هولندا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/150236/Jeroen-Zoet"
+},
+{
+"id": "1134723",
+"name": "سيا ماكوما",
+"num": "2",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17865001328935.png",
+"nat": "اليابان",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1134723/Seiya-Maikuma"
+},
+{
+"id": "1307387",
+"name": "واتر خوس",
+"num": "3",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17865002992835.png",
+"nat": "هولندا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1307387/Wouter-Goes"
+},
+{
+"id": "1329774",
+"name": "لويس شوتين",
+"num": "4",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17865003374511.png",
+"nat": "هولندا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1329774/Lewis-Schouten"
+},
+{
+"id": "1432212",
+"name": "ماتيو شافيز",
+"num": "5",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17865004602069.png",
+"nat": "المكسيك",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1432212/Mateo-Chávez"
+},
+{
+"id": "1646518",
+"name": "أندريا ناتالي",
+"num": "20",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17865005203284.png",
+"nat": "إيطاليا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1646518/Andrea-Natali"
+},
+{
+"id": "1466557",
+"name": "إيليا ديكسترا",
+"num": "22",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17865005465044.png",
+"nat": "هولندا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1466557/Elijah-Dijkstra"
 },
 {
 "id": "465628",
-"name": "هويدت",
+"name": "ويسلي هويدت",
 "num": "29",
 "pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/64/2691695352076.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/2691695352076.png",
+"nat": "هولندا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/465628/Wesley-Hoedt"
 },
 {
 "id": "1114874",
-"name": "كاسيوس",
+"name": "دينسو كاسيوس",
 "num": "30",
 "pos": "الظهير الأيمن",
-"img": "https://imgs.ysscores.com/player/64/5851691424496.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/5851691424496.png",
+"nat": "هولندا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1114874/Denso-Kasius"
 },
 {
 "id": "1513227",
-"name": "إيشيهارا",
+"name": "ريون إيشيهارا",
 "num": "31",
 "pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/64/17865005978867.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/17865005978867.png",
+"nat": "اليابان",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1513227/Rion-Ichihara"
 },
 {
 "id": "873560",
-"name": "دي ويت",
+"name": "ميس دي ويت",
 "num": "34",
 "pos": "الظهير الأيسر",
-"img": "https://imgs.ysscores.com/player/64/17865002322612.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/17865002322612.png",
+"nat": "هولندا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/873560/Mees-de-Wit"
+},
+{
+"id": "915415",
+"name": "بير كوبماينرز",
+"num": "6",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/17865001559219.png",
+"nat": "هولندا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/915415/Peer-Koopmeiners"
+},
+{
+"id": "209384",
+"name": "جوردي كلاسي",
+"num": "8",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/17865002713471.png",
+"nat": "هولندا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/209384/Jordy-Clasie"
+},
+{
+"id": "1417581",
+"name": "كيس سميت",
+"num": "10",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/1971716121660.png",
+"nat": "هولندا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1417581/Kees-Smit"
+},
+{
+"id": "800624",
+"name": "كالفين ستينجز",
+"num": "14",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/17865003519654.png",
+"nat": "هولندا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/800624/Calvin-Stengs"
+},
+{
+"id": "1206846",
+"name": "ستيج ريسينك",
+"num": "16",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/17865071761524.png",
+"nat": "هولندا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1206846/Stije-Resink"
+},
+{
+"id": "1332217",
+"name": "فالديمار بيسكوف",
+"num": "17",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/3541722968665.png",
+"nat": "الدنمارك",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1332217/Valdemar-Byskov"
+},
+{
+"id": "1389199",
+"name": "ديف كواكمان",
+"num": "21",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/3321692716583.png",
+"nat": "هولندا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1389199/Dave-Kwakman"
+},
+{
+"id": "1736327",
+"name": "هيسل دي فيت",
+"num": "75",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/17698710243439.png",
+"nat": "هولندا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1736327/Hessel-de-Wit"
+},
+{
+"id": "1383534",
+"name": "ويسلي باتاتي",
+"num": "7",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17865003808043.png",
+"nat": "البرازيل",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1383534/Weslley-Patati"
+},
+{
+"id": "1321125",
+"name": "ميكس ميردينك",
+"num": "9",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17865003254083.png",
+"nat": "هولندا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1321125/Mexx-Meerdink"
+},
+{
+"id": "1352213",
+"name": "روزانجيلو دال",
+"num": "11",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17865005084793.png",
+"nat": "هولندا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1352213/Ro-Zangelo-Daal"
+},
+{
+"id": "1835054",
+"name": "بنديجوز كوفاتش",
+"num": "18",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17741924237777.png",
+"nat": "هنجاريا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1835054/Bendegúz-Kovács"
+},
+{
+"id": "905457",
+"name": "جيز هورنكامب",
+"num": "19",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17865001794614.png",
+"nat": "هولندا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/905457/Jizz-Hornkamp"
+},
+{
+"id": "1656600",
+"name": "أيوب أوفقير",
+"num": "24",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17865004379015.png",
+"nat": "المغرب",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1656600/Ayoub-Oufkir"
+},
+{
+"id": "1574200",
+"name": "وسيم بوزيان",
+"num": "27",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17865005745667.png",
+"nat": "هولندا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1574200/Wassim-Bouziane"
 }
 ],
 "country": "",
 "stats": {
-"p": 0,
-"w": 0,
-"d": 0,
-"l": 0,
-"gf": 0,
-"ga": 0,
-"pts": 0
+"p": "6",
+"w": "4",
+"d": "0",
+"l": "2",
+"gf": "",
+"ga": "",
+"gd": "6",
+"pts": "12"
 },
 "table": null,
-"news": []
+"news": [],
+"srcId": "10229",
+"tableRank": "8",
+"coach": {
+"name": "ليروي إختيلد",
+"img": "https://imgs.ysscores.com/coach/48/17689182461319.png",
+"link": "https://www.ysscores.com/ar/coach/1233419/Lee-Roy-Echteld"
+}
 }

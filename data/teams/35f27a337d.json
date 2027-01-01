@@ -1,227 +1,492 @@
 {
 "name": "فيرينتسفاروشي",
-"crest": "",
-"upcoming": [],
-"finished": [],
+"crest": "https://imgs.ysscores.com/teams/64/6411690370517.png",
+"upcoming": [
+{
+"id": "6112278",
+"home": "فيرينتسفاروشي",
+"away": "يوفنتوس",
+"hi": "https://imgs.ysscores.com/teams/64/6411690370517.png",
+"ai": "https://imgs.ysscores.com/teams/64/9331690283003.png",
+"date": "2027-01-21",
+"round": "الجولة 7",
+"comp": "uel",
+"time": "19:45",
+"ts": "2027-01-21T19:45:00+02:00",
+"venue": "غروباما أرينا"
+},
+{
+"id": "6112351",
+"home": "هوفنهايم",
+"away": "فيرينتسفاروشي",
+"hi": "https://imgs.ysscores.com/teams/64/5141690288816.png",
+"ai": "https://imgs.ysscores.com/teams/64/6411690370517.png",
+"date": "2027-01-28",
+"round": "الجولة 8",
+"comp": "uel",
+"time": "22:00",
+"ts": "2027-01-28T22:00:00+02:00",
+"venue": "ملعب راين نيكار أرينا"
+}
+],
+"finished": [
+{
+"id": "6112319",
+"home": "ليخ بوزنان",
+"away": "فيرينتسفاروشي",
+"hi": "https://imgs.ysscores.com/teams/64/5751690370495.png",
+"ai": "https://imgs.ysscores.com/teams/64/6411690370517.png",
+"date": "2026-12-10",
+"round": "الجولة 6",
+"comp": "uel",
+"score": "2 - 1"
+},
+{
+"id": "6112280",
+"home": "فيرينتسفاروشي",
+"away": "سيليي",
+"hi": "https://imgs.ysscores.com/teams/64/6411690370517.png",
+"ai": "https://imgs.ysscores.com/teams/64/5451690370497.png",
+"date": "2026-11-26",
+"round": "الجولة 5",
+"comp": "uel",
+"score": "0 - 0"
+},
+{
+"id": "6112255",
+"home": "ميلان",
+"away": "فيرينتسفاروشي",
+"hi": "https://imgs.ysscores.com/teams/64/3181690283002.png",
+"ai": "https://imgs.ysscores.com/teams/64/6411690370517.png",
+"date": "2026-11-05",
+"round": "الجولة 4",
+"comp": "uel",
+"score": "0 - 2"
+},
+{
+"id": "6112281",
+"home": "فيرينتسفاروشي",
+"away": "تورينسي",
+"hi": "https://imgs.ysscores.com/teams/64/6411690370517.png",
+"ai": "https://imgs.ysscores.com/teams/64/3251717500838.png",
+"date": "2026-10-22",
+"round": "الجولة 3",
+"comp": "uel",
+"score": "4 - 1"
+},
+{
+"id": "6112279",
+"home": "فيرينتسفاروشي",
+"away": "فيكتوريا بيلزن",
+"hi": "https://imgs.ysscores.com/teams/64/6411690370517.png",
+"ai": "https://imgs.ysscores.com/teams/64/1111690370499.png",
+"date": "2026-10-15",
+"round": "الجولة 2",
+"comp": "uel",
+"score": "2 - 1"
+},
+{
+"id": "6112299",
+"home": "سيلتك",
+"away": "فيرينتسفاروشي",
+"hi": "https://imgs.ysscores.com/teams/64/9291690387713.png",
+"ai": "https://imgs.ysscores.com/teams/64/6411690370517.png",
+"date": "2026-09-17",
+"round": "الجولة 1",
+"comp": "uel",
+"score": "1 - 3"
+}
+],
 "squad": [
 {
 "id": "764642",
-"name": "فارجا",
+"name": "آدم فارجا",
 "num": "1",
 "pos": "حارس المرمى",
-"img": "https://imgs.ysscores.com/player/64/8101696531358.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/8101696531358.png",
+"nat": "هنجاريا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/764642/Ádám-Varga"
+},
+{
+"id": "466255",
+"name": "غيرغو سيتشي",
+"num": "29",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/381690819959.png",
+"nat": "هنجاريا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/466255/Gergo-Szecsi"
+},
+{
+"id": "1202601",
+"name": "ليفينت أوري",
+"num": "33",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/8661695313701.png",
+"nat": "هنجاريا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1202601/Levente-Ori"
+},
+{
+"id": "1531065",
+"name": "دانيل رادنوتي",
+"num": "63",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/4351708019538.png",
+"nat": "هنجاريا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1531065/Daniel-Radnoti"
+},
+{
+"id": "274023",
+"name": "دينيس ديبوش",
+"num": "90",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/7221697304311.png",
+"nat": "هنجاريا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/274023/Denes-Dibusz"
 },
 {
 "id": "888809",
-"name": "جوميز",
+"name": "ماريانو جوميز",
 "num": "4",
 "pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/64/8581721597649.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/8581721597649.png",
+"nat": "الأرجنتين",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/888809/Mariano-Gómez"
 },
 {
 "id": "1073858",
-"name": "زوهوري",
+"name": "ناثان زوهوري",
 "num": "5",
 "pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/64/17836171196751.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "643986",
-"name": "ناجي",
-"num": "6",
-"pos": "خط وسط مدافع",
-"img": "https://imgs.ysscores.com/player/64/4471697303942.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "940735",
-"name": "بيرمانتشيفتش",
-"num": "7",
-"pos": "الجناح الأيسر",
-"img": "https://imgs.ysscores.com/player/64/2871696436312.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "508889",
-"name": "نابي",
-"num": "8",
-"pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/64/8361690558598.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "763214",
-"name": "ليفي",
-"num": "10",
-"pos": "مهاجم",
-"img": "https://imgs.ysscores.com/player/64/3231721590390.png",
-"nat": "",
-"value": ""
-},
-{
-"id": "1133802",
-"name": "ديلي",
-"num": "11",
-"pos": "الجناح الأيسر",
-"img": "https://imgs.ysscores.com/player/64/201691586445.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/17836171196751.png",
+"nat": "فرنسا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1073858/Nathan-Zohoré"
 },
 {
 "id": "643975",
-"name": "أوسفاث",
+"name": "أتيلا أوسفاث",
 "num": "14",
 "pos": "الظهير الأيمن",
-"img": "https://imgs.ysscores.com/player/64/4891720455786.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/4891720455786.png",
+"nat": "هنجاريا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/643975/Attila-Osvath"
 },
 {
-"id": "799044",
-"name": "أرزاني",
-"num": "15",
-"pos": "الجناح الأيمن",
-"img": "https://imgs.ysscores.com/player/64/6411717670276.png",
-"nat": "",
-"value": ""
+"id": "465362",
+"name": "إندري بوتكا",
+"num": "21",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/9881697303973.png",
+"nat": "هنجاريا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/465362/Endre-Botka"
+},
+{
+"id": "1112499",
+"name": "تون رايميكرز",
+"num": "28",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/8781696040363.png",
+"nat": "بلجيكا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1112499/Toon-Raemaekers"
+},
+{
+"id": "1366383",
+"name": "أوليفر ناجي",
+"num": "54",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17842222656398.png",
+"nat": "هنجاريا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1366383/Olivér-Nagy"
+},
+{
+"id": "1709060",
+"name": "سونجور لاكاتوس",
+"num": "71",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/5581737658967.png",
+"nat": "هنجاريا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1709060/Csongor-Lakatos"
+},
+{
+"id": "1246599",
+"name": "برناباس ناجي",
+"num": "77",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/6251753197570.png",
+"nat": "هنجاريا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1246599/Barnabás-Nagy"
+},
+{
+"id": "643986",
+"name": "أدم ناجي",
+"num": "6",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/4471697303942.png",
+"nat": "هنجاريا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/643986/Adam-Nagy"
+},
+{
+"id": "508889",
+"name": "نابي كيتا",
+"num": "8",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/8361690558598.png",
+"nat": "غينيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/508889/Naby-Keita"
 },
 {
 "id": "532097",
-"name": "زاكارياسن",
+"name": "كريستوفر زاكارياسن",
 "num": "16",
 "pos": "خط وسط مهاجم",
-"img": "https://imgs.ysscores.com/player/64/5221690819960.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/5221690819960.png",
+"nat": "النرويج",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/532097/Kristoffer-Zachariassen"
 },
 {
 "id": "1094989",
-"name": "كوربو",
+"name": "ماريوس كوربو",
 "num": "17",
 "pos": "خط وسط مهاجم",
-"img": "https://imgs.ysscores.com/player/64/4971721468792.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/4971721468792.png",
+"nat": "رومانيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1094989/Marius-Corbu"
 },
 {
 "id": "1418927",
-"name": "باجي",
+"name": "آدم باجي",
 "num": "18",
 "pos": "خط وسط مهاجم",
-"img": "https://imgs.ysscores.com/player/64/17854324868067.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/17854324868067.png",
+"nat": "هنجاريا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1418927/Ádám-Bagi"
 },
 {
 "id": "1165547",
 "name": "كادو",
 "num": "20",
 "pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/64/4741696480791.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/4741696480791.png",
+"nat": "البرازيل",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1165547/Cadu"
 },
 {
 "id": "464981",
-"name": "بيرو",
+"name": "ماتوش بيرو",
 "num": "22",
 "pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/64/5731696991163.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/5731696991163.png",
+"nat": "سلوفاكيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/464981/Matus-Bero"
 },
 {
-"id": "1112499",
-"name": "رايميكرز",
-"num": "28",
-"pos": "قلب دفاع",
-"img": "https://imgs.ysscores.com/player/64/8781696040363.png",
-"nat": "",
-"value": ""
+"id": "1032157",
+"name": "بنس أوتفوس",
+"num": "23",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/5411720456307.png",
+"nat": "هنجاريا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1032157/Bence-Otvos"
 },
 {
-"id": "1366383",
-"name": "ناجي",
-"num": "54",
-"pos": "الظهير الأيمن",
-"img": "https://imgs.ysscores.com/player/64/17842222656398.png",
-"nat": "",
-"value": ""
+"id": "2487006",
+"name": "مارك كوفاتش",
+"num": "30",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/17957234836216.png",
+"nat": "هنجاريا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/2487006/Márk-Kovács"
 },
 {
-"id": "1418928",
-"name": "فارغا",
-"num": "68",
-"pos": "الجناح الأيمن",
-"img": "https://imgs.ysscores.com/player/64/17859504826469.png",
-"nat": "",
-"value": ""
+"id": "438115",
+"name": "كالوم أودودا",
+"num": "47",
+"pos": "خط الوسط الأيمن",
+"img": "https://imgs.ysscores.com/player/48/3171695601107.png",
+"nat": "أيرلندا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/438115/Callum-ODowda"
 },
 {
 "id": "1735841",
-"name": "ماداراز",
+"name": "آدم ماداراز",
 "num": "72",
 "pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/64/4631756313586.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/4631756313586.png",
+"nat": "هنجاريا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1735841/Ádám-Madarász"
 },
 {
-"id": "1242314",
-"name": "جوزيف",
-"num": "75",
-"pos": "قلب الهجوم",
-"img": "https://imgs.ysscores.com/player/64/9161720894275.png",
-"nat": "",
-"value": ""
+"id": "1364056",
+"name": "كريستيان ليستش",
+"num": "76",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/6121690819966.png",
+"nat": "هنجاريا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1364056/Krisztián-Lisztes"
 },
 {
 "id": "660135",
-"name": "ماجيا",
+"name": "حبيب ماجيا",
 "num": "80",
 "pos": "خط وسط مدافع",
-"img": "https://imgs.ysscores.com/player/64/9971690285508.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/9971690285508.png",
+"nat": "ساحل العاج",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/660135/Habib-Maiga"
 },
 {
 "id": "583138",
-"name": "رومينز",
+"name": "فيليب رومينز",
 "num": "88",
 "pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/64/1871690995884.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/1871690995884.png",
+"nat": "بلجيكا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/583138/Philippe-Rommens"
 },
 {
-"id": "274023",
-"name": "ديبوش",
-"num": "90",
-"pos": "حارس المرمى",
-"img": "https://imgs.ysscores.com/player/64/7221697304311.png",
-"nat": "",
-"value": ""
+"id": "1435401",
+"name": "إسحاق بابوي",
+"num": "",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/4591721496255.png",
+"nat": "غانا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1435401/Isaac-Pappoe"
+},
+{
+"id": "940735",
+"name": "فيليكو بيرمانتشيفتش",
+"num": "7",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/2871696436312.png",
+"nat": "صربيا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/940735/Veljko-Birmancevic"
+},
+{
+"id": "763214",
+"name": "جوناثان ليفي",
+"num": "10",
+"pos": "مهاجم",
+"img": "https://imgs.ysscores.com/player/48/3231721590390.png",
+"nat": "السويد",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/763214/Jonathan-Levi"
+},
+{
+"id": "1133802",
+"name": "باميديل يوسف",
+"num": "11",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/201691586445.png",
+"nat": "نيجيريا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1133802/Bamidele-Yusuf"
+},
+{
+"id": "799044",
+"name": "دانيل أرزاني",
+"num": "15",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/6411717670276.png",
+"nat": "أستراليا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/799044/Daniel-Arzani"
+},
+{
+"id": "860756",
+"name": "فرانكو كوفاتشيفيتش",
+"num": "19",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/5571695750740.png",
+"nat": "كرواتيا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/860756/Franko-Kovacevic"
+},
+{
+"id": "1786959",
+"name": "بنجامين غوليك",
+"num": "26",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/8671759428925.png",
+"nat": "هنجاريا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1786959/Benjámin-Gólik"
+},
+{
+"id": "1418928",
+"name": "زيتييني فارغا",
+"num": "68",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17859504826469.png",
+"nat": "هنجاريا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1418928/Zétény-Varga"
+},
+{
+"id": "1479925",
+"name": "شيلارد سابو",
+"num": "74",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/8411753197464.png",
+"nat": "هنجاريا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1479925/Szilárd-Szabó"
+},
+{
+"id": "1242314",
+"name": "ليني جوزيف",
+"num": "75",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/9161720894275.png",
+"nat": "هايتي",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1242314/Lenny-Joseph"
 }
 ],
 "country": "",
 "stats": {
-"p": 0,
-"w": 0,
-"d": 0,
-"l": 0,
-"gf": 0,
-"ga": 0,
-"pts": 0
+"p": "6",
+"w": "4",
+"d": "1",
+"l": "1",
+"gf": "",
+"ga": "",
+"gd": "7",
+"pts": "13"
 },
 "table": null,
-"news": []
+"news": [],
+"srcId": "8222",
+"tableRank": "5",
+"coach": {
+"name": "بالازس بوربيلي",
+"img": "https://imgs.ysscores.com/coach/48/17794871319955.png",
+"link": "https://www.ysscores.com/ar/coach/27525/Balázs-Borbély"
+}
 }

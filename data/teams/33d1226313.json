@@ -1,37 +1,420 @@
 {
 "name": "الشمال",
-"crest": "https://imgs.ysscores.com/teams/128/2961722879498.png",
-"upcoming": [],
-"finished": [],
+"crest": "https://imgs.ysscores.com/teams/64/2961722879498.png",
+"upcoming": [
+{
+"id": "6050116",
+"home": "النصر السعودي",
+"away": "الشمال",
+"hi": "https://imgs.ysscores.com/teams/64/17936673963456.png",
+"ai": "https://imgs.ysscores.com/teams/64/2961722879498.png",
+"date": "2027-02-08",
+"round": "الجولة 7",
+"comp": "acl_asia",
+"time": "20:15",
+"ts": "2027-02-08T20:15:00+02:00"
+},
+{
+"id": "6050127",
+"home": "الشمال",
+"away": "القوة الجوية",
+"hi": "https://imgs.ysscores.com/teams/64/2961722879498.png",
+"ai": "https://imgs.ysscores.com/teams/64/4301729966980.png",
+"date": "2027-02-15",
+"round": "الجولة 8",
+"comp": "acl_asia",
+"time": "20:15",
+"ts": "2027-02-15T20:15:00+02:00"
+}
+],
+"finished": [
+{
+"id": "6050105",
+"home": "القادسية",
+"away": "الشمال",
+"hi": "https://imgs.ysscores.com/teams/64/6611724280721.png",
+"ai": "https://imgs.ysscores.com/teams/64/2961722879498.png",
+"date": "2026-12-07",
+"round": "الجولة 6",
+"comp": "acl_asia",
+"score": "3 - 2"
+},
+{
+"id": "6050098",
+"home": "الشمال",
+"away": "الأهلي السعودي",
+"hi": "https://imgs.ysscores.com/teams/64/2961722879498.png",
+"ai": "https://imgs.ysscores.com/teams/64/9091751485160.png",
+"date": "2026-11-23",
+"round": "الجولة 5",
+"comp": "acl_asia",
+"score": "3 - 2"
+},
+{
+"id": "6050094",
+"home": "استقلال طهران",
+"away": "الشمال",
+"hi": "https://imgs.ysscores.com/teams/64/4531723738539.png",
+"ai": "https://imgs.ysscores.com/teams/64/2961722879498.png",
+"date": "2026-11-03",
+"round": "الجولة 4",
+"comp": "acl_asia",
+"score": "1 - 0"
+},
+{
+"id": "6050087",
+"home": "الشمال",
+"away": "الهلال السعودي",
+"hi": "https://imgs.ysscores.com/teams/64/2961722879498.png",
+"ai": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"date": "2026-10-27",
+"round": "الجولة 3",
+"comp": "acl_asia",
+"score": "3 - 1"
+}
+],
 "squad": [
 {
+"id": "2436219772",
+"name": "علي محمد",
+"num": "1",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/191694733527.png",
+"nat": "قطر",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/2436219772/Ali-Mohammed"
+},
+{
+"id": "1839272",
+"name": "عبدالله الراضي",
+"num": "45",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17872893165322.png",
+"nat": "مصر",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1839272/Abdalla-El-Rady"
+},
+{
+"id": "523763",
+"name": "سعود الخاطر",
+"num": "67",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17872895414849.png",
+"nat": "قطر",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/523763/Saoud-Al-Khater"
+},
+{
+"id": "1711238",
+"name": "باباكار سيك",
+"num": "95",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/7381694776892.png",
+"nat": "السنغال",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1711238/Babacar-Seck"
+},
+{
+"id": "1028129",
+"name": "موفق عوض",
+"num": "2",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17826518244535.png",
+"nat": "قطر",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1028129/Mouafak-Awad"
+},
+{
+"id": "251923",
+"name": "عبدالكريم حسن",
+"num": "3",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/7951721806803.png",
+"nat": "قطر",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/251923/Abdelkarim-Hassan"
+},
+{
+"id": "299981",
+"name": "بابلو ماري",
+"num": "4",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/4111690283030.png",
+"nat": "إسبانيا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/299981/Pablo-Marí"
+},
+{
+"id": "524007",
+"name": "مصعب خضر",
+"num": "6",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17826518889700.png",
+"nat": "قطر",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/524007/Musab-Khoder"
+},
+{
+"id": "1028435",
+"name": "حسين بهزاد",
+"num": "15",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17872895709083.png",
+"nat": "قطر",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1028435/Hussain-Bahzad"
+},
+{
+"id": "1902025",
+"name": "فيديريكو بايس",
+"num": "16",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17756847574491.png",
+"nat": "أوروغواي",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1902025/Federico-Bais"
+},
+{
+"id": "467689",
+"name": "يوسف سابالي",
+"num": "20",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/7251690196877.png",
+"nat": "السنغال",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/467689/Youssouf-Sabaly"
+},
+{
+"id": "737823",
+"name": "ميشيل ترمانيني",
+"num": "23",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/1281705253335.png",
+"nat": "فلسطين",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/737823/Michel-Termanini"
+},
+{
+"id": "301456",
+"name": "جيسون موريلو",
+"num": "24",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17872894127268.png",
+"nat": "كولومبيا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/301456/Jeison-Murillo"
+},
+{
+"id": "922391",
+"name": "أحمد سهيل",
+"num": "37",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17826515766432.png",
+"nat": "قطر",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/922391/Ahmed-Suhail"
+},
+{
+"id": "4714247455",
+"name": "موريلو راموس",
+"num": "44",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17893938185495.png",
+"nat": "البرازيل",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/4714247455/Murilo-Ramos"
+},
+{
+"id": "1340438",
+"name": "فهد وعد",
+"num": "47",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17872893641571.png",
+"nat": "العراق",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1340438/Fahad-Waad"
+},
+{
 "id": "1000876",
-"name": "بن رمضان",
+"name": "محمد علي بن رمضان",
 "num": "5",
 "pos": "خط وسط",
-"img": "https://imgs.ysscores.com/player/64/2381694119822.png",
-"nat": "",
-"value": ""
+"img": "https://imgs.ysscores.com/player/48/2381694119822.png",
+"nat": "تونس",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1000876/Mohamed-Ali-Ben-Romdhane"
+},
+{
+"id": "524005",
+"name": "علي أسد",
+"num": "8",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/6651695061408.png",
+"nat": "قطر",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/524005/Ali-Asad"
+},
+{
+"id": "929834",
+"name": "أليكس كويادو",
+"num": "10",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/17826519693880.png",
+"nat": "إسبانيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/929834/Álex-Collado"
+},
+{
+"id": "644006",
+"name": "عبدالله الأحرق",
+"num": "17",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/17872854075665.png",
+"nat": "قطر",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/644006/Abdullah-Al-Ahrak"
+},
+{
+"id": "933050",
+"name": "عادل بدر",
+"num": "18",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/17872895618409.png",
+"nat": "قطر",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/933050/Adel-Bader"
+},
+{
+"id": "927144",
+"name": "أحمد سيار",
+"num": "27",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/6861698089723.png",
+"nat": "البحرين",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/927144/Ahmed-Sayyar"
+},
+{
+"id": "1177167",
+"name": "نسيم بن عيسى",
+"num": "28",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/9991694777501.png",
+"nat": "الجزائر",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1177167/Nassim-Benaissa"
 },
 {
 "id": "1260147",
 "name": "محمد ربيع حريمات",
 "num": "34",
 "pos": "خط وسط مدافع",
-"img": "https://imgs.ysscores.com/player/original/17810358594060.png",
+"img": "https://imgs.ysscores.com/player/48/17810358594060.png",
 "nat": "المغرب",
-"value": "€ 1.4M"
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1260147/Mohamed-Rabie-Hrimat"
+},
+{
+"id": "422812",
+"name": "تياغو سيلفا",
+"num": "70",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/17826550761513.png",
+"nat": "البرتغال",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/422812/Tiago-Silva"
+},
+{
+"id": "4015219986",
+"name": "مروان بريميل",
+"num": "",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/17872894705193.png",
+"nat": "قطر",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/4015219986/Marwan-Brimil"
+},
+{
+"id": "291214",
+"name": "بغداد بونجاح",
+"num": "11",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/8881694717501.png",
+"nat": "الجزائر",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/291214/Baghdad-Bounedjah"
+},
+{
+"id": "1104407",
+"name": "عمر علي",
+"num": "14",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17826519843201.png",
+"nat": "غانا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1104407/Omar-Ali"
+},
+{
+"id": "445856",
+"name": "ويسلي سعيد",
+"num": "22",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/6451690285518.png",
+"nat": "فرنسا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/445856/Wesley-Saïd"
+},
+{
+"id": "278343",
+"name": "رياض محرز",
+"num": "26",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17771108132091.png",
+"nat": "الجزائر",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/278343/Riyad-Mahrez"
+},
+{
+"id": "3305681066",
+"name": "إبراهيما كوليبالي",
+"num": "58",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17872897002719.png",
+"nat": "غينيا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/3305681066/Ibrahima-Coulibaly"
+},
+{
+"id": "1397149",
+"name": "أحمد محمد السعيد",
+"num": "78",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17826519602031.png",
+"nat": "قطر",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1397149/Ahmad-Mohammed-Al-Saeed"
+},
+{
+"id": "4697919988",
+"name": "عمر محمد",
+"num": "",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17826519517181.png",
+"nat": "الجزائر",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/4697919988/Omar-Mohamed"
 }
 ],
 "country": "",
 "stats": {
-"p": 0,
-"w": 0,
-"d": 0,
-"l": 0,
-"gf": 0,
-"ga": 0,
-"pts": 0
+"p": "6",
+"w": "2",
+"d": "2",
+"l": "2",
+"gf": "",
+"ga": "",
+"gd": "1",
+"pts": "8"
 },
 "table": null,
 "news": [
@@ -65,5 +448,12 @@
 "u": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxNRFZpa2VKeEp6bktnajZtbzMtM0lnMTdXdTVQLVJFM1l6TDFSTEVPZzRUeDR5WEVac0hiMUJieVZPT0czYlRZUG1zcnhGWmQ3VDcxZGdETi1YWHFSWWtFYzlQanBQemxSN3k2ZTFfYXM4WXRFdFNZWjN4SU5QNGlpM3NDb0dIVUdHLV9UQ2ZkRGs1RTZsN1ZKcXdQQmU5aDJwV3hyRE10Qy1fNmRRN1o1NV9uVzFJbU5TZnpBNWpwajVWRzl6MTBtdG01czJZOHllMFNvZXFQWjdwMWJDc3V4RFRoLWRzOU9IdTNKdUZQRjA0cUpFUGs0SWtYT085cFJta1o3TzdaTTRVeEx0NkRZSVpKS0NwT3lRbmRSUlZUd3pOS0pNQlR1NGhUQUxfRXhMZjFGYnQ4cV85QWdTNzRDZTFGeE5fVUNSRmtpR1hzMnZESWV0UzhTOFQxWDZyUkRXWjlOUnBBYjRkMFhodi1xZTc5VzUxSFBSV2ZpSHd3NW96QXVmRlBzNUlYdkFSS0tvdm1TZ01BUjhYVkVTd21jVFdMaWxpQnliVVVJVlp6bVdpZG9Mci1ELVdIR29oOHlMTkVNMXNnSDZTdXpfRjZpVHZlQ3NrQjhRZEItY2RvTXhmaldC?oc=5",
 "d": "30 ديسمبر 2026"
 }
-]
+],
+"srcId": "101904",
+"tableRank": "9",
+"coach": {
+"name": "ديفيد براتس",
+"img": "https://imgs.ysscores.com/coach/48/17918181247274.png",
+"link": "https://www.ysscores.com/ar/coach/301548/David-Prats"
+}
 }

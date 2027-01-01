@@ -55,6 +55,7 @@ def crest_fill(rows, crests):
 
 
 CACHE_DIR = '/tmp/zsc-cache'
+PROXY_DOWN = [False]      # the translate proxy refused a read in this run
 
 
 def _cache_key(path):
@@ -86,8 +87,10 @@ def get(path, tries=3, timeout=40, fresh=False):
         except Exception:
             pass
     # player pages are plain HTML and read fine straight from the site; going direct keeps them
-    # out of the translate proxy's rate limit, which is what left hundreds of players empty
-    direct = path.startswith('player/')
+    # out of the translate proxy's rate limit, which is what left hundreds of players empty.
+    # Once the proxy has refused a read in this run it stays out of the way: it refuses in
+    # bursts, and asking it again for every page would spend the whole run on 429s.
+    direct = path.startswith('player/') or PROXY_DOWN[0]
     url = (('https://www.ysscores.com/ar/' + path) if direct else
            ('https://www-ysscores-com.translate.goog/ar/' + path +
             '?_x_tr_sl=ar&_x_tr_tl=en&_x_tr_hl=en'))
@@ -102,6 +105,23 @@ def get(path, tries=3, timeout=40, fresh=False):
                 except Exception:
                     pass
             return r.stdout
+        # the proxy answers 429 once it has had enough use, and it is the same page behind it:
+        # the site serves that page itself, so a refused proxy read falls back to the site
+        if not direct:
+            PROXY_DOWN[0] = True
+            d = subprocess.run(['curl', '-s', '-L', '-m', str(timeout),
+                                'https://www.ysscores.com/ar/' + path +
+                                ('?' if '?' not in path else '&') +
+                                'cb=%d' % int(time.time() * 1000)],
+                               capture_output=True, text=True)
+            if d.stdout and len(d.stdout) > 20000:
+                if key:
+                    try:
+                        os.makedirs(CACHE_DIR, exist_ok=True)
+                        open(key + '.html', 'w', encoding='utf-8').write(d.stdout)
+                    except Exception:
+                        pass
+                return d.stdout
         time.sleep(1 + i)
     return ''
 

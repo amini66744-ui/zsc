@@ -1,0 +1,658 @@
+{
+"name": "جونبوك",
+"srcId": "46038",
+"crest": "https://imgs.ysscores.com/teams/64/7611690825746.png",
+"country": "",
+"upcoming": [
+{
+"id": "6050026",
+"home": "كيوتو سانغا",
+"away": "جونبوك",
+"hi": "https://imgs.ysscores.com/teams/64/6711716579567.png",
+"ai": "https://imgs.ysscores.com/teams/64/7611690825746.png",
+"date": "2027-02-09",
+"round": "الجولة 7",
+"comp": "acl_asia",
+"time": "12:00",
+"ts": "2027-02-09T12:00:00+02:00"
+},
+{
+"id": "6050035",
+"home": "جونبوك",
+"away": "شنغهاي بورت",
+"hi": "https://imgs.ysscores.com/teams/64/7611690825746.png",
+"ai": "https://imgs.ysscores.com/teams/64/7881692706662.png",
+"date": "2027-02-16",
+"round": "الجولة 8",
+"comp": "acl_asia",
+"time": "12:00",
+"ts": "2027-02-16T12:00:00+02:00"
+}
+],
+"finished": [
+{
+"id": "6050022",
+"home": "جونبوك",
+"away": "غامبا أوساكا",
+"hi": "https://imgs.ysscores.com/teams/64/7611690825746.png",
+"ai": "https://imgs.ysscores.com/teams/64/1681690370505.png",
+"date": "2026-12-02",
+"round": "الجولة 6",
+"comp": "acl_asia",
+"score": "1 - 0"
+},
+{
+"id": "6050015",
+"home": "كاشيما أنتلرز",
+"away": "جونبوك",
+"hi": "https://imgs.ysscores.com/teams/64/7411716579425.png",
+"ai": "https://imgs.ysscores.com/teams/64/7611690825746.png",
+"date": "2026-11-25",
+"round": "الجولة 5",
+"comp": "acl_asia",
+"score": "3 - 0"
+},
+{
+"id": "6050001",
+"home": "جونبوك",
+"away": "جوهور",
+"hi": "https://imgs.ysscores.com/teams/64/7611690825746.png",
+"ai": "https://imgs.ysscores.com/teams/64/6821690370566.png",
+"date": "2026-11-03",
+"round": "الجولة 4",
+"comp": "acl_asia",
+"score": "2 - 0"
+},
+{
+"id": "6049996",
+"home": "بكين",
+"away": "جونبوك",
+"hi": "https://imgs.ysscores.com/teams/64/4651739395122.png",
+"ai": "https://imgs.ysscores.com/teams/64/7611690825746.png",
+"date": "2026-10-27",
+"round": "الجولة 3",
+"comp": "acl_asia",
+"score": "2 - 2"
+},
+{
+"id": "6049985",
+"home": "فيسيل كوبي",
+"away": "جونبوك",
+"hi": "https://imgs.ysscores.com/teams/64/6111690370498.png",
+"ai": "https://imgs.ysscores.com/teams/64/7611690825746.png",
+"date": "2026-10-14",
+"round": "الجولة 2",
+"comp": "acl_asia",
+"score": "2 - 0"
+},
+{
+"id": "6049982",
+"home": "جونبوك",
+"away": "كاشيوا ريسول",
+"hi": "https://imgs.ysscores.com/teams/64/7611690825746.png",
+"ai": "https://imgs.ysscores.com/teams/64/2641739391967.png",
+"date": "2026-09-16",
+"round": "الجولة 1",
+"comp": "acl_asia",
+"score": "2 - 1"
+}
+],
+"squad": [
+{
+"id": "1026730",
+"name": "جو هيون لي",
+"num": "1",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17895514106581.png",
+"nat": "كوريا الجنوبية",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1026730/Ju-hyeon-Lee"
+},
+{
+"id": "1463182",
+"name": "سي هيون جونغ",
+"num": "29",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/5961695211899.png",
+"nat": "كوريا الجنوبية",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1463182/Si-Hyeon-Gong"
+},
+{
+"id": "848068",
+"name": "بومكون سونغ",
+"num": "31",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17810405468412.png",
+"nat": "كوريا الجنوبية",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/848068/Bum-keun-Song"
+},
+{
+"id": "3179083187",
+"name": "هان جيول لي",
+"num": "51",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/3179083187/Han-gyeol-Lee"
+},
+{
+"id": "9322083186",
+"name": "جي وان جيون",
+"num": "71",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/9322083186/Ji-wan-Jeon"
+},
+{
+"id": "1910279",
+"name": "داي يونغ تشونغ",
+"num": "91",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17895516359641.png",
+"nat": "كوريا الجنوبية",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1910279/Dae-young-Chung"
+},
+{
+"id": "623910",
+"name": "يونغ بن كيم",
+"num": "2",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17895516598151.png",
+"nat": "كوريا الجنوبية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/623910/Young-bin-Kim"
+},
+{
+"id": "730745",
+"name": "يون جي وون",
+"num": "3",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17895510222479.png",
+"nat": "كوريا الجنوبية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/730745/Je-woon-Yeon"
+},
+{
+"id": "1326507",
+"name": "تشو وي جي",
+"num": "4",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17805642644558.png",
+"nat": "كوريا الجنوبية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1326507/Wi-je-Cho"
+},
+{
+"id": "468826",
+"name": "جي سو بارك",
+"num": "5",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/5101731519400.png",
+"nat": "كوريا الجنوبية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/468826/Ji-su-Park"
+},
+{
+"id": "1575997",
+"name": "ها جون كيم",
+"num": "15",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17931007003067.png",
+"nat": "كوريا الجنوبية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1575997/Ha-jun-Kim"
+},
+{
+"id": "7912983193",
+"name": "جون يونغ كيم",
+"num": "22",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/7912983193/Jun-yeong-Kim"
+},
+{
+"id": "252178",
+"name": "تاي هوان كيم",
+"num": "23",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/7661695118136.png",
+"nat": "كوريا الجنوبية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/252178/Tae-Hwan-Kim"
+},
+{
+"id": "1023083190",
+"name": "سانغ ميونغ لي",
+"num": "24",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1023083190/Sang-myung-Lee"
+},
+{
+"id": "1714848",
+"name": "هوانغ سونغ جون",
+"num": "27",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17895512934220.png",
+"nat": "كوريا الجنوبية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1714848/Seung-jun-Hwang"
+},
+{
+"id": "4869383192",
+"name": "جاي بن هان",
+"num": "37",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/4869383192/Jae-bin-Han"
+},
+{
+"id": "1714842",
+"name": "جيونغ هيوك سيو",
+"num": "39",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17931035619465.png",
+"nat": "كوريا الجنوبية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1714842/Jeong-hyeok-Seo"
+},
+{
+"id": "1658083188",
+"name": "جو هيونغ كيم",
+"num": "44",
+"pos": "مدافع",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1658083188/Ju-hyeong-Kim"
+},
+{
+"id": "9774283191",
+"name": "تشوي جين وونغ",
+"num": "55",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/9774283191/Jin-woong-Choi"
+},
+{
+"id": "1440173",
+"name": "وو جين تشوي",
+"num": "66",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17805571634664.png",
+"nat": "كوريا الجنوبية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1440173/Woo-jin-Choi"
+},
+{
+"id": "7849960081",
+"name": "كيم سو هيونغ",
+"num": "74",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/7849960081/Su-hyung-Kim"
+},
+{
+"id": "947492",
+"name": "تاي هيون كيم",
+"num": "77",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17895517477228.png",
+"nat": "كوريا الجنوبية",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/947492/Tae-hyeon-Kim"
+},
+{
+"id": "1026783",
+"name": "سيونغ أونغ ماينغ",
+"num": "6",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/7831695210694.png",
+"nat": "كوريا الجنوبية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1026783/Seong-Ung-Maeng"
+},
+{
+"id": "1364202",
+"name": "كانغ سانغ يون",
+"num": "13",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/17931035583248.png",
+"nat": "كوريا الجنوبية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1364202/Sang-yun-Kang"
+},
+{
+"id": "632709",
+"name": "جواو جامبوا",
+"num": "16",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/17895517783058.png",
+"nat": "البرتغال",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/632709/João-Gamboa"
+},
+{
+"id": "1682408",
+"name": "تاي هو جين",
+"num": "17",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/871727972580.png",
+"nat": "كوريا الجنوبية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1682408/Tae-Ho-Jin"
+},
+{
+"id": "2109461259",
+"name": "جون هيوك مون",
+"num": "26",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/2109461259/Jun-hyuk-Moon"
+},
+{
+"id": "622993",
+"name": "لي يونغ جاي",
+"num": "28",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/2571707908041.png",
+"nat": "كوريا الجنوبية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/622993/Yeong-Jae-Lee"
+},
+{
+"id": "1436321",
+"name": "دودوزينيو",
+"num": "30",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/6731693937610.png",
+"nat": "البرازيل",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1436321/Dodô"
+},
+{
+"id": "1714838",
+"name": "سيوك جين",
+"num": "33",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/17895513646857.png",
+"nat": "كوريا الجنوبية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1714838/Seok-jin-Han"
+},
+{
+"id": "2628083195",
+"name": "نام أونغ جانغ",
+"num": "36",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/2628083195/Nam-ung-Jang"
+},
+{
+"id": "2336783196",
+"name": "هيون سو وو",
+"num": "42",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/2336783196/Hyun-soo-Woo"
+},
+{
+"id": "7338383197",
+"name": "جيون هي لي",
+"num": "47",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/7338383197/Geon-hee-Lee"
+},
+{
+"id": "4557383201",
+"name": "غيو بين كو",
+"num": "61",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/4557383201/Gyo-bin-Koo"
+},
+{
+"id": "9782083198",
+"name": "تاي يونغ كيم",
+"num": "62",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/9782083198/Tae-young-Kim"
+},
+{
+"id": "7553583199",
+"name": "سيونغ مين هان",
+"num": "63",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/17950956037750.png",
+"nat": "كوريا الجنوبية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/7553583199/Seung-min-Han"
+},
+{
+"id": "1910277",
+"name": "هيون مين بارك",
+"num": "70",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/17962049977039.png",
+"nat": "كوريا الجنوبية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1910277/Hyun-min-Park"
+},
+{
+"id": "7212283200",
+"name": "هي بيوك كواك",
+"num": "80",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/7212283200/Hee-byeok-Kwak"
+},
+{
+"id": "7084083202",
+"name": "هيون سوك يون",
+"num": "88",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/7084083202/Hyun-seok-Yoon"
+},
+{
+"id": "622980",
+"name": "كيم جين غيو",
+"num": "97",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/5131749147517.png",
+"nat": "كوريا الجنوبية",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/622980/Jin-gyu-Kim"
+},
+{
+"id": "828272",
+"name": "دونج جوون لي",
+"num": "7",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/5251696422489.png",
+"nat": "كوريا الجنوبية",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/828272/Dong-jun-Lee"
+},
+{
+"id": "1173651",
+"name": "تياجو أوروبو",
+"num": "9",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/7911707907807.png",
+"nat": "البرازيل",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1173651/Tiago-Orobo"
+},
+{
+"id": "848098",
+"name": "سيونج وو لي",
+"num": "10",
+"pos": "مهاجم",
+"img": "https://imgs.ysscores.com/player/48/1781720890027.png",
+"nat": "كوريا الجنوبية",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/848098/Seung-Woo-Lee"
+},
+{
+"id": "926374",
+"name": "سونغ سوب كيم",
+"num": "11",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17895509985542.png",
+"nat": "كوريا الجنوبية",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/926374/Seung-sub-Kim"
+},
+{
+"id": "9580583203",
+"name": "جو يونغ بارك",
+"num": "19",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/9580583203/Ju-yeong-Park"
+},
+{
+"id": "310783",
+"name": "باتريك توماسي",
+"num": "21",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/3441720452271.png",
+"nat": "غانا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/310783/Patrick-Twumasi"
+},
+{
+"id": "5619383204",
+"name": "سونغ مين أوم",
+"num": "34",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/5619383204/Seung-min-Um"
+},
+{
+"id": "5473883205",
+"name": "آن تاي هون",
+"num": "40",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/5473883205/Tae-hun-An"
+},
+{
+"id": "1440081",
+"name": "تشانغ هون كيم",
+"num": "79",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/631726749573.png",
+"nat": "كوريا الجنوبية",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1440081/Chang-Hoon-Kim"
+},
+{
+"id": "1169354",
+"name": "جيتيس باولاوسكاس",
+"num": "81",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/8131697296543.png",
+"nat": "ليتوانيا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1169354/Gytis-Paulauskas"
+},
+{
+"id": "2282883206",
+"name": "سانغ وون جونغ",
+"num": "90",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/2282883206/Sang-woon-Jeong"
+},
+{
+"id": "1669646",
+"name": "إيتالو فارغاس",
+"num": "95",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17847385957267.png",
+"nat": "البرازيل",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1669646/Italo-Vargas"
+},
+{
+"id": "7653583207",
+"name": "جون هوي ليم",
+"num": "98",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "كوريا الجنوبية",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/7653583207/Jun-hwi-Lim"
+},
+{
+"id": "1060635",
+"name": "برونو موتا",
+"num": "99",
+"pos": "مهاجم",
+"img": "https://imgs.ysscores.com/player/48/2941753871604.png",
+"nat": "البرازيل",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1060635/Bruno-Mota"
+}
+],
+"stats": {
+"p": "6",
+"w": "3",
+"d": "1",
+"l": "2",
+"gf": "",
+"ga": "",
+"gd": "-1",
+"pts": "10"
+},
+"tableRank": "8",
+"coach": {
+"name": "جونغ-يونغ جونغ",
+"img": "https://imgs.ysscores.com/coach/48/17895512988641.png",
+"link": "https://www.ysscores.com/ar/coach/1136248/Jeong-Yong-Jung"
+}
+}

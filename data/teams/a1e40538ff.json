@@ -1,18 +1,462 @@
 {
 "name": "بياليستوك",
-"crest": "",
-"upcoming": [],
-"finished": [],
-"squad": [],
+"crest": "https://imgs.ysscores.com/teams/64/7871722374006.png",
+"upcoming": [
+{
+"id": "6112338",
+"home": "بياليستوك",
+"away": "ليون",
+"hi": "https://imgs.ysscores.com/teams/64/7871722374006.png",
+"ai": "https://imgs.ysscores.com/teams/64/4081690287528.png",
+"date": "2027-01-21",
+"round": "الجولة 7",
+"comp": "uel",
+"time": "19:45",
+"ts": "2027-01-21T19:45:00+02:00",
+"venue": "ستاد مدينة بياليستوك"
+},
+{
+"id": "6112284",
+"home": "فيكتوريا بيلزن",
+"away": "بياليستوك",
+"hi": "https://imgs.ysscores.com/teams/64/1111690370499.png",
+"ai": "https://imgs.ysscores.com/teams/64/7871722374006.png",
+"date": "2027-01-28",
+"round": "الجولة 8",
+"comp": "uel",
+"time": "22:00",
+"ts": "2027-01-28T22:00:00+02:00",
+"venue": "دوسان أرينا"
+}
+],
+"finished": [
+{
+"id": "6112340",
+"home": "بياليستوك",
+"away": "كريستال بالاس",
+"hi": "https://imgs.ysscores.com/teams/64/7871722374006.png",
+"ai": "https://imgs.ysscores.com/teams/64/6121690118883.png",
+"date": "2026-12-10",
+"round": "الجولة 6",
+"comp": "uel",
+"score": "2 - 2"
+},
+{
+"id": "6112332",
+"home": "سندرلاند",
+"away": "بياليستوك",
+"hi": "https://imgs.ysscores.com/teams/64/10001690823905.png",
+"ai": "https://imgs.ysscores.com/teams/64/7871722374006.png",
+"date": "2026-11-26",
+"round": "الجولة 5",
+"comp": "uel",
+"score": "1 - 1"
+},
+{
+"id": "6112380",
+"home": "ليفسكي",
+"away": "بياليستوك",
+"hi": "https://imgs.ysscores.com/teams/64/8501717488667.png",
+"ai": "https://imgs.ysscores.com/teams/64/7871722374006.png",
+"date": "2026-11-05",
+"round": "الجولة 4",
+"comp": "uel",
+"score": "1 - 0"
+},
+{
+"id": "6112341",
+"home": "بياليستوك",
+"away": "آرارات أرمينيا",
+"hi": "https://imgs.ysscores.com/teams/64/7871722374006.png",
+"ai": "https://imgs.ysscores.com/teams/64/3161723108818.png",
+"date": "2026-10-15",
+"round": "الجولة 2",
+"comp": "uel",
+"score": "3 - 1"
+}
+],
+"squad": [
+{
+"id": "1658897",
+"name": "ميشال بيرشيل",
+"num": "1",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17850952757598.png",
+"nat": "بولندا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1658897/Michał-Perchel"
+},
+{
+"id": "1306211",
+"name": "سلافومير أبراموفيتش",
+"num": "50",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/5411721467133.png",
+"nat": "بولندا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1306211/Sławomir-Abramowicz"
+},
+{
+"id": "1784272",
+"name": "أدريان داماسيفيتش",
+"num": "66",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/6411759423881.png",
+"nat": "بولندا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1784272/Adrian-Damasiewicz"
+},
+{
+"id": "1787671",
+"name": "ياكوب رابيتشكو",
+"num": "67",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/9961759205641.png",
+"nat": "بولندا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1787671/Jakub-Rabiczko"
+},
+{
+"id": "1304445",
+"name": "سيزاري بولاك",
+"num": "2",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/5371727978166.png",
+"nat": "بولندا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1304445/Cezary-Polak"
+},
+{
+"id": "924935",
+"name": "دوسان ستوجينوفيتش",
+"num": "3",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/1581721466844.png",
+"nat": "سلوفينيا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/924935/Dusan-Stojinovic"
+},
+{
+"id": "934952",
+"name": "يوكي كوباياشي",
+"num": "4",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/8511695090258.png",
+"nat": "اليابان",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/934952/Yuki-Kobayashi"
+},
+{
+"id": "1184043",
+"name": "بيرناردو فيتال",
+"num": "5",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/7851690384295.png",
+"nat": "البرتغال",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1184043/Bernardo-Vital"
+},
+{
+"id": "1156126",
+"name": "نوربرت فويتوزيك",
+"num": "15",
+"pos": "مدافع",
+"img": "https://imgs.ysscores.com/player/48/5011739465803.png",
+"nat": "بولندا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1156126/Norbert-Wojtuszek"
+},
+{
+"id": "1132121",
+"name": "بارتومي فداويك",
+"num": "20",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/8781719575282.png",
+"nat": "بولندا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1132121/Bartlomiej-Wdowik"
+},
+{
+"id": "1630298",
+"name": "جيليرمي مونتويا",
+"num": "23",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/8971715672906.png",
+"nat": "البرتغال",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1630298/Guilherme-Montóia"
+},
+{
+"id": "980264",
+"name": "رودريجو كونسيساو",
+"num": "27",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17920939235889.png",
+"nat": "البرتغال",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/980264/Rodrigo-Conceição"
+},
+{
+"id": "1161614",
+"name": "أبوستولوس كونستانتوبولوس",
+"num": "44",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/4401721667743.png",
+"nat": "اليونان",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1161614/Apostolos-Konstantopoulos"
+},
+{
+"id": "1785480",
+"name": "بارتومييج كراسييفيتش",
+"num": "61",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/4581759205683.png",
+"nat": "بولندا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1785480/Bartłomiej-Krasiewicz"
+},
+{
+"id": "1203501",
+"name": "شيمون بانكيفيتش",
+"num": "62",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17866430341638.png",
+"nat": "بولندا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1203501/Szymon-Pankiewicz"
+},
+{
+"id": "560564",
+"name": "تاراس رومانشوك",
+"num": "6",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/1171717782618.png",
+"nat": "بولندا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/560564/Taras-Romanczuk"
+},
+{
+"id": "1366619",
+"name": "دافيد دراخال",
+"num": "8",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/9941695114028.png",
+"nat": "بولندا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1366619/Dawid-Drachal"
+},
+{
+"id": "573756",
+"name": "جيسوس ايماز",
+"num": "11",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/2231721466638.png",
+"nat": "إسبانيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/573756/Jesus-Imaz"
+},
+{
+"id": "916335",
+"name": "هامبوس فينديل",
+"num": "14",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/5371721726346.png",
+"nat": "السويد",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/916335/Hampus-Finndell"
+},
+{
+"id": "1252223",
+"name": "أزيل جاكسون",
+"num": "16",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/3401695938593.png",
+"nat": "أمريكا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1252223/AZ-Jackson"
+},
+{
+"id": "1161870",
+"name": "أندرس كلينج",
+"num": "19",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/8661692773757.png",
+"nat": "الدنمارك",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1161870/Anders-Klynge"
+},
+{
+"id": "906919",
+"name": "سيرخيو لوزانو",
+"num": "21",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/17861951449437.png",
+"nat": "إسبانيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/906919/Sergio-Lozano"
+},
+{
+"id": "2097593",
+"name": "أولاف بانكيفيتش",
+"num": "63",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/17850956041422.png",
+"nat": "بولندا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/2097593/Olaf-Pankiewicz"
+},
+{
+"id": "1853352",
+"name": "ياكوب كوخارسكِي",
+"num": "70",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/17895612276776.png",
+"nat": "بولندا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1853352/Jakub-Kucharski"
+},
+{
+"id": "1681526",
+"name": "إيريك كوزلوفسكي",
+"num": "85",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/17654752788699.png",
+"nat": "بولندا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1681526/Eryk-Kozłowski"
+},
+{
+"id": "1177738",
+"name": "كاجيتان سزميت",
+"num": "7",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/6381749669778.png",
+"nat": "بولندا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1177738/Kajetan-Szmyt"
+},
+{
+"id": "1668215",
+"name": "ديميتريس راليس",
+"num": "9",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/4661723385418.png",
+"nat": "اليونان",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1668215/Dimitris-Rallis"
+},
+{
+"id": "1624587",
+"name": "جيريمي أجبونيفو",
+"num": "10",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/6501721595099.png",
+"nat": "السويد",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1624587/Jeremy-Agbonifo"
+},
+{
+"id": "1224181",
+"name": "يوسف سيلا",
+"num": "17",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/2001696622922.png",
+"nat": "بلجيكا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1224181/Youssuf-Sylla"
+},
+{
+"id": "1673762",
+"name": "عثمان سو",
+"num": "30",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17704630448268.png",
+"nat": "فرنسا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1673762/Ousmane-Sow"
+},
+{
+"id": "1098041",
+"name": "ألكسندر تشيركوفيتش",
+"num": "32",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/8751695295313.png",
+"nat": "صربيا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1098041/Aleksandar-Cirkovic"
+},
+{
+"id": "2097592",
+"name": "باويل باكييلا",
+"num": "59",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17850956173441.png",
+"nat": "بولندا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/2097592/Paweł-Pakieła"
+},
+{
+"id": "1843902",
+"name": "ماكسيم كونونوف",
+"num": "65",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "بيلاروسيا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1843902/Maksim-Kononov"
+},
+{
+"id": "728478",
+"name": "كميل جوزوياك",
+"num": "72",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/8451694816569.png",
+"nat": "بولندا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/728478/Kamil-Jozwiak"
+},
+{
+"id": "1899615",
+"name": "زاكاري زاليفسكي",
+"num": "80",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17850952522904.png",
+"nat": "بولندا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1899615/Zachary-Zalewski"
+},
+{
+"id": "1863440",
+"name": "ماسيج كوزنسكي",
+"num": "90",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17850952645019.png",
+"nat": "بولندا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1863440/Maciej-Kuczyński"
+},
+{
+"id": "1186446",
+"name": "نيك بريليك",
+"num": "99",
+"pos": "مهاجم",
+"img": "https://imgs.ysscores.com/player/48/8891721575894.png",
+"nat": "سلوفينيا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1186446/Nik-Prelec"
+}
+],
 "country": "",
 "stats": {
-"p": 0,
-"w": 0,
-"d": 0,
-"l": 0,
-"gf": 0,
-"ga": 0,
-"pts": 0
+"p": "6",
+"w": "1",
+"d": "2",
+"l": "3",
+"gf": "",
+"ga": "",
+"gd": "-3",
+"pts": "5"
 },
 "table": null,
 "news": [
@@ -46,5 +490,12 @@
 "u": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPSzB3M0NKTEphallXdHF3aDlycXpwYnJvMGIyVXY2MjhuX25kb2EyU2YzY0NPYy1ZWDFGc0ZPVHB6cnFNcUVPWS10SGk0WlNWTXdCRUJOU2FKWGZYN3N1LTJyeFJ6Nklma2JpNEVSdHhhYlFsSXFYdElfNHo0MkxKOEpmeEtXSTZfZDVnZmlVeGt4QWprRW5Dd2Y3SGE5V280REhvWi1QYzE5cEF1TXBYLWtmTXpocGdKbHBUbmZCajk2LU9XNmN3dHNYWUVnOVBRbUdlU3VUdEJHWk5MOXVvbnZPZXhTUE44YkU2NU1iVUxHeEEtRThITllwVnRZb05Oel8wT3Z1b043Z3RGaUt4RkpvMFBYV00wUV9OeG5NMG1DWlRh?oc=5",
 "d": "11 أغسطس 2026"
 }
-]
+],
+"srcId": "1957",
+"tableRank": "29",
+"coach": {
+"name": "أدريان سيمينيتس",
+"img": "https://imgs.ysscores.com/coach/48/9031720346350.png",
+"link": "https://www.ysscores.com/ar/coach/1459811/Adrian-Siemieniec"
+}
 }

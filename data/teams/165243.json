@@ -1,0 +1,481 @@
+{
+"name": "بوريرام",
+"srcId": "165243",
+"crest": "https://imgs.ysscores.com/teams/64/4051693170735.png",
+"country": "",
+"upcoming": [],
+"finished": [
+{
+"id": "6050020",
+"home": "بوريرام",
+"away": "كيوتو سانغا",
+"hi": "https://imgs.ysscores.com/teams/64/4051693170735.png",
+"ai": "https://imgs.ysscores.com/teams/64/6711716579567.png",
+"date": "2026-12-01",
+"round": "الجولة 6",
+"comp": "acl_asia",
+"score": "1 - 0"
+},
+{
+"id": "6050013",
+"home": "شنغهاي بورت",
+"away": "بوريرام",
+"hi": "https://imgs.ysscores.com/teams/64/7881692706662.png",
+"ai": "https://imgs.ysscores.com/teams/64/4051693170735.png",
+"date": "2026-11-24",
+"round": "الجولة 5",
+"comp": "acl_asia",
+"score": "3 - 1"
+},
+{
+"id": "6050007",
+"home": "بوريرام",
+"away": "كاشيما أنتلرز",
+"hi": "https://imgs.ysscores.com/teams/64/4051693170735.png",
+"ai": "https://imgs.ysscores.com/teams/64/7411716579425.png",
+"date": "2026-11-04",
+"round": "الجولة 4",
+"comp": "acl_asia",
+"score": "0 - 0"
+},
+{
+"id": "6049981",
+"home": "جوهور",
+"away": "بوريرام",
+"hi": "https://imgs.ysscores.com/teams/64/6821690370566.png",
+"ai": "https://imgs.ysscores.com/teams/64/4051693170735.png",
+"date": "2026-09-15",
+"round": "الجولة 1",
+"comp": "acl_asia",
+"score": "1 - 1"
+}
+],
+"squad": [
+{
+"id": "214938",
+"name": "نيل إثيريدج",
+"num": "13",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17894792489951.png",
+"nat": "الفلبين",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/214938/Neil-Etheridge"
+},
+{
+"id": "5636566613",
+"name": "كورافات ناريتشان",
+"num": "29",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/3971757956667.png",
+"nat": "تايلاند",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/5636566613/Korraphat-Nareechan"
+},
+{
+"id": "182416",
+"name": "تشاتشاي بودبروم",
+"num": "34",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/3201695134700.png",
+"nat": "تايلاند",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/182416/Chatchai-Bootprom"
+},
+{
+"id": "9295983104",
+"name": "برابوت تشونغشاروين",
+"num": "45",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17894796655679.png",
+"nat": "تايلاند",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/9295983104/Prapot-Chongcharoen"
+},
+{
+"id": "852122",
+"name": "بانسا هيمفيبون",
+"num": "3",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/6471695207250.png",
+"nat": "تايلاند",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/852122/Pansa-Hemviboon"
+},
+{
+"id": "577660",
+"name": "ناثان كاردوسو",
+"num": "5",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/2921695950230.png",
+"nat": "البرازيل",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/577660/Nathan-Pelae"
+},
+{
+"id": "291854",
+"name": "كورتيس غود",
+"num": "6",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/5561695203183.png",
+"nat": "أستراليا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/291854/Curtis-Good"
+},
+{
+"id": "601042",
+"name": "ناروبادين ويراواتنودوم",
+"num": "15",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17894793378742.png",
+"nat": "تايلاند",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/601042/Narubadin-Weerawatnodom"
+},
+{
+"id": "687568",
+"name": "لوكاس أهيخادو",
+"num": "17",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/1851755175335.png",
+"nat": "إسبانيا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/687568/Lucas-Ahijado"
+},
+{
+"id": "640486",
+"name": "مارك نافارو",
+"num": "22",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17894726009341.png",
+"nat": "إسبانيا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/640486/Marc-Navarro"
+},
+{
+"id": "364855",
+"name": "أوروش رادكوفيتش",
+"num": "26",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/7111690927809.png",
+"nat": "صربيا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/364855/Uros-Radakovic"
+},
+{
+"id": "583763",
+"name": "كاجو",
+"num": "31",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/5721696458963.png",
+"nat": "البرازيل",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/583763/Caju"
+},
+{
+"id": "933759",
+"name": "جاكافان برايسوان",
+"num": "39",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/9191696339610.png",
+"nat": "تايلاند",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/933759/Jakkaphan-Praisuwan"
+},
+{
+"id": "946441",
+"name": "إدوارد مانشا",
+"num": "40",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/881708514482.png",
+"nat": "البرازيل",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/946441/Edu-Mancha"
+},
+{
+"id": "182704",
+"name": "ثيراثون بونماثان",
+"num": "55",
+"pos": "مدافع",
+"img": "https://imgs.ysscores.com/player/48/17894792685810.png",
+"nat": "تايلاند",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/182704/Theerathon-Bunmathan"
+},
+{
+"id": "883471",
+"name": "شينافات لياوه",
+"num": "75",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17894792598641.png",
+"nat": "تايلاند",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/883471/Shinnaphat-Leeaoh"
+},
+{
+"id": "6930883105",
+"name": "سوبانات مهاواي",
+"num": "78",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "تايلاند",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/6930883105/Supanat-Mahawai"
+},
+{
+"id": "675084",
+"name": "خوان إيبيزا",
+"num": "",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/1941757945205.png",
+"nat": "إسبانيا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/675084/Juan-Ibiza"
+},
+{
+"id": "922597",
+"name": "ساسالاك هايبراخون",
+"num": "2",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/8661696405766.png",
+"nat": "تايلاند",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/922597/Sasalak-Haiprakhon"
+},
+{
+"id": "817233",
+"name": "رضا أسدي",
+"num": "4",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/3641692009498.png",
+"nat": "إيران",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/817233/Reza-Asadi"
+},
+{
+"id": "319976",
+"name": "باولو هنريكي",
+"num": "8",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/17894793471653.png",
+"nat": "البرازيل",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/319976/Paulo-Henrique"
+},
+{
+"id": "562884",
+"name": "كينيث دوجال",
+"num": "16",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/4731719585636.png",
+"nat": "تايلاند",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/562884/Kenny-Dougall"
+},
+{
+"id": "428266",
+"name": "فوكان سافيتشيفيتش",
+"num": "18",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/17894792396552.png",
+"nat": "مونتينيغرو",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/428266/Vukan-Savicevic"
+},
+{
+"id": "822808",
+"name": "توني مويا",
+"num": "20",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/17918900862258.png",
+"nat": "إسبانيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/822808/Toni-Moya"
+},
+{
+"id": "359697",
+"name": "جوران كاوزيتش",
+"num": "23",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/221695206671.png",
+"nat": "صربيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/359697/Goran-Causic"
+},
+{
+"id": "876799",
+"name": "فيتيوات سوكجيتثاماكول",
+"num": "27",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/8241696339347.png",
+"nat": "تايلاند",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/876799/Phitiwat-Sookjitthammakul"
+},
+{
+"id": "1544522",
+"name": "ثاناكريت تشوتموانجباك",
+"num": "33",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/8321726493171.png",
+"nat": "تايلاند",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1544522/Thanakrit-Chotmuangpak"
+},
+{
+"id": "1050409",
+"name": "دارلان مينديز",
+"num": "37",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/17710075803047.png",
+"nat": "البرازيل",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1050409/Darlan"
+},
+{
+"id": "1315883106",
+"name": "فونفيتاك رونغروينغ",
+"num": "65",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/17894795899773.png",
+"nat": "تايلاند",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1315883106/Phonphithak-Rungrueang"
+},
+{
+"id": "319822",
+"name": "ياسين بن زية",
+"num": "",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/7571690819928.png",
+"nat": "الجزائر",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/319822/Yassine-Benzia"
+},
+{
+"id": "902692",
+"name": "بيسولي",
+"num": "7",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/1921726492167.png",
+"nat": "البرازيل",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/902692/Bissoli"
+},
+{
+"id": "922594",
+"name": "سوباتشاي جايديد",
+"num": "9",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/1441696405863.png",
+"nat": "تايلاند",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/922594/Supachai-Chaided"
+},
+{
+"id": "522577",
+"name": "سيباس مويانو",
+"num": "10",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17894726239710.png",
+"nat": "إسبانيا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/522577/Sebas-Moyano"
+},
+{
+"id": "1423617",
+"name": "أنان يودسانجوال",
+"num": "11",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/2611717672106.png",
+"nat": "تايلاند",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1423617/Anan-Yodsangwal"
+},
+{
+"id": "630651",
+"name": "كينغسلي شيندلر",
+"num": "19",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/8601690289028.png",
+"nat": "غانا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/630651/Kingsley-Schindler"
+},
+{
+"id": "546765932",
+"name": "إخلاص سانرون",
+"num": "21",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17678713655806.png",
+"nat": "تايلاند",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/546765932/Iklas-Sanron"
+},
+{
+"id": "641206",
+"name": "روبن سانشيز",
+"num": "28",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/2841696241416.png",
+"nat": "إسبانيا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/641206/Rubén-Sánchez"
+},
+{
+"id": "767730",
+"name": "ستيفان شيمر",
+"num": "30",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/7431690289123.png",
+"nat": "ألمانيا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/767730/Stefan-Schimmer"
+},
+{
+"id": "1711619",
+"name": "ناثاكورن راتاناسووان",
+"num": "54",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/5591757945042.png",
+"nat": "تايلاند",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1711619/Nathakorn-Rattanasuwan"
+},
+{
+"id": "462963",
+"name": "ألكسندرو تودوريه",
+"num": "99",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/8531695038269.png",
+"nat": "رومانيا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/462963/Alexandru-Tudorie"
+},
+{
+"id": "473891",
+"name": "كارلوس جونيور",
+"num": "",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/7521690996423.png",
+"nat": "البرازيل",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/473891/Carlos-Júnior"
+}
+],
+"stats": {
+"p": "6",
+"w": "1",
+"d": "3",
+"l": "2",
+"gf": "",
+"ga": "",
+"gd": "-2",
+"pts": "6"
+},
+"tableRank": "12",
+"coach": {
+"name": "هيكتور بيدوليو",
+"img": "https://imgs.ysscores.com/coach/48/3711726512692.png",
+"link": "https://www.ysscores.com/ar/coach/1248690/Héctor-Bidoglio"
+}
+}

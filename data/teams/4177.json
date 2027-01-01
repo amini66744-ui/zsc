@@ -1,0 +1,503 @@
+{
+"name": "بكين",
+"srcId": "4177",
+"crest": "https://imgs.ysscores.com/teams/64/4651739395122.png",
+"country": "",
+"upcoming": [
+{
+"id": "6050032",
+"home": "بكين",
+"away": "نيوكاسل جيتس",
+"hi": "https://imgs.ysscores.com/teams/64/4651739395122.png",
+"ai": "https://imgs.ysscores.com/teams/64/8881739358521.png",
+"date": "2027-02-16",
+"round": "الجولة 8",
+"comp": "acl_asia",
+"time": "12:00",
+"ts": "2027-02-16T12:00:00+02:00"
+}
+],
+"finished": [
+{
+"id": "6050009",
+"home": "دايجون",
+"away": "بكين",
+"hi": "https://imgs.ysscores.com/teams/64/17960732789196.png",
+"ai": "https://imgs.ysscores.com/teams/64/4651739395122.png",
+"date": "2026-11-24",
+"round": "الجولة 5",
+"comp": "acl_asia",
+"score": "3 - 2"
+},
+{
+"id": "6050005",
+"home": "تاي بورت",
+"away": "بكين",
+"hi": "https://imgs.ysscores.com/teams/64/6421692706877.png",
+"ai": "https://imgs.ysscores.com/teams/64/4651739395122.png",
+"date": "2026-11-03",
+"round": "الجولة 4",
+"comp": "acl_asia",
+"score": "7 - 4"
+},
+{
+"id": "6049996",
+"home": "بكين",
+"away": "جونبوك",
+"hi": "https://imgs.ysscores.com/teams/64/4651739395122.png",
+"ai": "https://imgs.ysscores.com/teams/64/7611690825746.png",
+"date": "2026-10-27",
+"round": "الجولة 3",
+"comp": "acl_asia",
+"score": "2 - 2"
+}
+],
+"squad": [
+{
+"id": "1913081",
+"name": "تونغيون لو",
+"num": "14",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17894768404312.png",
+"nat": "الصين",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1913081/Tongyun-Lu"
+},
+{
+"id": "978467",
+"name": "جياكي هان",
+"num": "22",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/1431719048226.png",
+"nat": "الصين",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/978467/Jiaqi-Han"
+},
+{
+"id": "1385151",
+"name": "ليو شاوزيانغ",
+"num": "31",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17870227278392.png",
+"nat": "الصين",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1385151/Shaoziyang-Liu"
+},
+{
+"id": "1475886",
+"name": "نورلي عباس",
+"num": "33",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/4011758194785.png",
+"nat": "الصين",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1475886/Nureli-Abbas"
+},
+{
+"id": "117465",
+"name": "سين هو",
+"num": "34",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/931760985971.png",
+"nat": "الصين",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/117465/Sen-Hou"
+},
+{
+"id": "1168747",
+"name": "جيانزي زانغ",
+"num": "39",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/8931759392075.png",
+"nat": "الصين",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1168747/Jianzhi-Zhang"
+},
+{
+"id": "955361",
+"name": "شاوكونغ وو",
+"num": "2",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/2451749129649.png",
+"nat": "الصين",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/955361/Shaocong-Wu"
+},
+{
+"id": "1037307",
+"name": "يوبينغ هي",
+"num": "3",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/4701755570847.png",
+"nat": "الصين",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1037307/Yupeng-He"
+},
+{
+"id": "167985",
+"name": "لي لي",
+"num": "4",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/7241705154155.png",
+"nat": "الصين",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/167985/Lei-Li"
+},
+{
+"id": "711074",
+"name": "غويليرمي راموس",
+"num": "5",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/2101720808825.png",
+"nat": "البرتغال",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/711074/Gui-Ramos"
+},
+{
+"id": "7398167170",
+"name": "روييو لي",
+"num": "16",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/9321760985860.png",
+"nat": "الصين",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/7398167170/Ruiyue-Li"
+},
+{
+"id": "1130091",
+"name": "يوي تسي نام",
+"num": "21",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/6471705185379.png",
+"nat": "هونج كونج",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1130091/Tze-Nam-Yue"
+},
+{
+"id": "854808",
+"name": "عبد الحميد عبد الغني",
+"num": "24",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17870293623807.png",
+"nat": "الصين",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/854808/Abduhamit-Abdugheni"
+},
+{
+"id": "435214",
+"name": "أوروس سبايتش",
+"num": "25",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/3631695083241.png",
+"nat": "صربيا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/435214/Uros-Spajic"
+},
+{
+"id": "1249785",
+"name": "يانغ باي",
+"num": "26",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/1571758198315.png",
+"nat": "الصين",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1249785/Yang-Bai"
+},
+{
+"id": "185706",
+"name": "غانغ وانغ",
+"num": "27",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17894764221886.png",
+"nat": "الصين",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/185706/Gang-Wang"
+},
+{
+"id": "1679835",
+"name": "شوانججيه فان",
+"num": "30",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/3381758194952.png",
+"nat": "الصين",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1679835/Shuangjie-Fan"
+},
+{
+"id": "1919182",
+"name": "هانتشي لين",
+"num": "42",
+"pos": "مدافع",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "الصين",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1919182/Hanqi-Lin"
+},
+{
+"id": "1913080",
+"name": "جييفو دينغ",
+"num": "47",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17870284814513.png",
+"nat": "الصين",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1913080/Jiefu-Deng"
+},
+{
+"id": "6155183068",
+"name": "تسيشيانغ لو",
+"num": "55",
+"pos": "مدافع",
+"img": "https://imgs.ysscores.com/player/48/17894772242444.png",
+"nat": "الصين",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/6155183068/Zixiang-Luo"
+},
+{
+"id": "1267733",
+"name": "نيبيجان محمد",
+"num": "",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17870302238794.png",
+"nat": "الصين",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1267733/Nebijan-Muhmet"
+},
+{
+"id": "1248481",
+"name": "وينهاو جيانغ",
+"num": "",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/8721758198409.png",
+"nat": "الصين",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1248481/Wenhao-Jiang"
+},
+{
+"id": "535906",
+"name": "سيرجينيو",
+"num": "7",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/1931742392608.png",
+"nat": "الصين",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/535906/Serginho"
+},
+{
+"id": "1035199",
+"name": "أبو بكر كونتي",
+"num": "8",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/5331752194250.png",
+"nat": "مالي",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1035199/Boubacar-Konté"
+},
+{
+"id": "197461",
+"name": "جانغ شيجي",
+"num": "10",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/8891758194994.png",
+"nat": "الصين",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/197461/Xizhe-Zhang"
+},
+{
+"id": "1277615",
+"name": "يو وانغ",
+"num": "18",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/17870251471320.png",
+"nat": "الصين",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1277615/Yu-Wang"
+},
+{
+"id": "961502",
+"name": "داوهان",
+"num": "23",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/661759391914.png",
+"nat": "البرازيل",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/961502/Dawhan"
+},
+{
+"id": "406267",
+"name": "جيريمي دودزياك",
+"num": "28",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/1741721714831.png",
+"nat": "ألمانيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/406267/Jeremy-Dudziak"
+},
+{
+"id": "1919181",
+"name": "سايز وانغ",
+"num": "32",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "الصين",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1919181/Size-Wang"
+},
+{
+"id": "1304798",
+"name": "فيفان جي",
+"num": "36",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/491707820718.png",
+"nat": "الصين",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1304798/Feifan-Jia"
+},
+{
+"id": "1919180",
+"name": "شي تشينغ",
+"num": "41",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/17894767342144.png",
+"nat": "الصين",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1919180/Xi-Cheng"
+},
+{
+"id": "2092753",
+"name": "شياويو شيا",
+"num": "43",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/17941233486997.png",
+"nat": "الصين",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/2092753/Xiaoyu-Xia"
+},
+{
+"id": "2092754",
+"name": "هاوران تشانغ",
+"num": "50",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/17870225863118.png",
+"nat": "الصين",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/2092754/Haoran-Zhang"
+},
+{
+"id": "4177383070",
+"name": "جونزه ليو",
+"num": "57",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/17894773165305.png",
+"nat": "الصين",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/4177383070/Junze-Liu"
+},
+{
+"id": "9873383071",
+"name": "كانغ يويه تشين",
+"num": "59",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/17894773251374.png",
+"nat": "الصين",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/9873383071/Kangyue-Chen"
+},
+{
+"id": "623091",
+"name": "تشانغ يونينغ",
+"num": "9",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/831705105935.png",
+"nat": "الصين",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/623091/Yuning-Zhang"
+},
+{
+"id": "816495",
+"name": "ليو يانغ",
+"num": "17",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/6871758194877.png",
+"nat": "الصين",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/816495/Liyu-Yang"
+},
+{
+"id": "737141",
+"name": "بيني نكولولو",
+"num": "20",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/8451720878502.png",
+"nat": "فرنسا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/737141/Béni-Nkololo"
+},
+{
+"id": "470523",
+"name": "فابيو أبرو",
+"num": "29",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/7821759391959.png",
+"nat": "أنغولا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/470523/Fabio-Abreu"
+},
+{
+"id": "623080",
+"name": "كاو يونغ جينغ",
+"num": "37",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/3561731572178.png",
+"nat": "الصين",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/623080/Yongjing-Cao"
+},
+{
+"id": "5234783072",
+"name": "مينغ يانغ ما",
+"num": "45",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "الصين",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/5234783072/Mingyang-Ma"
+},
+{
+"id": "2092763",
+"name": "جيشينغ جيانغ",
+"num": "58",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17931035567123.png",
+"nat": "الصين",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/2092763/Zicheng-Jiang"
+},
+{
+"id": "538336",
+"name": "تشادراك أكولو",
+"num": "77",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/2071717706405.png",
+"nat": "جمهورية الكونغو الديمقراطية",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/538336/Chadrac-Akolo"
+}
+],
+"stats": {
+"p": "6",
+"w": "2",
+"d": "1",
+"l": "3",
+"gf": "",
+"ga": "",
+"gd": "-2",
+"pts": "7"
+},
+"tableRank": "9",
+"coach": {
+"name": "نيك مونتغومري",
+"img": "https://imgs.ysscores.com/coach/48/17870082297584.png",
+"link": "https://www.ysscores.com/ar/coach/23274/Nick-Montgomery"
+}
+}

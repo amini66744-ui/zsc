@@ -1,0 +1,415 @@
+{
+"name": "الوصل",
+"srcId": "102111",
+"crest": "https://imgs.ysscores.com/teams/64/5291690300472.png",
+"country": "",
+"upcoming": [
+{
+"id": "6050119",
+"home": "الوصل",
+"away": "الهلال السعودي",
+"hi": "https://imgs.ysscores.com/teams/64/5291690300472.png",
+"ai": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"date": "2027-02-09",
+"round": "الجولة 7",
+"comp": "acl_asia",
+"time": "18:00",
+"ts": "2027-02-09T18:00:00+02:00"
+},
+{
+"id": "6050120",
+"home": "استقلال طهران",
+"away": "الوصل",
+"hi": "https://imgs.ysscores.com/teams/64/4531723738539.png",
+"ai": "https://imgs.ysscores.com/teams/64/5291690300472.png",
+"date": "2027-02-15",
+"round": "الجولة 8",
+"comp": "acl_asia",
+"time": "20:15",
+"ts": "2027-02-15T20:15:00+02:00"
+}
+],
+"finished": [
+{
+"id": "6050083",
+"home": "النصر السعودي",
+"away": "الوصل",
+"hi": "https://imgs.ysscores.com/teams/64/17936673963456.png",
+"ai": "https://imgs.ysscores.com/teams/64/5291690300472.png",
+"date": "2026-12-27",
+"round": "الجولة 3",
+"comp": "acl_asia",
+"score": "1 - 2"
+},
+{
+"id": "6050106",
+"home": "الوصل",
+"away": "اتحاد جدة",
+"hi": "https://imgs.ysscores.com/teams/64/5291690300472.png",
+"ai": "https://imgs.ysscores.com/teams/64/2231690298782.png",
+"date": "2026-12-07",
+"round": "الجولة 6",
+"comp": "acl_asia",
+"score": "4 - 2"
+},
+{
+"id": "6050099",
+"home": "تراكتور",
+"away": "الوصل",
+"hi": "https://imgs.ysscores.com/teams/64/5391722862680.png",
+"ai": "https://imgs.ysscores.com/teams/64/5291690300472.png",
+"date": "2026-11-23",
+"round": "الجولة 5",
+"comp": "acl_asia",
+"score": "1 - 5"
+}
+],
+"squad": [
+{
+"id": "883323",
+"name": "سهيل عبد الله",
+"num": "17",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/6301692243831.png",
+"nat": "الإمارات",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/883323/Suhail-Abdulla"
+},
+{
+"id": "930024",
+"name": "دينكو هوركاس",
+"num": "23",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/1281722101345.png",
+"nat": "كرواتيا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/930024/Dinko-Horkas"
+},
+{
+"id": "1295451",
+"name": "محمد علي",
+"num": "32",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17827517004139.png",
+"nat": "الإمارات",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1295451/Mohamed-Ali"
+},
+{
+"id": "745070058",
+"name": "يوسف فهد الرحمة",
+"num": "50",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17638133123018.png",
+"nat": "الإمارات",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/745070058/Yousuf-Fahad-Al-Rahma"
+},
+{
+"id": "6281979989",
+"name": "مالك سار",
+"num": "",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17867168115988.png",
+"nat": "السنغال",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/6281979989/Malick-Sarr"
+},
+{
+"id": "1932713",
+"name": "يان لاهونا",
+"num": "99",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17867167156238.png",
+"nat": "فرنسا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/1932713/Yann-Llahona"
+},
+{
+"id": "884198",
+"name": "سفيان بوفتيني",
+"num": "4",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/561692241006.png",
+"nat": "المغرب",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/884198/Soufiane-Bouftini"
+},
+{
+"id": "995419",
+"name": "عبدالرحمن صالح",
+"num": "12",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17827517308112.png",
+"nat": "الإمارات",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/995419/Abdulrahman-Saleh"
+},
+{
+"id": "1399227",
+"name": "رودريغو",
+"num": "14",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/1991692242474.png",
+"nat": "البرازيل",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1399227/Rodrigo"
+},
+{
+"id": "463265",
+"name": "ساشا إيفكوفيتش",
+"num": "15",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/1311692277839.png",
+"nat": "الإمارات",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/463265/Sasa-Ivkovic"
+},
+{
+"id": "1182091",
+"name": "هوغو",
+"num": "16",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/9071693822908.png",
+"nat": "البرازيل",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1182091/Hugo"
+},
+{
+"id": "1344539",
+"name": "تاكاشي أوتشينو",
+"num": "22",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/1621755351793.png",
+"nat": "اليابان",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1344539/Takashi-Uchino"
+},
+{
+"id": "1713982",
+"name": "غابرييل فاريتا",
+"num": "25",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/8001738937896.png",
+"nat": "البرازيل",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1713982/Gabriel-Vareta"
+},
+{
+"id": "638746",
+"name": "أدريلسون",
+"num": "34",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/2761693820840.png",
+"nat": "البرازيل",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/638746/Adryelson"
+},
+{
+"id": "1282144",
+"name": "بيدرو مالييرو",
+"num": "79",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/3481690384338.png",
+"nat": "البرتغال",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1282144/Pedro-Malheiro"
+},
+{
+"id": "1958503",
+"name": "لوكاس سوزا",
+"num": "",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17775094622514.png",
+"nat": "البرازيل",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1958503/Lucas-Souza"
+},
+{
+"id": "1744765",
+"name": "رضوان بوبولا",
+"num": "5",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/17833699859669.png",
+"nat": "نيجيريا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1744765/Ridwan-Popoola"
+},
+{
+"id": "1399222",
+"name": "سياكا سيديبي",
+"num": "6",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/17827517443177.png",
+"nat": "مالي",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1399222/Siaka-Sidibe"
+},
+{
+"id": "959258",
+"name": "يحيى نادر",
+"num": "8",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/7081692206159.png",
+"nat": "الإمارات",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/959258/Yahya-Nader"
+},
+{
+"id": "465033",
+"name": "فابيو ليما",
+"num": "10",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/1981692244271.png",
+"nat": "الإمارات",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/465033/Fábio-Lima"
+},
+{
+"id": "489288",
+"name": "ريناتو تابيا",
+"num": "13",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/9181690196959.png",
+"nat": "بيرو",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/489288/Renato-Tapia"
+},
+{
+"id": "909907",
+"name": "كاميرون بويرتاس",
+"num": "21",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/9231695293626.png",
+"nat": "إسبانيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/909907/Cameron-Puertas"
+},
+{
+"id": "624410",
+"name": "نيكولاس خيمينيز",
+"num": "31",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/2821692277388.png",
+"nat": "الإمارات",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/624410/Nicolás-Giménez"
+},
+{
+"id": "721345",
+"name": "علي صالح",
+"num": "7",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/5091760204816.png",
+"nat": "الإمارات",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/721345/Ali-Saleh"
+},
+{
+"id": "619506",
+"name": "مهدي طارمي",
+"num": "9",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/4221690384547.png",
+"nat": "إيران",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/619506/Mehdi-Taremi"
+},
+{
+"id": "1393478",
+"name": "سيرجينيو",
+"num": "19",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/1641691587835.png",
+"nat": "كابو فيردي",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1393478/Serginho"
+},
+{
+"id": "1173473",
+"name": "ماتيوس سالدانها",
+"num": "20",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17827523435572.png",
+"nat": "البرازيل",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1173473/Matheus-Saldanha"
+},
+{
+"id": "1353470",
+"name": "براهيان بالاسيوس",
+"num": "30",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/491714804139.png",
+"nat": "كولومبيا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1353470/Brahian-Palacios"
+},
+{
+"id": "1138138",
+"name": "لياندرو سباداسيو",
+"num": "77",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17827519343066.png",
+"nat": "البرازيل",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1138138/Leandro-Spadacio"
+},
+{
+"id": "6214879991",
+"name": "خوان كامبوس",
+"num": "85",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17867167978146.png",
+"nat": "فنزويلا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/6214879991/Juan-Campos"
+},
+{
+"id": "1282441",
+"name": "ريناتو جونيور",
+"num": "96",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/2531692775546.png",
+"nat": "البرازيل",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1282441/Renato-Júnior"
+},
+{
+"id": "3351582894",
+"name": "أليكس أغونوبي",
+"num": "",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "أمريكا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/3351582894/Alex-Agwunobi"
+},
+{
+"id": "4749469296",
+"name": "باباكار بوسو",
+"num": "",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17987441021841.png",
+"nat": "السنغال",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/4749469296/Babacar-Bousso"
+}
+],
+"stats": {
+"p": "6",
+"w": "4",
+"d": "0",
+"l": "2",
+"gf": "",
+"ga": "",
+"gd": "5",
+"pts": "12"
+},
+"tableRank": "4",
+"coach": {
+"name": "روي فيتوريا",
+"img": "https://imgs.ysscores.com/coach/48/17799192927392.png",
+"link": "https://www.ysscores.com/ar/coach/280562/Rui-Vitória"
+}
+}

@@ -37,6 +37,11 @@ COMPS = {
     # a European competition has no single country: each club keeps the country its own page
     # already carries from its league, and a club with no page yet simply has no country line
     'cl': {'cid': '12048', 'country': ''},
+    'uel': {'cid': '89249', 'country': ''},
+    'acl_asia': {'cid': '855126', 'country': ''},
+    'bundesliga': {'cid': '2606', 'country': 'ألمانيا'},
+    'ligue1': {'cid': '1985', 'country': 'فرنسا'},
+    'primeira': {'cid': '54416', 'country': 'البرتغال'},
 }
 SPECIAL = {('saudi', 'الاتحاد'): 'اتحاد جدة', ('saudi', 'النصر'): 'النصر السعودي'}
 
@@ -89,6 +94,19 @@ def clubs_of(cid):
         nm = re.search(r'<div class="info">([^<]+)</div>', inner)
         if im and nm:
             out[tid] = {'name': clean(nm.group(1)), 'crest': im.group(1)}
+    # a club that has not played a round yet sits only in the rank table, whose own team link
+    # carries its id and crest; without this it kept no page at all
+    r = fetch('https://www.ysscores.com/ar/championship/%s/x-rank' % cid)
+    for a in re.finditer(r'<a [^>]*href="[^"]*/team/(\d+)/[^"]*"[^>]*>(.{0,900}?)</a>', r, re.S):
+        tid, inner = a.group(1), a.group(2)
+        if tid in out:
+            continue
+        im = re.search(r'src="([^"]*/teams/[^"]+)"', inner)
+        # the name cell also carries a status chip inside its own div, so the name is what sits
+        # between the cell's opening tag and the next tag, not the whole cell
+        nm = re.search(r'<div class="info">\s*([^<]{1,80})', inner)
+        if im and nm and nm.group(1).strip():
+            out[tid] = {'name': clean(nm.group(1)), 'crest': im.group(1)}
     return out
 
 
@@ -137,7 +155,11 @@ def build(key):
                 for nm, cr in ((m.get('home'), m.get('hi')), (m.get('away'), m.get('ai'))):
                     if nm and cr:
                         other.setdefault(nm, set()).add(ck(cr))
-    table = {r['team']: r for r in ((comp.get('table') or {}).get('rows') or [])}
+    tbl = comp.get('table') or {}
+    table = {r['team']: r for r in (tbl.get('rows') or [])}
+    for g in (tbl.get('groups') or []):
+        for r in (g.get('rows') or []):
+            table.setdefault(r['team'], r)
     report = {'resolved': 0, 'unresolved': 0, 'nopage': 0}
     for tid, info in ids.items():
         nm, crest = info['name'], info['crest']
@@ -150,12 +172,23 @@ def build(key):
                     break
             if page:
                 break
+        # a page built from the other feed carries no source id, so the club above could not be
+        # recognised by it; when exactly one such page carries this name it is this club, and it
+        # is the page to fill rather than a second page for the same club
+        if not page:
+            same = pages.get(nm, [])
+            if len(same) == 1 and not same[0][2]:
+                page = (nm, same[0][0])
         # a name is shared only when the source prints a different crest under it somewhere else:
         # a club that plays in its league and in Europe keeps one crest, so it is the same club
         clash = [r for r in pages.get(nm, []) if r[2] != str(tid) and r[1] != ck(crest)]
         elsewhere = {c for c in other.get(nm, set()) if c and c != ck(crest)}
         shared = bool(elsewhere) or bool(clash)
         display = SPECIAL.get((key, nm)) or ((nm + ' ' + cfg['country']).strip() if (shared and cfg.get('country')) else nm)
+        # a club the app already has a page for keeps the name that page carries: the identity is
+        # the source id, and the label is whatever the rest of the app already calls him
+        if page:
+            display = page[0]
         keys = {nm, display}
         up = [m for m in (comp.get('upcoming') or []) if keys & {m.get('home'), m.get('away')}]
         fin = [m for m in (comp.get('finished') or []) if keys & {m.get('home'), m.get('away')}]
@@ -164,6 +197,10 @@ def build(key):
                 if m.get(side) in keys:
                     m[side] = display
         row = table.get(nm) or table.get(display) or {}
+        # the table row carries the label the app uses too, so it opens this club's page instead
+        # of a name nothing answers to (the source's own AFC label against the app's Saudi one)
+        for r2 in (row and [row] or []):
+            r2['team'] = display
         d = squad(tid)
         sq = []
         for g in GROUPS:

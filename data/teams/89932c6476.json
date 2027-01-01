@@ -1,28 +1,362 @@
 {
 "name": "باير ليفركوزن",
-"crest": "https://imgs.ysscores.com/teams/128/7151690288816.png",
-"upcoming": [],
-"finished": [],
+"crest": "https://imgs.ysscores.com/teams/64/7151690288816.png",
+"upcoming": [
+{
+"id": "6112243",
+"home": "باير ليفركوزن",
+"away": "سالزبورج",
+"hi": "https://imgs.ysscores.com/teams/64/7151690288816.png",
+"ai": "https://imgs.ysscores.com/teams/64/3591690370551.png",
+"date": "2027-01-21",
+"round": "الجولة 7",
+"comp": "uel",
+"time": "22:00",
+"ts": "2027-01-21T22:00:00+02:00",
+"venue": "باي أرينا"
+},
+{
+"id": "6112258",
+"home": "ليون",
+"away": "باير ليفركوزن",
+"hi": "https://imgs.ysscores.com/teams/64/4081690287528.png",
+"ai": "https://imgs.ysscores.com/teams/64/7151690288816.png",
+"date": "2027-01-28",
+"round": "الجولة 8",
+"comp": "uel",
+"time": "22:00",
+"ts": "2027-01-28T22:00:00+02:00",
+"venue": "غروباما"
+}
+],
+"finished": [
+{
+"id": "6112245",
+"home": "باير ليفركوزن",
+"away": "بشكتاش",
+"hi": "https://imgs.ysscores.com/teams/64/7151690288816.png",
+"ai": "https://imgs.ysscores.com/teams/64/2171690128210.png",
+"date": "2026-12-10",
+"round": "الجولة 6",
+"comp": "uel",
+"score": "4 - 0"
+},
+{
+"id": "6112290",
+"home": "دينامو زغرب",
+"away": "باير ليفركوزن",
+"hi": "https://imgs.ysscores.com/teams/64/7051690823026.png",
+"ai": "https://imgs.ysscores.com/teams/64/7151690288816.png",
+"date": "2026-11-26",
+"round": "الجولة 5",
+"comp": "uel",
+"score": "0 - 2"
+},
+{
+"id": "6112242",
+"home": "باير ليفركوزن",
+"away": "مارسيليا",
+"hi": "https://imgs.ysscores.com/teams/64/7151690288816.png",
+"ai": "https://imgs.ysscores.com/teams/64/17816370094121.png",
+"date": "2026-11-05",
+"round": "الجولة 4",
+"comp": "uel",
+"score": "0 - 1"
+},
+{
+"id": "6112244",
+"home": "باير ليفركوزن",
+"away": "سيليي",
+"hi": "https://imgs.ysscores.com/teams/64/7151690288816.png",
+"ai": "https://imgs.ysscores.com/teams/64/5451690370497.png",
+"date": "2026-09-16",
+"round": "الجولة 1",
+"comp": "uel",
+"score": "2 - 0"
+}
+],
 "squad": [
+{
+"id": "330643",
+"name": "مارك فليكن",
+"num": "1",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17818732485412.png",
+"nat": "هولندا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/330643/Mark-Flekken"
+},
+{
+"id": "278814",
+"name": "يانيس بلاسفيتش",
+"num": "28",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/5431690289133.png",
+"nat": "ألمانيا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/278814/Janis-Blaswich"
+},
+{
+"id": "358675",
+"name": "نيكلاس لومب",
+"num": "36",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/7481690288843.png",
+"nat": "ألمانيا",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/358675/Niklas-Lomb"
+},
+{
+"id": "812652",
+"name": "فاكوندو ميدينا",
+"num": "2",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/6311690285520.png",
+"nat": "الأرجنتين",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/812652/Facundo-Medina"
+},
+{
+"id": "942379",
+"name": "ميغيل غوتيريز",
+"num": "3",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/5691690196764.png",
+"nat": "إسبانيا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/942379/Miguel-Gutiérrez"
+},
+{
+"id": "1107620",
+"name": "جاريل كوانساه",
+"num": "4",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17885313973413.png",
+"nat": "إنجلترا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1107620/Jarell-Quansah"
+},
+{
+"id": "1119461",
+"name": "لويك باد",
+"num": "5",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/7281690282699.png",
+"nat": "فرنسا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1119461/Loïc-Badé"
+},
+{
+"id": "789914",
+"name": "إدموند تابسوبا",
+"num": "12",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/3151690288845.png",
+"nat": "بوركينا فاسو",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/789914/Edmond-Tapsoba"
+},
+{
+"id": "359193",
+"name": "لوكاس فاسكيز",
+"num": "17",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/1651690196887.png",
+"nat": "إسبانيا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/359193/Lucas-Vázquez"
+},
+{
+"id": "1395704",
+"name": "غويلا دويه",
+"num": "20",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17885313499173.png",
+"nat": "ساحل العاج",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1395704/Guéla-Doué"
+},
+{
+"id": "1199959",
+"name": "ايزيكيل فرنانديز",
+"num": "6",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/17885314499687.png",
+"nat": "الأرجنتين",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1199959/Equi-Fernández"
+},
+{
+"id": "331542",
+"name": "جوناس هوفمان",
+"num": "7",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/7711690288842.png",
+"nat": "ألمانيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/331542/Jonas-Hofmann"
+},
+{
+"id": "411851",
+"name": "روبرت أندريش",
+"num": "8",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/1691690288843.png",
+"nat": "ألمانيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/411851/Robert-Andrich"
+},
+{
+"id": "1126058",
+"name": "مالك تيلمان",
+"num": "10",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/4781690289077.png",
+"nat": "أمريكا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1126058/Malik-Tillman"
+},
+{
+"id": "1793217",
+"name": "كينيت آيشورن",
+"num": "18",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/17885315377721.png",
+"nat": "ألمانيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1793217/Kennet-Eichhorn"
+},
+{
+"id": "642551",
+"name": "أليكس غارسيا",
+"num": "24",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/7721690340844.png",
+"nat": "إسبانيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/642551/Aleix-García"
+},
+{
+"id": "1457626",
+"name": "إبراهيم مازا",
+"num": "30",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/17969057308303.png",
+"nat": "الجزائر",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1457626/Ibrahim-Maza"
+},
+{
+"id": "1367047",
+"name": "أفونسو موريرا",
+"num": "9",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/2651692719841.png",
+"nat": "البرتغال",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1367047/Afonso-Moreira"
+},
+{
+"id": "770136",
+"name": "مارتن تيريير",
+"num": "11",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/4991690285670.png",
+"nat": "فرنسا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/770136/Martin-Terrier"
+},
+{
+"id": "540097",
+"name": "باتريك شيك",
+"num": "14",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/4501690288844.png",
+"nat": "التشيك",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/540097/Patrik-Schick"
+},
 {
 "id": "923498",
 "name": "موسى ديابي",
 "num": "19",
 "pos": "الجناح الأيمن",
-"img": "https://imgs.ysscores.com/player/original/17787988568680.png",
+"img": "https://imgs.ysscores.com/player/48/17787988568680.png",
 "nat": "فرنسا",
-"value": "€ 25M"
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/923498/Moussa-Diaby"
+},
+{
+"id": "1035208",
+"name": "فيكتور بونيفاس",
+"num": "22",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/7001690490270.png",
+"nat": "نيجيريا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1035208/Victor-Boniface"
+},
+{
+"id": "877700",
+"name": "ناثان تيلا",
+"num": "23",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17885314377738.png",
+"nat": "نيجيريا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/877700/Nathan-Tella"
+},
+{
+"id": "1393439",
+"name": "إلياس بن صغير",
+"num": "29",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/1601690607141.png",
+"nat": "المغرب",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1393439/Eliesse-Ben-Seghir"
+},
+{
+"id": "1705081",
+"name": "كريستيان كوفان",
+"num": "35",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17885314873382.png",
+"nat": "الكاميرون",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1705081/Christian-Kofane"
+},
+{
+"id": "1793199",
+"name": "مونتريل كولبريث",
+"num": "42",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17885315124251.png",
+"nat": "ألمانيا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1793199/Montrell-Culbreath"
+},
+{
+"id": "1843414",
+"name": "ندجيكورا بومبا",
+"num": "",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17885315891939.png",
+"nat": "مالي",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1843414/Ndjicoura-Bomba"
 }
 ],
-"country": "",
+"country": "ألمانيا",
 "stats": {
-"p": 0,
-"w": 0,
-"d": 0,
-"l": 0,
-"gf": 0,
-"ga": 0,
-"pts": 0
+"p": "6",
+"w": "5",
+"d": "0",
+"l": "1",
+"gf": "",
+"ga": "",
+"gd": "13",
+"pts": "15"
 },
 "table": null,
 "news": [
@@ -56,5 +390,12 @@
 "u": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxOT1hpOTZ1Q2JCR1NGaWJwSk5fS21OLVlKcXgzdThJeThpM19jSGNha3hnZHpYc2prS3BWSk9MaDFkWWltMHlaUFQ4NmFSRER4UlhzTVE5RzZpWW5QWEE3NVdhTktMQ0Y4S2FUcWg0cDA2UWtGQ1RRUHRndXRZNHJJZTl4YnNtODR6RjBaQ09uamxoS3d5RkZXanRWTlRiRDJ5YkRoQXF5cGZsdkNFb3FUck9SNHVfelVVdVVHdUg5NC1TV3l0bWhhSF9NQUFQU214eVRYay1wajJlYWRxa1J3Nkk0VWJMVDhBbGxWRnVNb1NMV1F1Ny1pd05zLWRVOUViNlgwN3J2ZkYya2hpRUZ2RmIxbTk3cXJDMjRZTW50U2p3SEx5ZDhtYjlyQmk4WllvMWFsSmxBMWxhTTUyNlZmcGlTNk1BUllsSHFzN0ZsNEdqRGhYNXh0eHJHQU01QTU5cm9tZmZGaXNVbk8yaXYxaThTY0dGOEVqZG5xZzNoVjJ5STZpSjdFVERSTHQ4OVBrQXpZZkxFLVFMaUg3U0JTQmZLM1JtZjNBR2J4OWJJTGVqOVpaTExxZmtvdHpCYUt6cWVSVEZjUl9xWUg3TndpVjZndTlkWkw4dUhjRTM1aWJfb0Fqd19BQWtQOWtTQjBDZDM2enR4VlZTaG9zWVk3U2dTUW5GX2szSHNiQUxQY2xwaUt3RFg2VE1RSEhrRE44YnpoQTA4dndmYUQ3aGVJQ0piejFtcU9hZGZFa25WUEwyMVFucGcwNlM4U0lSTnMxcFFCcEZuamY0bDVxMDExM3hCVWVWR29uTzJFcmE2SFcwalE?oc=5",
 "d": "11 ديسمبر 2026"
 }
-]
+],
+"srcId": "8178",
+"tableRank": "2",
+"coach": {
+"name": "كارليس مارتينيز نوفيل",
+"img": "https://imgs.ysscores.com/coach/48/17807251005095.png",
+"link": "https://www.ysscores.com/ar/coach/1515447/Carles-Martínez"
+}
 }

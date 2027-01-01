@@ -1,28 +1,462 @@
 {
 "name": "نيفتشي",
-"crest": "https://imgs.ysscores.com/teams/128/17935444999079.png",
-"upcoming": [],
-"finished": [],
+"crest": "https://imgs.ysscores.com/teams/64/17935444999079.png",
+"upcoming": [
+{
+"id": "6050118",
+"home": "نيفتشي",
+"away": "الأهلي السعودي",
+"hi": "https://imgs.ysscores.com/teams/64/17935444999079.png",
+"ai": "https://imgs.ysscores.com/teams/64/9091751485160.png",
+"date": "2027-02-09",
+"round": "الجولة 7",
+"comp": "acl_asia",
+"time": "15:45",
+"ts": "2027-02-09T15:45:00+02:00"
+},
+{
+"id": "6050124",
+"home": "القادسية",
+"away": "نيفتشي",
+"hi": "https://imgs.ysscores.com/teams/64/6611724280721.png",
+"ai": "https://imgs.ysscores.com/teams/64/17935444999079.png",
+"date": "2027-02-15",
+"round": "الجولة 8",
+"comp": "acl_asia",
+"time": "20:15",
+"ts": "2027-02-15T20:15:00+02:00"
+}
+],
+"finished": [
+{
+"id": "6050107",
+"home": "استقلال طهران",
+"away": "نيفتشي",
+"hi": "https://imgs.ysscores.com/teams/64/4531723738539.png",
+"ai": "https://imgs.ysscores.com/teams/64/17935444999079.png",
+"date": "2026-12-07",
+"round": "الجولة 6",
+"comp": "acl_asia",
+"score": "1 - 1"
+},
+{
+"id": "6050096",
+"home": "نيفتشي",
+"away": "الهلال السعودي",
+"hi": "https://imgs.ysscores.com/teams/64/17935444999079.png",
+"ai": "https://imgs.ysscores.com/teams/64/8761690298716.png",
+"date": "2026-11-23",
+"round": "الجولة 5",
+"comp": "acl_asia",
+"score": "2 - 2"
+},
+{
+"id": "6050091",
+"home": "تراكتور",
+"away": "نيفتشي",
+"hi": "https://imgs.ysscores.com/teams/64/5391722862680.png",
+"ai": "https://imgs.ysscores.com/teams/64/17935444999079.png",
+"date": "2026-11-02",
+"round": "الجولة 4",
+"comp": "acl_asia",
+"score": "2 - 2"
+},
+{
+"id": "6050080",
+"home": "نيفتشي",
+"away": "اتحاد جدة",
+"hi": "https://imgs.ysscores.com/teams/64/17935444999079.png",
+"ai": "https://imgs.ysscores.com/teams/64/2231690298782.png",
+"date": "2026-10-26",
+"round": "الجولة 3",
+"comp": "acl_asia",
+"score": "1 - 2"
+},
+{
+"id": "6050076",
+"home": "النصر السعودي",
+"away": "نيفتشي",
+"hi": "https://imgs.ysscores.com/teams/64/17936673963456.png",
+"ai": "https://imgs.ysscores.com/teams/64/17935444999079.png",
+"date": "2026-10-12",
+"round": "الجولة 2",
+"comp": "acl_asia",
+"score": "3 - 1"
+},
+{
+"id": "6050064",
+"home": "نيفتشي",
+"away": "القوة الجوية",
+"hi": "https://imgs.ysscores.com/teams/64/17935444999079.png",
+"ai": "https://imgs.ysscores.com/teams/64/4301729966980.png",
+"date": "2026-09-14",
+"round": "الجولة 1",
+"comp": "acl_asia",
+"score": "1 - 0"
+}
+],
 "squad": [
+{
+"id": "643639",
+"name": "بوتيرالي إيرغاشيف",
+"num": "1",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/6361695043147.png",
+"nat": "أوزبكستان",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/643639/Botirali-Ergashev"
+},
+{
+"id": "252163",
+"name": "أكبر توراييف",
+"num": "45",
+"pos": "حارس المرمى",
+"img": "https://imgs.ysscores.com/player/48/17893922178408.png",
+"nat": "أوزبكستان",
+"grp": "G",
+"link": "https://www.ysscores.com/ar/player/252163/Akbar-Turaev"
+},
+{
+"id": "1477511",
+"name": "عزت الله بولاتوف",
+"num": "2",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17893919585907.png",
+"nat": "أوزبكستان",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1477511/Izzatillo-Pulatov"
+},
+{
+"id": "1260007",
+"name": "ميشيل أوغوستو",
+"num": "3",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/9001714726279.png",
+"nat": "البرازيل",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1260007/Michel"
+},
+{
+"id": "7877382873",
+"name": "بويان سيغير",
+"num": "4",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17893921925704.png",
+"nat": "صربيا",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/7877382873/Bojan-Ciger"
+},
+{
+"id": "1246968",
+"name": "ابروكيمخليل يولدوشيف",
+"num": "6",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/1391719044631.png",
+"nat": "أوزبكستان",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1246968/Ibrokhimkhalil-Yuldoshev"
+},
+{
+"id": "2146676",
+"name": "نورمحمد عبدالغنييف",
+"num": "15",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17893950142767.png",
+"nat": "أوزبكستان",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/2146676/Nurmukhammad-Abduganiev"
+},
+{
+"id": "1936406",
+"name": "أنفرجون غفوروف",
+"num": "20",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/17893922015306.png",
+"nat": "أوزبكستان",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/1936406/Anvarjon-Gofurov"
+},
+{
+"id": "533380",
+"name": "مخسن عبيد اللهيف",
+"num": "21",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/17893920619357.png",
+"nat": "أوزبكستان",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/533380/Mukhsin-Ubaydullaev"
+},
+{
+"id": "589585",
+"name": "فاروق سايفييف",
+"num": "34",
+"pos": "الظهير الأيسر",
+"img": "https://imgs.ysscores.com/player/48/3771749059976.png",
+"nat": "أوزبكستان",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/589585/Farrukh-Sayfiev"
+},
+{
+"id": "7355882875",
+"name": "فيز الله نورمحمدوف",
+"num": "50",
+"pos": "قلب دفاع",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "أوزبكستان",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/7355882875/Fayzullo-Nurmukhammadov"
+},
+{
+"id": "820712",
+"name": "كوفي كواو",
+"num": "52",
+"pos": "الظهير الأيمن",
+"img": "https://imgs.ysscores.com/player/48/9951690285509.png",
+"nat": "ساحل العاج",
+"grp": "D",
+"link": "https://www.ysscores.com/ar/player/820712/Koffi-Kouao"
+},
+{
+"id": "629899",
+"name": "إكرم جون عليباييف",
+"num": "5",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/17893918511738.png",
+"nat": "أوزبكستان",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/629899/Ikromzhon-Alibaev"
+},
+{
+"id": "1132522",
+"name": "أبروربك إسمويلوف",
+"num": "7",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/5561695064845.png",
+"nat": "أوزبكستان",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1132522/Abrorbek-Ismoilov"
+},
+{
+"id": "431169",
+"name": "جمشيد اسكندروف",
+"num": "10",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/6761695064913.png",
+"nat": "أوزبكستان",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/431169/Jamshid-Iskanderov"
+},
+{
+"id": "1898286",
+"name": "أصيلبيك جوماييف",
+"num": "11",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/17677948834516.png",
+"nat": "أوزبكستان",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1898286/Asilbek-Jumaev"
+},
+{
+"id": "427165",
+"name": "يوفان دوكيتش",
+"num": "23",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/5871695044290.png",
+"nat": "صربيا",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/427165/Jovan-Djokic"
+},
+{
+"id": "5419182879",
+"name": "أوماديلو عبد البننوبوف",
+"num": "25",
+"pos": "وسط",
+"img": "https://imgs.ysscores.com/player/48/17893918807445.png",
+"nat": "أوزبكستان",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/5419182879/Omadillo-Abdubannobov"
+},
+{
+"id": "1895571691",
+"name": "روستامبيك فومين",
+"num": "30",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/17677954183743.png",
+"nat": "أوزبكستان",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1895571691/Rustambek-Fomin"
+},
+{
+"id": "1044196",
+"name": "راتينيو",
+"num": "77",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/17893918783137.png",
+"nat": "البرازيل",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1044196/Ratinho"
+},
+{
+"id": "178855948",
+"name": "دالر توخسانوف",
+"num": "",
+"pos": "خط وسط مهاجم",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "أوزبكستان",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/178855948/Daler-Tukhsanov"
+},
+{
+"id": "8445471692",
+"name": "راوشان خايرولايف",
+"num": "",
+"pos": "خط وسط",
+"img": "https://imgs.ysscores.com/player/48/17677948101893.png",
+"nat": "أوزبكستان",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/8445471692/Ravshan-Khayrullaev"
+},
+{
+"id": "1294120",
+"name": "عبدالله عبدولاييف",
+"num": "",
+"pos": "خط وسط مدافع",
+"img": "https://imgs.ysscores.com/player/48/17810451949775.png",
+"nat": "أوزبكستان",
+"grp": "M",
+"link": "https://www.ysscores.com/ar/player/1294120/Abdulla-Abdullaev"
+},
+{
+"id": "429902",
+"name": "فلاديمير يوفوفيتش",
+"num": "8",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/9451697078758.png",
+"nat": "مونتينيغرو",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/429902/Vladimir-Jovovic"
+},
+{
+"id": "643631",
+"name": "خورشيد غيوسوف",
+"num": "9",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/9361695044114.png",
+"nat": "أوزبكستان",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/643631/Khurshid-Giyosov"
+},
+{
+"id": "2232730",
+"name": "عزيزبيك مرادوف",
+"num": "17",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/default.png",
+"nat": "أوزبكستان",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/2232730/Azizbek-Muratov"
+},
+{
+"id": "401343",
+"name": "ستيب باريتشا",
+"num": "18",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/2151696038630.png",
+"nat": "كرواتيا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/401343/Stipe-Perica"
+},
+{
+"id": "1543319",
+"name": "أليشر أوديلوف",
+"num": "22",
+"pos": "الجناح الأيمن",
+"img": "https://imgs.ysscores.com/player/48/5091720891987.png",
+"nat": "أوزبكستان",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1543319/Alisher-Odilov"
+},
+{
+"id": "2200063",
+"name": "نوربك سارسنباييف",
+"num": "27",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17893925868980.png",
+"nat": "أوزبكستان",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/2200063/Nurbek-Sarsenbaev"
+},
 {
 "id": "785890",
 "name": "يان ساسي",
 "num": "31",
 "pos": "الجناح الأيمن",
-"img": "https://imgs.ysscores.com/player/150/651713646802.png",
+"img": "https://imgs.ysscores.com/player/48/651713646802.png",
 "nat": "البرازيل",
-"value": "€ 1.2M"
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/785890/Yan-Sasse"
+},
+{
+"id": "588549",
+"name": "زوران ماروسيك",
+"num": "32",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/3911707917619.png",
+"nat": "صربيا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/588549/Zoran-Marusic"
+},
+{
+"id": "1966158",
+"name": "بيلولخون توشمرزايف",
+"num": "71",
+"pos": "الجناح الأيسر",
+"img": "https://imgs.ysscores.com/player/48/17893917774577.png",
+"nat": "أوزبكستان",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/1966158/Bilolkhon-Toshmirzaev"
+},
+{
+"id": "789585",
+"name": "ماركوس فورس",
+"num": "88",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/3071695409663.png",
+"nat": "فنلندا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/789585/Marcus-Forss"
+},
+{
+"id": "507609",
+"name": "سيلفانوس نيميلي",
+"num": "",
+"pos": "قلب الهجوم",
+"img": "https://imgs.ysscores.com/player/48/17907119342192.png",
+"nat": "ليبيريا",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/507609/Sylvanus-Nimely"
+},
+{
+"id": "9709667028",
+"name": "فرخود سوخيبيجونوف",
+"num": "",
+"pos": "مهاجم أيسر",
+"img": "https://imgs.ysscores.com/player/48/8491760899362.png",
+"nat": "أوزبكستان",
+"grp": "F",
+"link": "https://www.ysscores.com/ar/player/9709667028/Farkhod-Sokhibzhonov"
 }
 ],
 "country": "",
 "stats": {
-"p": 0,
-"w": 0,
-"d": 0,
-"l": 0,
-"gf": 0,
-"ga": 0,
-"pts": 0
+"p": "6",
+"w": "1",
+"d": "3",
+"l": "2",
+"gf": "",
+"ga": "",
+"gd": "-2",
+"pts": "6"
 },
 "table": null,
 "news": [
@@ -56,5 +490,12 @@
 "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd1BTbEFQSExEVGZUR1A4N0ZoeWlxTUY0LTVKampBSlM5X1BGYmtWazFHMTAtQUdPSG92UXRlbkQxT09lcUxVTDdKemQzZW9yWTJrYjdQNF9laTBRd3RQeFk3VjZvSnZpUG5nUV9OYTZZS3hOWG5kYUNJVnNHMHdJT0J2UTcyNTNnN0Zyb2dodEJibmFrdUE?oc=5",
 "d": "22 نوفمبر 2026"
 }
-]
+],
+"srcId": "102145",
+"tableRank": "11",
+"coach": {
+"name": "إسلوم إسماعيلوف",
+"img": "https://imgs.ysscores.com/coach/48/17954392425250.png",
+"link": "https://www.ysscores.com/ar/coach/2200043/Islom-Ismoilov"
+}
 }
