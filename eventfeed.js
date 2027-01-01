@@ -253,6 +253,11 @@
     show(job.it, job.ctx);
   }
   function announce(it, ctx){
+    /* a match he favorites reports to the phone itself, whether or not the in-page sound is on:
+       the favorites screen is the only place this is set up, so nothing else has to be asked */
+    try {
+      if (g.ZSCFAV) { var _t = bannerText(it, ctx); g.ZSCFAV.eventNotify(ctx, _t.head, _t.who, _t.score); }
+    } catch (e) {}
     if (st.muted) return;
     st.q.push({it:it, ctx:ctx});
     if (!st.busy) next();

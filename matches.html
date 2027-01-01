@@ -353,16 +353,42 @@ function render(){
     var nm=((window.ZCOMPS||{})[k]||{}).n||nameOf(k)||k;
     ORDER.push([k,nm]);
   });
+  /* what he favorites leads the day: a competition he picked, or one holding a club he picked,
+     moves to the top, and inside a competition his club's match leads that competition. Nothing
+     is dropped, re-dated or hidden - only the order changes. */
+  var FAVC=[];
+  try{FAVC=(window.ZSCFAV?ZSCFAV.get():{c:[]}).c||[]}catch(e){}
+  var FAVO=[],REST=[];
+  ORDER.forEach(function(c){
+    var l=by[c[0]]||[],hit=FAVC.indexOf(c[0])>=0;
+    for(var i=0;i<l.length&&!hit;i++){if(favItem(l[i].e))hit=true}
+    (hit?FAVO:REST).push(c);
+  });
+  ORDER=FAVO.concat(REST);
   ORDER.forEach(function(c){
     var list=by[c[0]];if(!list)return;
     var rd='';
     for(var i=0;i<list.length;i++){if(list[i].e.round){rd=list[i].e.round;break}}
     h+=compHead(c,rd);
-    list.sort(function(a,b){return tkey(a.e).localeCompare(tkey(b.e))});
-    list.forEach(function(it){h+=it.fin?finRow(it.e):dayRow(it.e)});
+    list.sort(function(a,b){
+      var fa=favItem(a.e)?0:1,fb=favItem(b.e)?0:1;
+      if(fa!==fb)return fa-fb;
+      return tkey(a.e).localeCompare(tkey(b.e));
+    });
+    list.forEach(function(it){if(it.fin)it.e.x._fav=favItem(it.e)?1:0;h+=it.fin?finRow(it.e):dayRow(it.e)});
   });
   o.innerHTML=h;
   renderLiveBar();
+  try{
+    if(window.ZSCFAV){
+      ZSCFAV.scan(items.map(function(it){
+        var x=it.e.x||{},st=null;
+        try{st=(window.ZSC_CLOCK&&ZSC_CLOCK.state)?ZSC_CLOCK.state(x.id):null}catch(e){}
+        return {id:x.id,h:x.home,a:x.away,c:it.e.comp,
+                hs:st?st.hs:null,as:st?st.as:null,phase:st?(st.phase||''):''};
+      }));
+    }
+  }catch(e){}
 }
 /* ---- finished matches straight from livescore ----
    The results file and the fixture list only ever covered the Egyptian and African competitions,
@@ -550,7 +576,7 @@ function finRow(e){
     +'&day='+encodeURIComponent(e.key||'')+'&tab=f';
   var mid='<div class="tm sc">'+esc2(x.hs)+' - '+esc2(x.as)+'</div>'
     +'<div style="font-size:9.5px;color:var(--muted);text-align:center;margin-top:1px">انتهت</div>';
-  return '<a class="m'+(isZ(x)?' z':'')+'" href="'+href+'" onclick="return nav(event,this)"><div class="r2">'+side(x.home,x.hi,'r')+'<div class="mid">'+mid+'</div>'+side(x.away,x.ai,'l')+'</div></a>';
+  return '<a class="m'+(isZ(x)?' z':'')+(x._fav?' fv':'')+'" href="'+href+'" onclick="return nav(event,this)"><div class="r2">'+side(x.home,x.hi,'r')+'<div class="mid">'+mid+'</div>'+side(x.away,x.ai,'l')+'</div></a>';
 }
 function compHead(c,rd){
   var b=(window.ZCOMPS||{})[c[0]]||{};
@@ -659,12 +685,17 @@ function dayRow(e){
     var kt=x.time?('<div class="ckt">'+esc2(tf(x.time))+'</div>'):(x.win?('<div class="ckt">'+esc2(x.win)+'</div>'):'<div class="cph">الوقت مش معلن</div>');
     mid='<div class="cc">'+kt+'</div>';
   }
-  return '<a class="m'+(liveNow?' lv':'')+(isZ(x)?' z':'')+'" data-mid="'+esc2(x.id)+'" href="'+pitchHref(x,e)+'" onclick="return nav(event,this)">'
+  return '<a class="m'+(liveNow?' lv':'')+(isZ(x)?' z':'')+(favItem(e)?' fv':'')+'" data-mid="'+esc2(x.id)+'" href="'+pitchHref(x,e)+'" onclick="return nav(event,this)">'
     +'<div class="mc">'+teamBox(x.home,x.hi)+mid+teamBox(x.away,x.ai)+'</div></a>';
 }
 function esc2(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function gd(v){v=String(v||'');var a=v.match(/(\d{1,2})-(\d{1,2})-(\d{4})/),b=v.match(/(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/),d=null;if(a)d=new Date(+a[3],+a[2]-1,+a[1]);else if(b&&MON[b[2].toLowerCase()])d=new Date(+b[3],MON[b[2].toLowerCase()]-1,+b[1]);return (d&&!isNaN(d))?d:null;}
 function isZ(x){return /الزمالك/.test(x.home||'')||/الزمالك/.test(x.away||'');}
+
+/* a row is his when the club on either side, or the competition, is one he favorites */
+function favItem(e){
+  try{return !!(window.ZSCFAV&&e&&e.x&&ZSCFAV.favMatch(e.x.home,e.x.away,e.comp))}catch(x){return false}
+}
 function fixRow(x,g){
   var th=String(x.hlink||'').split('/team/')[1]||''; th=th.split('/')[0];
   var ta=String(x.alink||'').split('/team/')[1]||''; ta=ta.split('/')[0];
@@ -1168,6 +1199,7 @@ if(window.ZSC_SRC)ZSC_SRC.onUpdate(function(){paintLive()});
 </script>
 <script src="ver.js?v=20261231131500"></script>
 <script src="zsc-nav.js?v=12"></script>
+<script src="zsc-fav.js?v=1"></script>
 
 <script>
 /* the home entries: the team, the competitions with their scorers, and the news */
