@@ -97,7 +97,7 @@ thead th{font-size:9.5px;font-weight:700;letter-spacing:-.2px;white-space:nowrap
 </style>
 <script src="zsc-back.js?v=1"></script>
 <script src="zsc-net.js?v=1"></script>
-<script src="zsc-clock.js?v=21"></script>
+<script src="zsc-clock.js?v=22"></script>
 <meta name="zsc-build" content="20261231224904">
 <style>
 /* contrast pass: the ink only, never a size, a weight or a gap.
@@ -143,11 +143,12 @@ function tname(){return (D&&D.name)||T||''}
 var TABS=[['m','المباريات'],['n','الأخبار'],['t','الترتيب'],['p','اللاعبين'],['s','الإحصائيات']];
 var WD=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
 var MO=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+function arD(s){return String(s==null?'':s).replace(/[0-9]/g,function(d){return '\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669'[+d]})}
 function when(d){
   var p=String(d||'').split('-');if(p.length!==3)return '';
   var dt=new Date(+p[0],+p[1]-1,+p[2]);if(isNaN(dt.getTime()))return '';
   var dd=('0'+dt.getDate()).slice(-2),mm=('0'+(dt.getMonth()+1)).slice(-2);
-  return WD[dt.getDay()]+'، '+dd+'/'+mm+'/'+dt.getFullYear();
+  return WD[dt.getDay()]+'، '+arD(dd+'/'+mm+'/'+dt.getFullYear());
 }
 /* the same kickoff format the matches screen uses: 12-hour with ص/م */
 function tf(t){
@@ -155,7 +156,7 @@ function tf(t){
   var p=String(t).split(':'),h=+p[0];
   if(isNaN(h))return String(t);
   var ap=h<12?'ص':'م',hh=h%12;if(hh===0)hh=12;
-  return hh+':'+(p[1]||'00')+' '+ap;
+  return arD(hh+':'+(p[1]||'00'))+' '+ap;
 }
 function crestImg(u,cls,alt){
   if(!u)return '<span class="'+(cls==='big'?'tcrest none':'noimg')+'">'+esc((alt||'').replace(/^(ال|نادي )/,'').slice(0,2))+'</span>';

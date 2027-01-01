@@ -152,7 +152,7 @@ html.theme-dark .mc .csd .mono{background:#232326;color:#ffffff}
    come and what has finished, so the day you go back to is the day you see */
 </style>
 <script src="zsc-back.js?v=2"></script>
-<script src="zsc-clock.js?v=21"></script>
+<script src="zsc-clock.js?v=22"></script>
 <meta name="zsc-build" content="20261231224904">
 
 <style>
@@ -244,16 +244,20 @@ var SKEL='<div class="sk"></div><div class="sk"></div><div class="sk"></div>';
 var IDX=null,DAYS=[],dayKey='',IDXERR=0;
 var FIDX=null,FDAYS=[],FIDXERR=0,FINSEEN={};
 function pdate(s){var y=(s.match(/\d{4}/)||['2026'])[0];var m=s.toLowerCase().match(/[a-z]+/g)||[];var mo=1;for(var i=0;i<m.length;i++){if(MON[m[i]]){mo=MON[m[i]];break;}}var d=(s.match(/\d{1,2}/)||['1'])[0];return new Date(+y,mo-1,+d);}
-function tf(t){if(!t)return '';var p=t.split(':');var h=+p[0];var ap=h<12?'ص':'م';var hh=h%12;if(hh===0)hh=12;return hh+':'+p[1]+' '+ap;}
-function fmt(x){var d=x._d;return WD[d.getDay()]+' '+d.getDate()+' '+AR[d.getMonth()]+' '+d.getFullYear();}
-function gdate(v){v=String(v||'');var a=v.match(/(\d{1,2})-(\d{1,2})-(\d{4})/),b=v.match(/(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/),d=null;if(a)d=new Date(+a[3],+a[2]-1,+a[1]);else if(b&&MON[b[2].toLowerCase()])d=new Date(+b[3],MON[b[2].toLowerCase()]-1,+b[1]);if(d&&!isNaN(d))return WD[d.getDay()]+' '+d.getDate()+' '+AR[d.getMonth()]+' '+d.getFullYear();return v;}
+function arD(s){return String(s==null?'':s).replace(/[0-9]/g,function(d){return '\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669'[+d]})}
+/* The day, the kickoff time and the minute on a card print in Arabic-Indic digits, the way the
+   match page writes its date and its clock: the app's own numbers are Arabic. A score or a round
+   number is the source's own figure and is left exactly as the source printed it. */
+function tf(t){if(!t)return '';var p=t.split(':');var h=+p[0];var ap=h<12?'ص':'م';var hh=h%12;if(hh===0)hh=12;return arD(hh+':'+p[1])+' '+ap;}
+function fmt(x){var d=x._d;return WD[d.getDay()]+' '+arD(d.getDate())+' '+AR[d.getMonth()]+' '+arD(d.getFullYear());}
+function gdate(v){v=String(v||'');var a=v.match(/(\d{1,2})-(\d{1,2})-(\d{4})/),b=v.match(/(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/),d=null;if(a)d=new Date(+a[3],+a[2]-1,+a[1]);else if(b&&MON[b[2].toLowerCase()])d=new Date(+b[3],MON[b[2].toLowerCase()]-1,+b[1]);if(d&&!isNaN(d))return WD[d.getDay()]+' '+arD(d.getDate())+' '+AR[d.getMonth()]+' '+arD(d.getFullYear());return v;}
 function played(x){return x.hs!==null&&x.hs!==undefined;}
 function upcoming(x){var t=new Date();t.setHours(0,0,0,0);return !played(x)&&x._d>=t;}
 function crestFallback(el,n){var s=document.createElement('span');s.className='mono';s.textContent=n.replace(/^(ال|نادي )/,'').slice(0,3);el.parentNode.replaceChild(s,el);}
 function side(n,l,cls){var src=LOCAL[n]||l;var m=n.replace(/^(ال|نادي )/,'').slice(0,3);var at=' data-team="'+String(n).replace(/"/g,'&quot;')+'" data-crest="'+String(src||'').replace(/"/g,'&quot;')+'"';var img=src?'<img src="'+src+'"'+at+' onerror="crestFallback(this,this.alt)" alt="'+n+'">':'<span class="mono"'+at+'>'+m+'</span>';return '<div class="side '+cls+'">'+img+'<span class="nm">'+n+'</span></div>';}
 /* the day is the only state this screen has: there is no second list to switch to */
 function dayDate(k){var p=String(k||'').split('-');return new Date(+p[0],+p[1]-1,+p[2]);}
-function fmtDay(k){var d=dayDate(k);if(isNaN(d.getTime()))return '';var dd=('0'+d.getDate()).slice(-2),mm=('0'+(d.getMonth()+1)).slice(-2);return WD[d.getDay()]+'، '+dd+'/'+mm+'/'+d.getFullYear();}
+function fmtDay(k){var d=dayDate(k);if(isNaN(d.getTime()))return '';return WD[d.getDay()]+'، '+arD(d.getDate())+' '+AR[d.getMonth()]+' '+arD(d.getFullYear());}
 function curDayKey(){return dayKey}
 function curDays(){return DAYS}
 function setDay(k){
@@ -351,13 +355,13 @@ function render(){
     renderLiveBar();return;
   }
   var by={},h='';
-  items.forEach(function(it){(by[it.e.comp]=by[it.e.comp]||[]).push(it)});
+  items.forEach(function(it){var k=it.e.comp||'unknown';(by[k]=by[k]||[]).push(it)});
   /* the five Egyptian and African competitions keep their order, and any other competition
      that has matches today (the English Premier League) follows them under its own header */
   var ORDER=CHS.slice();
   Object.keys(by).forEach(function(k){
     for(var i=0;i<ORDER.length;i++){if(ORDER[i][0]===k)return}
-    var nm=((window.ZCOMPS||{})[k]||{}).n||nameOf(k)||k;
+    var nm=(k==='unknown')?'مباريات من غير مسابقة محددة':(((window.ZCOMPS||{})[k]||{}).n||nameOf(k)||k);
     ORDER.push([k,nm]);
   });
   /* what he favorites leads the day: a competition he picked, or one holding a club he picked,
@@ -411,9 +415,18 @@ function lsStoreSave(o){try{
   var ks=Object.keys(o).sort();if(ks.length>400){ks.slice(0,ks.length-400).forEach(function(k){delete o[k]})}
   localStorage.setItem(LSFINKEY,JSON.stringify(o));
 }catch(e){}}
-function lsCompKey(name){
-  if(/إنجليزي|Premier League/i.test(name||''))return 'epl';
-  if(/أبطال أوروبا|Champions League/i.test(name||''))return 'cl';
+/* The source's own competition decides the group, matched exactly against the competitions this
+   app already carries: its code first, then its competition name. It used to match a single word,
+   and that filed the FA Cup, the Welsh league and the Libyan league under the English Premier
+   League, because each of those names contains «إنجليزي» or «Premier League». A competition this
+   app does not carry keeps its own group, named the way the source names it - never the header
+   above it. */
+function lsCompKey(st){
+  var scd=String(st.Scd||'').trim().toLowerCase();
+  var cnm=String(st.CompN||'').trim();
+  var Z=window.ZCOMPS||{};
+  if(scd&&Z[scd])return scd;
+  for(var k in Z){if(Z[k]&&Z[k].n&&String(Z[k].n).trim()===cnm)return k}
   return '';
 }
 function lsCompName(key,name){
@@ -436,10 +449,18 @@ function lsDayFetch(key){
         if(sd.length>=8){dt=new Date(+sd.slice(0,4),+sd.slice(4,6)-1,+sd.slice(6,8))}
         if(!dt||isNaN(dt.getTime()))return;
         var nm=st.Snm||'';
+        /* the source's competition name, and the country beside it when the stage carries no
+           competition name of its own: «Premier League Grp. A · ليبيا» says where it belongs */
+        var cnm=String(st.CompN||'').trim()||((st.Snm&&st.Cnm)?(st.Snm+' · '+st.Cnm):String(st.Snm||'').trim())||nm;
+        /* the competition's own name, and the stage's name only when it says something else:
+           for a cup the stage name is the cup itself, for a league it is the league */
+        var rd=(st.Snm&&String(st.Snm).trim()!==cnm)?String(st.Snm).trim():'';
+        var key=lsCompKey(st)||('ls'+(st.Sid||''));
+        if(/^ls/.test(key))lsCompName(key,cnm);
         out.push({id:String(e.Eid),home:t1.Nm||'',away:t2.Nm||'',
           hi:t1.Img?(LSCREST+t1.Img):'',ai:t2.Img?(LSCREST+t2.Img):'',
           hs:String(e.Tr1==null?'':e.Tr1),as:String(e.Tr2==null?'':e.Tr2),
-          comp:lsCompKey(nm)||('ls'+(st.Sid||'')),cname:nm,key:ymd(dt),date:ymd(dt)});
+          comp:key,cname:cnm,round:rd,key:ymd(dt),date:ymd(dt)});
       });
     });
     return out;
@@ -512,9 +533,11 @@ function loadFin(){
 function finOk(e){
   if(!e||!e.x)return false;
   var k=String(e.comp||''), nm=String(e.name||'');
-  if(!k||/^ls\d+$/i.test(k))return false;
+  if(!k)return false;
+  /* a competition the source named keeps its own group, whatever its key looks like; one with no
+     name at all is not shown under somebody else's header */
   var zc=(window.ZCOMPS||{})[k];
-  if(!zc)return false;
+  if(!zc||!zc.n)return false;
   var a=String(e.x.home||''), b=String(e.x.away||'');
   if(!a||!b)return false;
   if(/[A-Za-z]/.test(a)||/[A-Za-z]/.test(b))return false;
@@ -590,8 +613,10 @@ function compHead(c,rd){
   var b=(window.ZCOMPS||{})[c[0]]||{};
   var mark=b.c?('<img class="mk'+(b.w?' w':'')+'" src="'+b.c+'" alt="" loading="lazy">')
     :'<svg class="mk" viewBox="0 0 24 24"><path d="M8 3h8v1h3v3a4 4 0 0 1-4 4h-.4A4.6 4.6 0 0 1 13 13.6V17h3v2H8v-2h3v-3.4A4.6 4.6 0 0 1 9.4 11H9a4 4 0 0 1-4-4V4h3V3zm-1 3v1a2 2 0 0 0 1 1.7V6H7zm10 0h-1v2.7A2 2 0 0 0 17 7V6z"/></svg>';
-  return '<a class="cmp" href="comp.html?k='+encodeURIComponent(c[0])+'" onclick="return nav(event,this)">'+mark
-    +'<span class="cn">'+esc2(c[1])+'</span>'+(rd?'<span class="cr">'+esc2(rd)+'</span>':'')+'</a>';
+  var inner=mark+'<span class="cn">'+esc2(c[1])+'</span>'+(rd?'<span class="cr">'+esc2(rd)+'</span>':'');
+  /* a competition with no page of its own is a heading, not a link that would open nothing */
+  if(!b.f)return '<div class="cmp">'+inner+'</div>';
+  return '<a class="cmp" href="comp.html?k='+encodeURIComponent(c[0])+'" onclick="return nav(event,this)">'+inner+'</a>';
 }
 function pitchHref(x,e){
   var th=String(x.hlink||'').split('/team/')[1]||''; th=th.split('/')[0];
@@ -651,7 +676,9 @@ function cardCounted(id){
 }
 /* the minute on the card: the source's own minute with the seconds counted on the phone, or
    the whole clock counted from kickoff when the source has not printed a minute yet */
-function cardClock(id,st){
+/* every card and every live update reads the clock through here, so the digits are converted in
+   one place: the ticker that rewrites the clock each second gets the same Arabic figures */
+function cardClockRaw(id,st){
   var c=cardCounted(id);
   if(c&&c.phase==='pre')return '';                 /* nothing counts before the whistle */
   var r=null;
@@ -671,6 +698,7 @@ function rowLive(id,st){
   var c=cardCounted(id);
   return !(c&&c.phase==='pre');
 }
+function cardClock(id,st){return arD(cardClockRaw(id,st))}
 function dayRow(e){
   var x=e.x;
   var st=rowState(x.id);

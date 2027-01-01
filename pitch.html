@@ -19,16 +19,17 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'ZSC',system-ui,
    dark on the dark theme, with its two buttons drawn on the same surface */
 .top{position:sticky;top:0;z-index:6;background:var(--card);color:var(--text);display:flex;align-items:center;gap:10px;padding:11px 14px;border-bottom:1px solid var(--stroke)}
 .top h1{font-size:15px;margin:0;font-weight:700;flex:1;text-align:center}
-/* the bell says, at a glance, whether this match will notify him: a plain white outline when it
-   is off with a stroke through it, a solid gold bell when it is on */
+/* the bell says, at a glance, whether this match will notify him: a plain outline with a stroke
+   through it when it is off, a solid bell in the theme's own surface and ink when it is on -
+   white with black ink on the light header, card grey with white ink on the dark one */
 .bell{width:36px;height:36px;border-radius:50%;border:1px solid var(--stroke);background:transparent;color:var(--muted);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;flex:0 0 auto;margin-inline-start:auto}
 .bell svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .bell .bx{opacity:1}
-.bell.on{background:rgba(217,154,0,.14);border-color:#111111;color:#111111}
+.bell.on{background:#ffffff;border-color:#111111;color:#111111}
 .bell.on .bb{fill:currentColor}
 .bell.on .bx{opacity:0}
 html.theme-dark .bell{background:transparent;border-color:var(--stroke);color:#a9a9b0}
-html.theme-dark .bell.on{background:rgba(232,196,99,.16);border-color:#ffffff;color:#ffffff}
+html.theme-dark .bell.on{background:#232326;border-color:#ffffff;color:#ffffff}
 /* the header's own back arrow takes the page's ink, never the brand red */
 .top .back{background:transparent;border:1px solid var(--stroke);color:var(--text)}
 html.theme-dark .top .back{background:transparent;border-color:var(--stroke);color:var(--text)}
@@ -250,7 +251,7 @@ html.theme-dark .scline .kick{background:#232326;color:#ffffff}
 </style>
 <script src="zsc-back.js?v=2"></script>
 <script src="zsc-net.js?v=1"></script>
-<script src="zsc-clock.js?v=21"></script>
+<script src="zsc-clock.js?v=22"></script>
 <script src="ls-live.js?v=4"></script>
 <script src="zsc-src.js?v=8"></script>
 <meta name="zsc-build" content="20261231224904">
@@ -597,7 +598,7 @@ function clockText(){
   }
   return '';
 }
-function paintClock(){var c=document.getElementById('clock');if(!c)return;var t=clockText();if(t&&c.textContent!==t)c.textContent=t}
+function paintClock(){var c=document.getElementById('clock');if(!c)return;var t=clockText();if(t&&c.textContent!==arDigits(t))c.textContent=arDigits(t)}
 
 /* ---------- events ---------- */
 function evKind(name){
@@ -636,7 +637,7 @@ function eventsHTML(doc){
     if(sub)line+='<span class="sub"> · خرج '+esc(sub)+'</span>';
     if(!/هدف|بطاقة|تبديل|استبدال/.test(en))line+='<span class="sub"> · '+esc(en)+'</span>';
     else if(/ملغي|عكسي|ضائع/.test(en))line+='<span class="sub"> · '+esc(en)+'</span>';
-    h+='<div class="ev"><span class="m">'+esc(min)+"&#39;"+'</span><i class="bdg '+k.c+'">'+k.t+'</i><span class="t '+side+'">'+line+'</span></div>';
+    h+='<div class="ev"><span class="m">'+esc(arDigits(min))+"&#39;"+'</span><i class="bdg '+k.c+'">'+k.t+'</i><span class="t '+side+'">'+line+'</span></div>';
   }
   return h;
 }
@@ -985,7 +986,7 @@ function headHTML(){
   if(startedNow){
     /* a score the source has not printed yet is a dash, never a made-up 0: the clock still
        belongs on the screen the moment the whistle goes */
-    var clockInner='<div class="cclock'+(S.phase==='ft'?' ft':'')+'" id="clock">'+esc(clockText())+'</div>';
+    var clockInner='<div class="cclock'+(S.phase==='ft'?' ft':'')+'" id="clock">'+esc(arDigits(clockText()))+'</div>';
     mid='<div class="scline"><span class="snum">'+esc(hs||'–')+'</span>'+clockInner+'<span class="snum">'+esc(as_||'–')+'</span></div>';
     if(S.phase==='live'){
       var ph2='';
@@ -994,9 +995,10 @@ function headHTML(){
       mid+='<div class="phase">'+esc(ph2||S.livePhase||'الشوط الأول')+'</div>';
       /* the referee's added minutes sit under the clock, beside the minute that keeps rolling */
       var _add=S.addedAnnounced||0;
-      if(_add)mid+='<div class="phase" style="color:var(--red);font-weight:700">وقت بدل ضايع: '+esc(String(_add))+'</div>';
+      if(_add)mid+='<div class="phase" style="color:var(--red);font-weight:700">وقت بدل ضايع: '+esc(arDigits(String(_add)))+'</div>';
     }
-    else if(S.phase==='ht')mid+='<div class="phase">استراحة</div>';
+    /* halftime is already inside the pill: a line under it would say the same word twice, and the
+       stadium name below keeps its own place */
     /* the circle already says انتهت: the line under it carries the venue-side detail only */
   }else{
     var when0=S.kickText||WHEN, pill=PKT;

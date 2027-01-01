@@ -1,5 +1,7 @@
 /* ZSC match event feed: parse the events block, render it, and announce new events
    in-page (banner + sound). Shared by live.html and pitch.html. */
+/* the minute is the app's own number, so it prints in the app's own digits */
+function arD(s){return String(s==null?'':s).replace(/[0-9]/g,function(d){return '\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669'[+d]})}
 (function (g) {
   'use strict';
   var SND = 'event-sound.ogg';
@@ -141,7 +143,7 @@
       var cell = a ? (nm + '<span class="ic">'+ic+'</span>') : ('<span class="ic">'+ic+'</span>' + nm);
       h += '<div class="ev '+(a?'sa':'sb')+'">'
         + '<span class="c">'+(a?cell:'')+'</span>'
-        + '<span class="m">'+esc(it.min)+"&#39;"+'</span>'
+        + '<span class="m">'+esc(arD(it.min))+"&#39;"+'</span>'
         + '<span class="c">'+(a?'':cell)+'</span>'
         + '</div>';
     }

@@ -99,7 +99,8 @@ var REFRESH_MS=60000, TICK_MS=20000;
 var lastLoad=0, sig='', refreshTimer=null, tickTimer=null, busy=false;
 
 function two(n){return (n<10?'0':'')+n}
-function clock(d){var h=d.getHours(),ap=h<12?'ص':'م',hh=h%12;if(hh===0)hh=12;return hh+':'+two(d.getMinutes())+' '+ap}
+function arD(s){return String(s==null?'':s).replace(/[0-9]/g,function(d){return '\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669'[+d]})}
+function clock(d){var h=d.getHours(),ap=h<12?'ص':'م',hh=h%12;if(hh===0)hh=12;return arD(hh+':'+two(d.getMinutes()))+' '+ap}
 /* the feed dates a story by day, not by the minute, so an age is counted in days for those:
    «النهارده» / «امبارح» / «من N أيام», never a fake hour count since midnight */
 function dayAge(ts){
@@ -108,24 +109,24 @@ function dayAge(ts){
   var a=Math.floor((new Date(n.getFullYear(),n.getMonth(),n.getDate())-new Date(d0.getFullYear(),d0.getMonth(),d0.getDate()))/86400000);
   if(a<=0)return 'النهارده';
   if(a===1)return 'امبارح';
-  if(a<7)return 'من '+a+' أيام';
+  if(a<7)return 'من '+arD(a)+' أيام';
   return '';
 }
 function age(ts){
   if(!ts)return '';
   var mins=Math.floor((Date.now()-ts)/60000);
   if(mins<1)return 'دلوقتي';
-  if(mins<60)return 'من '+mins+' دقيقة';
+  if(mins<60)return 'من '+arD(mins)+' دقيقة';
   var hrs=Math.floor(mins/60);
-  if(hrs<24)return 'من '+hrs+' ساعة';
+  if(hrs<24)return 'من '+arD(hrs)+' ساعة';
   var days=Math.floor(hrs/24);
   if(days===1)return 'امبارح';
-  if(days<7)return 'من '+days+' أيام';
+  if(days<7)return 'من '+arD(days)+' أيام';
   return '';
 }
 function subLine(){
   var n=(window.ITEMS||[]).length, s='';
-  if(n)s+=n+' خبر · ';
+  if(n)s+=arD(n)+' خبر · ';
   s+=(lastLoad?('آخر تحديث '+clock(new Date(lastLoad))):'بيجيب الأخبار…');
   if(lastLoad&&(Date.now()-lastLoad)>REFRESH_MS*2)s+=' · ';
   var el=document.getElementById('sub');

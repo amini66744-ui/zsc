@@ -15,6 +15,8 @@
 */
 (function(){
   var M={}, at=0, cb=null, started=false;
+  /* the minute and the clock are the app's own numbers, so they print in its own digits */
+  function arD(s){return String(s==null?'':s).replace(/[0-9]/g,function(d){return '\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669'[+d]})}
   /* The file the app reads has to be the file that was just published. Every stable address
      for it lies: GitHub Pages only serves what its last build saw, and raw.githubusercontent.com
      caches a branch path for minutes and ignores a query string, so a fresh publish can sit
@@ -258,7 +260,7 @@
      instead of sitting on the same number until the next one. A later poll that carries a new
      minute re-anchors it, and nothing runs past the end of a half: the last minute of a half
      is printed as stoppage and then the clock holds. */
-  function liveText(r){
+  function liveTextRaw(r){
     if(!r)return '';
     if(r.finished)return 'انتهت';
     if(r.half==='ht')return 'استراحة';
@@ -291,6 +293,8 @@
     return m+':'+secs;
   }
 
+  function liveText(r){return arD(liveTextRaw(r))}
+
   /* The added minutes the referee announced. It is only ever a number a source published as the
      announcement for that half: a minute printed as 90+4 is the minute the match is in, not the
      announcement, so it is never used for this line. 0 means nobody has announced it yet. */
@@ -314,7 +318,7 @@
     var r=read(id);
     if(!r||!r.live)return '';
     if(r.half==='ht')return 'استراحة';
-    return 'د '+r.text;
+    return 'د '+arD(r.text);
   }
 
   /* kept for anything that still asks for the raw clock numbers */
