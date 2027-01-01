@@ -89,6 +89,18 @@ html.theme-dark .top .back{background:transparent;border-color:var(--stroke);col
 .kv:last-child{border-bottom:0}
 .kv .k{color:var(--mut)}
 .kv .v{font-weight:700;text-align:left}
+/* the last five results, one strip per team: a letter and a colour, so it reads with or
+   without the colour. The newest result sits at the same end of both strips. */
+.f5{margin-top:14px;padding-top:12px;border-top:1px solid var(--stroke)}
+.f5 h3{margin:0 0 10px;font-size:12.5px;font-weight:700;color:var(--muted);text-align:start}
+.f5 .f5line{display:flex;align-items:center;justify-content:space-between;gap:10px;direction:ltr}
+.f5 .g{display:flex;gap:6px;direction:ltr}
+.f5 .g b{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:11.5px;font-weight:800;color:#fff;font-family:inherit}
+.f5 .g b.w{background:#2f9e44}
+.f5 .g b.d{background:#8a8f98}
+.f5 .g b.l{background:#e03131}
+.f5 .none{font-size:11.5px;color:var(--muted)}
 .note{text-align:center;font-size:10.5px;color:var(--mut);margin-top:10px;line-height:1.6}
 .retry{padding:10px 0 14px;text-align:center}.retry .btn{display:inline-block;background:var(--red);color:#fff;border:0;border-radius:10px;padding:9px 22px;font:700 13px ZSC,system-ui;cursor:pointer}
 .err{background:#fff3f4;border:1px solid #e6e6ea;color:var(--red-d);border-radius:12px;padding:12px;font-size:12.5px;text-align:center;line-height:1.7}
@@ -428,6 +440,42 @@ function localClock(now){
    words change to استراحة or انتهت, the numbers do not move again. If the source publishes the
    added minutes only after the whistle, its own "45+3" is what is frozen. */
 function freezeClock(){return S.frozen||null}
+/* How far away the kickoff is, in the words a person would use: minutes while it is close,
+   then hours, days, and weeks or months so a match two months out never reads «بعد ٤٠ يوم».
+   A match that has already started says nothing here - «بعد» would be a lie - and the live
+   branch above is what speaks for it. */
+function arDigits(n){return String(n).replace(/\d/g,function(d){return '\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669'[+d]})}
+function relWord(n,one,two,few,many){
+  if(n<=1)return 'بعد '+one;
+  if(n===2)return 'بعد '+two;
+  if(n<=10)return 'بعد '+arDigits(n)+' '+few;
+  return 'بعد '+arDigits(n)+' '+many;
+}
+/* the kickoff instant the link itself carries, for a fixture whose source page we cannot read:
+   the app's own list already knows the date and the time, so the header never goes blank */
+function seedKick(){
+  if(S.kickMs||!WHEN)return;
+  var t=String(PKT||'').match(/^(\d{1,2}):(\d{2})/);
+  if(!t)return;
+  var ms=Date.parse(WHEN+'T'+(t[1].length<2?'0':'')+t[1]+':'+t[2]+':00+02:00');
+  if(!isNaN(ms))S.kickMs=ms;
+}
+function relKick(){
+  if(!S.kickMs)return '';
+  var d=S.kickMs-Date.now();
+  if(d<=0)return '';
+  var min=Math.round(d/60000);
+  if(min<1)return 'بعد لحظات';
+  if(min<60)return relWord(min,'دقيقة','دقيقتين','دقائق','دقيقة');
+  var hr=Math.round(min/60);
+  if(hr<24)return relWord(hr,'ساعة','ساعتين','ساعات','ساعة');
+  var dy=Math.round(d/86400000);
+  if(dy<7)return relWord(dy,'يوم','يومين','أيام','يوم');
+  if(dy<30)return relWord(Math.round(dy/7),'أسبوع','أسبوعين','أسابيع','أسبوع');
+  var mo=Math.round(dy/30);
+  if(mo<12)return relWord(mo,'شهر','شهرين','شهور','شهر');
+  return relWord(Math.round(mo/12),'سنة','سنتين','سنين','سنة');
+}
 function clockText(){
   /* one rule for this header and for the card, from data/live.json: the source's minute, the
      source's phase words, and stoppage printed as stoppage. Halftime is never inferred from
@@ -887,8 +935,14 @@ function headHTML(){
       if(sp.length>1){pill=sp[1];when0=sp[0];}
       else pill=S.kickText;
     }
+    /* the pill is the kickoff time alone; the line under it says how far away the match is
+       rather than repeating the date, which still lives in the التفاصيل tab */
+    if(S.kickMs){try{pill=new Date(S.kickMs).toLocaleTimeString('ar-EG',{timeZone:'Africa/Cairo',hour:'2-digit',minute:'2-digit'})}catch(e){}}
     mid='<div class="scline"><span class="kick">'+esc(pill||'')+'</span></div>';
-    if(when0)mid+='<div class="phase">'+esc(when0)+'</div>';
+    var rel=relKick();
+    /* no kickoff instant at all: the date is the only honest thing to show, so it stays */
+    if(rel)mid+='<div class="phase">'+esc(rel)+'</div>';
+    else if(!S.kickMs&&when0)mid+='<div class="phase">'+esc(when0)+'</div>';
   }
   return '<div class="teams">'
     +'<div class="t"><b>'+esc(H)+'</b>'+crest(CH,H)+'</div>'
@@ -1052,6 +1106,57 @@ function statsHTML(){
     +(missing?' · الشرطة معناها إن المصدر ما نزّلش الرقم ده لسه':'')+'</div></div>';
   return h;
 }
+/* ---------- the last five results ---------- */
+/* The strip is built from the results the app already keeps for every competition it carries,
+   the same file the club pages read, so the two can never disagree. A team with nothing saved
+   says so rather than showing five guesses. */
+var FORMRES=null,FORMWAIT=null;
+var F5LETTER={w:'\u0641',d:'\u062a',l:'\u062e'};
+function loadForm(){
+  if(FORMWAIT)return FORMWAIT;
+  FORMWAIT=fetch('data/results.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
+    .then(function(r){return r.json()}).then(function(d){
+      FORMRES={};
+      ((d&&d.matches)||[]).forEach(function(m){if(m&&m.id)FORMRES[String(m.id)]=m});
+      return FORMRES;
+    }).catch(function(){FORMRES={};return FORMRES});
+  return FORMWAIT;
+}
+function lastFive(team,skipId){
+  var out=[];
+  if(!FORMRES||!team)return out;
+  for(var k in FORMRES){
+    var m=FORMRES[k];
+    if(skipId&&String(m.id)===String(skipId))continue;
+    var isH=m.home===team,isA=m.away===team;
+    if(!isH&&!isA)continue;
+    var sc=String(m.score||'').match(/(\d+)\s*-\s*(\d+)/);
+    if(!sc)continue;
+    var hg=parseInt(sc[1],10),ag=parseInt(sc[2],10);
+    var res=isH?(hg>ag?'w':hg<ag?'l':'d'):(ag>hg?'w':ag<hg?'l':'d');
+    out.push({id:String(m.id),k:String(m.date||'')+' '+(m.time||''),r:res});
+  }
+  out.sort(function(a,b){return b.k.localeCompare(a.k)});
+  return out.slice(0,5);
+}
+function formRow(team){
+  var five=lastFive(team,MID);
+  if(!five.length)return '<span class="none">مفيش نتائج محفوظة</span>';
+  /* drawn oldest first so the newest result sits at the right end of both strips */
+  var h='<span class="g">';
+  for(var i=five.length-1;i>=0;i--)h+='<b class="'+five[i].r+'">'+F5LETTER[five[i].r]+'</b>';
+  return h+'</span>';
+}
+function formHTML(){
+  var h='<div class="f5"><h3>آخر 5 لقاءات لكل فريق</h3>';
+  if(!FORMRES){
+    loadForm().then(function(){if(curTab()==='d')render()});
+    return h+'<div class="none">بنقرأ نتايج الفريقين…</div></div>';
+  }
+  /* the home team's strip sits on the right, the away team's on the left */
+  return h+'<div class="f5line">'+formRow(A)+formRow(H)+'</div></div>';
+}
+
 function detailsHTML(){
   if(!S.venue&&PST)S.venue=PST;
   var h='<div class="card"><h2>التفاصيل</h2>'+stadiumPhoto();
@@ -1071,6 +1176,8 @@ function detailsHTML(){
     h+='<div class="note">القناة الناقلة والمعلق والحكم لسه المصدر ما نشرهمش للمباراة دي.</div>';
   else if(!seen.ch||!seen.cm)
     h+='<div class="note">'+(seen.ch?'':'القناة الناقلة ')+(seen.ch||seen.cm?'و':'')+(seen.cm?'':'المعلق ')+'لسه المصدر ما نشرهاش.</div>';
+  /* the last thing in the card, under the source note, as he asked */
+  h+=formHTML();
   return h+'</div>';
 }
 function plinkFor(p,side){
@@ -1804,6 +1911,7 @@ function fillFromFixture(){
   }).catch(function(){return false});
 }
 function boot(){
+  seedKick();
   /* a link that names a tab opens that tab, even for a match in play */
   var _tb=qs('tab');
   if(_tb){S.tab=_tb;S._tabPicked=true;}
