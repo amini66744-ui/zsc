@@ -27,14 +27,32 @@ WEIGHT = {
     'uel': 85, 'primeira': 82, 'saudi': 78, 'lge': 76, 'acl_asia': 72, 'acl': 70,
     'conf': 64, 'cup': 52, 'lc': 48, 'super': 44,
 }
-RANK_BONUS = 12.0     # a competition's leader gets this much on top of the competition's weight
+RANK_BONUS = 12.0
+
+# The top of the list, in his order. These sit first whatever the ranking says, and the rest of
+# the list continues below them exactly as the strength order has it. Names are the app's own
+# club names, so a favorite picked here is the same club the matches screen shows.
+PIN = ['ريال مدريد', 'برشلونة', 'بايرن ميونخ', 'ليفربول', 'مان سيتي', 'مان يونايتد',
+       'الزمالك', 'الأهلي']
+     # a competition's leader gets this much on top of the competition's weight
 
 
 def fold(s):
-    s = str(s or '')
-    for a, b in (('أ', 'ا'), ('إ', 'ا'), ('آ', 'ا'), ('ى', 'ي'), ('ة', 'ه'), ('ك', 'ك'), ('ق', 'ك')):
+    """The key two names share when they are the same club.
+
+    Arabic letters are unified the way the app unifies them, and Latin letters and digits are
+    kept: «ليفربول» and «ليفربول U21» are two clubs, «باريس» and «باريس 13» are two clubs, and
+    folding them together would put a reserve side in the senior club's place.
+    """
+    s = str(s or '').lower()
+    for a, b in (('أ', 'ا'), ('إ', 'ا'), ('آ', 'ا'), ('ٱ', 'ا'), ('ى', 'ي'), ('ة', 'ه'), ('ؤ', 'و'),
+                 ('ئ', 'ي'), ('ك', 'ك'), ('ق', 'ك')):
         s = s.replace(a, b)
-    return ''.join(c for c in s if '\u0621' <= c <= '\u064a')
+    out = []
+    for c in s:
+        if '\u0621' <= c <= '\u064a' or 'a' <= c <= 'z' or '0' <= c <= '9':
+            out.append(c)
+    return ''.join(out)
 
 
 def load_comps():
@@ -140,7 +158,22 @@ def main():
             break
         t['s'] = round(10.0 + 2.0 * ppg, 2)
 
-    out_teams = sorted(teams.values(), key=lambda t: (-t['s'], t['n']))
+    pins = {}
+    for i, name in enumerate(PIN):
+        k = fold(name)
+        if k in teams:
+            pins[k] = i + 1
+        else:
+            print('  pinned club not found:', name)
+    for k, t in teams.items():
+        t['p'] = pins.get(k, 0)
+
+    out_teams = sorted(teams.values(),
+                       key=lambda t: (t['p'] if t['p'] else 1000 + (-t['s']), t['n']))
+    for t in out_teams:
+        if not t['p']:
+            break
+        print('  pinned %d: %s' % (t['p'], t['n']))
     payload = {'c': comps_out, 't': out_teams}
     js = 'window.ZFAV=' + json.dumps(payload, ensure_ascii=False, separators=(',', ':')) + ';\n'
     dst = os.path.join(DATA, 'fav_rank.js')
