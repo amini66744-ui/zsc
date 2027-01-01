@@ -69,8 +69,10 @@ def table(cid, slug, crests, name, cap=20):
         if not team or not re.match(r'^\d+$', rank) or team in seen:
             continue
         crest = re.search(r'<img src="([^"]+)"', blk)
+        tid = re.search(r'/team/(\d+)/', blk)
         seen.add(team)
         rows.append({'rank': rank, 'team': team, 'img': crest.group(1) if crest else '',
+                     'tid': tid.group(1) if tid else '',
                      'p': cell('played'), 'w': cell('win'), 'd': cell('equal'),
                      'l': cell('lose'), 'gd': cell('diff'), 'pts': cell('points')})
     if crests:
@@ -107,7 +109,9 @@ def table_zones(cid, slug, crests):
                 continue
             names.add(team)
             crest = re.search(r'<img src="([^"]+)"', blk)
+            tid = re.search(r'/team/(\d+)/', blk)
             rows.append({'rank': rank, 'team': team, 'img': crest.group(1) if crest else '',
+                         'tid': tid.group(1) if tid else '',
                          'p': cell('played'), 'w': cell('win'), 'd': cell('equal'),
                          'l': cell('lose'), 'gd': cell('diff'), 'pts': cell('points')})
         if crests:
