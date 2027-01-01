@@ -68,6 +68,7 @@
   html.theme-dark .b{border-color:var(--stroke)}
   html.theme-dark .row.me .b{background:#111111;border-color:#111111;color:#fff}
   html.theme-dark .logo.has-img{background:none;border:0;border-radius:0}
+  html.theme-dark .logo img,html.theme-dark .av img{filter:invert(1)}
   body{padding-top:env(safe-area-inset-top,0px)}
   .top{top:env(safe-area-inset-top,0px)}
   .chat{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
@@ -84,16 +85,16 @@ html.theme-dark .rank:not(.r1){color:#e8e8ec}
 html:not(.theme-dark) thead th{background:#111111}
 html.theme-dark thead th{background:#26262a}
 </style>
-<link rel="stylesheet" href="zsc-mono.css?v=1">
+<link rel="stylesheet" href="zsc-mono.css?v=2">
 </head>
 <body>
 <div class="top">
-  <div class="logo has-img"><img src="castle-ai.png?v=2" alt="Castle AI"></div>
+  <div class="logo has-img"><img src="castle-ai-plate.png?v=3" alt="Castle AI"></div>
   <div class="ttl">Castle AI</div>
 </div>
 
 <div class="chat" id="chat">
-  <div class="row"><div class="av"><img src="castle-ai.png?v=2" alt=""></div><div class="b">أهلاً بيك يا زملكاوي ⚪🔴 أنا Castle AI.<br>اسألني عن مباريات الزمالك، الترتيب، الهدافين، أو أي حاجة في الكورة المصرية.</div></div>
+  <div class="row"><div class="av"><img src="castle-ai-plate.png?v=3" alt=""></div><div class="b">أهلاً بيك يا زملكاوي ⚪🔴 أنا Castle AI.<br>اسألني عن مباريات الزمالك، الترتيب، الهدافين، أو أي حاجة في الكورة المصرية.</div></div>
   <div class="chips" id="chips">
     <div class="chip">مين هداف الدوري المصري؟</div>
     <div class="chip">مباراة الزمالك الجاية امتى؟</div>
@@ -113,7 +114,7 @@ html.theme-dark thead th{background:#26262a}
 
 <script src="chat-config.js?v=1"></script>
 <script src="zsc-nav.js?v=13"></script>
-<script src="zsc-fav.js?v=4"></script>
+<script src="zsc-fav.js?v=6"></script>
 <script>
 (function(){
   var CFG=window.ZSC_CHAT||{};
