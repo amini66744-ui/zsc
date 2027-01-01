@@ -5,9 +5,6 @@ html.theme-dark .hchip.on{color:#0f0f10!important}
 html.theme-dark .live{color:#0f0f10!important}
 html.theme-dark .livebtn{color:#0f0f10!important}
 html.theme-dark .logo{color:#0f0f10!important}
-html.theme-dark .lv{color:#0f0f10!important}
-html.theme-dark .m.z{color:#0f0f10!important}
-html.theme-dark .m.z.lv{color:#0f0f10!important}
 html.theme-dark .mc .cc .cdot.run{color:#0f0f10!important}
 html.theme-dark .rank.r1{color:#0f0f10!important}
 html.theme-dark .retry .btn{color:#0f0f10!important}
@@ -39,3 +36,14 @@ html.theme-dark .vote div.on{background:#ffffff!important;border-color:#ffffff!i
 html.theme-dark .chip.on svg,
 html.theme-dark .tab.on svg,
 html.theme-dark .ttab.on svg{fill:currentColor!important}
+
+/* the live row is a row, not a pill: its names take the theme ink */
+html.theme-dark .lv{color:#f2f2f3!important}
+html.theme-dark .lv .nm,html.theme-dark .lv .r1{color:#f2f2f3!important}
+/* the filled live card is white in dark, so every label on it is ink */
+html.theme-dark .m.z{background:#ffffff!important;border-color:#ffffff!important;color:#0f0f10!important}
+html.theme-dark .m.z .nm,html.theme-dark .m.z .r1,html.theme-dark .m.z .mid .more,html.theme-dark .m.z .side .mono{color:#0f0f10!important}
+html.theme-dark .m.z .side .mono{background:rgba(0,0,0,.10)!important}
+html.theme-dark .m.z .mid .tm{background:#111111!important;color:#ffffff!important}
+/* the live dot pill */
+html.theme-dark .mc .cc .cdot.run{background:#ffffff!important;color:#0f0f10!important}
