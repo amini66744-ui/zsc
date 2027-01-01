@@ -144,7 +144,7 @@ function tableHTML(rows,note){
    looks itself up in data/scorer_photos.json, where a face is filed under the player's club AND
    his name. A row that finds no exact pair keeps the neutral mark: a face borrowed from another
    player with the same name is worse than no face at all. */
-var SP=[],SPC={};
+var SP=[],SPC={},SPID={};
 function nrmw(v){
   var t=String(v||'');
   t=t.replace(/[\u064B-\u0652\u0670\u0640]/g,'');
@@ -205,12 +205,20 @@ function near(a,b){
   if(i<a.length||j<b.length)diff++;
   return diff<=1;
 }
-function faceFor(club,name,src){
+/* the row's own player id, linked once to one of our players by his goal count in that
+   competition: numbers can join two feeds whose letters cannot */
+function loadScorerIds(){
+  return fetch('data/scorer_ids.json?t='+Math.floor(Date.now()/3600000),{cache:'no-store'})
+    .then(function(r){return r.json()})
+    .then(function(d){SPID=d||{};return SPID})
+    .catch(function(){return SPID});
+}
+function faceFor(club,name,src,id){
   /* the other feed names a club its own way (مانشستر سيتي, كومو 1907). The alias is read off a
      match both feeds agree on, never guessed from the letters, and it is applied before the
      club is compared */
   club=CA[club]||club;
-  var u=src||'';
+  var u=(id&&SPID[id])||src||'';
   if(/\/teams?\//.test(u)||/\/crest/.test(u)||/images\/team\//.test(u))u='';
   if(!u){
     var c=nrm(club),nc=nrm(name),wc=wkey(name),list=SPC[c]||[];
@@ -244,7 +252,7 @@ function scHTML(list){
     var plink='player.html?'+(pid?('id='+encodeURIComponent(pid)+'&'):'')+'n='+encodeURIComponent(pn)
       +'&t='+encodeURIComponent(club)+(cru?('&cr='+encodeURIComponent(cru)):'');
     var clink=club?('team.html?t='+encodeURIComponent(club)+(cru?('&cr='+encodeURIComponent(cru)):'')):'';
-    h+='<div class="item'+(isZ?' zsc':'')+'" onclick="location.href=\''+plink+'\'"><div class="pos">'+(i+1)+'</div>'+faceFor(club,pn,s.img)+'<div class="nm">'+pn+'<small'+(clink?(' onclick="event.stopPropagation();location.href=\''+clink+'\'" style="cursor:pointer"'):'')+'>'+(cru?'<img class="scl" src="'+cru+'" alt="" loading="lazy">':'')+club+'</small></div><div class="g">'+s.goals+'</div></div>';
+    h+='<div class="item'+(isZ?' zsc':'')+'" onclick="location.href=\''+plink+'\'"><div class="pos">'+(i+1)+'</div>'+faceFor(club,pn,s.img,s.id)+'<div class="nm">'+pn+'<small'+(clink?(' onclick="event.stopPropagation();location.href=\''+clink+'\'" style="cursor:pointer"'):'')+'>'+(cru?'<img class="scl" src="'+cru+'" alt="" loading="lazy">':'')+club+'</small></div><div class="g">'+s.goals+'</div></div>';
   });
   return h+'</div>';
 }
@@ -477,7 +485,7 @@ function loadStatic(){
   }).catch(function(){return false});
 }
 buildIdx();
-Promise.all([loadScorerPhotos(),loadClubAliases()]).then(function(){render()});
+Promise.all([loadScorerPhotos(),loadClubAliases(),loadScorerIds()]).then(function(){render()});
 loadStatic().then(function(ok){ if(!ok)boot();
   var m=/[?&]tab=([a-z])/.exec(location.search);
   if(m&&'sgakel'.indexOf(m[1])>=0)show(m[1]);
