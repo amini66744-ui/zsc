@@ -243,11 +243,13 @@
     /* the clock rolls on through the added time - 45, 46, 47 - and the referee's announced
        figure is shown beside it, never folded into the minute */
     var total=base*60+(age<=360?age:0);
-    /* the cap for the half it is in: 45 plus a little stoppage, then 90 plus a little. A
-       frozen or lying record can make the clock read 97 in the first half no more */
-    var cap=(r.half==='2'?90*60+10*60:45*60+6*60);
-    if(total>cap)total=cap;
-    return Math.floor(total/60)+':'+two(total%60);
+    var m=Math.floor(total/60), secs=two(total%60);
+    /* past the end of the half it reads the way football prints it, 45+2 and 90+3, and it keeps
+       counting through stoppage. The only thing that stops a match being live is the source
+       saying it is over, or the settle rule for a kickoff hours in the past */
+    var lim=(r.half==='2'||base>=90)?90:45;
+    if(m>lim)return lim+'+'+(m-lim);
+    return m+':'+secs;
   }
 
   /* The added minutes the referee announced. It is only ever a number a source published as the
