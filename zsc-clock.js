@@ -15,7 +15,7 @@
 */
 (function(){
   var M={}, at=0, cb=null, started=false;
-  var RAW='https://raw.githubusercontent.com/amini66744-ui/zsc/main/data/live.json';
+  var RAW='https://raw.githubusercontent.com/amini66744-ui/zsc/data/data/live.json';
   var LOCAL='data/live.json';
   var POLL=20000;
 
@@ -155,6 +155,9 @@
       else if(/أصفر|yellow/i.test(n))r.marker='🟨';
       else if(/أحمر|red/i.test(n))r.marker='🟥';
     }
+    /* nothing stays live for ever: a kickoff more than three hours and a half ago means the
+       match is over, whatever the file still says, and it is settled rather than shown live */
+    if(!fin&&kick&&Date.now()-kick>210*60000&&!ht){fin=true}
     if(fin||isFinished(id)){memoWrite(id,base,plus,0,true);r.finished=true;r.live=false;r.text='انتهت';r.phase='انتهت';return r}
     if(ht){r.live=true;r.half='ht';r.text='استراحة';r.phase='استراحة';return r}
     if(!(st==='live'||base||plus||(kick&&Date.now()>=kick)))return r;
@@ -173,7 +176,9 @@
     var rec=memoWrite(id,base,plus,written);
     if(rec&&rec.at)written=rec.at;
     var age=written?Math.max(0,Math.floor((Date.now()-written)/1000)):0;
-    var extra=age;
+    /* a record that is older than a poll and a half is stale: its minute is still the truth,
+       but nothing may be added to it, or a file frozen for hours counts the clock up to 97 */
+    var extra=age<=90?age:0;
     r.secs=extra%60;
     /* how long ago the source printed this minute, so a surface can count on from it */
     r.age=age;
@@ -237,7 +242,11 @@
     if(!base)return '';
     /* the clock rolls on through the added time - 45, 46, 47 - and the referee's announced
        figure is shown beside it, never folded into the minute */
-    var total=base*60+age;
+    var total=base*60+(age<=90?age:0);
+    /* the cap for the half it is in: 45 plus a little stoppage, then 90 plus a little. A
+       frozen or lying record can make the clock read 97 in the first half no more */
+    var cap=(r.half==='2'?90*60+10*60:45*60+6*60);
+    if(total>cap)total=cap;
     return Math.floor(total/60)+':'+two(total%60);
   }
 
