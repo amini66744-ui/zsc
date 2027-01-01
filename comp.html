@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script src="zsc-net.js?v=1"></script>
+<script src="zsc-live-stats.js?v=1"></script>
 <script src="ls-live.js?v=4"></script>
 <script>
 (function(){var d=document.documentElement;try{var m=(location.search.match(/[?&]theme=(dark|light)/)||[])[1];if(m){try{localStorage.setItem("zsc-theme",m)}catch(e){}}else{try{m=localStorage.getItem("zsc-theme")}catch(e){}}if(!m){m=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}if(m==="dark")d.className=(d.className?d.className+" ":"")+"theme-dark";}catch(e){}})();</script>
@@ -394,11 +395,13 @@ function render(){
       /* the source's own picture for this scorer first: a name-keyed photo map can hand him another
        player's face when two players share a name */
       var pu=s.img||photoOf(s.player)||'';
-      h+='<a class="srow" href="player.html?'+(s.id?('id='+encodeURIComponent(s.id)+'&'):'')+'n='+encodeURIComponent(s.player||'')+'&t='+encodeURIComponent(s.club||'')+'">'
+      h+='<a class="srow" data-pid="'+esc(s.id||'')+'" href="player.html?'+(s.id?('id='+encodeURIComponent(s.id)+'&'):'')+'n='+encodeURIComponent(s.player||'')+'&t='+encodeURIComponent(s.club||'')+'">'
         +(pu?'<img src="'+esc(pu)+'" alt="" loading="lazy" onerror="this.onerror=null;this.replaceWith(Object.assign(document.createElement(\'span\'),{className:\'noimg\',textContent:\''+esc((s.player||'').slice(0,2))+'\'}))">':'<span class="noimg">'+esc((s.player||'').slice(0,2))+'</span>')
-        +'<span class="nm"><b>'+esc(s.player||'')+'</b><span'+(s.club?(' class="clk" onclick="clubGo(event,\''+esc(s.club).replace(/'/g,'')+'\',\''+esc(s.crest||crestOf[s.club]||'').replace(/'/g,'')+'\')"'):'')+'>'+(crestOf[s.club]?'<img class="scl" src="'+esc(crestOf[s.club])+'" alt="" loading="lazy">':'')+esc(s.club||'')+'</span></span><span class="g">'+esc(s.goals||'')+'</span></a>';
+        +'<span class="nm"><b>'+esc(s.player||'')+'</b><span'+(s.club?(' class="clk" onclick="clubGo(event,\''+esc(s.club).replace(/'/g,'')+'\',\''+esc(s.crest||crestOf[s.club]||'').replace(/'/g,'')+'\')"'):'')+'>'+(crestOf[s.club]?'<img class="scl" src="'+esc(crestOf[s.club])+'" alt="" loading="lazy">':'')+esc(s.club||'')+'</span></span><span class="g" data-g="1">'+esc(s.goals||'')+'</span></a>';
     });
-    b.innerHTML=h+'</div>';return;
+    b.innerHTML=h+'</div>';
+    liveScorers(b);
+    return;
   }
   if(CUR==='n'){
     var n=D.news||[];
@@ -408,6 +411,47 @@ function render(){
     b.innerHTML=h+'</div>';return;
   }
   if(CUR==='x'){b.innerHTML=empty('مفيش بيانات انتقالات عندنا.');return}
+}
+/* The scorer rows on this page carry the source's own player id, so their goal count is read
+   from the source when the tab is opened instead of waiting for a rebuild. Only the rows on
+   screen are asked about, one at a time, each cached five minutes by the shared reader; a row
+   the source does not answer for keeps the stored number and the page says so once. */
+function liveScorers(box){
+  if(!window.ZSCLS||!box)return;
+  var rows=[].slice.call(box.querySelectorAll('.srow[data-pid]')).filter(function(r){return r.getAttribute('data-pid')});
+  if(!rows.length)return;
+  var want=normName((D&&D.name)||'');
+  var i=0,miss=0,done=0;
+  function next(){
+    if(i>=rows.length)return;
+    var row=rows[i++];
+    var pid=row.getAttribute('data-pid');
+    ZSCLS.get(pid).then(function(live){
+      if(live&&(live.comps||[]).length){
+        var hit=null;
+        for(var k=0;k<live.comps.length;k++){
+          var cn=normName(live.comps[k].name||'');
+          if(cn&&want&&(cn.indexOf(want)>-1||want.indexOf(cn)>-1)){hit=live.comps[k];break}
+        }
+        if(hit&&hit.stats&&hit.stats['عدد الأهداف']!==undefined){
+          var g=row.querySelector('[data-g]');
+          if(g)g.textContent=hit.stats['عدد الأهداف'];
+        }else{miss++}
+      }else{miss++}
+      done++;
+      if(done===rows.length&&miss===rows.length){
+        var n=document.createElement('div');
+        n.className='note';
+        n.textContent='أرقام الهدافين من آخر قراءة محفوظة، والمصدر مش رادّ دلوقتي';
+        box.appendChild(n);
+      }
+      next();
+    });
+  }
+  next();
+}
+function normName(v){
+  return String(v||'').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^\w\u0600-\u06FF ]/g,' ').replace(/\s+/g,' ').trim();
 }
 function boot(){
   loadPre();
