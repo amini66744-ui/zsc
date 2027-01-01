@@ -454,11 +454,21 @@ function relWord(n,one,two,few,many){
 /* the kickoff instant the link itself carries, for a fixture whose source page we cannot read:
    the app's own list already knows the date and the time, so the header never goes blank */
 function seedKick(){
-  if(S.kickMs||!WHEN)return;
-  var t=String(PKT||'').match(/^(\d{1,2}):(\d{2})/);
-  if(!t)return;
-  var ms=Date.parse(WHEN+'T'+(t[1].length<2?'0':'')+t[1]+':'+t[2]+':00+02:00');
-  if(!isNaN(ms))S.kickMs=ms;
+  if(!WHEN)return;
+  var ms=S.kickMs||0;
+  if(!ms){
+    var t=String(PKT||'').match(/^(\d{1,2}):(\d{2})/);
+    if(!t)return;
+    ms=Date.parse(WHEN+'T'+(t[1].length<2?'0':'')+t[1]+':'+t[2]+':00+02:00');
+    if(isNaN(ms))return;
+    S.kickMs=ms;
+  }
+  /* the card prints the kickoff in Arabic, the same words the source gives us when we can read
+     it: a raw 2027-01-01 on the وقت المباراة row is a machine date, not something to show */
+  if(!S.kickText){
+    try{S.kickText=new Date(ms).toLocaleString('ar-EG',{timeZone:'Africa/Cairo',weekday:'long',
+      day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit'})}catch(e){}
+  }
 }
 function relKick(){
   if(!S.kickMs)return '';
