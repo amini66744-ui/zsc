@@ -266,7 +266,9 @@
     var base=r.minute||0, age=r.age||0;
     /* the second half continues from 45: a source that numbers its minutes from one again
        still has its clock read as 46, 47 and on, never back at the start */
-    if(r.half==='2'&&base&&base<45)base+=45;
+    /* half is the number 1 or 2, never the string '2': comparing the two silently failed and
+       left every second-half minute printed as 45 */
+    if(r.half===2&&base&&base<45)base+=45;
     if(!base)return '';
     /* the clock rolls on through the added time - 45, 46, 47 - and the referee's announced
        figure is shown beside it, never folded into the minute */
@@ -275,7 +277,10 @@
     /* past the end of the half it reads the way football prints it, 45+2 and 90+3, and it keeps
        counting through stoppage. The only thing that stops a match being live is the source
        saying it is over, or the settle rule for a kickoff hours in the past */
-    var lim=(r.half==='2'||base>=90)?90:45;
+    var lim=(r.half===2||base>=90)?90:45;
+    /* the source printed the added minute: it shows as 45+2 the moment it arrives, not a minute
+       later once the clock rolls past the end of the half */
+    if(r.stoppage>0&&base>=lim)return lim+'+'+r.stoppage;
     if(m>lim){
       /* the source prints the added minutes itself, 45+2 or 90+3. Count through the minute it
          printed and no further: when it does not print one, the clock holds at the end of the
