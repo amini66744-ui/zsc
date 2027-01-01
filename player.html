@@ -357,6 +357,7 @@ if(PID){
     if(!p.position)p.position=PPOS; if(!p.team)p.team=PTEAM;
     if(!p.crest&&PCR)p.crest=PCR;
     appEl.innerHTML=fullHTML(p);
+    liveRefresh(appEl);
   }).catch(function(){
     /* no stored file for him: keep the header and the card with the honest line, never a
        page that stops after the header */
@@ -364,8 +365,33 @@ if(PID){
       +'<div class="scard"><div class="shdr">إحصائيات</div><div class="sempty">أرقام اللاعب لسه ما نزلتش من المصدر. بياناته الأساسية فوق، وهتتضاف أول ما تتنزل.</div></div>';
   });
 }
+/* The numbers on this page are read from the source when the page is opened, so a goal scored
+   today shows today instead of at the next rebuild. The stored snapshot is what paints first
+   and what stays if the source does not answer, with one quiet line saying so: no spinner, no
+   error box, and never a number the source did not print. */
+function liveRefresh(appEl){
+  if(!PID||!window.ZSCLS)return;
+  ZSCLS.get(PID).then(function(live){
+    var p=window.__ZP||{};
+    if(!live||!(live.comps||[]).length){
+      var n=document.createElement('div');
+      n.className='note';
+      n.id='liveNote';
+      n.style.cssText='text-align:center;margin-top:8px';
+      n.textContent='الأرقام المعروضة من آخر قراءة محفوظة، والمصدر مش رادّ دلوقتي';
+      if(!document.getElementById('liveNote'))appEl.appendChild(n);
+      return;
+    }
+    p.comps=live.comps;
+    p.statsAt=live.at;
+    var old=document.getElementById('liveNote');
+    if(old)old.parentNode.removeChild(old);
+    appEl.innerHTML=fullHTML(p);
+  }).catch(function(){});
+}
 function fmt(v){if(!v)return '-';if(v>=1000000)return (Math.round(v/100000)/10)+' مليون يورو';if(v>=1000)return Math.round(v/1000)+' ألف يورو';return v+' يورو';}
 </script>
+<script src="zsc-live-stats.js?v=1"></script>
 <script src="data/comp_logos.js?v=1"></script>
 <script>try{if(!(q('id')||q('n'))){var _o=document.getElementById('out')||document.getElementById('body');if(_o)_o.innerHTML='<div class="msg">مفيش لاعب محدد في اللينك. <a href="search.html" style="color:var(--red);font-weight:700;text-decoration:none">دور على لاعب ›</a></div>'}}catch(e){}</script>
 <script src="theme.js"></script>
