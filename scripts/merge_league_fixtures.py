@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Serie A, La Liga and the Champions League fixtures inside the main matches list.
+"""Serie A, La Liga and the Saudi league fixtures inside the main matches list.
 
-Serie A and La Liga have their own file under data/comps/. Their fixtures used to live only
+These leagues have their own file under data/comps/. Their fixtures used to live only
 inside the competition page, so a Serie A match never appeared under القادمة on the matches
 screen. This folds them into data/matches.json and data/results.json, keyed by their own
 competition so the screen groups them under their own header, and leaves anything already there
@@ -17,7 +17,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data')
-KEYS = ('seriea', 'laliga')
+KEYS = ('seriea', 'laliga', 'saudi', 'cup')
 
 
 def load(name, default):
