@@ -176,9 +176,9 @@
     var rec=memoWrite(id,base,plus,written);
     if(rec&&rec.at)written=rec.at;
     var age=written?Math.max(0,Math.floor((Date.now()-written)/1000)):0;
-    /* a record that is older than a poll and a half is stale: its minute is still the truth,
-       but nothing may be added to it, or a file frozen for hours counts the clock up to 97 */
-    var extra=age<=90?age:0;
+    /* a record older than the refresh cadence is stale: its minute is still the truth, but
+       nothing may be added to it, or a file frozen for hours counts the clock up to 97 */
+    var extra=age<=360?age:0;
     r.secs=extra%60;
     /* how long ago the source printed this minute, so a surface can count on from it */
     r.age=age;
@@ -242,7 +242,7 @@
     if(!base)return '';
     /* the clock rolls on through the added time - 45, 46, 47 - and the referee's announced
        figure is shown beside it, never folded into the minute */
-    var total=base*60+(age<=90?age:0);
+    var total=base*60+(age<=360?age:0);
     /* the cap for the half it is in: 45 plus a little stoppage, then 90 plus a little. A
        frozen or lying record can make the clock read 97 in the first half no more */
     var cap=(r.half==='2'?90*60+10*60:45*60+6*60);
