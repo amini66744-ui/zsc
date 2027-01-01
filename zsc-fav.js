@@ -124,7 +124,7 @@
     if (!canNotify() || Notification.permission !== 'granted') return false;
     try {
       var n = new Notification(title, {
-        body: body || '', tag: tag || '', icon: 'brand.png', badge: 'brand.png', dir: 'rtl', lang: 'ar'
+        body: body || '', tag: tag || '', icon: 'brand-mono.png', badge: 'brand-mono.png', dir: 'rtl', lang: 'ar'
       });
       n.onclick = function () { try { window.focus(); } catch (e) {} try { n.close(); } catch (e) {} };
       setTimeout(function () { try { n.close(); } catch (e) {} }, 12000);
