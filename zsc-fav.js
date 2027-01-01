@@ -211,7 +211,12 @@
     if (/(^|\/)fav\.html$/.test(location.pathname)) return;
     var top = headerHost();
     if (!top) return;
-    if (inShell()) { collapseShellRow(top); return; }
+    if (inShell()) {
+      var ex = document.getElementById('zscfav');
+      if (ex && ex.parentNode) ex.parentNode.removeChild(ex);
+      collapseShellRow(top);
+      return;
+    }
     if (document.getElementById('zscfav')) { paintStar(); return; }
     var a = document.createElement('a');
     a.id = 'zscfav';
