@@ -17,7 +17,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data')
-KEYS = ('seriea', 'laliga', 'saudi', 'cup')
+KEYS = ('epl', 'seriea', 'laliga', 'saudi', 'cup')
 
 
 def load(name, default):
