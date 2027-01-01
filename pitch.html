@@ -167,6 +167,50 @@ table.tb{width:100%;border-collapse:collapse;font-size:11.5px}
 .abs b{font-size:11.5px}
 .abs em{font-style:normal;color:var(--mut);font-size:10px;display:block;line-height:1.3}
 .abs .ty{color:var(--red);font-weight:700;font-size:10px;margin-right:auto;white-space:nowrap}
+
+/* ===== the match page, rebuilt to his brief: dark ground with depth, bigger crests with a
+   soft shadow, the kickoff in a pill with the distance under it, the ground under the pill,
+   white-selected tabs, an icon per detail row, and a roomier card. The chrome stays black and
+   white; colour only where it carries information (the form circles, the alert dot). ===== */
+html.theme-dark body{background:linear-gradient(180deg,#0d0d0d 0%,#111113 52%,#151517 100%)}
+html.theme-dark .top{background:transparent;border-bottom:0}
+.top h1{font-size:16px;font-weight:700;letter-spacing:.2px}
+.bell{position:relative;transition:transform .08s ease}
+.bell .dot{position:absolute;top:5px;inset-inline-start:6px;width:7px;height:7px;border-radius:50%;background:#e23b3b}
+.bell:active,.back:active,.tab:active{transform:scale(.96)}
+.teams{padding:8px 0 0;gap:10px}
+.t img{width:64px;height:64px;filter:drop-shadow(0 8px 12px rgba(0,0,0,.5))}
+html:not(.theme-dark) .t img{filter:drop-shadow(0 6px 10px rgba(0,0,0,.16))}
+.t b{font-size:13.5px}
+.mid{min-width:104px;max-width:132px}
+.mid .scline .kick{font-size:19px;font-weight:700;border-radius:16px;padding:7px 18px;background:#f2f2f4;color:#111}
+html.theme-dark .mid .scline .kick{background:rgba(255,255,255,.09);color:#fff}
+.mid .phase{font-size:12px;padding-top:7px}
+.venue{font-size:11.5px;margin-top:10px}
+.tabs{gap:10px;padding:13px 14px}
+.tab{border-radius:15px;padding:11px 4px;font-size:13px;background:transparent;border:1px solid var(--stroke);
+  color:var(--text);transition:transform .08s ease,background .15s ease}
+.tab.on{background:#ffffff;color:#0d0d0d;border-color:#ffffff;font-weight:700}
+html:not(.theme-dark) .tab.on{background:#111111;color:#ffffff;border-color:#111111}
+.card{border-radius:20px;padding:14px;margin-bottom:12px}
+.card h2{margin-bottom:10px}
+.stwrap{position:relative;border-radius:16px;overflow:hidden;margin:2px 0 4px}
+.stwrap .stphoto{display:block;width:100%;border-radius:16px}
+.stwrap:after{content:'';position:absolute;inset:auto 0 0 0;height:44%;pointer-events:none;
+  background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.5))}
+.kv{padding:12px 0;font-size:12.5px;align-items:center;border-bottom:1px solid rgba(255,255,255,.07)}
+html:not(.theme-dark) .kv{border-bottom-color:#f1f1f3}
+.kv .k{display:flex;align-items:center;gap:8px;color:var(--muted)}
+.kv .k svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:.9;flex:0 0 auto}
+.kv .v{font-weight:600}
+.f5{margin-top:16px;padding-top:14px}
+.f5 h3{font-size:12.5px;margin-bottom:12px}
+.f5 .f5line{position:relative;gap:10px}
+/* a hairline down the middle so the two teams read as two rows, not one run of ten circles */
+.f5 .f5line:before{content:'';position:absolute;inset-inline-start:50%;top:50%;width:1px;height:22px;
+  transform:translate(-50%,-50%);background:currentColor;opacity:.18}
+.f5 .g{gap:5px}
+.f5 .g b{width:28px;height:28px;font-size:12px;box-shadow:0 2px 6px rgba(0,0,0,.18)}
 </style>
 <style>
 html.theme-dark{--red:#ffffff;--red-d:#e8e8ec;--red-bg:#ffffff;--maroon:#ffffff;--bg:#0f0f10;--text:#f2f2f3;--ink:#f2f2f3;--muted:#a9a9b0;--mut:#a9a9b0;--stroke:#2c2c30;--card:#1b1b1d;--gold:#ffffff;color-scheme:dark}html.theme-dark{background:var(--bg);min-height:100%}html.theme-dark body{background:var(--bg);color:var(--text);min-height:100vh}html.theme-dark .card,html.theme-dark .m,html.theme-dark .wrap,html.theme-dark .lu,html.theme-dark .kvs,html.theme-dark .vote div,html.theme-dark .stblank,html.theme-dark .switch,html.theme-dark .fm,html.theme-dark .noimg{background:var(--card);border-color:var(--stroke)}html.theme-dark .tab,html.theme-dark .sw{background:var(--card);color:var(--red);border-color:var(--stroke)}html.theme-dark .tab.on,html.theme-dark .sw.on,html.theme-dark .btn,html.theme-dark .livebtn{background:var(--red-bg);border-color:var(--red-bg);color:#fff}html.theme-dark .live,html.theme-dark .vote div.on,html.theme-dark .logo,html.theme-dark .rank.r1,html.theme-dark .sc .item.hdr{background:var(--red-bg);border-color:var(--red-bg);color:#fff}html.theme-dark thead th{background:var(--red-bg);color:#fff}html.theme-dark tbody td{border-color:var(--stroke);color:var(--text)}html.theme-dark .note,html.theme-dark .empty,html.theme-dark .msg,html.theme-dark .load,html.theme-dark .loading,html.theme-dark .lu .fmt,html.theme-dark .sub,html.theme-dark .kv .k,html.theme-dark .m .r1,html.theme-dark .mid .d,html.theme-dark .stblank{color:var(--muted)}html.theme-dark .det,html.theme-dark .kv,html.theme-dark .pos,html.theme-dark .wk,html.theme-dark .h2h li,html.theme-dark .sc .item,html.theme-dark .tabs,html.theme-dark .top,html.theme-dark .tab,html.theme-dark .sw,html.theme-dark .card,html.theme-dark .m,html.theme-dark .wrap,html.theme-dark .kvs{border-color:var(--stroke)}html.theme-dark .back{background:var(--card);border-color:var(--stroke);color:var(--red)}html.theme-dark .kvs{background:#232326}html.theme-dark .mid .tm,html.theme-dark .side .mono,html.theme-dark .rank,html.theme-dark .sc .pos,html.theme-dark .mid .when{background:#232326;color:#ffffff}html.theme-dark tr.zsc td,html.theme-dark .sc .item.zsc{background:#232326;color:#ffffff}html.theme-dark .err{background:#232326;border-color:#3a3a40;color:#ffffff}html.theme-dark .head{background:var(--card)}html.theme-dark .otherbtn{background:var(--card);color:var(--red);border-color:var(--red)}html.theme-dark .top{background:var(--card)}html.theme-dark .switch,html.theme-dark .tabs{background:var(--card)}html.theme-dark .fm{background:var(--card);color:var(--red)}
@@ -226,6 +270,7 @@ html.theme-dark thead th{background:#26262a}
       <path class="bc" d="M9.9 18.5a2.2 2.2 0 0 0 4.2 0"/>
       <path class="bx" d="M4.6 4.6l14.8 14.8"/>
     </svg>
+    <span class="dot" id="bellDot" style="display:none"></span>
   </button>
 </div>
 <div class="head" id="head"></div>
@@ -249,6 +294,16 @@ function paintBell(){
   b.setAttribute('aria-pressed',on?'true':'false');
   b.setAttribute('aria-label',on?'إشعارات الماتش شغالة':'إشعارات الماتش مقفولة');
 }
+/* The dot is not decoration and not a guess: it appears only when an event arrived while he
+   was on another tab, and it clears the moment he opens الأحداث. */
+function paintDot(){
+  var d=document.getElementById('bellDot');
+  if(!d)return;
+  var n=(S.items&&S.items.length)||0;
+  if(S._evBase==null||curTab()==='e')S._evBase=n;
+  d.style.display=(n>S._evBase)?'':'none';
+}
+setInterval(paintDot,1500);
 function toggleBell(){
   var id=bellId();
   if(!id)return;
@@ -1068,7 +1123,24 @@ function stadiumPhoto(){
   /* no picture from the source means no block at all: the ground's name already sits under the score */
   return '';
 }
-function row(k,v){return v?'<div class="kv"><span class="k">'+esc(k)+'</span><span class="v">'+esc(v)+'</span></div>':''}
+/* one small icon per row, drawn here so the card needs no picture and no extra request */
+var ICO={
+  clock:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  trophy:'<svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4M9 20h6"/></svg>',
+  round:'<svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="4" rx="1.5"/><rect x="4" y="15" width="16" height="4" rx="1.5"/><path d="M8 9v6M16 9v6"/></svg>',
+  pin:'<svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>',
+  tv:'<svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M8 21h8"/></svg>',
+  mic:'<svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="10" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
+  whistle:'<svg viewBox="0 0 24 24"><circle cx="8" cy="14" r="4"/><path d="M12 14h9l-2-4h-5"/></svg>',
+  info:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>'
+};
+function icoFor(k){
+  if(/قناة/.test(k))return ICO.tv;
+  if(/معلق/.test(k))return ICO.mic;
+  if(/حكم/.test(k))return ICO.whistle;
+  return ICO.info;
+}
+function row(k,v,ic){return v?'<div class="kv"><span class="k">'+(ic||'')+esc(k)+'</span><span class="v">'+esc(v)+'</span></div>':''}
 /* the stats card always carries the same rows, whatever the source happens to send this
    minute: possession, shots, shots on target, corners, fouls, cards, offsides. A row fills the
    moment a source sends its number and keeps the last number it sent; a row with no number yet
@@ -1169,8 +1241,8 @@ function formHTML(){
 
 function detailsHTML(){
   if(!S.venue&&PST)S.venue=PST;
-  var h='<div class="card"><h2>التفاصيل</h2>'+stadiumPhoto();
-  h+=row('وقت المباراة',S.kickText||WHEN||PKT);
+  var h='<div class="card"><h2>التفاصيل</h2><div class="stwrap">'+stadiumPhoto()+'</div>';
+  h+=row('وقت المباراة',S.kickText||WHEN||PKT,ICO.clock);
   var seen={ch:false,cm:false,rf:false};
   var info=(S.info&&S.info.length)?S.info:(S.lsInfoRows||[]);
   for(var i=0;i<info.length;i++){
@@ -1179,9 +1251,9 @@ function detailsHTML(){
     if(/قناة/.test(it.k))seen.ch=true;
     else if(/معلق/.test(it.k))seen.cm=true;
     else if(/حكم/.test(it.k))seen.rf=true;
-    h+=row(it.k,it.v);
+    h+=row(it.k,it.v,icoFor(it.k));
   }
-  if(!seen.rf&&PRF)h+=row('الحكم',PRF);
+  if(!seen.rf&&PRF)h+=row('الحكم',PRF,ICO.whistle);
   if(!seen.ch&&!seen.cm&&!seen.rf)
     h+='<div class="note">القناة الناقلة والمعلق والحكم لسه المصدر ما نشرهمش للمباراة دي.</div>';
   else if(!seen.ch||!seen.cm)
