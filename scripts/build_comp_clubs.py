@@ -79,6 +79,16 @@ def clubs_of(cid):
             im = re.search(side + r'_image="([^"]*)"', tag)
             if nm and lk and im:
                 out[lk.group(1)] = {'name': clean(nm.group(1)), 'crest': im.group(1)}
+    # a club that has only played a qualifying round is not in a match row on this page: it sits
+    # in the page's own list of teams, and without this it kept no page at all
+    for a in re.finditer(r'<a [^>]*href="[^"]*/team/(\d+)/[^"]*"[^>]*>(.{0,500}?)</a>', h, re.S):
+        tid, inner = a.group(1), a.group(2)
+        if tid in out:
+            continue
+        im = re.search(r'src="([^"]*/teams/[^"]+)"', inner)
+        nm = re.search(r'<div class="info">([^<]+)</div>', inner)
+        if im and nm:
+            out[tid] = {'name': clean(nm.group(1)), 'crest': im.group(1)}
     return out
 
 
