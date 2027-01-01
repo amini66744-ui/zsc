@@ -179,7 +179,12 @@ html.theme-dark .top{background:transparent;border-bottom:0}
 .top h1{font-size:16px;font-weight:700;letter-spacing:.2px}
 .bell{position:relative;transition:transform .08s ease}
 .bell .dot{position:absolute;top:5px;inset-inline-start:6px;width:7px;height:7px;border-radius:50%;background:#e23b3b}
-.bell:active,.back:active,.tab:active{transform:scale(.96)}
+/* every pressable thing answers a press the same way: the tabs, the back arrow, the bell,
+   the favourite star and an event row. Nothing here is a link that navigates on its own, so
+   the press is the only feedback he gets. */
+.bell,.back,.tab,.ev,.zscfav{transition:transform .09s ease}
+.bell:active,.back:active,.tab:active,.zscfav:active,.ev:active{transform:scale(.96)}
+.ev:active{transform:scale(.985)}
 .teams{padding:8px 0 0;gap:10px}
 .t img{width:64px;height:64px;filter:drop-shadow(0 8px 12px rgba(0,0,0,.5))}
 html:not(.theme-dark) .t img{filter:drop-shadow(0 6px 10px rgba(0,0,0,.16))}
