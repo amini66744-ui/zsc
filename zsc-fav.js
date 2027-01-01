@@ -193,10 +193,25 @@
     }
     return null;
   }
+  /* Inside the app the toolbar already carries the star, so the page draws none and the row it
+     would have sat on collapses with it: on the matches screen that row holds nothing but the
+     controls the page injects, and leaving it there would leave a band of empty space above the
+     competition chips. A plain browser has no toolbar, so there the star stays and nothing moves. */
+  function inShell() { return !!(g.ZSCFavBridge && g.ZSCFavBridge.onChange); }
+  function collapseShellRow(top) {
+    if (!top) return;
+    var kids = [].slice.call(top.children), mine = 0;
+    for (var i = 0; i < kids.length; i++) {
+      var c = kids[i], cl = c.className || '';
+      if (typeof cl === 'string' && /(^|\s)(zscsearch|zscfav|zsc-snd)(\s|$)/.test(cl)) mine++;
+    }
+    if (mine === kids.length && !String(top.textContent || '').trim()) top.style.display = 'none';
+  }
   function starBtn() {
     if (/(^|\/)fav\.html$/.test(location.pathname)) return;
     var top = headerHost();
     if (!top) return;
+    if (inShell()) { collapseShellRow(top); return; }
     if (document.getElementById('zscfav')) { paintStar(); return; }
     var a = document.createElement('a');
     a.id = 'zscfav';
@@ -212,6 +227,7 @@
   function add() {
     if (!document.body) return;
     css();
+    if (inShell()) { collapseShellRow(headerHost()); }
     starBtn();
     var n = 0, t = setInterval(function () {
       starBtn();
