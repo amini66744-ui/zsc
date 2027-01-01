@@ -1,0 +1,1151 @@
+{
+"info": {
+"home_team": 8455,
+"away_team": 10261,
+"home_coach": {
+"id": 30889,
+"title": "تشابي ألونسو",
+"image": "https://imgs.ysscores.com/coach/48/17794984857222.png",
+"link": "https://www.ysscores.com/ar/coach/30889/Xabi-Alonso"
+},
+"away_coach": {
+"id": 59582,
+"title": "ماتياس يايسله",
+"image": "https://imgs.ysscores.com/coach/48/7471694378129.png",
+"link": "https://www.ysscores.com/ar/coach/59582/Matthias-Jaissle"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "4-2-3-1",
+"away_formation": "4-2-3-1",
+"type_formation": 2,
+"match_status": 0
+},
+"lineup": {
+"8455": {
+"G": {
+"1": {
+"team_id": 8455,
+"player": {
+"row_id": 268375,
+"title": "مارتينيز",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/5701690117533.png",
+"age": 34,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/268375/Emiliano-Martínez",
+"team": {
+"row_id": 8455,
+"title": "تشيلسي",
+"short_title": "تشيلسي",
+"full_title": "تشيلسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2571690118280.png",
+"link": "https://www.ysscores.com/ar/team/8455/Chelsea-FC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 8455,
+"player": {
+"row_id": 988805,
+"title": "تشافاريا",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17964722858067.png",
+"age": 28,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/988805/Pep-Chavarría",
+"team": {
+"row_id": 8455,
+"title": "تشيلسي",
+"short_title": "تشيلسي",
+"full_title": "تشيلسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2571690118280.png",
+"link": "https://www.ysscores.com/ar/team/8455/Chelsea-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8455,
+"player": {
+"row_id": 1096400,
+"title": "كولويل",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/2651690117345.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1096400/Levi-Colwill",
+"team": {
+"row_id": 8455,
+"title": "تشيلسي",
+"short_title": "تشيلسي",
+"full_title": "تشيلسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2571690118280.png",
+"link": "https://www.ysscores.com/ar/team/8455/Chelsea-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8455,
+"player": {
+"row_id": 950485,
+"title": "لكروا",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/231690493932.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/950485/Maxence-Lacroix",
+"team": {
+"row_id": 8455,
+"title": "تشيلسي",
+"short_title": "تشيلسي",
+"full_title": "تشيلسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2571690118280.png",
+"link": "https://www.ysscores.com/ar/team/8455/Chelsea-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8455,
+"player": {
+"row_id": 1197250,
+"title": "غوستو",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/4061724627363.png",
+"age": 23,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1197250/Malo-Gusto",
+"team": {
+"row_id": 8455,
+"title": "تشيلسي",
+"short_title": "تشيلسي",
+"full_title": "تشيلسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2571690118280.png",
+"link": "https://www.ysscores.com/ar/team/8455/Chelsea-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8455,
+"player": {
+"row_id": 1137668,
+"title": "كايسيدو",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/4911690117526.png",
+"age": 25,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1137668/Moisés-Caicedo",
+"team": {
+"row_id": 8455,
+"title": "تشيلسي",
+"short_title": "تشيلسي",
+"full_title": "تشيلسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2571690118280.png",
+"link": "https://www.ysscores.com/ar/team/8455/Chelsea-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8455,
+"player": {
+"row_id": 1190867,
+"title": "لافيا",
+"player_number": 45,
+"image": "https://imgs.ysscores.com/player/64/721693943668.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1190867/Roméo-Lavia",
+"team": {
+"row_id": 8455,
+"title": "تشيلسي",
+"short_title": "تشيلسي",
+"full_title": "تشيلسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2571690118280.png",
+"link": "https://www.ysscores.com/ar/team/8455/Chelsea-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 8455,
+"player": {
+"row_id": 843040,
+"title": "نيتو",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17971633678122.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/843040/Pedro-Neto",
+"team": {
+"row_id": 8455,
+"title": "تشيلسي",
+"short_title": "تشيلسي",
+"full_title": "تشيلسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2571690118280.png",
+"link": "https://www.ysscores.com/ar/team/8455/Chelsea-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8455,
+"player": {
+"row_id": 883080,
+"title": "روجرز",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17971632274604.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/883080/Morgan-Rogers",
+"team": {
+"row_id": 8455,
+"title": "تشيلسي",
+"short_title": "تشيلسي",
+"full_title": "تشيلسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2571690118280.png",
+"link": "https://www.ysscores.com/ar/team/8455/Chelsea-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8455,
+"player": {
+"row_id": 1096353,
+"title": "بالمر",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/4931724627235.png",
+"age": 24,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1096353/Cole-Palmer",
+"team": {
+"row_id": 8455,
+"title": "تشيلسي",
+"short_title": "تشيلسي",
+"full_title": "تشيلسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2571690118280.png",
+"link": "https://www.ysscores.com/ar/team/8455/Chelsea-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8455,
+"player": {
+"row_id": 1021382,
+"title": "بيدرو",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17645160629966.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1021382/João-Pedro",
+"team": {
+"row_id": 8455,
+"title": "تشيلسي",
+"short_title": "تشيلسي",
+"full_title": "تشيلسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2571690118280.png",
+"link": "https://www.ysscores.com/ar/team/8455/Chelsea-FC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"10261": {
+"G": {
+"1": {
+"team_id": 10261,
+"player": {
+"row_id": 1186978,
+"title": "هورنيتشيك",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/9071691578579.png",
+"age": 24,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1186978/Lukas-Hornicek",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 10261,
+"player": {
+"row_id": 1197655,
+"title": "هول",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/8501690117346.png",
+"age": 22,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1197655/Lewis-Hall",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10261,
+"player": {
+"row_id": 956682,
+"title": "بوتمان",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/6281690117567.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/956682/Sven-Botman",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10261,
+"player": {
+"row_id": 1137407,
+"title": "ثياو",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/4541690283179.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1137407/Malick-Thiaw",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10261,
+"player": {
+"row_id": 1296763,
+"title": "مايلي",
+"player_number": 67,
+"image": "https://imgs.ysscores.com/player/64/2171724606607.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1296763/Lewis-Miley",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 10261,
+"player": {
+"row_id": 1021929,
+"title": "رامزي",
+"player_number": 41,
+"image": "https://imgs.ysscores.com/player/64/17731721522285.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1021929/Jacob-Ramsey",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10261,
+"player": {
+"row_id": 1280132,
+"title": "غونزاليس",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/861690196899.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1280132/Nico-González",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 10261,
+"player": {
+"row_id": 760359,
+"title": "بارنز",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/6801692624289.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/760359/Harvey-Barnes",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10261,
+"player": {
+"row_id": 860975,
+"title": "ويلوك",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17707545378908.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/860975/Joe-Willock",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10261,
+"player": {
+"row_id": 521148,
+"title": "ميرفي",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/4171690117565.png",
+"age": 31,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/521148/Jacob-Murphy",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 10261,
+"player": {
+"row_id": 1444231,
+"title": "باردو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/2311696124739.png",
+"age": 21,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1444231/Matias-Fernandez-Pardo",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"lineup_injureds": {
+"8455": [
+{
+"team_id": 8455,
+"player": {
+"row_id": 113836,
+"title": "داني ويلبيك",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/7651690117519.png",
+"age": 36,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/113836/Danny-Welbeck",
+"team": {
+"row_id": 8455,
+"title": "تشيلسي",
+"short_title": "تشيلسي",
+"full_title": "تشيلسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2571690118280.png",
+"link": "https://www.ysscores.com/ar/team/8455/Chelsea-FC"
+}
+},
+"type": 8,
+"type_name": "مصاب (هناك شك في مشاركته)",
+"injury": []
+},
+{
+"team_id": 8455,
+"player": {
+"row_id": 1473806,
+"title": "ماركو باليسترا",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17964722942766.png",
+"age": 21,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1473806/Marco-Palestra",
+"team": {
+"row_id": 8455,
+"title": "تشيلسي",
+"short_title": "تشيلسي",
+"full_title": "تشيلسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2571690118280.png",
+"link": "https://www.ysscores.com/ar/team/8455/Chelsea-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كدمة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "05/01/2027"
+}
+]
+},
+{
+"team_id": 8455,
+"player": {
+"row_id": 1413846,
+"title": "جوريل هاتو",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17818732655623.png",
+"age": 20,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1413846/Jorrel-Hato",
+"team": {
+"row_id": 8455,
+"title": "تشيلسي",
+"short_title": "تشيلسي",
+"full_title": "تشيلسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2571690118280.png",
+"link": "https://www.ysscores.com/ar/team/8455/Chelsea-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الظهر"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8455,
+"player": {
+"row_id": 1183148,
+"title": "إيمانويل إميغا",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17971635405706.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1183148/Emmanuel-Emegha",
+"team": {
+"row_id": 8455,
+"title": "تشيلسي",
+"short_title": "تشيلسي",
+"full_title": "تشيلسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2571690118280.png",
+"link": "https://www.ysscores.com/ar/team/8455/Chelsea-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8455,
+"player": {
+"row_id": 1494947,
+"title": "آرون أنسيلمينو",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/7071715498896.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1494947/Aarón-Anselmino",
+"team": {
+"row_id": 8455,
+"title": "تشيلسي",
+"short_title": "تشيلسي",
+"full_title": "تشيلسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2571690118280.png",
+"link": "https://www.ysscores.com/ar/team/8455/Chelsea-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كدمة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "05/01/2027"
+}
+]
+},
+{
+"team_id": 8455,
+"player": {
+"row_id": 807729,
+"title": "رييس جيمس",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17836961803378.png",
+"age": 27,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/807729/Reece-James",
+"team": {
+"row_id": 8455,
+"title": "تشيلسي",
+"short_title": "تشيلسي",
+"full_title": "تشيلسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2571690118280.png",
+"link": "https://www.ysscores.com/ar/team/8455/Chelsea-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الركبة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "09/01/2027"
+}
+]
+},
+{
+"team_id": 8455,
+"player": {
+"row_id": 1580774,
+"title": "إستيفاو",
+"player_number": 41,
+"image": "https://imgs.ysscores.com/player/64/17668621584468.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1580774/Estêvão",
+"team": {
+"row_id": 8455,
+"title": "تشيلسي",
+"short_title": "تشيلسي",
+"full_title": "تشيلسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2571690118280.png",
+"link": "https://www.ysscores.com/ar/team/8455/Chelsea-FC"
+}
+},
+"type": 8,
+"type_name": "مصاب (هناك شك في مشاركته)",
+"injury": []
+}
+],
+"10261": [
+{
+"team_id": 10261,
+"player": {
+"row_id": 188058,
+"title": "دان بيرن",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/7561690213885.png",
+"age": 34,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/188058/Dan-Burn",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+},
+{
+"team_id": 10261,
+"player": {
+"row_id": 1107910,
+"title": "تينو ليفرامينتو",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/2371692624305.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1107910/Tino-Livramento",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 10261,
+"player": {
+"row_id": 1438570,
+"title": "إيوان جاوين",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/1331738698507.png",
+"age": 21,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1438570/Ewen-Jaouen",
+"team": {
+"row_id": 10261,
+"title": "نيوكاسل",
+"short_title": "نيوكاسل",
+"full_title": "نيوكاسل يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3721690119405.png",
+"link": "https://www.ysscores.com/ar/team/10261/Newcastle-United"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+}
+]
+}
+}

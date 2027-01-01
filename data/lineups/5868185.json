@@ -1,0 +1,1240 @@
+{
+"info": {
+"home_team": 9864,
+"away_team": 10268,
+"home_coach": {
+"id": 928513,
+"title": "باكو لوبيز",
+"image": "https://imgs.ysscores.com/coach/48/7901694089538.png",
+"link": "https://www.ysscores.com/ar/coach/928513/Paco-López"
+},
+"away_coach": {
+"id": 18738,
+"title": "إدواردو كوديه",
+"image": "https://imgs.ysscores.com/coach/48/17793210186264.png",
+"link": "https://www.ysscores.com/ar/coach/18738/Eduardo-Coudet"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "4-4-2",
+"away_formation": "4-4-2",
+"type_formation": 2,
+"match_status": 0
+},
+"lineup": {
+"9864": {
+"G": {
+"1": {
+"team_id": 9864,
+"player": {
+"row_id": 616538,
+"title": "هيريرو",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/17865589863791.png",
+"age": 32,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/616538/Alfonso-Herrero",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 9864,
+"player": {
+"row_id": 2472759,
+"title": "جونزاليز",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/17953657458657.png",
+"age": 22,
+"position": "مدافع",
+"link": "https://www.ysscores.com/ar/player/2472759/Óscar-González",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9864,
+"player": {
+"row_id": 1260010,
+"title": "ريسيو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17865588931501.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1260010/Ángel-Recio",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9864,
+"player": {
+"row_id": 1408529,
+"title": "مورييو",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17867479894396.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1408529/Diego-Murillo",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 9864,
+"player": {
+"row_id": 1668274,
+"title": "بوجا",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17871675633414.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1668274/Carlos-Puga",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 9864,
+"player": {
+"row_id": 951739,
+"title": "مونيوز",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/9231735996128.png",
+"age": 27,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/951739/Joaquín-Muñoz",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9864,
+"player": {
+"row_id": 923298,
+"title": "مارتينيز",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/7011755266594.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/923298/Pablo-Martínez",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9864,
+"player": {
+"row_id": 1434474,
+"title": "رودريغيز",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17871691299239.png",
+"age": 23,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1434474/Rafa-Rodríguez",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 9864,
+"player": {
+"row_id": 1108863,
+"title": "لاروبيا",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17871690687413.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1108863/David-Larrubia",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 9864,
+"player": {
+"row_id": 1669622,
+"title": "تشوبي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/8421754769792.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1669622/Chupe",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9864,
+"player": {
+"row_id": 1403695,
+"title": "نينيو",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/2011696770815.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1403695/Adrián-Niño",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"10268": {
+"G": {
+"1": {
+"team_id": 10268,
+"player": {
+"row_id": 592412,
+"title": "ديتورو",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/5491690927712.png",
+"age": 39,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/592412/Matias-Dituro",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 10268,
+"player": {
+"row_id": 1337914,
+"title": "ريفيفو",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/701720898525.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1337914/Roy-Revivo",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10268,
+"player": {
+"row_id": 1206583,
+"title": "لوموناكو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/8141718810540.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1206583/Kevin-Lomónaco",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10268,
+"player": {
+"row_id": 1192393,
+"title": "تشوست",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/2231690196860.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1192393/Víctor-Chust",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10268,
+"player": {
+"row_id": 1583872,
+"title": "سانغاري",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/8541721668576.png",
+"age": 19,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1583872/Buba-Sangaré",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 10268,
+"player": {
+"row_id": 1102708,
+"title": "فاليرا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/6521726423448.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1102708/Germán-Valera",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10268,
+"player": {
+"row_id": 1732412,
+"title": "مورثيو",
+"player_number": 47,
+"image": "https://imgs.ysscores.com/player/64/17753258738331.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1732412/Javi-Morcillo",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10268,
+"player": {
+"row_id": 1392232,
+"title": "أغوادو",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/8031755286998.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1392232/Marc-Aguado",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10268,
+"player": {
+"row_id": 1336566,
+"title": "بونانوتي",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/9901690117528.png",
+"age": 22,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1336566/Facundo-Buonanotte",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 10268,
+"player": {
+"row_id": 1127224,
+"title": "نينو",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/191719660443.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1127224/Fer-Niño",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10268,
+"player": {
+"row_id": 1343195,
+"title": "أوسوريو",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/5101718608070.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1343195/Abiel-Osorio",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"lineup_injureds": {
+"9864": [
+{
+"team_id": 9864,
+"player": {
+"row_id": 1220748,
+"title": "هيثم عبيدة",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17865692621941.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1220748/Haitam-Abaida",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 9864,
+"player": {
+"row_id": 1187478,
+"title": "خوسيه ساليناس",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/7231736080541.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1187478/José-Salinas",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كسر في الأنف"
+},
+{
+"label": "العودة المتوقعة",
+"value": "15/01/2027"
+}
+]
+},
+{
+"team_id": 9864,
+"player": {
+"row_id": 1317624,
+"title": "داني لورينزو",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17865589156174.png",
+"age": 23,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1317624/Dani-Lorenzo",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة ربلة الساق"
+},
+{
+"label": "العودة المتوقعة",
+"value": "15/01/2027"
+}
+]
+},
+{
+"team_id": 9864,
+"player": {
+"row_id": 1209421,
+"title": "كارلوس دوتور",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17871690561323.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1209421/Carlos-Dotor",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "15/01/2027"
+}
+]
+},
+{
+"team_id": 9864,
+"player": {
+"row_id": 1717331,
+"title": "رافينا جاريدو",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17865668646108.png",
+"age": 22,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1717331/Rafita-Garrido",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "15/01/2027"
+}
+]
+},
+{
+"team_id": 9864,
+"player": {
+"row_id": 1288506,
+"title": "موسى ديارا",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/17867480352788.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1288506/Moussa-Diarra",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 9864,
+"player": {
+"row_id": 1669621,
+"title": "آرون أوتشوا",
+"player_number": 35,
+"image": "https://imgs.ysscores.com/player/64/17850043139709.png",
+"age": 19,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1669621/Aarón-Ochoa",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الغضروف الهلالي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+},
+{
+"team_id": 9864,
+"player": {
+"row_id": 1098594,
+"title": "جولين لوبيتي",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17871691126388.png",
+"age": 26,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1098594/Julen-Lobete",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "حتى نهاية الموسم"
+}
+]
+},
+{
+"team_id": 9864,
+"player": {
+"row_id": 1082957,
+"title": "رامون إنريكيز",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17865692781388.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1082957/Ramón-Enríquez",
+"team": {
+"row_id": 9864,
+"title": "ملقا",
+"short_title": "ملقا",
+"full_title": "ملقا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"link": "https://www.ysscores.com/ar/team/9864/Málaga-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الركبة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "25/01/2027"
+}
+]
+}
+],
+"10268": [
+{
+"team_id": 10268,
+"player": {
+"row_id": 881773,
+"title": "غونزالو فيار",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/3421690283216.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/881773/Gonzalo-Villar",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "15/01/2027"
+}
+]
+},
+{
+"team_id": 10268,
+"player": {
+"row_id": 468931,
+"title": "توماس ليمار",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17718277209099.png",
+"age": 31,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/468931/Thomas-Lemar",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "15/01/2027"
+}
+]
+},
+{
+"team_id": 10268,
+"player": {
+"row_id": 1137497,
+"title": "ياغو سانتياجو",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/781706297506.png",
+"age": 23,
+"position": "مهاجم أيسر",
+"link": "https://www.ysscores.com/ar/player/1137497/Yago-Santiago",
+"team": {
+"row_id": 10268,
+"title": "إلتشي",
+"short_title": "إلتشي",
+"full_title": "إلتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"link": "https://www.ysscores.com/ar/team/10268/Elche-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الركبة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+]
+}
+}

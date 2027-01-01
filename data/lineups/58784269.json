@@ -1,0 +1,842 @@
+{
+"info": {
+"home_team": 102036,
+"away_team": 102035,
+"home_coach": {
+"id": 1553794,
+"title": "ريكاردو فورموزينهو",
+"image": "https://imgs.ysscores.com/coach/48/17807281597700.png",
+"link": "https://www.ysscores.com/ar/coach/1553794/Ricardo-Formosinho"
+},
+"away_coach": {
+"id": 1089731,
+"title": "بيدرو جونسالفيس",
+"image": "https://imgs.ysscores.com/coach/48/6141705273578.png",
+"link": "https://www.ysscores.com/ar/coach/1089731/Pedro-Gonçalves"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "3-2-4-1",
+"away_formation": "4-2-3-1",
+"type_formation": 2,
+"match_status": 0
+},
+"lineup": {
+"102036": {
+"D": {
+"1": {
+"team_id": 102036,
+"player": {
+"row_id": 911787,
+"title": "لمسن",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17955564248526.png",
+"age": 32,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/911787/Amine-El-Msane",
+"team": {
+"row_id": 102036,
+"title": "الفتح الرباطي",
+"short_title": "الفتح الرباطي",
+"full_title": "الفتح الرباطي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1811692794174.png",
+"link": "https://www.ysscores.com/ar/team/102036/FUS-Rabat"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102036,
+"player": {
+"row_id": 9703822805,
+"title": "كرموني",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17716334001908.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/9703822805/Faraji-Karmoune",
+"team": {
+"row_id": 102036,
+"title": "الفتح الرباطي",
+"short_title": "الفتح الرباطي",
+"full_title": "الفتح الرباطي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1811692794174.png",
+"link": "https://www.ysscores.com/ar/team/102036/FUS-Rabat"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102036,
+"player": {
+"row_id": 1540994,
+"title": "تشامبوكو",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17955564165498.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1540994/Fernando-Chamboco",
+"team": {
+"row_id": 102036,
+"title": "الفتح الرباطي",
+"short_title": "الفتح الرباطي",
+"full_title": "الفتح الرباطي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1811692794174.png",
+"link": "https://www.ysscores.com/ar/team/102036/FUS-Rabat"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 102036,
+"player": {
+"row_id": 1243577,
+"title": "سرغات",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17955564223691.png",
+"age": 30,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1243577/Anas-Serrhat",
+"team": {
+"row_id": 102036,
+"title": "الفتح الرباطي",
+"short_title": "الفتح الرباطي",
+"full_title": "الفتح الرباطي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1811692794174.png",
+"link": "https://www.ysscores.com/ar/team/102036/FUS-Rabat"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102036,
+"player": {
+"row_id": 1687421,
+"title": "ماهر",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/621704400586.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1687421/Abdessamad-Mahir",
+"team": {
+"row_id": 102036,
+"title": "الفتح الرباطي",
+"short_title": "الفتح الرباطي",
+"full_title": "الفتح الرباطي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1811692794174.png",
+"link": "https://www.ysscores.com/ar/team/102036/FUS-Rabat"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 102036,
+"player": {
+"row_id": 1251309,
+"title": "الحتيمي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/5051692204464.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1251309/Montassir-Lahtimi",
+"team": {
+"row_id": 102036,
+"title": "الفتح الرباطي",
+"short_title": "الفتح الرباطي",
+"full_title": "الفتح الرباطي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1811692794174.png",
+"link": "https://www.ysscores.com/ar/team/102036/FUS-Rabat"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102036,
+"player": {
+"row_id": 667283971,
+"title": "ناجي",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17955564095849.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/667283971/Issam-Naji",
+"team": {
+"row_id": 102036,
+"title": "الفتح الرباطي",
+"short_title": "الفتح الرباطي",
+"full_title": "الفتح الرباطي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1811692794174.png",
+"link": "https://www.ysscores.com/ar/team/102036/FUS-Rabat"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102036,
+"player": {
+"row_id": 1214024,
+"title": "مترجي",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/2031692204463.png",
+"age": 26,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1214024/Ismail-Moutaraji",
+"team": {
+"row_id": 102036,
+"title": "الفتح الرباطي",
+"short_title": "الفتح الرباطي",
+"full_title": "الفتح الرباطي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1811692794174.png",
+"link": "https://www.ysscores.com/ar/team/102036/FUS-Rabat"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102036,
+"player": {
+"row_id": 1434260,
+"title": "الصوان",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17718224093491.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1434260/Amine-Souane",
+"team": {
+"row_id": 102036,
+"title": "الفتح الرباطي",
+"short_title": "الفتح الرباطي",
+"full_title": "الفتح الرباطي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1811692794174.png",
+"link": "https://www.ysscores.com/ar/team/102036/FUS-Rabat"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 102036,
+"player": {
+"row_id": 1453366,
+"title": "باسنغا",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/931760470451.png",
+"age": 21,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1453366/Déo-Bassinga",
+"team": {
+"row_id": 102036,
+"title": "الفتح الرباطي",
+"short_title": "الفتح الرباطي",
+"full_title": "الفتح الرباطي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1811692794174.png",
+"link": "https://www.ysscores.com/ar/team/102036/FUS-Rabat"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 102036,
+"player": {
+"row_id": 1213529,
+"title": "لكرد",
+"player_number": 97,
+"image": "https://imgs.ysscores.com/player/64/6541751448171.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1213529/Ayoub-Lakred",
+"team": {
+"row_id": 102036,
+"title": "الفتح الرباطي",
+"short_title": "الفتح الرباطي",
+"full_title": "الفتح الرباطي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1811692794174.png",
+"link": "https://www.ysscores.com/ar/team/102036/FUS-Rabat"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"102035": {
+"D": {
+"1": {
+"team_id": 102035,
+"player": {
+"row_id": 859056,
+"title": "كارنيرو",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/2341692204421.png",
+"age": 31,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/859056/Tó-Carneiro",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102035,
+"player": {
+"row_id": 1257566,
+"title": "مرموق",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/17822300713390.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1257566/Nabil-Marmouk",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102035,
+"player": {
+"row_id": 903394,
+"title": "لوداني",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/9871723043735.png",
+"age": 32,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/903394/Marouane-Louadni",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102035,
+"player": {
+"row_id": 1924622892,
+"title": "لقماني",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17717190961502.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1924622892/Nadir-Lougmani",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 102035,
+"player": {
+"row_id": 1007711,
+"title": "باش",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/6161724684769.png",
+"age": 28,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1007711/Anas-Bach",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102035,
+"player": {
+"row_id": 1172403,
+"title": "حدراف",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/8991704400099.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1172403/Abdelfettah-Hadraf",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 102035,
+"player": {
+"row_id": 1033307,
+"title": "الفحلي",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17968534449527.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1033307/Youssef-El-Fahli",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102035,
+"player": {
+"row_id": 1195917,
+"title": "آيت ورخان",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17810338548527.png",
+"age": 26,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1195917/Khalid-Aït-Ouarkhane",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102035,
+"player": {
+"row_id": 809505,
+"title": "حمودان",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/341702760018.png",
+"age": 35,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/809505/Ahmed-Hammoudan",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 102035,
+"player": {
+"row_id": 1451470,
+"title": "بوريكة",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/6661702756667.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1451470/Mouhcine-Bouriga",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 102035,
+"player": {
+"row_id": 885288,
+"title": "التغناوتي",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/6191724871520.png",
+"age": 30,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/885288/Ahmed-Reda-Tagnaouti",
+"team": {
+"row_id": 102035,
+"title": "الجيش الملكي",
+"short_title": "الجيش الملكي",
+"full_title": "الجيش الملكي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4171692205946.png",
+"link": "https://www.ysscores.com/ar/team/102035/AS-FAR-Rabat"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+}
+}

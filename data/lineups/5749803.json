@@ -1,0 +1,1002 @@
+{
+"info": {
+"home_team": 10171,
+"away_team": 9888,
+"home_coach": {
+"id": 30613,
+"title": "سيسك فابريغاس",
+"image": "https://imgs.ysscores.com/coach/48/17794950296116.png",
+"link": "https://www.ysscores.com/ar/coach/30613/Cesc-Fàbregas"
+},
+"away_coach": {
+"id": 74392,
+"title": "نيكولا أنطونيو كالابرو",
+"image": "https://imgs.ysscores.com/coach/48/17797302343885.png",
+"link": "https://www.ysscores.com/ar/coach/74392/Antonio-Nicola-Calabro"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "4-2-3-1",
+"away_formation": "3-5-2",
+"type_formation": 2,
+"match_status": 0
+},
+"lineup": {
+"10171": {
+"G": {
+"1": {
+"team_id": 10171,
+"player": {
+"row_id": 560939,
+"title": "بوتيز",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/711695085362.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/560939/Jean-Butez",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 10171,
+"player": {
+"row_id": 1384881,
+"title": "فالي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888725459720.png",
+"age": 22,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1384881/Álex-Valle",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10171,
+"player": {
+"row_id": 1413963,
+"title": "رامون",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17888725554918.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1413963/Jacobo-Ramón",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10171,
+"player": {
+"row_id": 793907,
+"title": "تشالوباه",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/17821727456427.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/793907/Trevoh-Chalobah",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10171,
+"player": {
+"row_id": 1109171,
+"title": "كوتو",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/4021691928865.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1109171/Yan-Couto",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 10171,
+"player": {
+"row_id": 1076647,
+"title": "دا كونيا",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17888725907111.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1076647/Lucas-Da-Cunha",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10171,
+"player": {
+"row_id": 1336582,
+"title": "بيروني",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/3171692870030.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1336582/Máximo-Perrone",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 10171,
+"player": {
+"row_id": 846000,
+"title": "كاكيريت",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/1301690610489.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/846000/Maxence-Caqueret",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10171,
+"player": {
+"row_id": 1347574,
+"title": "باز",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17810510457984.png",
+"age": 22,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1347574/Nico-Paz",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10171,
+"player": {
+"row_id": 1434889,
+"title": "دياو",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/1391694966050.png",
+"age": 21,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1434889/Assane-Diao",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 10171,
+"player": {
+"row_id": 873270,
+"title": "دوفيكاس",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17938298565884.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/873270/Anastasios-Douvikas",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"9888": {
+"G": {
+"1": {
+"team_id": 9888,
+"player": {
+"row_id": 362200,
+"title": "فالكوني",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/6711690283280.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/362200/Wladimiro-Falcone",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 9888,
+"player": {
+"row_id": 1574492,
+"title": "غابرييل",
+"player_number": 44,
+"image": "https://imgs.ysscores.com/player/64/17888671151985.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1574492/Tiago-Gabriel",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9888,
+"player": {
+"row_id": 1206806,
+"title": "جاسبار",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17888669715261.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1206806/Gaspar",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9888,
+"player": {
+"row_id": 1306664,
+"title": "فيجا",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/6171723160724.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1306664/Danilo-Veiga",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 9888,
+"player": {
+"row_id": 879065,
+"title": "غالو",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17888668533271.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/879065/Antonino-Gallo",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9888,
+"player": {
+"row_id": 789243,
+"title": "مالح",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17888668424270.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/789243/Youssef-Maleh",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9888,
+"player": {
+"row_id": 1332538,
+"title": "نغوم",
+"player_number": 79,
+"image": "https://imgs.ysscores.com/player/64/17888670984542.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1332538/Oumar-Ngom",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 9888,
+"player": {
+"row_id": 664587,
+"title": "لاسانا",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17888668247151.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/664587/Lassana-Coulibaly",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"5": {
+"team_id": 9888,
+"player": {
+"row_id": 1429871,
+"title": "علي",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17888670233813.png",
+"age": 22,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1429871/Ali-Dembélé",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 5,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 9888,
+"player": {
+"row_id": 1187691,
+"title": "مونتيرو",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/9681695076469.png",
+"age": 27,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/1187691/Joël-Monteiro",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9888,
+"player": {
+"row_id": 883824,
+"title": "جيوبلز",
+"player_number": 69,
+"image": "https://imgs.ysscores.com/player/64/9121720894039.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/883824/Willem-Geubbels",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"lineup_injureds": {
+"10171": [
+{
+"team_id": 10171,
+"player": {
+"row_id": 747926,
+"title": "مويس كين",
+"player_number": 90,
+"image": "https://imgs.ysscores.com/player/64/6251690283269.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/747926/Moise-Kean",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+},
+{
+"team_id": 10171,
+"player": {
+"row_id": 1347241,
+"title": "جايدن أدي",
+"player_number": 42,
+"image": "https://imgs.ysscores.com/player/64/17888725119986.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1347241/Jayden-Addai",
+"team": {
+"row_id": 10171,
+"title": "كومو",
+"short_title": "كومو",
+"full_title": "كومو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8641690823614.png",
+"link": "https://www.ysscores.com/ar/team/10171/Como-1907"
+}
+},
+"type": 8,
+"type_name": "مصاب (هناك شك في مشاركته)",
+"injury": []
+}
+],
+"9888": [
+{
+"team_id": 9888,
+"player": {
+"row_id": 1039403,
+"title": "سانتياغو بيروتي",
+"player_number": 50,
+"image": "https://imgs.ysscores.com/player/64/17888671063523.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1039403/Santiago-Pierotti",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1036182,
+"title": "إيفان إليتش",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/5361690729774.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1036182/Ivan-Ilić",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+},
+{
+"team_id": 9888,
+"player": {
+"row_id": 1202114,
+"title": "عمري غاندلمان",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/2301696124877.png",
+"age": 26,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1202114/Omri-Gandelman",
+"team": {
+"row_id": 9888,
+"title": "ليتشي",
+"short_title": "ليتشي",
+"full_title": "ليتشي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9031690283003.png",
+"link": "https://www.ysscores.com/ar/team/9888/US-Lecce"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الظهر"
+},
+{
+"label": "العودة المتوقعة",
+"value": "15/01/2027"
+}
+]
+}
+]
+}
+}

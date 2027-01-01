@@ -1,0 +1,1033 @@
+{
+"info": {
+"home_team": 9910,
+"away_team": 9783,
+"home_coach": {
+"id": 1622886,
+"title": "كلاوديو جيرالديز",
+"image": "https://imgs.ysscores.com/coach/48/17807992957634.png",
+"link": "https://www.ysscores.com/ar/coach/1622886/Claudio-Giráldez"
+},
+"away_coach": {
+"id": 33832,
+"title": "أنطونيو هيدالغو",
+"image": "https://imgs.ysscores.com/coach/48/17795587383935.png",
+"link": "https://www.ysscores.com/ar/coach/33832/Antonio-Hidalgo"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "3-4-3",
+"away_formation": "3-5-2",
+"type_formation": 2,
+"match_status": 0
+},
+"lineup": {
+"9910": {
+"G": {
+"1": {
+"team_id": 9910,
+"player": {
+"row_id": 681213,
+"title": "رادو",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/6361690698842.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/681213/Ionuț-Radu",
+"team": {
+"row_id": 9910,
+"title": "سيلتا فيغو",
+"short_title": "سيلتا فيغو",
+"full_title": "سيلتا فيغو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9611690196747.png",
+"link": "https://www.ysscores.com/ar/team/9910/Celta-de-Vigo"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 9910,
+"player": {
+"row_id": 196169,
+"title": "ألونسو",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/5441690196894.png",
+"age": 36,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/196169/Marcos-Alonso",
+"team": {
+"row_id": 9910,
+"title": "سيلتا فيغو",
+"short_title": "سيلتا فيغو",
+"full_title": "سيلتا فيغو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9611690196747.png",
+"link": "https://www.ysscores.com/ar/team/9910/Celta-de-Vigo"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9910,
+"player": {
+"row_id": 1578176,
+"title": "لاغو",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/2861723744286.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1578176/Yoel-Lago",
+"team": {
+"row_id": 9910,
+"title": "سيلتا فيغو",
+"short_title": "سيلتا فيغو",
+"full_title": "سيلتا فيغو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9611690196747.png",
+"link": "https://www.ysscores.com/ar/team/9910/Celta-de-Vigo"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9910,
+"player": {
+"row_id": 1435439,
+"title": "رودريغيز",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/4191746356507.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1435439/Javi-Rodríguez",
+"team": {
+"row_id": 9910,
+"title": "سيلتا فيغو",
+"short_title": "سيلتا فيغو",
+"full_title": "سيلتا فيغو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9611690196747.png",
+"link": "https://www.ysscores.com/ar/team/9910/Celta-de-Vigo"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 9910,
+"player": {
+"row_id": 1106742,
+"title": "كاريرا",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/2781723743676.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1106742/Sergio-Carreira",
+"team": {
+"row_id": 9910,
+"title": "سيلتا فيغو",
+"short_title": "سيلتا فيغو",
+"full_title": "سيلتا فيغو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9611690196747.png",
+"link": "https://www.ysscores.com/ar/team/9910/Celta-de-Vigo"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9910,
+"player": {
+"row_id": 1109046,
+"title": "موريبا",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/661720884383.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1109046/Ilaix-Moriba",
+"team": {
+"row_id": 9910,
+"title": "سيلتا فيغو",
+"short_title": "سيلتا فيغو",
+"full_title": "سيلتا فيغو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9611690196747.png",
+"link": "https://www.ysscores.com/ar/team/9910/Celta-de-Vigo"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9910,
+"player": {
+"row_id": 1359911,
+"title": "رومان",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/7451746891155.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1359911/Miguel-Román",
+"team": {
+"row_id": 9910,
+"title": "سيلتا فيغو",
+"short_title": "سيلتا فيغو",
+"full_title": "سيلتا فيغو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9611690196747.png",
+"link": "https://www.ysscores.com/ar/team/9910/Celta-de-Vigo"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 9910,
+"player": {
+"row_id": 1310440,
+"title": "رويدا",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/1761716730575.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1310440/Javi-Rueda",
+"team": {
+"row_id": 9910,
+"title": "سيلتا فيغو",
+"short_title": "سيلتا فيغو",
+"full_title": "سيلتا فيغو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9611690196747.png",
+"link": "https://www.ysscores.com/ar/team/9910/Celta-de-Vigo"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 9910,
+"player": {
+"row_id": 1308414,
+"title": "هوغو",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17952870917949.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1308414/Hugo-Álvarez",
+"team": {
+"row_id": 9910,
+"title": "سيلتا فيغو",
+"short_title": "سيلتا فيغو",
+"full_title": "سيلتا فيغو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9611690196747.png",
+"link": "https://www.ysscores.com/ar/team/9910/Celta-de-Vigo"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9910,
+"player": {
+"row_id": 1102732,
+"title": "جوتجلا",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/2831692797374.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1102732/Ferran-Jutglà",
+"team": {
+"row_id": 9910,
+"title": "سيلتا فيغو",
+"short_title": "سيلتا فيغو",
+"full_title": "سيلتا فيغو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9611690196747.png",
+"link": "https://www.ysscores.com/ar/team/9910/Celta-de-Vigo"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9910,
+"player": {
+"row_id": 1322858,
+"title": "دوران",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/6901690196964.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1322858/Pablo-Durán",
+"team": {
+"row_id": 9910,
+"title": "سيلتا فيغو",
+"short_title": "سيلتا فيغو",
+"full_title": "سيلتا فيغو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9611690196747.png",
+"link": "https://www.ysscores.com/ar/team/9910/Celta-de-Vigo"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"9783": {
+"G": {
+"1": {
+"team_id": 9783,
+"player": {
+"row_id": 1187702,
+"title": "رومان",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/6101723745737.png",
+"age": 26,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1187702/Leo-Román",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 9783,
+"player": {
+"row_id": 800891,
+"title": "لوريرو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/8801721940878.png",
+"age": 30,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/800891/Miguel-Loureiro",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9783,
+"player": {
+"row_id": 474589,
+"title": "خيمينيز",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/8571742596559.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/474589/José-María-Giménez",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9783,
+"player": {
+"row_id": 1256478,
+"title": "ألتيميرا",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/3461692628190.png",
+"age": 25,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1256478/Adrià-Altimira",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 9783,
+"player": {
+"row_id": 1077977,
+"title": "كوالياتا",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17977972541125.png",
+"age": 26,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1077977/Giacomo-Quagliata",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9783,
+"player": {
+"row_id": 1384883,
+"title": "كاسادو",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/5451724682889.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1384883/Marc-Casadó",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9783,
+"player": {
+"row_id": 1050828,
+"title": "سوريانو",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/6371720887859.png",
+"age": 24,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1050828/Mario-Soriano",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 9783,
+"player": {
+"row_id": 1425989,
+"title": "أماتوتشي",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/7631694330184.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1425989/Lorenzo-Amatucci",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"5": {
+"team_id": 9783,
+"player": {
+"row_id": 1368655,
+"title": "ميلا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/5831705579200.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1368655/David-Mella",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 5,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 9783,
+"player": {
+"row_id": 1690831,
+"title": "نسونجو",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/17977968735950.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1690831/Bil-Nsongo",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9783,
+"player": {
+"row_id": 150565,
+"title": "أوباميانغ",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17977975217097.png",
+"age": 37,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/150565/Pierre-Emerick-Aubameyang",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"lineup_injureds": {
+"9910": [
+{
+"team_id": 9910,
+"player": {
+"row_id": 174472,
+"title": "اياغو أسباس",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/2371690196957.png",
+"age": 39,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/174472/Iago-Aspas",
+"team": {
+"row_id": 9910,
+"title": "سيلتا فيغو",
+"short_title": "سيلتا فيغو",
+"full_title": "سيلتا فيغو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9611690196747.png",
+"link": "https://www.ysscores.com/ar/team/9910/Celta-de-Vigo"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "تمزق عضلة الفخذ الخلفية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 9910,
+"player": {
+"row_id": 497662,
+"title": "كارل ستارفيليت",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17819355454918.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/497662/Carl-Starfelt",
+"team": {
+"row_id": 9910,
+"title": "سيلتا فيغو",
+"short_title": "سيلتا فيغو",
+"full_title": "سيلتا فيغو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9611690196747.png",
+"link": "https://www.ysscores.com/ar/team/9910/Celta-de-Vigo"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "15/01/2027"
+}
+]
+},
+{
+"team_id": 9910,
+"player": {
+"row_id": 609505,
+"title": "بورخا إيغليسياس",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17836954276285.png",
+"age": 33,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/609505/Borja-Iglesias",
+"team": {
+"row_id": 9910,
+"title": "سيلتا فيغو",
+"short_title": "سيلتا فيغو",
+"full_title": "سيلتا فيغو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9611690196747.png",
+"link": "https://www.ysscores.com/ar/team/9910/Celta-de-Vigo"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "15/01/2027"
+}
+]
+},
+{
+"team_id": 9910,
+"player": {
+"row_id": 1020026,
+"title": "سباستيان كاسيريس",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/6821696984630.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1020026/Sebastián-Cáceres",
+"team": {
+"row_id": 9910,
+"title": "سيلتا فيغو",
+"short_title": "سيلتا فيغو",
+"full_title": "سيلتا فيغو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9611690196747.png",
+"link": "https://www.ysscores.com/ar/team/9910/Celta-de-Vigo"
+}
+},
+"type": 8,
+"type_name": "مصاب (هناك شك في مشاركته)",
+"injury": []
+}
+],
+"9783": [
+{
+"team_id": 9783,
+"player": {
+"row_id": 1821442,
+"title": "نوي كاريلو",
+"player_number": 37,
+"image": "https://imgs.ysscores.com/player/64/17865593481861.png",
+"age": 20,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1821442/Noé-Carrillo",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "05/01/2027"
+}
+]
+},
+{
+"team_id": 9783,
+"player": {
+"row_id": 1029029,
+"title": "زكريا الدهشوري",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/3481754504906.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1029029/Zakaria-Eddahchouri",
+"team": {
+"row_id": 9783,
+"title": "لاكورونيا",
+"short_title": "لاكورونيا",
+"full_title": "ديبورتيفو لاكورونيا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"link": "https://www.ysscores.com/ar/team/9783/Deportivo-A-Coruña"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "15/01/2027"
+}
+]
+}
+]
+}
+}

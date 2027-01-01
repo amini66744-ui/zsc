@@ -1,0 +1,1206 @@
+{
+"info": {
+"home_team": 10205,
+"away_team": 8302,
+"home_coach": {
+"id": 188060,
+"title": "إنيغو بيريز",
+"image": "https://imgs.ysscores.com/coach/48/17798349802407.png",
+"link": "https://www.ysscores.com/ar/coach/188060/Iñigo-Pérez"
+},
+"away_coach": {
+"id": 242474,
+"title": "لويس غارسيا",
+"image": "https://imgs.ysscores.com/coach/48/5891694088897.png",
+"link": "https://www.ysscores.com/ar/coach/242474/Luis-García"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "4-4-2",
+"away_formation": "4-2-3-1",
+"type_formation": 2,
+"match_status": 0
+},
+"lineup": {
+"10205": {
+"G": {
+"1": {
+"team_id": 10205,
+"player": {
+"row_id": 1187044,
+"title": "جونيور",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/4431690384053.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1187044/Luiz-Júnior",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 10205,
+"player": {
+"row_id": 1059657,
+"title": "كاردونا",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/5671690350958.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1059657/Sergi-Cardona",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10205,
+"player": {
+"row_id": 922877,
+"title": "كوستا",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17810458775872.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/922877/Logan-Costa",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10205,
+"player": {
+"row_id": 1407468,
+"title": "مورينيو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/9921719756712.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1407468/Santiago-Mouriño",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10205,
+"player": {
+"row_id": 1338696,
+"title": "فريمان",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/371694714783.png",
+"age": 22,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1338696/Alex-Freeman",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 10205,
+"player": {
+"row_id": 1395964,
+"title": "روميرو",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/881694966002.png",
+"age": 25,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1395964/Carlos-Romero",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10205,
+"player": {
+"row_id": 1841906,
+"title": "ماسيا",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17650266492516.png",
+"age": 18,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1841906/Carlos-Macià",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 10205,
+"player": {
+"row_id": 844544,
+"title": "غايي",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/9821690285531.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/844544/Pape-Gueye",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 10205,
+"player": {
+"row_id": 575735,
+"title": "بيبي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/6231690117452.png",
+"age": 31,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/575735/Nicolas-Pépé",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 10205,
+"player": {
+"row_id": 1117069,
+"title": "ميكوتادزي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/3191690285511.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1117069/Georges-Mikautadze",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10205,
+"player": {
+"row_id": 1184694,
+"title": "موليرو",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/3711690358083.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1184694/Alberto-Moleiro",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"8302": {
+"G": {
+"1": {
+"team_id": 8302,
+"player": {
+"row_id": 304355,
+"title": "فلاكوديموس",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/5591691515832.png",
+"age": 32,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/304355/Odysseas-Vlachodimos",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 8302,
+"player": {
+"row_id": 659490,
+"title": "سوازو",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/3891752334884.png",
+"age": 29,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/659490/Gabriel-Suazo",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8302,
+"player": {
+"row_id": 1327489,
+"title": "سالاس",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/3341690196788.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1327489/Kike-Salas",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8302,
+"player": {
+"row_id": 1334767,
+"title": "كاسترين",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/8991754333687.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1334767/Andrés-Castrín",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8302,
+"player": {
+"row_id": 1102289,
+"title": "إغليسياس",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/9471690196798.png",
+"age": 28,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1102289/Juan-Iglesias",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8302,
+"player": {
+"row_id": 954621,
+"title": "فوفانا",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/1291690285598.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/954621/Youssouf-Fofana",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8302,
+"player": {
+"row_id": 953958,
+"title": "كوشوراشفيلي",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/2671694188343.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/953958/Giorgi-Kochorashvili",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 8302,
+"player": {
+"row_id": 942358,
+"title": "كوريا",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/601694476376.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/942358/Félix-Correia",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8302,
+"player": {
+"row_id": 678192,
+"title": "غوريدي",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/2361690196938.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/678192/Jon-Guridi",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8302,
+"player": {
+"row_id": 860752,
+"title": "فارجاس",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/3831690288994.png",
+"age": 28,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/860752/Rubén-Vargas",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8302,
+"player": {
+"row_id": 1399218,
+"title": "يور",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/4641716528993.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1399218/Robbie-Ure",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"lineup_injureds": {
+"10205": [
+{
+"team_id": 10205,
+"player": {
+"row_id": 671865,
+"title": "سانتي كوميسانيا",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/4701690196973.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/671865/Santi-Comesaña",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": 2,
+"type_name": "تراكم البطاقات الصفراء",
+"injury": []
+},
+{
+"team_id": 10205,
+"player": {
+"row_id": 1695966,
+"title": "الحسن دياتا",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17650264805415.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1695966/Alassane-Diatta",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": 8,
+"type_name": "مصاب (هناك شك في مشاركته)",
+"injury": []
+},
+{
+"team_id": 10205,
+"player": {
+"row_id": 1343750,
+"title": "ريناتو فيجا",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17810957108373.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1343750/Renato-Veiga",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الركبة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "15/01/2027"
+}
+]
+},
+{
+"team_id": 10205,
+"player": {
+"row_id": 1026135,
+"title": "تاجون بوكانان",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/5431692797373.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1026135/Tajon-Buchanan",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+},
+{
+"team_id": 10205,
+"player": {
+"row_id": 1216798,
+"title": "ناثان ديلان صليبا",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17810989139863.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1216798/Nathan-Saliba",
+"team": {
+"row_id": 10205,
+"title": "فياريال",
+"short_title": "فياريال",
+"full_title": "فياريال",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"link": "https://www.ysscores.com/ar/team/10205/Villarreal-CF"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+],
+"8302": [
+{
+"team_id": 8302,
+"player": {
+"row_id": 971790,
+"title": "لوسيان آغومي",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/2941690283203.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/971790/Lucien-Agoumé",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": 2,
+"type_name": "تراكم البطاقات الصفراء",
+"injury": []
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 1797904,
+"title": "ميغيل سييرا",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/9661755448552.png",
+"age": 22,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1797904/Miguel-Sierra",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": 8,
+"type_name": "مصاب (هناك شك في مشاركته)",
+"injury": []
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 361751,
+"title": "فابيو كاردوسو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/6831690384545.png",
+"age": 32,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/361751/Fábio-Cardoso",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 1783498,
+"title": "نيكو غولن",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/2271752355104.png",
+"age": 18,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1783498/Nico-Guillén",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 1132607,
+"title": "بيكيه فرنانديز",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17868205291921.png",
+"age": 24,
+"position": "مهاجم ثاني",
+"link": "https://www.ysscores.com/ar/player/1132607/Peque-Fernández",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "حتى نهاية الموسم"
+}
+]
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 1281461,
+"title": "خوسيه أنخيل كارمونا",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/7471690196787.png",
+"age": 24,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1281461/José-Ángel-Carmona",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كسر الساق"
+},
+{
+"label": "العودة المتوقعة",
+"value": "حتى نهاية الموسم"
+}
+]
+},
+{
+"team_id": 8302,
+"player": {
+"row_id": 926643,
+"title": "ألفون جونزاليس",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/4411690285152.png",
+"age": 27,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/926643/Alfon-González",
+"team": {
+"row_id": 8302,
+"title": "إشبيلية",
+"short_title": "إشبيلية",
+"full_title": "إشبيلية",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"link": "https://www.ysscores.com/ar/team/8302/Sevilla-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "تمزق الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "حتى نهاية الموسم"
+}
+]
+}
+]
+}
+}

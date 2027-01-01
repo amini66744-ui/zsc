@@ -1,0 +1,980 @@
+{
+"info": {
+"home_team": 316652,
+"away_team": 102050,
+"home_coach": {
+"id": 1204965,
+"title": "بوبيستا",
+"image": "https://imgs.ysscores.com/coach/48/17815137572568.png",
+"link": "https://www.ysscores.com/ar/coach/1204965/Bubista"
+},
+"away_coach": {
+"id": 1553836,
+"title": "نصر الدين نابي",
+"image": "https://imgs.ysscores.com/coach/48/9881704400288.png",
+"link": "https://www.ysscores.com/ar/coach/1553836/Nasreddine-Nabi"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "4-2-3-1",
+"away_formation": "4-2-3-1",
+"type_formation": 2,
+"match_status": 0
+},
+"lineup": {
+"316652": {
+"D": {
+"1": {
+"team_id": 316652,
+"player": {
+"row_id": 604556,
+"title": "الموساوي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17724060052082.png",
+"age": 33,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/604556/Hamza-El-Moussaoui",
+"team": {
+"row_id": 316652,
+"title": "نهضة بركان",
+"short_title": "نهضة بركان",
+"full_title": "نهضة بركان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17854447724936.png",
+"link": "https://www.ysscores.com/ar/team/316652/Renaissance-de-Berkane"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 316652,
+"player": {
+"row_id": 1114989,
+"title": "حركاس",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17955584478492.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1114989/Jamal-Harkass",
+"team": {
+"row_id": 316652,
+"title": "نهضة بركان",
+"short_title": "نهضة بركان",
+"full_title": "نهضة بركان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17854447724936.png",
+"link": "https://www.ysscores.com/ar/team/316652/Renaissance-de-Berkane"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 316652,
+"player": {
+"row_id": 1015306,
+"title": "قندوس",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17724059187448.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1015306/Ismaël-Kandouss",
+"team": {
+"row_id": 316652,
+"title": "نهضة بركان",
+"short_title": "نهضة بركان",
+"full_title": "نهضة بركان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17854447724936.png",
+"link": "https://www.ysscores.com/ar/team/316652/Renaissance-de-Berkane"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 316652,
+"player": {
+"row_id": 1499813,
+"title": "منعوت",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17955584525676.png",
+"age": 25,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1499813/Haytam-Manaout",
+"team": {
+"row_id": 316652,
+"title": "نهضة بركان",
+"short_title": "نهضة بركان",
+"full_title": "نهضة بركان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17854447724936.png",
+"link": "https://www.ysscores.com/ar/team/316652/Renaissance-de-Berkane"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 316652,
+"player": {
+"row_id": 1472426,
+"title": "لميرات",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17760137893971.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1472426/Abdelghafour-Lamirat",
+"team": {
+"row_id": 316652,
+"title": "نهضة بركان",
+"short_title": "نهضة بركان",
+"full_title": "نهضة بركان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17854447724936.png",
+"link": "https://www.ysscores.com/ar/team/316652/Renaissance-de-Berkane"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 316652,
+"player": {
+"row_id": 1381373,
+"title": "خيري",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17724063383778.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1381373/Ayoub-Khairi",
+"team": {
+"row_id": 316652,
+"title": "نهضة بركان",
+"short_title": "نهضة بركان",
+"full_title": "نهضة بركان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17854447724936.png",
+"link": "https://www.ysscores.com/ar/team/316652/Renaissance-de-Berkane"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 316652,
+"player": {
+"row_id": 1340073,
+"title": "مهري",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17724057861357.png",
+"age": 27,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1340073/Youssef-Mehri",
+"team": {
+"row_id": 316652,
+"title": "نهضة بركان",
+"short_title": "نهضة بركان",
+"full_title": "نهضة بركان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17854447724936.png",
+"link": "https://www.ysscores.com/ar/team/316652/Renaissance-de-Berkane"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 316652,
+"player": {
+"row_id": 835369,
+"title": "لبحيري",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17955584292104.png",
+"age": 32,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/835369/Yassine-Labhiri",
+"team": {
+"row_id": 316652,
+"title": "نهضة بركان",
+"short_title": "نهضة بركان",
+"full_title": "نهضة بركان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17854447724936.png",
+"link": "https://www.ysscores.com/ar/team/316652/Renaissance-de-Berkane"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 316652,
+"player": {
+"row_id": 172615,
+"title": "مينديش",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17810449823967.png",
+"age": 36,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/172615/Ryan-Mendes",
+"team": {
+"row_id": 316652,
+"title": "نهضة بركان",
+"short_title": "نهضة بركان",
+"full_title": "نهضة بركان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17854447724936.png",
+"link": "https://www.ysscores.com/ar/team/316652/Renaissance-de-Berkane"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 316652,
+"player": {
+"row_id": 1238150,
+"title": "المليوي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17707429324581.png",
+"age": 30,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1238150/Oussama-Lamlioui",
+"team": {
+"row_id": 316652,
+"title": "نهضة بركان",
+"short_title": "نهضة بركان",
+"full_title": "نهضة بركان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17854447724936.png",
+"link": "https://www.ysscores.com/ar/team/316652/Renaissance-de-Berkane"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 316652,
+"player": {
+"row_id": 573787,
+"title": "الكاجوي",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/6591691163040.png",
+"age": 37,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/573787/Munir-El-Kajoui",
+"team": {
+"row_id": 316652,
+"title": "نهضة بركان",
+"short_title": "نهضة بركان",
+"full_title": "نهضة بركان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17854447724936.png",
+"link": "https://www.ysscores.com/ar/team/316652/Renaissance-de-Berkane"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"102050": {
+"D": {
+"1": {
+"team_id": 102050,
+"player": {
+"row_id": 903233,
+"title": "عطية الله",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17955282052953.png",
+"age": 31,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/903233/Yahia-Attiyat-Allah",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102050,
+"player": {
+"row_id": 505873,
+"title": "دايو",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/4341692793969.png",
+"age": 35,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/505873/Issoufou-Dayo",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102050,
+"player": {
+"row_id": 1497831,
+"title": "مصدق",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17724043018618.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1497831/Sallah-Moussaddaq",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102050,
+"player": {
+"row_id": 1687433,
+"title": "مفيد",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/17724041341813.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1687433/Mohamed-Moufid",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 102050,
+"player": {
+"row_id": 1482145,
+"title": "الزمراوي",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17945281857861.png",
+"age": 24,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1482145/Oussama-Zemraoui",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102050,
+"player": {
+"row_id": 1195369,
+"title": "الرشدان",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/8581718227305.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1195369/Nizar-Al-Rashdan",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 102050,
+"player": {
+"row_id": 8983249080,
+"title": "أونزو",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17716388333302.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/8983249080/Mouad-Enzo",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102050,
+"player": {
+"row_id": 898053,
+"title": "الحسوني",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17695100232820.png",
+"age": 31,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/898053/Aymane-El-Hassouni",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102050,
+"player": {
+"row_id": 215483833,
+"title": "حماني",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17904531145332.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/215483833/Haitam-Hamani",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 102050,
+"player": {
+"row_id": 940141,
+"title": "هنوري",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/2281692793887.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/940141/Hamza-Hannouri",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 102050,
+"player": {
+"row_id": 1499520,
+"title": "غنيمي",
+"player_number": 1,
+"image": "https://imgs.ysscores.com/player/64/7541720881912.png",
+"age": 25,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1499520/Rachid-Ghanimi",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"lineup_injureds": {
+"316652": [
+{
+"team_id": 316652,
+"player": {
+"row_id": 662076,
+"title": "يوسف آيت بن ناصر",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/2881692011389.png",
+"age": 30,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/662076/Youssef-Aït-Bennasser",
+"team": {
+"row_id": 316652,
+"title": "نهضة بركان",
+"short_title": "نهضة بركان",
+"full_title": "نهضة بركان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17854447724936.png",
+"link": "https://www.ysscores.com/ar/team/316652/Renaissance-de-Berkane"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "تمزق عضلة الفخذ الخلفية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "13/02/2027"
+}
+]
+},
+{
+"team_id": 316652,
+"player": {
+"row_id": 1190931,
+"title": "الطيب بوخريص",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/2141704399167.png",
+"age": 27,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1190931/Et-Tayeb-Boukhriss",
+"team": {
+"row_id": 316652,
+"title": "نهضة بركان",
+"short_title": "نهضة بركان",
+"full_title": "نهضة بركان",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17854447724936.png",
+"link": "https://www.ysscores.com/ar/team/316652/Renaissance-de-Berkane"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+],
+"102050": [
+{
+"team_id": 102050,
+"player": {
+"row_id": 2277288,
+"title": "جونيور أولوغبادي",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/17903656426151.png",
+"age": 20,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/2277288/Junior-Olugbade",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "12/01/2027"
+}
+]
+},
+{
+"team_id": 102050,
+"player": {
+"row_id": 1687457,
+"title": "أحمد غيلوف",
+"player_number": 0,
+"image": "https://imgs.ysscores.com/player/64/9021729883995.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1687457/Ahmed-Rhailouf",
+"team": {
+"row_id": 102050,
+"title": "الوداد الرياضي",
+"short_title": "الوداد الرياضي",
+"full_title": "الوداد الرياضي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3131694715431.png",
+"link": "https://www.ysscores.com/ar/team/102050/Wydad-Casablanca"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الركبة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+]
+}
+}

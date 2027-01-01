@@ -1,0 +1,991 @@
+{
+"info": {
+"home_team": 8370,
+"away_team": 9906,
+"home_coach": {
+"id": 1073489,
+"title": "بينات سان خوسيه",
+"image": "https://imgs.ysscores.com/coach/48/2801717335360.png",
+"link": "https://www.ysscores.com/ar/coach/1073489/Beñat-San-José"
+},
+"away_coach": {
+"id": 2642,
+"title": "دييغو سيميوني",
+"image": "https://imgs.ysscores.com/coach/48/17790122775409.png",
+"link": "https://www.ysscores.com/ar/coach/2642/Diego-Simeone"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "4-3-3",
+"away_formation": "4-3-3",
+"type_formation": 2,
+"match_status": 0
+},
+"lineup": {
+"8370": {
+"G": {
+"1": {
+"team_id": 8370,
+"player": {
+"row_id": 602845,
+"title": "أوديرو",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/421692012961.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/602845/Emil-Audero",
+"team": {
+"row_id": 8370,
+"title": "رايو فاليكانو",
+"short_title": "رايو فاليكانو",
+"full_title": "رايو فاييكانو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1511690196745.png",
+"link": "https://www.ysscores.com/ar/team/8370/Rayo-Vallecano"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 8370,
+"player": {
+"row_id": 927646,
+"title": "بيدروسا",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/9481721502107.png",
+"age": 28,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/927646/Adrià-Pedrosa",
+"team": {
+"row_id": 8370,
+"title": "رايو فاليكانو",
+"short_title": "رايو فاليكانو",
+"full_title": "رايو فاييكانو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1511690196745.png",
+"link": "https://www.ysscores.com/ar/team/8370/Rayo-Vallecano"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8370,
+"player": {
+"row_id": 872396,
+"title": "سيس",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/4641690196834.png",
+"age": 32,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/872396/Pathé-Ciss",
+"team": {
+"row_id": 8370,
+"title": "رايو فاليكانو",
+"short_title": "رايو فاليكانو",
+"full_title": "رايو فاييكانو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1511690196745.png",
+"link": "https://www.ysscores.com/ar/team/8370/Rayo-Vallecano"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8370,
+"player": {
+"row_id": 939427,
+"title": "صادق",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/4861690820139.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/939427/Mujaid-Sadick",
+"team": {
+"row_id": 8370,
+"title": "رايو فاليكانو",
+"short_title": "رايو فاليكانو",
+"full_title": "رايو فاييكانو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1511690196745.png",
+"link": "https://www.ysscores.com/ar/team/8370/Rayo-Vallecano"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8370,
+"player": {
+"row_id": 970578,
+"title": "راتسو",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/3551694301596.png",
+"age": 28,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/970578/Andrei-Rațiu",
+"team": {
+"row_id": 8370,
+"title": "رايو فاليكانو",
+"short_title": "رايو فاليكانو",
+"full_title": "رايو فاييكانو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1511690196745.png",
+"link": "https://www.ysscores.com/ar/team/8370/Rayo-Vallecano"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8370,
+"player": {
+"row_id": 956622,
+"title": "فالنتين",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/3501690196835.png",
+"age": 32,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/956622/Óscar-Valentín",
+"team": {
+"row_id": 8370,
+"title": "رايو فاليكانو",
+"short_title": "رايو فاليكانو",
+"full_title": "رايو فاييكانو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1511690196745.png",
+"link": "https://www.ysscores.com/ar/team/8370/Rayo-Vallecano"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8370,
+"player": {
+"row_id": 638010,
+"title": "بالازون",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17868217088999.png",
+"age": 32,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/638010/Isi-Palazón",
+"team": {
+"row_id": 8370,
+"title": "رايو فاليكانو",
+"short_title": "رايو فاليكانو",
+"full_title": "رايو فاييكانو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1511690196745.png",
+"link": "https://www.ysscores.com/ar/team/8370/Rayo-Vallecano"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8370,
+"player": {
+"row_id": 571615,
+"title": "لوبيز",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/4561690196833.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/571615/Unai-López",
+"team": {
+"row_id": 8370,
+"title": "رايو فاليكانو",
+"short_title": "رايو فاليكانو",
+"full_title": "رايو فاييكانو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1511690196745.png",
+"link": "https://www.ysscores.com/ar/team/8370/Rayo-Vallecano"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 8370,
+"player": {
+"row_id": 474658,
+"title": "غارسيا",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/1911690196832.png",
+"age": 34,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/474658/Álvaro-García",
+"team": {
+"row_id": 8370,
+"title": "رايو فاليكانو",
+"short_title": "رايو فاليكانو",
+"full_title": "رايو فاييكانو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1511690196745.png",
+"link": "https://www.ysscores.com/ar/team/8370/Rayo-Vallecano"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8370,
+"player": {
+"row_id": 980422,
+"title": "كاميو",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17868217901171.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/980422/Sergio-Camello",
+"team": {
+"row_id": 8370,
+"title": "رايو فاليكانو",
+"short_title": "رايو فاليكانو",
+"full_title": "رايو فاييكانو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1511690196745.png",
+"link": "https://www.ysscores.com/ar/team/8370/Rayo-Vallecano"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8370,
+"player": {
+"row_id": 797901,
+"title": "دي فروتوس",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/7091692643101.png",
+"age": 29,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/797901/Jorge-de-Frutos",
+"team": {
+"row_id": 8370,
+"title": "رايو فاليكانو",
+"short_title": "رايو فاليكانو",
+"full_title": "رايو فاييكانو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1511690196745.png",
+"link": "https://www.ysscores.com/ar/team/8370/Rayo-Vallecano"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"9906": {
+"G": {
+"1": {
+"team_id": 9906,
+"player": {
+"row_id": 177126,
+"title": "أوبلاك",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/4791690253647.png",
+"age": 33,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/177126/Jan-Oblak",
+"team": {
+"row_id": 9906,
+"title": "أتلتيكو مدريد",
+"short_title": "أتلتيكو مدريد",
+"full_title": "أتلتيكو مدريد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1431719588699.png",
+"link": "https://www.ysscores.com/ar/team/9906/Atlético-de-Madrid"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 9906,
+"player": {
+"row_id": 288406,
+"title": "جريمالدو",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/4661690490226.png",
+"age": 31,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/288406/Alejandro-Grimaldo",
+"team": {
+"row_id": 9906,
+"title": "أتلتيكو مدريد",
+"short_title": "أتلتيكو مدريد",
+"full_title": "أتلتيكو مدريد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1431719588699.png",
+"link": "https://www.ysscores.com/ar/team/9906/Atlético-de-Madrid"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9906,
+"player": {
+"row_id": 1323897,
+"title": "بوبيل",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17836954725636.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1323897/Marc-Pubill",
+"team": {
+"row_id": 9906,
+"title": "أتلتيكو مدريد",
+"short_title": "أتلتيكو مدريد",
+"full_title": "أتلتيكو مدريد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1431719588699.png",
+"link": "https://www.ysscores.com/ar/team/9906/Atlético-de-Madrid"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9906,
+"player": {
+"row_id": 789066,
+"title": "روميرو",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/8071724626687.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/789066/Cristian-Romero",
+"team": {
+"row_id": 9906,
+"title": "أتلتيكو مدريد",
+"short_title": "أتلتيكو مدريد",
+"full_title": "أتلتيكو مدريد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1431719588699.png",
+"link": "https://www.ysscores.com/ar/team/9906/Atlético-de-Madrid"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 9906,
+"player": {
+"row_id": 602563,
+"title": "يورينتي",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17810420009759.png",
+"age": 31,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/602563/Marcos-Llorente",
+"team": {
+"row_id": 9906,
+"title": "أتلتيكو مدريد",
+"short_title": "أتلتيكو مدريد",
+"full_title": "أتلتيكو مدريد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1431719588699.png",
+"link": "https://www.ysscores.com/ar/team/9906/Atlético-de-Madrid"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 9906,
+"player": {
+"row_id": 1338192,
+"title": "باريوس",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17731724605135.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1338192/Pablo-Barrios",
+"team": {
+"row_id": 9906,
+"title": "أتلتيكو مدريد",
+"short_title": "أتلتيكو مدريد",
+"full_title": "أتلتيكو مدريد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1431719588699.png",
+"link": "https://www.ysscores.com/ar/team/9906/Atlético-de-Madrid"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9906,
+"player": {
+"row_id": 184533,
+"title": "كوكي",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/5011690252968.png",
+"age": 34,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/184533/Koke",
+"team": {
+"row_id": 9906,
+"title": "أتلتيكو مدريد",
+"short_title": "أتلتيكو مدريد",
+"full_title": "أتلتيكو مدريد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1431719588699.png",
+"link": "https://www.ysscores.com/ar/team/9906/Atlético-de-Madrid"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9906,
+"player": {
+"row_id": 1173678,
+"title": "كاردوسو",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/561725741400.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1173678/Johnny-Cardoso",
+"team": {
+"row_id": 9906,
+"title": "أتلتيكو مدريد",
+"short_title": "أتلتيكو مدريد",
+"full_title": "أتلتيكو مدريد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1431719588699.png",
+"link": "https://www.ysscores.com/ar/team/9906/Atlético-de-Madrid"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 9906,
+"player": {
+"row_id": 940976,
+"title": "لي",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/4301718585670.png",
+"age": 25,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/940976/Kang-in-Lee",
+"team": {
+"row_id": 9906,
+"title": "أتلتيكو مدريد",
+"short_title": "أتلتيكو مدريد",
+"full_title": "أتلتيكو مدريد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1431719588699.png",
+"link": "https://www.ysscores.com/ar/team/9906/Atlético-de-Madrid"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9906,
+"player": {
+"row_id": 974753,
+"title": "ألفاريز",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17695187973884.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/974753/Julián-Alvarez",
+"team": {
+"row_id": 9906,
+"title": "أتلتيكو مدريد",
+"short_title": "أتلتيكو مدريد",
+"full_title": "أتلتيكو مدريد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1431719588699.png",
+"link": "https://www.ysscores.com/ar/team/9906/Atlético-de-Madrid"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9906,
+"player": {
+"row_id": 1226147,
+"title": "سيميوني",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17685019629603.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1226147/Giuliano-Simeone",
+"team": {
+"row_id": 9906,
+"title": "أتلتيكو مدريد",
+"short_title": "أتلتيكو مدريد",
+"full_title": "أتلتيكو مدريد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1431719588699.png",
+"link": "https://www.ysscores.com/ar/team/9906/Atlético-de-Madrid"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"lineup_injureds": {
+"9906": [
+{
+"team_id": 9906,
+"player": {
+"row_id": 942372,
+"title": "أليكس بايينا",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/711690259085.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/942372/Álex-Baena",
+"team": {
+"row_id": 9906,
+"title": "أتلتيكو مدريد",
+"short_title": "أتلتيكو مدريد",
+"full_title": "أتلتيكو مدريد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1431719588699.png",
+"link": "https://www.ysscores.com/ar/team/9906/Atlético-de-Madrid"
+}
+},
+"type": 8,
+"type_name": "مصاب (هناك شك في مشاركته)",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+},
+{
+"team_id": 9906,
+"player": {
+"row_id": 950199,
+"title": "مورتن هيولماند",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/2091690772542.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/950199/Morten-Hjulmand",
+"team": {
+"row_id": 9906,
+"title": "أتلتيكو مدريد",
+"short_title": "أتلتيكو مدريد",
+"full_title": "أتلتيكو مدريد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1431719588699.png",
+"link": "https://www.ysscores.com/ar/team/9906/Atlético-de-Madrid"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 9906,
+"player": {
+"row_id": 440330,
+"title": "ألكسندر سورلوث",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17836960079488.png",
+"age": 31,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/440330/Alexander-Sørloth",
+"team": {
+"row_id": 9906,
+"title": "أتلتيكو مدريد",
+"short_title": "أتلتيكو مدريد",
+"full_title": "أتلتيكو مدريد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1431719588699.png",
+"link": "https://www.ysscores.com/ar/team/9906/Atlético-de-Madrid"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة عضلية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 9906,
+"player": {
+"row_id": 727897,
+"title": "دافيد هانكو",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/5661696991359.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/727897/Dávid-Hancko",
+"team": {
+"row_id": 9906,
+"title": "أتلتيكو مدريد",
+"short_title": "أتلتيكو مدريد",
+"full_title": "أتلتيكو مدريد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1431719588699.png",
+"link": "https://www.ysscores.com/ar/team/9906/Atlético-de-Madrid"
+}
+},
+"type": 8,
+"type_name": "مصاب (هناك شك في مشاركته)",
+"injury": []
+}
+],
+"8370": [
+{
+"team_id": 8370,
+"player": {
+"row_id": 1284430,
+"title": "فران بيريز",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17868218062726.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1284430/Fran-Pérez",
+"team": {
+"row_id": 8370,
+"title": "رايو فاليكانو",
+"short_title": "رايو فاليكانو",
+"full_title": "رايو فاييكانو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/1511690196745.png",
+"link": "https://www.ysscores.com/ar/team/8370/Rayo-Vallecano"
+}
+},
+"type": 8,
+"type_name": "مصاب (هناك شك في مشاركته)",
+"injury": []
+}
+]
+}
+}

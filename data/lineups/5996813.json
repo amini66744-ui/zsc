@@ -1,0 +1,920 @@
+{
+"info": {
+"home_team": 205189,
+"away_team": 797212,
+"home_coach": {
+"id": 1732751,
+"title": "أحمد عبدالعزيز",
+"image": "https://imgs.ysscores.com/coach/48/5241745846512.png",
+"link": "https://www.ysscores.com/ar/coach/1732751/Ahmed-Abdelaziz"
+},
+"away_coach": {
+"id": 1687447,
+"title": "محمد أمين بنهاشم",
+"image": "https://imgs.ysscores.com/coach/48/17820458752608.png",
+"link": "https://www.ysscores.com/ar/coach/1687447/Mohamed-Amine-Benhachem"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "4-1-4-1",
+"away_formation": "4-2-3-1",
+"type_formation": 2,
+"match_status": 0
+},
+"lineup": {
+"205189": {
+"D": {
+"1": {
+"team_id": 205189,
+"player": {
+"row_id": 911817,
+"title": "عامر",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17875547807872.png",
+"age": 35,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/911817/Abdelrahman-Amer",
+"team": {
+"row_id": 205189,
+"title": "سموحة",
+"short_title": "سموحة",
+"full_title": "سموحة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/481694082088.png",
+"link": "https://www.ysscores.com/ar/team/205189/Smouha-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 205189,
+"player": {
+"row_id": 1272900,
+"title": "دسوقي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/8161713925345.png",
+"age": 29,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1272900/Mohamed-Desouki",
+"team": {
+"row_id": 205189,
+"title": "سموحة",
+"short_title": "سموحة",
+"full_title": "سموحة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/481694082088.png",
+"link": "https://www.ysscores.com/ar/team/205189/Smouha-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 205189,
+"player": {
+"row_id": 9006761366,
+"title": "رجب",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17875550555497.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/9006761366/Mohamed-Ragab",
+"team": {
+"row_id": 205189,
+"title": "سموحة",
+"short_title": "سموحة",
+"full_title": "سموحة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/481694082088.png",
+"link": "https://www.ysscores.com/ar/team/205189/Smouha-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 205189,
+"player": {
+"row_id": 1668331,
+"title": "لالا",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17875548425931.png",
+"age": 27,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1668331/Ali-Lala",
+"team": {
+"row_id": 205189,
+"title": "سموحة",
+"short_title": "سموحة",
+"full_title": "سموحة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/481694082088.png",
+"link": "https://www.ysscores.com/ar/team/205189/Smouha-SC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 205189,
+"player": {
+"row_id": 1045821,
+"title": "السيسي",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17875549428209.png",
+"age": 32,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1045821/Amr-El-Sisi",
+"team": {
+"row_id": 205189,
+"title": "سموحة",
+"short_title": "سموحة",
+"full_title": "سموحة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/481694082088.png",
+"link": "https://www.ysscores.com/ar/team/205189/Smouha-SC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 205189,
+"player": {
+"row_id": 1257553,
+"title": "عبد الغني",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/17875547219946.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1257553/Abdelghani-Mohamed",
+"team": {
+"row_id": 205189,
+"title": "سموحة",
+"short_title": "سموحة",
+"full_title": "سموحة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/481694082088.png",
+"link": "https://www.ysscores.com/ar/team/205189/Smouha-SC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 205189,
+"player": {
+"row_id": 912520,
+"title": "فكري",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17875545846129.png",
+"age": 31,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/912520/Samir-Fekri",
+"team": {
+"row_id": 205189,
+"title": "سموحة",
+"short_title": "سموحة",
+"full_title": "سموحة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/481694082088.png",
+"link": "https://www.ysscores.com/ar/team/205189/Smouha-SC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 205189,
+"player": {
+"row_id": 656514,
+"title": "الغندور",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17875547949790.png",
+"age": 33,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/656514/Khaled-El-Ghandour",
+"team": {
+"row_id": 205189,
+"title": "سموحة",
+"short_title": "سموحة",
+"full_title": "سموحة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/481694082088.png",
+"link": "https://www.ysscores.com/ar/team/205189/Smouha-SC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 205189,
+"player": {
+"row_id": 3551019448,
+"title": "مكرونة",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17951047743910.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/3551019448/Makarona",
+"team": {
+"row_id": 205189,
+"title": "سموحة",
+"short_title": "سموحة",
+"full_title": "سموحة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/481694082088.png",
+"link": "https://www.ysscores.com/ar/team/205189/Smouha-SC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 205189,
+"player": {
+"row_id": 847531,
+"title": "فريد",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/811722411349.png",
+"age": 29,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/847531/Fady-Farid",
+"team": {
+"row_id": 205189,
+"title": "سموحة",
+"short_title": "سموحة",
+"full_title": "سموحة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/481694082088.png",
+"link": "https://www.ysscores.com/ar/team/205189/Smouha-SC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 205189,
+"player": {
+"row_id": 8727919657,
+"title": "ميهوب",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17954829459907.png",
+"age": 30,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/8727919657/Ahmed-Mayhoub",
+"team": {
+"row_id": 205189,
+"title": "سموحة",
+"short_title": "سموحة",
+"full_title": "سموحة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/481694082088.png",
+"link": "https://www.ysscores.com/ar/team/205189/Smouha-SC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"797212": {
+"D": {
+"1": {
+"team_id": 797212,
+"player": {
+"row_id": 1280219312,
+"title": "مصطفى",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17875525145954.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1280219312/Walid-Mostafa",
+"team": {
+"row_id": 797212,
+"title": "مودرن سبورت",
+"short_title": "مودرن سبورت",
+"full_title": "مودرن سبورت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5391724147326.png",
+"link": "https://www.ysscores.com/ar/team/797212/Modern-Sport-Club"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 797212,
+"player": {
+"row_id": 989555340,
+"title": "الحلواني",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17875526148619.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/989555340/Mahmoud-El-Halawani",
+"team": {
+"row_id": 797212,
+"title": "مودرن سبورت",
+"short_title": "مودرن سبورت",
+"full_title": "مودرن سبورت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5391724147326.png",
+"link": "https://www.ysscores.com/ar/team/797212/Modern-Sport-Club"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 797212,
+"player": {
+"row_id": 5528149704,
+"title": "طارق",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17875525847728.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/5528149704/Tarek-Mohamed",
+"team": {
+"row_id": 797212,
+"title": "مودرن سبورت",
+"short_title": "مودرن سبورت",
+"full_title": "مودرن سبورت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5391724147326.png",
+"link": "https://www.ysscores.com/ar/team/797212/Modern-Sport-Club"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 797212,
+"player": {
+"row_id": 889524,
+"title": "فوزي",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17875524266628.png",
+"age": 32,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/889524/Ali-Fawzi",
+"team": {
+"row_id": 797212,
+"title": "مودرن سبورت",
+"short_title": "مودرن سبورت",
+"full_title": "مودرن سبورت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5391724147326.png",
+"link": "https://www.ysscores.com/ar/team/797212/Modern-Sport-Club"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 797212,
+"player": {
+"row_id": 4581170330,
+"title": "اللمبي",
+"player_number": 88,
+"image": "https://imgs.ysscores.com/player/64/17875527653856.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/4581170330/El-Limby",
+"team": {
+"row_id": 797212,
+"title": "مودرن سبورت",
+"short_title": "مودرن سبورت",
+"full_title": "مودرن سبورت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5391724147326.png",
+"link": "https://www.ysscores.com/ar/team/797212/Modern-Sport-Club"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 797212,
+"player": {
+"row_id": 1003299,
+"title": "غنام",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17926635907880.png",
+"age": 29,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1003299/Ghanam-Mohamed",
+"team": {
+"row_id": 797212,
+"title": "مودرن سبورت",
+"short_title": "مودرن سبورت",
+"full_title": "مودرن سبورت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5391724147326.png",
+"link": "https://www.ysscores.com/ar/team/797212/Modern-Sport-Club"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 797212,
+"player": {
+"row_id": 1121519,
+"title": "رجم",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17875524183843.png",
+"age": 30,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1121519/Adem-Redjem",
+"team": {
+"row_id": 797212,
+"title": "مودرن سبورت",
+"short_title": "مودرن سبورت",
+"full_title": "مودرن سبورت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5391724147326.png",
+"link": "https://www.ysscores.com/ar/team/797212/Modern-Sport-Club"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 797212,
+"player": {
+"row_id": 940251207,
+"title": "كابوريا",
+"player_number": 98,
+"image": "https://imgs.ysscores.com/player/64/17875526056173.png",
+"age": 29,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/940251207/Kamel-Kaboria",
+"team": {
+"row_id": 797212,
+"title": "مودرن سبورت",
+"short_title": "مودرن سبورت",
+"full_title": "مودرن سبورت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5391724147326.png",
+"link": "https://www.ysscores.com/ar/team/797212/Modern-Sport-Club"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 797212,
+"player": {
+"row_id": 1689191,
+"title": "مسعد",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17875526241369.png",
+"age": 25,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1689191/Mohamed-Mosaad",
+"team": {
+"row_id": 797212,
+"title": "مودرن سبورت",
+"short_title": "مودرن سبورت",
+"full_title": "مودرن سبورت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5391724147326.png",
+"link": "https://www.ysscores.com/ar/team/797212/Modern-Sport-Club"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 797212,
+"player": {
+"row_id": 1504750,
+"title": "ممدوح",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17945332014837.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1504750/Mahmoud-Mamdouh",
+"team": {
+"row_id": 797212,
+"title": "مودرن سبورت",
+"short_title": "مودرن سبورت",
+"full_title": "مودرن سبورت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5391724147326.png",
+"link": "https://www.ysscores.com/ar/team/797212/Modern-Sport-Club"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 797212,
+"player": {
+"row_id": 1333268,
+"title": "مخلوف",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/2141749581838.png",
+"age": 23,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1333268/Mostafa-Makhlouf",
+"team": {
+"row_id": 797212,
+"title": "مودرن سبورت",
+"short_title": "مودرن سبورت",
+"full_title": "مودرن سبورت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5391724147326.png",
+"link": "https://www.ysscores.com/ar/team/797212/Modern-Sport-Club"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"lineup_injureds": {
+"205189": [
+{
+"team_id": 205189,
+"player": {
+"row_id": 1553151,
+"title": "باب بادجي",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/17972574025640.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1553151/Pape-Badji",
+"team": {
+"row_id": 205189,
+"title": "سموحة",
+"short_title": "سموحة",
+"full_title": "سموحة",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/481694082088.png",
+"link": "https://www.ysscores.com/ar/team/205189/Smouha-SC"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+}
+],
+"797212": [
+{
+"team_id": 797212,
+"player": {
+"row_id": 7075481185,
+"title": "محمد شرقية",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17875528913370.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/7075481185/Sharkia",
+"team": {
+"row_id": 797212,
+"title": "مودرن سبورت",
+"short_title": "مودرن سبورت",
+"full_title": "مودرن سبورت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5391724147326.png",
+"link": "https://www.ysscores.com/ar/team/797212/Modern-Sport-Club"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+},
+{
+"team_id": 797212,
+"player": {
+"row_id": 7663549344,
+"title": "محمد صبري",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17875525756885.png",
+"age": 26,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/7663549344/Mohamed-Sabry",
+"team": {
+"row_id": 797212,
+"title": "مودرن سبورت",
+"short_title": "مودرن سبورت",
+"full_title": "مودرن سبورت",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5391724147326.png",
+"link": "https://www.ysscores.com/ar/team/797212/Modern-Sport-Club"
+}
+},
+"type": 2,
+"type_name": "تراكم البطاقات الصفراء",
+"injury": []
+}
+]
+}
+}

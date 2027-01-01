@@ -1,0 +1,945 @@
+{
+"info": {
+"home_team": 8600,
+"away_team": 8524,
+"home_coach": {
+"id": 37525,
+"title": "باولو زانتي",
+"image": "https://imgs.ysscores.com/coach/48/17795765416747.png",
+"link": "https://www.ysscores.com/ar/coach/37525/Paolo-Zanetti"
+},
+"away_coach": {
+"id": 557567,
+"title": "ماوريسيو ساري",
+"image": "https://imgs.ysscores.com/coach/48/721694328365.png",
+"link": "https://www.ysscores.com/ar/coach/557567/Maurizio-Sarri"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "3-5-2",
+"away_formation": "4-2-3-1",
+"type_formation": 2,
+"match_status": 0
+},
+"lineup": {
+"8524": {
+"G": {
+"1": {
+"team_id": 8524,
+"player": {
+"row_id": 212630,
+"title": "سبورتيلو",
+"player_number": 57,
+"image": "https://imgs.ysscores.com/player/64/6001690283171.png",
+"age": 34,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/212630/Marco-Sportiello",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 8524,
+"player": {
+"row_id": 244811,
+"title": "زاباكوستا",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17888584255724.png",
+"age": 34,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/244811/Davide-Zappacosta",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8524,
+"player": {
+"row_id": 1190029,
+"title": "كريستنسن",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17888587206426.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1190029/Thomas-Kristensen",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8524,
+"player": {
+"row_id": 1202358,
+"title": "سكالفيني",
+"player_number": 42,
+"image": "https://imgs.ysscores.com/player/64/17888585564194.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1202358/Giorgio-Scalvini",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8524,
+"player": {
+"row_id": 902651,
+"title": "بيلانوفا",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17888586397214.png",
+"age": 26,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/902651/Raoul-Bellanova",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8524,
+"player": {
+"row_id": 579747,
+"title": "كيسي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/4041690196896.png",
+"age": 30,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/579747/Franck-Kessié",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8524,
+"player": {
+"row_id": 957203,
+"title": "إيدرسون",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/17888584815173.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/957203/Éderson",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 8524,
+"player": {
+"row_id": 1053714,
+"title": "زاليفسكي",
+"player_number": 59,
+"image": "https://imgs.ysscores.com/player/64/17888586288867.png",
+"age": 24,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/1053714/Nicola-Zalewski",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8524,
+"player": {
+"row_id": 1095432,
+"title": "دي كيتيلير",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17888585985611.png",
+"age": 25,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1095432/Charles-De-Ketelaere",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8524,
+"player": {
+"row_id": 741049,
+"title": "إلماس",
+"player_number": 99,
+"image": "https://imgs.ysscores.com/player/64/17888586519794.png",
+"age": 27,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/741049/Eljif-Elmas",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 8524,
+"player": {
+"row_id": 833638,
+"title": "كرستوفيتش",
+"player_number": 90,
+"image": "https://imgs.ysscores.com/player/64/7931692628856.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/833638/Nikola-Krstović",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"8600": {
+"G": {
+"1": {
+"team_id": 8600,
+"player": {
+"row_id": 1091193,
+"title": "أوكوي",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/771694330785.png",
+"age": 27,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1091193/Maduka-Okoye",
+"team": {
+"row_id": 8600,
+"title": "أودينيزي",
+"short_title": "أودينيزي",
+"full_title": "أودينيزي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8741690284718.png",
+"link": "https://www.ysscores.com/ar/team/8600/Udinese-Calcio"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 8600,
+"player": {
+"row_id": 866708,
+"title": "سوليت",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/9771695096883.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/866708/Oumar-Solet",
+"team": {
+"row_id": 8600,
+"title": "أودينيزي",
+"short_title": "أودينيزي",
+"full_title": "أودينيزي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8741690284718.png",
+"link": "https://www.ysscores.com/ar/team/8600/Udinese-Calcio"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8600,
+"player": {
+"row_id": 149219,
+"title": "كاباسيلي",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/7641692631768.png",
+"age": 35,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/149219/Christian-Kabasele",
+"team": {
+"row_id": 8600,
+"title": "أودينيزي",
+"short_title": "أودينيزي",
+"full_title": "أودينيزي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8741690284718.png",
+"link": "https://www.ysscores.com/ar/team/8600/Udinese-Calcio"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8600,
+"player": {
+"row_id": 1645922,
+"title": "بالما",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17888701102788.png",
+"age": 18,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1645922/Matteo-Palma",
+"team": {
+"row_id": 8600,
+"title": "أودينيزي",
+"short_title": "أودينيزي",
+"full_title": "أودينيزي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8741690284718.png",
+"link": "https://www.ysscores.com/ar/team/8600/Udinese-Calcio"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 8600,
+"player": {
+"row_id": 488415,
+"title": "كامارا",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17888699649634.png",
+"age": 32,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/488415/Hassane-Kamara",
+"team": {
+"row_id": 8600,
+"title": "أودينيزي",
+"short_title": "أودينيزي",
+"full_title": "أودينيزي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8741690284718.png",
+"link": "https://www.ysscores.com/ar/team/8600/Udinese-Calcio"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8600,
+"player": {
+"row_id": 934156,
+"title": "إيكيلينكامب",
+"player_number": 32,
+"image": "https://imgs.ysscores.com/player/64/5501695084816.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/934156/Jurgen-Ekkelenkamp",
+"team": {
+"row_id": 8600,
+"title": "أودينيزي",
+"short_title": "أودينيزي",
+"full_title": "أودينيزي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8741690284718.png",
+"link": "https://www.ysscores.com/ar/team/8600/Udinese-Calcio"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 8600,
+"player": {
+"row_id": 322003,
+"title": "كالستروم",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/5691721659849.png",
+"age": 31,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/322003/Jesper-Karlström",
+"team": {
+"row_id": 8600,
+"title": "أودينيزي",
+"short_title": "أودينيزي",
+"full_title": "أودينيزي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8741690284718.png",
+"link": "https://www.ysscores.com/ar/team/8600/Udinese-Calcio"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 8600,
+"player": {
+"row_id": 557346,
+"title": "لوفريك",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/3131690283187.png",
+"age": 28,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/557346/Sandi-Lovrić",
+"team": {
+"row_id": 8600,
+"title": "أودينيزي",
+"short_title": "أودينيزي",
+"full_title": "أودينيزي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8741690284718.png",
+"link": "https://www.ysscores.com/ar/team/8600/Udinese-Calcio"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"5": {
+"team_id": 8600,
+"player": {
+"row_id": 1269329,
+"title": "ابانكواه",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17888699803682.png",
+"age": 22,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1269329/James-Abankwah",
+"team": {
+"row_id": 8600,
+"title": "أودينيزي",
+"short_title": "أودينيزي",
+"full_title": "أودينيزي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8741690284718.png",
+"link": "https://www.ysscores.com/ar/team/8600/Udinese-Calcio"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 5,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 8600,
+"player": {
+"row_id": 1532261,
+"title": "غاي",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/1301749579671.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1532261/Idrissa-Gueye",
+"team": {
+"row_id": 8600,
+"title": "أودينيزي",
+"short_title": "أودينيزي",
+"full_title": "أودينيزي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8741690284718.png",
+"link": "https://www.ysscores.com/ar/team/8600/Udinese-Calcio"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8600,
+"player": {
+"row_id": 818893,
+"title": "زانيولو",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17888700032534.png",
+"age": 27,
+"position": "مهاجم ثاني",
+"link": "https://www.ysscores.com/ar/player/818893/Nicolò-Zaniolo",
+"team": {
+"row_id": 8600,
+"title": "أودينيزي",
+"short_title": "أودينيزي",
+"full_title": "أودينيزي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8741690284718.png",
+"link": "https://www.ysscores.com/ar/team/8600/Udinese-Calcio"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"lineup_injureds": {
+"8524": [
+{
+"team_id": 8524,
+"player": {
+"row_id": 939780,
+"title": "إيزاك هين",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17888586909443.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/939780/Isak-Hien",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة أوتار المأبض"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 8524,
+"player": {
+"row_id": 1013021,
+"title": "ماركو كارنيسيكي",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17888585198817.png",
+"age": 26,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1013021/Marco-Carnesecchi",
+"team": {
+"row_id": 8524,
+"title": "أتالانتا",
+"short_title": "أتالانتا",
+"full_title": "أتلانتا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17795813126107.png",
+"link": "https://www.ysscores.com/ar/team/8524/Atalanta-BC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الغضروف الهلالي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "22/01/2027"
+}
+]
+}
+],
+"8600": [
+{
+"team_id": 8600,
+"player": {
+"row_id": 724368,
+"title": "كينان ديفيس",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/8811690117537.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/724368/Keinan-Davis",
+"team": {
+"row_id": 8600,
+"title": "أودينيزي",
+"short_title": "أودينيزي",
+"full_title": "أودينيزي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/8741690284718.png",
+"link": "https://www.ysscores.com/ar/team/8600/Udinese-Calcio"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+}
+]
+}
+}

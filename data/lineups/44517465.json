@@ -1,0 +1,903 @@
+{
+"info": {
+"home_team": 102106,
+"away_team": 102109,
+"home_coach": {
+"id": 1644098,
+"title": "محمد الكوكي",
+"image": "https://imgs.ysscores.com/coach/48/1211750355288.png",
+"link": "https://www.ysscores.com/ar/coach/1644098/Mohamed-Kouki"
+},
+"away_coach": {
+"id": 1988388,
+"title": "رومين فولز",
+"image": "https://imgs.ysscores.com/coach/48/17827570591334.png",
+"link": "https://www.ysscores.com/ar/coach/1988388/Romain-Folz"
+},
+"home_r_coach": null,
+"away_r_coach": null,
+"home_formation": "4-2-3-1",
+"away_formation": "4-4-2",
+"type_formation": 2,
+"match_status": 0
+},
+"lineup": {
+"102106": {
+"D": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 525489,
+"title": "معلول",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17915807027298.png",
+"age": 37,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/525489/Ali-Maâloul",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102106,
+"player": {
+"row_id": 9873554145,
+"title": "حبشية",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/17816264058443.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/9873554145/Youssef-Habchia",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102106,
+"player": {
+"row_id": 896871,
+"title": "مونديكو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/8021692204557.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/896871/Kévin-Mondeko",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102106,
+"player": {
+"row_id": 525488,
+"title": "المثلوثي",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/5791711225423.png",
+"age": 34,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/525488/Hamza-Mathlouthi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 884874,
+"title": "مبي",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17977193066445.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/884874/Jacques-Mbé",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102106,
+"player": {
+"row_id": 2510036761,
+"title": "الطرابلسي",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/17816264331813.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/2510036761/Mohamed-Trabelsi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 1719273,
+"title": "ترايعي",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17810964604431.png",
+"age": 21,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1719273/Louay-Trayi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102106,
+"player": {
+"row_id": 1328313,
+"title": "موتيابا",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17816265037232.png",
+"age": 21,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1328313/Travis-Mutyaba",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102106,
+"player": {
+"row_id": 1642629,
+"title": "بلوافي",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/17816264894063.png",
+"age": 23,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1642629/Iyed-Belwafi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 814466449,
+"title": "أوجبولي",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/17816264762575.png",
+"age": 23,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/814466449/Emmanuel-Ogbole",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 102106,
+"player": {
+"row_id": 982855,
+"title": "دحمان",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/9691725175443.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/982855/Aymen-Dahmen",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+},
+"102109": {
+"D": {
+"1": {
+"team_id": 102109,
+"player": {
+"row_id": 3362136703,
+"title": "الحرش",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/7001737893951.png",
+"age": 21,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/3362136703/Youssef-Herch",
+"team": {
+"row_id": 102109,
+"title": "المنستيري",
+"short_title": "المنستيري",
+"full_title": "الإتحاد المنستيري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692796285.png",
+"link": "https://www.ysscores.com/ar/team/102109/US-Monastir"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102109,
+"player": {
+"row_id": 2300858623,
+"title": "بوكاديدا",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/1441746628874.png",
+"age": 19,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/2300858623/Rayan-Boukadida",
+"team": {
+"row_id": 102109,
+"title": "المنستيري",
+"short_title": "المنستيري",
+"full_title": "الإتحاد المنستيري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692796285.png",
+"link": "https://www.ysscores.com/ar/team/102109/US-Monastir"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102109,
+"player": {
+"row_id": 424172079,
+"title": "بنغا",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17988028945260.png",
+"age": 19,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/424172079/Aboubakar-Benga-Youssouf",
+"team": {
+"row_id": 102109,
+"title": "المنستيري",
+"short_title": "المنستيري",
+"full_title": "الإتحاد المنستيري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692796285.png",
+"link": "https://www.ysscores.com/ar/team/102109/US-Monastir"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102109,
+"player": {
+"row_id": 1377984,
+"title": "غربال",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/7331692794936.png",
+"age": 23,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1377984/Mahmoud-Ghorbel",
+"team": {
+"row_id": 102109,
+"title": "المنستيري",
+"short_title": "المنستيري",
+"full_title": "الإتحاد المنستيري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692796285.png",
+"link": "https://www.ysscores.com/ar/team/102109/US-Monastir"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 102109,
+"player": {
+"row_id": 495434980,
+"title": "بوليلة",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17816272584435.png",
+"age": 26,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/495434980/Adem-Boulila",
+"team": {
+"row_id": 102109,
+"title": "المنستيري",
+"short_title": "المنستيري",
+"full_title": "الإتحاد المنستيري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692796285.png",
+"link": "https://www.ysscores.com/ar/team/102109/US-Monastir"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102109,
+"player": {
+"row_id": 6942236705,
+"title": "ديانيه",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/5871737893810.png",
+"age": 23,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/6942236705/Ousmane-Diané",
+"team": {
+"row_id": 102109,
+"title": "المنستيري",
+"short_title": "المنستيري",
+"full_title": "الإتحاد المنستيري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692796285.png",
+"link": "https://www.ysscores.com/ar/team/102109/US-Monastir"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 102109,
+"player": {
+"row_id": 1409275,
+"title": "الجبالي",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/5871719579085.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1409275/Chaïm-El-Djebali",
+"team": {
+"row_id": 102109,
+"title": "المنستيري",
+"short_title": "المنستيري",
+"full_title": "الإتحاد المنستيري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692796285.png",
+"link": "https://www.ysscores.com/ar/team/102109/US-Monastir"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 102109,
+"player": {
+"row_id": 1597672,
+"title": "برهومي",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/9721757101581.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1597672/Salah-Barhoumi",
+"team": {
+"row_id": 102109,
+"title": "المنستيري",
+"short_title": "المنستيري",
+"full_title": "الإتحاد المنستيري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692796285.png",
+"link": "https://www.ysscores.com/ar/team/102109/US-Monastir"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 102109,
+"player": {
+"row_id": 721083332,
+"title": "يعقوب",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17940587496422.png",
+"age": null,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/721083332/Béchir-Yacoub",
+"team": {
+"row_id": 102109,
+"title": "المنستيري",
+"short_title": "المنستيري",
+"full_title": "الإتحاد المنستيري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692796285.png",
+"link": "https://www.ysscores.com/ar/team/102109/US-Monastir"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": null,
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 102109,
+"player": {
+"row_id": 884873,
+"title": "عامري",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17816272939462.png",
+"age": 31,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/884873/Yassine-Amri",
+"team": {
+"row_id": 102109,
+"title": "المنستيري",
+"short_title": "المنستيري",
+"full_title": "الإتحاد المنستيري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692796285.png",
+"link": "https://www.ysscores.com/ar/team/102109/US-Monastir"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"G": {
+"1": {
+"team_id": 102109,
+"player": {
+"row_id": 1521503,
+"title": "سليمان",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17816271656001.png",
+"age": 24,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1521503/Ahmed-Slimane",
+"team": {
+"row_id": 102109,
+"title": "المنستيري",
+"short_title": "المنستيري",
+"full_title": "الإتحاد المنستيري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692796285.png",
+"link": "https://www.ysscores.com/ar/team/102109/US-Monastir"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"lineup_injureds": {
+"102106": [
+{
+"team_id": 102106,
+"player": {
+"row_id": 2440636848,
+"title": "محمد العبسي",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17816264433361.png",
+"age": 22,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/2440636848/Mohamed-Absi",
+"team": {
+"row_id": 102106,
+"title": "الصفاقسي",
+"short_title": "الصفاقسي",
+"full_title": "النادي الرياضي الصفاقسي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/6131692796238.png",
+"link": "https://www.ysscores.com/ar/team/102106/CS-Sfaxien"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة غير معروفة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+],
+"102109": [
+{
+"team_id": 102109,
+"player": {
+"row_id": 2720149302,
+"title": "ريان عزوز",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/5661737893632.png",
+"age": 25,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/2720149302/Rayane-Azzouz",
+"team": {
+"row_id": 102109,
+"title": "المنستيري",
+"short_title": "المنستيري",
+"full_title": "الإتحاد المنستيري",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/9111692796285.png",
+"link": "https://www.ysscores.com/ar/team/102109/US-Monastir"
+}
+},
+"type": 3,
+"type_name": "بطاقة حمراء",
+"injury": []
+}
+]
+}
+}
