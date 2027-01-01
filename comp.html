@@ -25,9 +25,7 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:'ZSC',system-ui
   background:radial-gradient(120% 90% at 50% 0%,rgba(200,16,46,.42),rgba(125,14,30,.2) 46%,rgba(16,9,12,0) 78%),linear-gradient(165deg,#2b1319,#120a0d 78%)}
 .chero .bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
 .cb{width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-/* the competition's own mark sits straight on the header's dark surface: no card, no plate and
-   no tint behind it, only the mark itself */
-.clogo{width:104px;height:104px;object-fit:contain;display:block;margin:4px auto 8px;background:none;border-radius:0;padding:0;filter:drop-shadow(0 8px 18px rgba(0,0,0,.55))}
+.clogo{width:104px;height:104px;object-fit:contain;display:block;margin:4px auto 8px;background:rgba(255,255,255,.94);border-radius:26px;padding:10px;filter:drop-shadow(0 10px 22px rgba(0,0,0,.5))}
 .clogo.none{width:96px;height:96px;border-radius:22px;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;color:#fff}
 .cname{margin:0;font-size:20px;font-weight:700;color:#fff}
 .ttabs{display:flex;flex-wrap:wrap;gap:6px;padding:12px 12px 0}
@@ -98,10 +96,8 @@ thead th{font-size:9.5px;font-weight:700;letter-spacing:-.2px;white-space:nowrap
 /* the source's Champions League mark is a white star-ball on transparency: white on a white
    plate disappears and a recoloured black one disappears on the dark theme. Keep the mark and
    give it a disc that contrasts with the page. */
-/* a mark that is white on nothing stays readable on the dark header by its own shadow, not by
-   a disc behind it */
-html:not(.theme-dark) .clogo.w{background:none !important;border-radius:0;padding:0;filter:drop-shadow(0 2px 10px rgba(0,0,0,.65))}
-html.theme-dark .clogo.w{background:none !important;border-radius:0;padding:0;filter:drop-shadow(0 2px 10px rgba(0,0,0,.65))}
+html:not(.theme-dark) .clogo.w{background:#1c1c1e !important;border-radius:26px;padding:10px}
+html.theme-dark .clogo.w{background:rgba(255,255,255,.12) !important;border-radius:26px;padding:10px}
 html:not(.theme-dark) .mk.w{background:#1c1c1e;border-radius:50%;padding:2px}
 html.theme-dark .mk.w{background:rgba(255,255,255,.18);border-radius:50%;padding:2px}
 </style>
