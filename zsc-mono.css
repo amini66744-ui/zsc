@@ -26,3 +26,16 @@ html.theme-dark .rank{background:#ffffff!important;color:#0f0f10!important}
 /* the dot inside a live pill takes the pill's opposite ink, not the accent */
 html:not(.theme-dark) .live .lvd{background:#ffffff!important}
 html.theme-dark .live .lvd{background:#0f0f10!important}
+
+/* an active pill in light is ink on paper; in dark it is paper on ink, never ink on ink */
+html.theme-dark .chip.on,
+html.theme-dark .tab.on,
+html.theme-dark .ttab.on,
+html.theme-dark .sw.on,
+html.theme-dark .s.on,
+html.theme-dark .hchip.on,
+html.theme-dark .toggle div.on,
+html.theme-dark .vote div.on{background:#ffffff!important;border-color:#ffffff!important;color:#0f0f10!important}
+html.theme-dark .chip.on svg,
+html.theme-dark .tab.on svg,
+html.theme-dark .ttab.on svg{fill:currentColor!important}
