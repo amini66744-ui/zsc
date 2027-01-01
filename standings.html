@@ -181,7 +181,18 @@ function pick(list,test){
   }
   return hits===1?hit:'';
 }
+var CA={};
+function loadClubAliases(){
+  return fetch('data/club_aliases.json?t='+Math.floor(Date.now()/3600000),{cache:'no-store'})
+    .then(function(r){return r.json()})
+    .then(function(d){CA=d||{};return CA})
+    .catch(function(){return CA});
+}
 function faceFor(club,name,src){
+  /* the other feed names a club its own way (مانشستر سيتي, كومو 1907). The alias is read off a
+     match both feeds agree on, never guessed from the letters, and it is applied before the
+     club is compared */
+  club=CA[club]||club;
   var u=src||'';
   if(/\/teams?\//.test(u)||/\/crest/.test(u)||/images\/team\//.test(u))u='';
   if(!u){
@@ -448,7 +459,7 @@ function loadStatic(){
   }).catch(function(){return false});
 }
 buildIdx();
-loadScorerPhotos().then(function(){render()});
+Promise.all([loadScorerPhotos(),loadClubAliases()]).then(function(){render()});
 loadStatic().then(function(ok){ if(!ok)boot();
   var m=/[?&]tab=([a-z])/.exec(location.search);
   if(m&&'sgakel'.indexOf(m[1])>=0)show(m[1]);
