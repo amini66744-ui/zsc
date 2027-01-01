@@ -24,19 +24,36 @@ publish() {
   echo "$commit"
 }
 
+# The workspace filesystem occasionally writes a corrupt git object, and then every push that
+# carries it fails until the content changes. A rewrite of the same object can land corrupt
+# again, so the retry builds the commit in a throwaway repository with nothing but the live
+# file: a bad object in this clone cannot block the publish any more.
+fresh_push() {
+  tmp=$(mktemp -d)
+  cp data/live.json "$tmp/live.json"
+  (
+    cd "$tmp" || exit 1
+    git init -q
+    git -c user.name="ZSC Bot" -c user.email=bot@zsc.local add live.json
+    git -c user.name="ZSC Bot" -c user.email=bot@zsc.local commit -q -m "live $(date -u +%FT%TZ)"
+    GIT_ASKPASS=/tmp/.zsc_ap.sh GIT_TERMINAL_PROMPT=0 \
+      git push -f "https://github.com/amini66744-ui/zsc.git" HEAD:refs/heads/data
+  )
+  rc=$?
+  rm -rf "$tmp"
+  return $rc
+}
+
 commit=$(publish)
 if ! GIT_ASKPASS=/tmp/.zsc_ap.sh GIT_TERMINAL_PROMPT=0 \
       git push -f origin "$commit:refs/heads/data" > /tmp/.zsc_push.log 2>&1; then
-  echo "push failed, retrying with a rewritten object:"
+  echo "push failed, publishing from a fresh repository instead:"
   tail -3 /tmp/.zsc_push.log
-  blob=$(git hash-object data/live.json)
-  rm -f ".git/objects/$(echo "$blob" | cut -c1-2)/$(echo "$blob" | cut -c3-)"
-  commit=$(publish)
-  if ! GIT_ASKPASS=/tmp/.zsc_ap.sh GIT_TERMINAL_PROMPT=0 \
-        git push -f origin "$commit:refs/heads/data" > /tmp/.zsc_push.log 2>&1; then
+  if ! fresh_push > /tmp/.zsc_push.log 2>&1; then
     echo "PUSH FAILED twice, live state is stale:"
     tail -5 /tmp/.zsc_push.log
     exit 1
   fi
+  commit=$(git ls-remote "https://github.com/amini66744-ui/zsc.git" refs/heads/data 2>/dev/null | cut -f1)
 fi
 echo "pushed $commit"
