@@ -1,105 +1,190 @@
 {
-"name": "ريال بيتيس بالومبي",
+"name": "ريال بيتيس",
 "crest": "https://imgs.ysscores.com/teams/64/17645945054618.png",
-"country": "",
+"country": "إسبانيا",
 "upcoming": [
 {
-"id": "1882797",
-"comp": "cl",
-"compName": "دوري أبطال أوروبا",
-"round": "7",
-"date": "2027-01-20",
+"id": "5868181",
+"home": "ريال بيتيس",
+"away": "ألافيس",
+"hi": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"ai": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"date": "2027-01-04",
+"round": "الجولة 18",
+"comp": "laliga",
 "time": "22:00",
-"home": "ريال بيتيس بالومبي",
-"away": "أرسنال",
-"hi": "https://storage.lsmedia1.com/images/team/high/enet/8603.png",
-"ai": "https://storage.lsmedia1.com/images/team/high/enet/9825.png"
+"ts": "2027-01-04T22:00:00+02:00",
+"venue": "لا كارتوخا"
 },
 {
-"id": "1882738",
-"comp": "cl",
-"compName": "دوري أبطال أوروبا",
-"round": "8",
-"date": "2027-01-27",
-"time": "22:00",
-"home": "نادي بايرن ميونيخ",
-"away": "ريال بيتيس بالومبي",
-"hi": "https://storage.lsmedia1.com/images/team/high/enet/9823.png",
-"ai": "https://storage.lsmedia1.com/images/team/high/enet/8603.png"
+"id": "5868196",
+"home": "إسبانيول",
+"away": "ريال بيتيس",
+"hi": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"ai": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"date": "2027-01-10",
+"round": "الجولة 19",
+"comp": "laliga",
+"time": "17:15",
+"ts": "2027-01-10T17:15:00+02:00",
+"venue": "ستاد ستيج فرونت"
+},
+{
+"id": "5868202",
+"home": "ريال بيتيس",
+"away": "لاكورونيا",
+"hi": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"ai": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"date": "2027-01-16",
+"round": "الجولة 20",
+"comp": "laliga",
+"time": "19:30",
+"ts": "2027-01-16T19:30:00+02:00",
+"venue": "لا كارتوخا"
+},
+{
+"id": "5868218",
+"home": "ريال مدريد",
+"away": "ريال بيتيس",
+"hi": "https://imgs.ysscores.com/teams/64/1871690196746.png",
+"ai": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"date": "2027-01-24",
+"round": "الجولة 21",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-01-24T16:00:00+02:00",
+"venue": "ملعب سانتياغو برنابيو"
+},
+{
+"id": "5868222",
+"home": "ريال بيتيس",
+"away": "إلتشي",
+"hi": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"ai": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"date": "2027-01-31",
+"round": "الجولة 22",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-01-31T16:00:00+02:00",
+"venue": "لا كارتوخا"
+},
+{
+"id": "5868233",
+"home": "ريال بيتيس",
+"away": "إشبيلية",
+"hi": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"ai": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"date": "2027-02-07",
+"round": "الجولة 23",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-07T16:00:00+02:00",
+"venue": "لا كارتوخا"
+},
+{
+"id": "5868247",
+"home": "ريال سوسيداد",
+"away": "ريال بيتيس",
+"hi": "https://imgs.ysscores.com/teams/64/9441690196745.png",
+"ai": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"date": "2027-02-14",
+"round": "الجولة 24",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-14T16:00:00+02:00",
+"venue": "أنويتا"
+},
+{
+"id": "5868257",
+"home": "ملقا",
+"away": "ريال بيتيس",
+"hi": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"ai": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"date": "2027-02-21",
+"round": "الجولة 25",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-21T16:00:00+02:00",
+"venue": "لا روزاليدا"
 }
 ],
 "finished": [
 {
-"id": "1882813",
-"comp": "cl",
-"compName": "دوري أبطال أوروبا",
-"round": "1",
-"date": "2026-09-08",
-"time": "21:00",
-"home": "نادي ليل",
-"away": "ريال بيتيس بالومبي",
-"hi": "https://storage.lsmedia1.com/images/team/high/enet/8639.png",
-"ai": "https://storage.lsmedia1.com/images/team/high/enet/8603.png"
+"id": "5868172",
+"home": "أتلتيك بلباو",
+"away": "ريال بيتيس",
+"hi": "https://imgs.ysscores.com/teams/64/1061690197944.png",
+"ai": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"date": "2026-12-21",
+"round": "الجولة 17",
+"comp": "laliga",
+"score": "2 - 1"
 },
 {
-"id": "1882796",
-"comp": "cl",
-"compName": "دوري أبطال أوروبا",
-"round": "2",
-"date": "2026-10-14",
-"time": "21:00",
-"home": "ريال بيتيس بالومبي",
-"away": "اف سي بورتو",
-"hi": "https://storage.lsmedia1.com/images/team/high/enet/8603.png",
-"ai": "https://storage.lsmedia1.com/images/team/high/enet/9773.png"
+"id": "5868162",
+"home": "ريال بيتيس",
+"away": "راسينغ",
+"hi": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"ai": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"date": "2026-12-12",
+"round": "الجولة 16",
+"comp": "laliga",
+"score": "1 - 1"
 },
 {
-"id": "1882800",
-"comp": "cl",
-"compName": "دوري أبطال أوروبا",
-"round": "3",
-"date": "2026-10-21",
-"time": "21:00",
-"home": "ريال بيتيس بالومبي",
-"away": "فيينورد روتيردام",
-"hi": "https://storage.lsmedia1.com/images/team/high/enet/8603.png",
-"ai": "https://storage.lsmedia1.com/images/team/high/teambadge/feyenoord-2024.png"
+"id": "5868153",
+"home": "أتلتيكو مدريد",
+"away": "ريال بيتيس",
+"hi": "https://imgs.ysscores.com/teams/64/1431719588699.png",
+"ai": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"date": "2026-12-06",
+"round": "الجولة 15",
+"comp": "laliga",
+"score": "5 - 6"
 },
 {
-"id": "1882769",
-"comp": "cl",
-"compName": "دوري أبطال أوروبا",
-"round": "4",
-"date": "2026-11-04",
-"time": "22:00",
-"home": "بوروسيا دورتموند",
-"away": "ريال بيتيس بالومبي",
-"hi": "https://storage.lsmedia1.com/images/team/high/enet/9789.png",
-"ai": "https://storage.lsmedia1.com/images/team/high/enet/8603.png"
+"id": "5868141",
+"home": "ريال بيتيس",
+"away": "رايو فاليكانو",
+"hi": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"ai": "https://imgs.ysscores.com/teams/64/1511690196745.png",
+"date": "2026-11-28",
+"round": "الجولة 14",
+"comp": "laliga",
+"score": "0 - 1"
 },
 {
-"id": "1882847",
-"comp": "cl",
-"compName": "دوري أبطال أوروبا",
-"round": "5",
-"date": "2026-11-24",
-"time": "22:00",
-"home": "نادي سلوفان براتيسلافا",
-"away": "ريال بيتيس بالومبي",
-"hi": "https://storage.lsmedia1.com/images/team/high/enet/6019.png",
-"ai": "https://storage.lsmedia1.com/images/team/high/enet/8603.png"
+"id": "5868140",
+"home": "إشبيلية",
+"away": "ريال بيتيس",
+"hi": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"ai": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"date": "2026-11-21",
+"round": "الجولة 13",
+"comp": "laliga",
+"score": "1 - 1"
 },
 {
-"id": "1882802",
-"comp": "cl",
-"compName": "دوري أبطال أوروبا",
-"round": "League Stage",
-"date": "2026-12-09",
-"time": "19:45",
-"home": "ريال بيتيس بالومبي",
-"away": "كومو 1907",
-"hi": "https://storage.lsmedia1.com/images/team/high/enet/8603.png",
-"ai": "https://storage.lsmedia1.com/images/team/high/enet/10171.png"
+"id": "5868123",
+"home": "إلتشي",
+"away": "ريال بيتيس",
+"hi": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"ai": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"date": "2026-11-08",
+"round": "الجولة 12",
+"comp": "laliga",
+"score": "0 - 2"
+},
+{
+"id": "5868112",
+"home": "ريال بيتيس",
+"away": "ملقا",
+"hi": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"ai": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"date": "2026-10-31",
+"round": "الجولة 11",
+"comp": "laliga",
+"score": "2 - 1"
 }
 ],
 "squad": [
@@ -110,8 +195,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/6281690357261.png",
 "nat": "إسبانيا",
-"age": "29",
-"inj": "",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/999171/Álvaro-Valles"
 },
@@ -122,8 +205,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/5191722968501.png",
 "nat": "إسبانيا",
-"age": "28",
-"inj": "",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/1022354/Diego-Conde"
 },
@@ -134,8 +215,6 @@
 "pos": "حارس المرمى",
 "img": "https://imgs.ysscores.com/player/48/5541724603067.png",
 "nat": "إسبانيا",
-"age": "19",
-"inj": "",
 "grp": "G",
 "link": "https://www.ysscores.com/ar/player/1674892/Manu-González"
 },
@@ -146,8 +225,6 @@
 "pos": "الظهير الأيمن",
 "img": "https://imgs.ysscores.com/player/48/17978884716096.png",
 "nat": "إسبانيا",
-"age": "31",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/427438/Héctor-Bellerín"
 },
@@ -158,8 +235,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/6411690283213.png",
 "nat": "إسبانيا",
-"age": "33",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/420568/Diego-Llorente"
 },
@@ -170,8 +245,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/8401691688114.png",
 "nat": "البرازيل",
-"age": "25",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1188375/Natan"
 },
@@ -182,8 +255,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/1651694299272.png",
 "nat": "إسبانيا",
-"age": "35",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/195305/Marc-Bartra"
 },
@@ -194,8 +265,6 @@
 "pos": "الظهير الأيسر",
 "img": "https://imgs.ysscores.com/player/48/17868233454067.png",
 "nat": "إسبانيا",
-"age": "27",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/750028/Fran-García"
 },
@@ -206,8 +275,6 @@
 "pos": "الظهير الأيمن",
 "img": "https://imgs.ysscores.com/player/48/8011731006349.png",
 "nat": "إسبانيا",
-"age": "22",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1580522/Ángel-Ortiz"
 },
@@ -218,8 +285,6 @@
 "pos": "قلب دفاع",
 "img": "https://imgs.ysscores.com/player/48/8051718606947.png",
 "nat": "الأرجنتين",
-"age": "23",
-"inj": "إصابة الظهر",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/1338016/Valentín-Gómez"
 },
@@ -230,8 +295,6 @@
 "pos": "الظهير الأيسر",
 "img": "https://imgs.ysscores.com/player/48/8491695350288.png",
 "nat": "جمهورية الدومينيكان",
-"age": "30",
-"inj": "",
 "grp": "D",
 "link": "https://www.ysscores.com/ar/player/743192/Junior-Firpo"
 },
@@ -242,8 +305,6 @@
 "pos": "خط وسط مدافع",
 "img": "https://imgs.ysscores.com/player/48/9511729633916.webp",
 "nat": "أوروغواي",
-"age": "23",
-"inj": "",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/1436133/Facundo-Bernal"
 },
@@ -254,8 +315,6 @@
 "pos": "خط وسط",
 "img": "https://imgs.ysscores.com/player/48/1871690117406.png",
 "nat": "إسبانيا",
-"age": "30",
-"inj": "",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/683450/Pablo-Fornals"
 },
@@ -266,8 +325,6 @@
 "pos": "خط وسط",
 "img": "https://imgs.ysscores.com/player/48/17810392614256.png",
 "nat": "المكسيك",
-"age": "29",
-"inj": "",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/895954/Álvaro-Fidalgo"
 },
@@ -278,8 +335,6 @@
 "pos": "خط وسط",
 "img": "https://imgs.ysscores.com/player/48/17868234373205.png",
 "nat": "كولومبيا",
-"age": "26",
-"inj": "",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/1315711/Nelson-Deossa"
 },
@@ -290,8 +345,6 @@
 "pos": "خط وسط مهاجم",
 "img": "https://imgs.ysscores.com/player/48/1011690117365.png",
 "nat": "الأرجنتين",
-"age": "30",
-"inj": "إصابة الرباط",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/604126/Giovani-Lo-Celso"
 },
@@ -302,8 +355,6 @@
 "pos": "خط وسط مدافع",
 "img": "https://imgs.ysscores.com/player/48/1671690196878.png",
 "nat": "إسبانيا",
-"age": "30",
-"inj": "",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/640220/Marc-Roca"
 },
@@ -314,8 +365,6 @@
 "pos": "خط وسط مهاجم",
 "img": "https://imgs.ysscores.com/player/48/5841692013154.png",
 "nat": "إسبانيا",
-"age": "34",
-"inj": "",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/191315/Isco"
 },
@@ -326,8 +375,6 @@
 "pos": "خط وسط",
 "img": "https://imgs.ysscores.com/player/48/801690250982.png",
 "nat": "إسبانيا",
-"age": "30",
-"inj": "إصابة عضلية",
 "grp": "M",
 "link": "https://www.ysscores.com/ar/player/531629/Dani-Ceballos"
 },
@@ -338,8 +385,6 @@
 "pos": "الجناح الأيمن",
 "img": "https://imgs.ysscores.com/player/48/2011690117553.png",
 "nat": "البرازيل",
-"age": "26",
-"inj": "إصابة أوتار المأبض",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/967622/Antony"
 },
@@ -350,8 +395,6 @@
 "pos": "قلب الهجوم",
 "img": "https://imgs.ysscores.com/player/48/17810439622532.png",
 "nat": "كولومبيا",
-"age": "27",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/852071/Cucho-Hernández"
 },
@@ -362,8 +405,6 @@
 "pos": "الجناح الأيسر",
 "img": "https://imgs.ysscores.com/player/48/4431690251584.png",
 "nat": "المغرب",
-"age": "25",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1209399/Abde-Ezzalzouli"
 },
@@ -374,8 +415,6 @@
 "pos": "مهاجم ثاني",
 "img": "https://imgs.ysscores.com/player/48/6281722035870.png",
 "nat": "إسبانيا",
-"age": "25",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1082930/Iker-Losada"
 },
@@ -386,8 +425,6 @@
 "pos": "الجناح الأيسر",
 "img": "https://imgs.ysscores.com/player/48/5851690196951.png",
 "nat": "إسبانيا",
-"age": "26",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/1072200/Rodrigo-Riquelme"
 },
@@ -398,8 +435,6 @@
 "pos": "قلب الهجوم",
 "img": "https://imgs.ysscores.com/player/48/4391694852245.png",
 "nat": "أيرلندا",
-"age": "24",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/942365/Troy-Parrott"
 },
@@ -410,20 +445,19 @@
 "pos": "الجناح الأيمن",
 "img": "https://imgs.ysscores.com/player/48/4691690196879.png",
 "nat": "إسبانيا",
-"age": "30",
-"inj": "",
 "grp": "F",
 "link": "https://www.ysscores.com/ar/player/676533/Aitor-Ruibal"
 }
 ],
 "stats": {
-"p": 6,
-"w": 4,
-"d": 1,
-"l": 1,
-"gf": 10,
-"ga": 6,
-"pts": 13
+"p": "17",
+"w": "9",
+"d": "4",
+"l": "4",
+"gf": "",
+"ga": "",
+"gd": "4",
+"pts": "31"
 },
 "table": {
 "name": "دوري أبطال أوروبا",
@@ -835,5 +869,6 @@
 "name": "مانويل بليغريني",
 "img": "https://imgs.ysscores.com/coach/48/17797313832012.png",
 "link": "https://www.ysscores.com/ar/coach/78591/Manuel-Pellegrini"
-}
+},
+"tableRank": "4"
 }
