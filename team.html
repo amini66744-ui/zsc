@@ -232,8 +232,10 @@ function render(){
     fin.sort(function(a,b){return String(b.date+b.time).localeCompare(String(a.date+a.time))});
     var h='<div class="toggle"><div class="'+(SUB==='next'?'on':'')+'" onclick="SUB=\'next\';render()">القادمة</div>'
       +'<div class="'+(SUB==='done'?'on':'')+'" onclick="SUB=\'done\';render()">انتهت</div></div>';
-    if(SUB==='next')h+=up.length?grouped(up,false):empty('مفيش مباريات قادمة محفوظة للنادي ده دلوقتي.');
-    else h+=fin.length?grouped(fin,true):empty('مفيش نتائج محفوظة للنادي ده دلوقتي.');
+    /* an empty tab says what is true: the app carries this club's page but not the competition
+       its matches are in, so nothing here is a missing file. «محفوظة» read as a failure to save. */
+    if(SUB==='next')h+=up.length?grouped(up,false):empty('مفيش مباريات قادمة للنادي ده في البطولات اللي في التطبيق.<br><span style="font-size:11.5px;opacity:.85">لو النادي بيلعب في دوري مش موجود هنا، ماتشاته مش هتظهر في الصفحة دي.</span>');
+    else h+=fin.length?grouped(fin,true):empty('مفيش نتائج للنادي ده في البطولات اللي في التطبيق.<br><span style="font-size:11.5px;opacity:.85">لو النادي بيلعب في دوري مش موجود هنا، نتايجه مش هتظهر في الصفحة دي.</span>');
     b.innerHTML=h;return;
   }
   if(CUR==='p'){
