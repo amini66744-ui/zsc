@@ -158,7 +158,12 @@ html.theme-dark .mc .csd .mono{background:#232326;color:#ffffff}
 <style>
 /* the home screen carries what the app's old side menu used to: the team, the competitions and
    their scorers, and the news. A row of crest pills, scrolled sideways. */
-.hub{display:flex;gap:8px;overflow-x:auto;padding:8px 12px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.hub{display:flex;gap:8px;overflow-x:auto;padding:8px 8px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  /* the strip holds more competitions than fit on a phone, and it used to look like it ended at
+     the third chip. The edge now fades instead of cutting, so the row reads as continuing; the
+     chips, their order and the scroll position are untouched. */
+  -webkit-mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 30px),rgba(0,0,0,.35) calc(100% - 12px),transparent 100%);
+  mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 30px),rgba(0,0,0,.35) calc(100% - 12px),transparent 100%)}
 .hub::-webkit-scrollbar{display:none}
 .hchip{flex:0 0 auto;width:max-content;min-width:max-content;display:inline-flex;align-items:center;
        background:#fff;border:1px solid var(--stroke);border-radius:999px;padding:6px 11px;
@@ -409,7 +414,7 @@ function render(){
     renderLiveBar();return;
   }
   var by={},h='';
-  items.forEach(function(it){var k=it.e.comp||'unknown';(by[k]=by[k]||[]).push(it)});
+  items.forEach(function(it){var k=it.e.comp||'';if(!WL[k])return;(by[k]=by[k]||[]).push(it)});
   /* the five Egyptian and African competitions keep their order, and any other competition
      that has matches today (the English Premier League) follows them under its own header */
   var ORDER=CHS.slice();
@@ -475,13 +480,31 @@ function lsStoreSave(o){try{
    League, because each of those names contains «إنجليزي» or «Premier League». A competition this
    app does not carry keeps its own group, named the way the source names it - never the header
    above it. */
+/* The list is a whitelist, not a catch-all: only the competitions this app carries may appear.
+   Anything else the source publishes - the English Championship, the Israeli league, a Libyan
+   group stage - is dropped before it reaches the page, and a match whose competition cannot be
+   matched to one of these is dropped with it rather than shown under somebody else's header. */
+var WL={lge:1,cup:1,lc:1,acl:1,conf:1,super:1,epl:1,laliga:1,seriea:1,cl:1,saudi:1,bundesliga:1,
+        acl_asia:1,uel:1,ligue1:1,primeira:1,facup:1,eflcup:1};
+/* The source names a competition in two fields and both are needed: its code is ambiguous -
+   'premier-league' is the English league, the Israeli league and Hong Kong's - so the name is
+   what decides, and the competition's own name wins over the stage's. Only the names of the
+   competitions this app carries are in the table; every other name is dropped. */
+var LSNAME={
+  'الدوري الإنجليزي الممتاز':'epl','الدوري الإسباني':'laliga','السلسلة أ':'seriea',
+  'الدوري الألماني':'bundesliga','الدوري الفرنسي الممتاز':'ligue1','الدوري البرتغالي الممتاز':'primeira',
+  'دوري المحترفين السعودي':'saudi','دوري الأبطال':'cl','دوري أبطال أوروبا':'cl',
+  'دوري أبطال إفريقيا':'acl','كأس الكونفيدرالية':'conf','كأس إنجلترا':'facup',
+  'كأس رابطة الأندية الإنجليزية المحترفة':'eflcup','كأس مصر':'cup','كأس الرابطة':'lc',
+  'الدوري المصري':'lge','السوبر المصري':'super','دوري أبطال آسيا للنخبة':'acl_asia',
+  'الدوري الأوروبي':'uel'
+};
 function lsCompKey(st){
-  var scd=String(st.Scd||'').trim().toLowerCase();
   var cnm=String(st.CompN||'').trim();
-  var Z=window.ZCOMPS||{};
-  if(scd&&Z[scd])return scd;
-  for(var k in Z){if(Z[k]&&Z[k].n&&String(Z[k].n).trim()===cnm)return k}
-  return '';
+  /* the competition's own name when it has one; the stage name only when it has not */
+  var nm=cnm||String(st.Snm||'').trim();
+  var k=LSNAME[nm]||'';
+  return WL[k]?k:'';
 }
 function lsCompName(key,name){
   if(key&&name&&(!window.ZCOMPS||!window.ZCOMPS[key])){window.ZCOMPS=window.ZCOMPS||{};window.ZCOMPS[key]={n:name,c:''}}
@@ -509,7 +532,8 @@ function lsDayFetch(key){
         /* the competition's own name, and the stage's name only when it says something else:
            for a cup the stage name is the cup itself, for a league it is the league */
         var rd=(st.Snm&&String(st.Snm).trim()!==cnm)?String(st.Snm).trim():'';
-        var key=lsCompKey(st)||('ls'+(st.Sid||''));
+        var key=lsCompKey(st)||'';
+        if(!WL[key])return;                 /* not one of ours: dropped at the source */
         if(/^ls/.test(key))lsCompName(key,cnm);
         out.push({id:String(e.Eid),home:t1.Nm||'',away:t2.Nm||'',
           hi:t1.Img?(LSCREST+t1.Img):'',ai:t2.Img?(LSCREST+t2.Img):'',
@@ -524,6 +548,7 @@ function lsFinRows(store){
   var rows=[];
   Object.keys(store).forEach(function(id){
     var r=store[id];
+    if(!WL[r.comp])return;              /* an old stored row from a competition we no longer carry */
     rows.push({x:{id:id,home:r.home,away:r.away,hi:r.hi||'',ai:r.ai||'',hs:r.hs,as:r.as},
                comp:r.comp,name:r.cname||nameOf(r.comp),d:new Date(r.key+'T12:00:00'),key:r.key,date:r.key,round:''});
   });
@@ -587,7 +612,7 @@ function loadFin(){
 function finOk(e){
   if(!e||!e.x)return false;
   var k=String(e.comp||''), nm=String(e.name||'');
-  if(!k)return false;
+  if(!k||!WL[k])return false;
   /* a competition the source named keeps its own group, whatever its key looks like; one with no
      name at all is not shown under somebody else's header */
   var zc=(window.ZCOMPS||{})[k];
@@ -1295,7 +1320,7 @@ if(window.ZSC_SRC)ZSC_SRC.onUpdate(function(){paintLive()});
 /* the home entries: the team, the competitions with their scorers, and the news */
 (function(){
   var HUB=[['team.html?t=%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83','الفريق والتشكيلة','']];
-  var ORDER=['lge','cup','acl','conf','epl','seriea','laliga','bundesliga','ligue1','primeira','uel','cl','acl_asia','lc','super','saudi'];
+  var ORDER=['lge','cup','acl','conf','epl','seriea','laliga','bundesliga','ligue1','primeira','uel','cl','acl_asia','lc','facup','eflcup','super','saudi'];
   /* the Champions League mark is white on nothing, so it sits on a dark disc like it does in the
      competition header; every other chip uses the crest the source publishes */
   var SRC={lge:'data/comp_logos/lge-white.png',cup:'data/comp_logos/cup.png',

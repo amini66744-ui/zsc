@@ -296,7 +296,9 @@ function fixtures(){
 }
 function tabs(){
   var t=[],fx=fixtures(),lc=liveComp();
-  if(fx.up.length||fx.fin.length)t.push(['m','المباريات']);
+  /* the matches tab is always there: a competition with nothing stored says so in words rather
+     than opening onto its news with no way to ask about matches (السوبر المصري was the case) */
+  t.push(['m','المباريات']);
   if((lc&&(lc.table||[]).length)||(D&&D.table))t.push(['t','الترتيب']);
   if((lc&&(lc.scorers||[]).length)||(D&&(D.scorers||[]).length))t.push(['s','الهدافون']);
   if(D&&(D.news||[]).length)t.push(['n','الأخبار']);
@@ -385,7 +387,7 @@ function render(){
     var up=fx.up.length?fx.up:((D&&D.upcoming)||[]),fin=fx.fin.length?fx.fin:((D&&D.finished)||[]);
     var h='<div class="toggle"><div class="'+(SUB==='next'?'on':'')+'" onclick="SUB=\'next\';render()">القادمة</div>'
       +'<div class="'+(SUB==='done'?'on':'')+'" onclick="SUB=\'done\';render()">انتهت</div></div>';
-    h+=SUB==='next'?(up.length?grouped(up,false):empty('مفيش مباريات قادمة محفوظة في البطولة دي دلوقتي.'))
+    h+=SUB==='next'?(up.length?grouped(up,false):empty('مفيش مباريات متاحة دلوقتي.'))
       :(fin.length?grouped(fin,true):empty('مفيش نتائج محفوظة في البطولة دي دلوقتي.'));
     b.innerHTML=h;return;
   }
