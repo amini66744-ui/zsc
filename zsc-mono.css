@@ -47,3 +47,7 @@ html.theme-dark .m.z .side .mono{background:rgba(0,0,0,.10)!important}
 html.theme-dark .m.z .mid .tm{background:#111111!important;color:#ffffff!important}
 /* the live dot pill */
 html.theme-dark .mc .cc .cdot.run{background:#ffffff!important;color:#0f0f10!important}
+
+/* the live row's own labels: the score line is white in dark, ink in light */
+html.theme-dark .m.lv .cnm{color:#f2f2f3!important}
+html:not(.theme-dark) .m.lv .cnm{color:#111111!important}
