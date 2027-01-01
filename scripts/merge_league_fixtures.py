@@ -13,6 +13,7 @@ Usage: python3 scripts/merge_league_fixtures.py [--dry-run]
 import io
 import json
 import os
+import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -30,6 +31,30 @@ def load(name, default):
 def save(name, obj):
     with io.open(os.path.join(DATA, name), 'w', encoding='utf-8') as f:
         json.dump(obj, f, ensure_ascii=False, separators=(',', ':'))
+
+
+
+def carried():
+    """The competitions the app carries, read from the index the pages use."""
+    try:
+        t = io.open(os.path.join(DATA, 'comps.js'), encoding='utf-8').read()
+        return set(json.loads(t[t.index('{'):t.rindex('}') + 1]).keys())
+    except Exception:
+        return set(KEYS) | {'lge', 'cup', 'lc', 'acl', 'conf', 'super', 'cl', 'epl', 'uel'}
+
+
+def published(name):
+    """The results file as it stands on the remote tip. A refresh may only add to it: a page
+    that lists a window of matches drops the older ones, and a result that was published
+    yesterday must not disappear today because the source stopped listing it."""
+    r = subprocess.run(['git', 'show', 'HEAD:data/' + name], cwd=ROOT,
+                       capture_output=True, text=True)
+    if r.returncode != 0:
+        return []
+    try:
+        return json.loads(r.stdout).get('matches') or []
+    except Exception:
+        return []
 
 
 def up_row(m, key):
@@ -75,6 +100,19 @@ def merge(dry=False):
             res.setdefault('matches', []).append(res_row(m, key))
             b += 1
         counts[key] = (a, b)
+    ok = carried()
+    for name, obj in (('matches.json', up), ('results.json', res)):
+        rows = obj.setdefault('matches', [])
+        have = set(str(m.get('id')) for m in rows)
+        kept = 0
+        for m in published(name):
+            mid = str(m.get('id') or '')
+            if not mid or mid in have or str(m.get('comp') or '') not in ok:
+                continue
+            have.add(mid)
+            rows.append(m)
+            kept += 1
+        print('kept from the published %s: %d' % (name, kept))
     if not dry:
         save('matches.json', up)
         save('results.json', res)
