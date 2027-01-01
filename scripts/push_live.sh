@@ -44,6 +44,7 @@ fresh_push() {
   return $rc
 }
 
+before=$(git ls-remote "https://github.com/amini66744-ui/zsc.git" refs/heads/data 2>/dev/null | cut -f1)
 commit=$(publish)
 if ! GIT_ASKPASS=/tmp/.zsc_ap.sh GIT_TERMINAL_PROMPT=0 \
       git push -f origin "$commit:refs/heads/data" > /tmp/.zsc_push.log 2>&1; then
@@ -56,4 +57,13 @@ if ! GIT_ASKPASS=/tmp/.zsc_ap.sh GIT_TERMINAL_PROMPT=0 \
   fi
   commit=$(git ls-remote "https://github.com/amini66744-ui/zsc.git" refs/heads/data 2>/dev/null | cut -f1)
 fi
-echo "pushed $commit"
+# the branch that actually moved is the only proof the publish landed: this run printed
+# "pushed" while the data branch was still on its previous commit, so the address the app reads
+# kept serving a snapshot from twenty minutes earlier. Compare the remote head before and after.
+now=$(git ls-remote "https://github.com/amini66744-ui/zsc.git" refs/heads/data 2>/dev/null | cut -f1)
+if [ -z "$now" ]; then echo "PUSH UNVERIFIED: could not read the data branch"; exit 1; fi
+if [ -n "$before" ] && [ "$now" = "$before" ]; then
+  echo "PUSH DID NOT LAND: data branch still on $before"
+  exit 1
+fi
+echo "pushed $now"
