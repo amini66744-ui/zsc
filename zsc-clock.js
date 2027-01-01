@@ -260,11 +260,22 @@
      instead of sitting on the same number until the next one. A later poll that carries a new
      minute re-anchors it, and nothing runs past the end of a half: the last minute of a half
      is printed as stoppage and then the clock holds. */
+  /* A cup tie can run past ninety into extra time, and the app used to model two halves only:
+     it capped the clock at the end of the second half, so a match in extra time read 90+7 while
+     the source was at 118. Extra time is its own pair of halves, 91 to 120. */
+  function extraTime(r){
+    if(!r)return false;
+    if(/إضافي|extra/i.test(String(r.phase||'')))return true;
+    return (r.minute||0)>90;
+  }
   function liveTextRaw(r){
     if(!r)return '';
     if(r.finished)return 'انتهت';
     if(r.half==='ht')return 'استراحة';
     if(!r.live)return '';
+    /* the source says extra time but has printed no minute yet: say so rather than count a
+       second half that is already over */
+    if(extraTime(r)&&!(r.minute>0))return 'إضافي';
     var base=r.minute||0, age=r.age||0;
     /* the second half continues from 45: a source that numbers its minutes from one again
        still has its clock read as 46, 47 and on, never back at the start */
@@ -279,7 +290,7 @@
     /* past the end of the half it reads the way football prints it, 45+2 and 90+3, and it keeps
        counting through stoppage. The only thing that stops a match being live is the source
        saying it is over, or the settle rule for a kickoff hours in the past */
-    var lim=(r.half===2||base>=90)?90:45;
+    var lim=extraTime(r)?120:((r.half===2||base>=90)?90:45);
     /* the source printed the added minute: it shows as 45+2 the moment it arrives, not a minute
        later once the clock rolls past the end of the half */
     if(r.stoppage>0&&base>=lim)return lim+'+'+r.stoppage;
