@@ -31,6 +31,18 @@ def nrm(s):
     return s
 
 
+def nrmw(s):
+    """The same letters as nrm, but the words stay apart and ج and غ are one letter: the other
+    feed writes a man's name in the other order, and spells some names with the other letter."""
+    s = str(s or '')
+    s = re.sub(r'[\u064B-\u0652\u0670\u0640]', '', s)
+    s = s.replace('أ', 'ا').replace('إ', 'ا').replace('آ', 'ا').replace('ٱ', 'ا')
+    s = s.replace('ى', 'ي').replace('ة', 'ه').replace('غ', 'ج')
+    s = s.replace('،', ' ').replace(',', ' ')
+    s = re.sub(r'[^\w\u0600-\u06FF ]', ' ', s)
+    return re.sub(r'\s+', ' ', s).strip()
+
+
 def main():
     clubs = set()
     for k in COMPS:
@@ -44,7 +56,7 @@ def main():
                 for side in ('home', 'away'):
                     if m.get(side):
                         clubs.add(nrm(m[side]))
-    out = {}
+    out = []
     pdir = os.path.join(DATA, 'players')
     for name in os.listdir(pdir):
         if not name.endswith('.json'):
@@ -63,7 +75,7 @@ def main():
             continue
         if nrm(team) not in clubs:
             continue
-        out[nrm(team) + '|' + nrm(nm)] = img
+        out.append({'c': nrm(team), 'n': nrmw(nm), 'u': img})
     path = os.path.join(DATA, 'scorer_photos.json')
     json.dump(out, io.open(path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('wrote', path, 'with', len(out), 'faces for', len(clubs), 'clubs')

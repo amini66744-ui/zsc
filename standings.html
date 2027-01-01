@@ -144,54 +144,62 @@ function tableHTML(rows,note){
    looks itself up in data/scorer_photos.json, where a face is filed under the player's club AND
    his name. A row that finds no exact pair keeps the neutral mark: a face borrowed from another
    player with the same name is worse than no face at all. */
-var SP={};
+var SP=[],SPC={};
+function nrmw(v){
+  var t=String(v||'');
+  t=t.replace(/[\u064B-\u0652\u0670\u0640]/g,'');
+  t=t.replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/غ/g,'ج');
+  t=t.replace(/،/g,' ').replace(/,/g,' ');
+  t=t.replace(/[^\w\u0600-\u06FF ]/g,' ');
+  return t.replace(/\s+/g,' ').trim();
+}
+function wkey(v){
+  var w=nrmw(v).split(' ').filter(Boolean);
+  w.sort();
+  return w.join(' ');
+}
+function buildSPC(){
+  SPC={};
+  (SP||[]).forEach(function(r){
+    var c=r.c||'';
+    if(!c||!r.n||!r.u)return;
+    if(!SPC[c])SPC[c]=[];
+    SPC[c].push({nc:(r.n||'').replace(/ /g,''),w:wkey(r.n),u:r.u});
+  });
+}
+/* The face on a scorer row. Three ways to the same man, each one still refusing to guess:
+   the club and the whole name; the club and a name that is the start of the other (the other
+   feed cuts names short); the club and the same words in any order, with ج and غ read as one
+   letter. In every case the club must be identical and exactly one man in that club may fit. */
+function pick(list,test){
+  var hit='',hits=0;
+  for(var i=0;i<list.length;i++){
+    if(!test(list[i]))continue;
+    hits++;
+    if(hits>1)return '';
+    hit=list[i].u;
+  }
+  return hits===1?hit:'';
+}
 function faceFor(club,name,src){
   var u=src||'';
-  /* the other feed puts a club's badge in this field for some competitions: a badge is not a
-     face, so it is dropped and the row looks itself up instead */
   if(/\/teams?\//.test(u)||/\/crest/.test(u)||/images\/team\//.test(u))u='';
   if(!u){
-    var k=nrm(club)+'|'+nrm(name);
-    u=SP[k]||prefixFace(nrm(club),nrm(name));
+    var c=nrm(club),nc=nrm(name),wc=wkey(name),list=SPC[c]||[];
+    if(!list.length){u=''}else{
+      u=pick(list,function(x){return x.nc===nc});
+      if(!u&&nc)u=pick(list,function(x){return x.nc.indexOf(nc)===0||nc.indexOf(x.nc)===0});
+      if(!u&&wc)u=pick(list,function(x){return x.w===wc});
+    }
   }
   if(u&&(/\/teams?\//.test(u)||/\/crest/.test(u)||/images\/team\//.test(u)))u='';
   if(!u)return '<span class="av"><img src="'+NEUTRAL+'" alt=""></span>';
   return '<span class="av"><img src="'+u+'" alt="" loading="lazy" onerror="this.onerror=null;this.src=NEUTRAL"></span>';
 }
-/* The other feed sometimes prints a shortened name, كيليان مباب for كيليان مبابي, so an exact
-   pair finds nothing. A shortened name is accepted only when the club is exactly the same and
-   exactly one man in that club fits, and never on the name alone: two candidates means no face
-   rather than a guess. */
-var SPC={};
-function buildSPC(){
-  SPC={};
-  for(var k in SP){
-    var i=k.indexOf('|');
-    if(i<0)continue;
-    var c=k.slice(0,i),n=k.slice(i+1);
-    if(!SPC[c])SPC[c]=[];
-    SPC[c].push({n:n,u:SP[k]});
-  }
-}
-function prefixFace(c,n){
-  if(!c||!n)return '';
-  var list=SPC[c]||[],hit='',hits=0;
-  for(var i=0;i<list.length;i++){
-    var a=list[i].n;
-    if(!a)continue;
-    if(a===n)return list[i].u;
-    if(a.indexOf(n)===0||n.indexOf(a)===0){
-      hits++;
-      if(hits>1)return '';
-      hit=list[i].u;
-    }
-  }
-  return hits===1?hit:'';
-}
 function loadScorerPhotos(){
   return fetch('data/scorer_photos.json?t='+Math.floor(Date.now()/3600000),{cache:'no-store'})
     .then(function(r){return r.json()})
-    .then(function(d){SP=d||{};buildSPC();return SP})
+    .then(function(d){SP=(d&&d.length)?d:[];buildSPC();return SP})
     .catch(function(){return SP});
 }
 function scHTML(list){
