@@ -83,6 +83,44 @@ def main():
             if not page:
                 report.append((key, r.get('name'), club, g, 'no club page'))
                 continue
+            # 1. the same name and the same club, whatever the numbers say: identity first.
+            #    Exactly one man in that club may carry it, or nobody gets the face.
+            def compact(v):
+                v = re.sub(r'[\u064B-\u0652\u0670\u0640]', '', str(v or ''))
+                for a, b in (('أ', 'ا'), ('إ', 'ا'), ('آ', 'ا'), ('ٱ', 'ا'), ('ى', 'ي'), ('ة', 'ه'), ('غ', 'ج')):
+                    v = v.replace(a, b)
+                return re.sub(r'[^\w\u0600-\u06FF]', '', v)
+
+            def toks(v):
+                v = re.sub(r'[\u064B-\u0652\u0670\u0640]', '', str(v or ''))
+                for a, b in (('أ', 'ا'), ('إ', 'ا'), ('آ', 'ا'), ('ٱ', 'ا'), ('ى', 'ي'), ('ة', 'ه'), ('غ', 'ج')):
+                    v = v.replace(a, b)
+                v = v.replace('-', ' ')
+                return [t for t in re.split(r'[^\w\u0600-\u06FF]+', v) if t]
+
+            name_hits = []
+            near_hits = []
+            for s in (page.get('squad') or []):
+                pl0 = load(os.path.join(PLAYERS, str(s.get('id')) + '.json'))
+                if not pl0 or not pl0.get('img'):
+                    continue
+                if compact(pl0.get('name')) == compact(r.get('name')):
+                    name_hits.append((str(s.get('id')), pl0.get('name'), pl0.get('img')))
+                    continue
+                a, b = toks(pl0.get('name')), toks(r.get('name'))
+                if a and b and a[0] == b[0]:
+                    shared = [t for t in b[1:] if len(t) >= 3 and any(t in x or x in t for x in a[1:])]
+                    if shared:
+                        near_hits.append((str(s.get('id')), pl0.get('name'), pl0.get('img')))
+            if len(name_hits) == 1:
+                out[str(r.get('id'))] = name_hits[0][2]
+                report.append((key, r.get('name'), club, g, 'NAME-TIED ' + str(name_hits[0][1])))
+                continue
+            if len(near_hits) == 1:
+                out[str(r.get('id'))] = near_hits[0][2]
+                report.append((key, r.get('name'), club, g,
+                               'NAME-SPELLING-TIED ' + str(near_hits[0][1])))
+                continue
             hits = []
             for s in (page.get('squad') or []):
                 pl = load(os.path.join(PLAYERS, str(s.get('id')) + '.json'))
@@ -90,6 +128,36 @@ def main():
                     continue
                 if goals_of(pl, needles) == g and pl.get('img'):
                     hits.append((s.get('id'), pl.get('name'), pl.get('img')))
+            if len(hits) == 0:
+                # our stored figure can be a day behind the feed. Before giving up, read the
+                # live numbers of the men in this club whose stored count is within two of the
+                # row's, and take the tie from what the source prints now. Still exactly one.
+                near = []
+                for s2 in (page.get('squad') or []):
+                    pl2 = load(os.path.join(PLAYERS, str(s2.get('id')) + '.json'))
+                    if not pl2 or not pl2.get('img'):
+                        continue
+                    g2 = goals_of(pl2, needles)
+                    if g2 is None or abs(g2 - g) > 2:
+                        continue
+                    near.append((str(s2.get('id')), pl2))
+                live_hits = []
+                for pid2, pl2 in near:
+                    prof = None
+                    try:
+                        import build_data as B
+                        prof = B.player_profile(pid2)
+                    except Exception:
+                        prof = None
+                    if not prof:
+                        continue
+                    lg = goals_of({'comps': prof.get('comps') or []}, needles)
+                    if lg == g:
+                        live_hits.append((pid2, pl2.get('name'), pl2.get('img')))
+                if len(live_hits) == 1:
+                    hits = live_hits
+                    report.append((key, r.get('name'), club, g,
+                                   'LIVE-TIED ' + str(live_hits[0][1])))
             if len(hits) == 1:
                 out[str(r.get('id'))] = hits[0][2]
                 report.append((key, r.get('name'), club, g, 'LINKED ' + str(hits[0][1])))
