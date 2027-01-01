@@ -196,10 +196,11 @@ html:not(.theme-dark) thead th{background:#111111}
 html.theme-dark thead th{background:#26262a}
 </style>
 <style>
-/* a team name stays on one line: a long one is cut with an ellipsis, so it can never wrap,
-   push its card taller than the one beside it, or spill past the card's border */
-.mc .csd .cnm{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.side .nm{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block;max-height:none;min-width:0}
+/* team names sit against the right edge and a long one wraps onto a second line
+   instead of being cut with an ellipsis; two lines is the cap so a card never grows
+   more than one line taller than the card beside it */
+.mc .csd .cnm{max-width:100%;width:100%;white-space:normal;overflow:hidden;text-overflow:clip;text-align:right;line-height:1.22;word-break:break-word;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.side .nm{max-width:100%;width:100%;white-space:normal;overflow:hidden;text-overflow:clip;text-align:right;line-height:1.22;word-break:break-word;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;min-width:0}
 </style>
 <link rel="stylesheet" href="zsc-mono.css?v=4">
 </head>
