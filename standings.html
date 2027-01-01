@@ -147,11 +147,14 @@ function tableHTML(rows,note){
 var SP={};
 function faceFor(club,name,src){
   var u=src||'';
+  /* the other feed puts a club's badge in this field for some competitions: a badge is not a
+     face, so it is dropped and the row looks itself up instead */
+  if(/\/teams?\//.test(u)||/\/crest/.test(u)||/images\/team\//.test(u))u='';
   if(!u){
     var k=nrm(club)+'|'+nrm(name);
     u=SP[k]||'';
   }
-  if(u&&(/\/teams\//.test(u)||/\/crest/.test(u)))u='';
+  if(u&&(/\/teams?\//.test(u)||/\/crest/.test(u)||/images\/team\//.test(u)))u='';
   if(!u)return '<span class="av"><img src="'+NEUTRAL+'" alt=""></span>';
   return '<span class="av"><img src="'+u+'" alt="" loading="lazy" onerror="this.onerror=null;this.src=NEUTRAL"></span>';
 }
