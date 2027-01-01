@@ -91,6 +91,10 @@ def one(pid, force=False):
     for k, v in prof.items():
         if v in (None, '', [], {}):
             continue
+        # the club label belongs to the club page, which knows which club this is; the player page
+        # writes the plain name, and that name is shared between clubs
+        if k == 'team' and old.get('team'):
+            continue
         merged[k] = v
     if not merged.get('name'):
         merged['name'] = prof.get('name') or ''
