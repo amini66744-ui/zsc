@@ -152,16 +152,46 @@ function faceFor(club,name,src){
   if(/\/teams?\//.test(u)||/\/crest/.test(u)||/images\/team\//.test(u))u='';
   if(!u){
     var k=nrm(club)+'|'+nrm(name);
-    u=SP[k]||'';
+    u=SP[k]||prefixFace(nrm(club),nrm(name));
   }
   if(u&&(/\/teams?\//.test(u)||/\/crest/.test(u)||/images\/team\//.test(u)))u='';
   if(!u)return '<span class="av"><img src="'+NEUTRAL+'" alt=""></span>';
   return '<span class="av"><img src="'+u+'" alt="" loading="lazy" onerror="this.onerror=null;this.src=NEUTRAL"></span>';
 }
+/* The other feed sometimes prints a shortened name, كيليان مباب for كيليان مبابي, so an exact
+   pair finds nothing. A shortened name is accepted only when the club is exactly the same and
+   exactly one man in that club fits, and never on the name alone: two candidates means no face
+   rather than a guess. */
+var SPC={};
+function buildSPC(){
+  SPC={};
+  for(var k in SP){
+    var i=k.indexOf('|');
+    if(i<0)continue;
+    var c=k.slice(0,i),n=k.slice(i+1);
+    if(!SPC[c])SPC[c]=[];
+    SPC[c].push({n:n,u:SP[k]});
+  }
+}
+function prefixFace(c,n){
+  if(!c||!n)return '';
+  var list=SPC[c]||[],hit='',hits=0;
+  for(var i=0;i<list.length;i++){
+    var a=list[i].n;
+    if(!a)continue;
+    if(a===n)return list[i].u;
+    if(a.indexOf(n)===0||n.indexOf(a)===0){
+      hits++;
+      if(hits>1)return '';
+      hit=list[i].u;
+    }
+  }
+  return hits===1?hit:'';
+}
 function loadScorerPhotos(){
   return fetch('data/scorer_photos.json?t='+Math.floor(Date.now()/3600000),{cache:'no-store'})
     .then(function(r){return r.json()})
-    .then(function(d){SP=d||{};return SP})
+    .then(function(d){SP=d||{};buildSPC();return SP})
     .catch(function(){return SP});
 }
 function scHTML(list){
