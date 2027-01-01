@@ -70,22 +70,52 @@ def kick(m):
         return None
 
 
-def main():
-    ours = []
+def ours_all():
+    """Every fixture the app carries: matches.json plus each competition file's own upcoming
+    list, so a league carried only by its file (the Saudi one) can be paired as well."""
+    out = []
     try:
-        ours = json.load(open(os.path.join(DATA, 'matches.json'), encoding='utf-8')).get('matches') or []
+        out += json.load(open(os.path.join(DATA, 'matches.json'), encoding='utf-8')).get('matches') or []
     except Exception:
         pass
+    comps = os.path.join(DATA, 'comps')
+    try:
+        names = sorted(os.listdir(comps))
+    except Exception:
+        names = []
+    for name in names:
+        if not name.endswith('.json'):
+            continue
+        try:
+            d = json.load(open(os.path.join(comps, name), encoding='utf-8'))
+        except Exception:
+            continue
+        for m in (d.get('upcoming') or []):
+            if isinstance(m, dict) and m.get('id'):
+                out.append(m)
+    seen, uniq = set(), []
+    for m in out:
+        mid = str(m.get('id') or '')
+        if mid and mid not in seen:
+            seen.add(mid)
+            uniq.append(m)
+    return uniq
+
+
+def main():
+    ours = ours_all()
     # every date our fixtures sit on, read from the source's own by-date list, plus the live set
-    days = sorted({(m.get('date') or '').replace('-', '') for m in ours if m.get('date')})
+    days = sorted({(m.get('date') or '').replace('-', '') for m in ours
+                   if re.match(r'^\d{8}$', (m.get('date') or '').replace('-', ''))})
     payloads = [fetch(LIVE_API) or {}]
     for d in days[:5]:
         payloads.append(fetch(DATE_API % d) or {})
     theirs = []
     for live in payloads:
         for st in live.get('Stages', []):
-            if str(st.get('Sid')) not in SIDS:
-                continue
+            # no stage filter here: the source moves a competition to a new stage id from one
+            # day to the next, and a fixture is paired by its kick-off and its two names, not
+            # by the shelf it sits on
             for e in st.get('Events', []):
                 t1 = (e.get('T1') or [{}])[0].get('Nm') or ''
                 t2 = (e.get('T2') or [{}])[0].get('Nm') or ''

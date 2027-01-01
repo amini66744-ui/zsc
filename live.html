@@ -119,6 +119,8 @@ html.theme-dark thead th{background:#b8122f}
 <div class="wrap" id="out"><div class="card"><div class="note">بجيب بيانات المباراة…</div></div></div>
 <div class="note" id="stamp"></div>
 <a class="otherbtn" href="matches.html?tab=other" onclick="return nav(event,this)">مباريات أخرى</a>
+<script src="zsc-net.js?v=1"></script>
+<script src="zsc-src.js?v=8"></script>
 <script src="zsc-clock.js?v=16"></script>
 <script>document.write('<scr'+'ipt src="eventfeed.js?v=20261231114908"><\/scr'+'ipt>')</script>
 <script>
@@ -162,14 +164,42 @@ function loadLive(){
   }).catch(function(){S.fail++;return false});
 }
 
+/* The screen shows a match when the source says it is in play, whether that answer came from
+   the file the refresher writes or from the source this page read itself. The fixture list
+   (data/live_today.json) is what makes the second case possible: without it a match the file
+   has never seen could be live and the screen would not know it exists. */
+function inWindow(f){
+  var k=Date.parse(f&&f.ts||'');
+  if(!k)return false;
+  var t=Date.now();
+  return t>=k-25*60000&&t<=k+200*60000;
+}
 function inPlay(){
-  var out=[];
+  var out=[],seen={};
+  function push(id,e,m){
+    id=String(id||'');
+    if(!id||seen[id])return;
+    seen[id]=1;
+    out.push({id:id,e:e||{},m:m||{}});
+  }
+  var cand=S.cand||[];
+  for(var i=0;i<cand.length;i++){
+    var f=cand[i];
+    if(!inWindow(f))continue;
+    var st=null;
+    try{if(window.ZSC_CLOCK&&ZSC_CLOCK.state)st=ZSC_CLOCK.state(f.id)}catch(err){}
+    if(st&&st.live)push(f.id,S.live[f.id]||{},f);
+  }
   for(var id in (S.live||{})){
     var e=S.live[id];
     if(!e)continue;
-    if(e.state==='live'||e.state==='ht')out.push({id:id,e:e,m:S.meta[id]||{}});
+    if(e.state==='live'||e.state==='ht')push(id,e,S.meta[id]||{});
   }
-  out.sort(function(a,b){return String(b.e.ts||'').localeCompare(String(a.e.ts||''))});
+  out.sort(function(a,b){
+    var ta=Date.parse((a.e&&a.e.ts)||(a.m&&a.m.ts)||'')||0;
+    var tb=Date.parse((b.e&&b.e.ts)||(b.m&&b.m.ts)||'')||0;
+    return tb-ta;
+  });
   return out;
 }
 
@@ -185,17 +215,24 @@ function stateText(e){
 function clockParts(x){
   var e=x&&x.e||{};
   var r=null;
-  try{if(window.ZSC_CLOCK&&ZSC_CLOCK.read)r=ZSC_CLOCK.read(x.id,e)}catch(err){}
+  /* the source reading the page took itself comes first, then the file: read(id) asks the
+     clock for whatever is freshest, read(id, e) pins it to the file's record */
+  try{if(window.ZSC_CLOCK&&ZSC_CLOCK.read)r=ZSC_CLOCK.read(x.id)}catch(err){}
+  if(!r||!r.live){try{if(window.ZSC_CLOCK&&ZSC_CLOCK.read)r=ZSC_CLOCK.read(x.id,e)}catch(err){}}
   if(r){
     if(r.finished)return {t:'انتهت',add:''};
     if(r.half==='ht')return {t:'استراحة',add:''};
     if(r.live){
+      /* the clock may only count on from a reading that is still recent. Past three minutes
+         without a new one it holds the minute the source printed, because a clock that keeps
+         running on a dead reading is a lie about where the match is. */
+      var stale=(r.age||0)>180;
       var t='';
-      try{if(window.ZSC_CLOCK&&ZSC_CLOCK.liveText)t=ZSC_CLOCK.liveText(r)||''}catch(err){}
+      if(!stale){try{if(window.ZSC_CLOCK&&ZSC_CLOCK.liveText)t=ZSC_CLOCK.liveText(r)||''}catch(err){}}
       if(!t)t=r.text||'';
       var add='';
       if(r.stoppage)add=String(r.minute||(r.half==='2'?90:45))+(r.stoppage?'+'+r.stoppage:'');
-      return {t:t,add:add};
+      return {t:t,add:add,stale:stale};
     }
   }
   try{
@@ -231,21 +268,26 @@ function matchCard(x){
      competition file knows about still draws with the right names and badges */
   if(e&&(e.home||e.away))m={home:e.home||m.home||'',away:e.away||m.away||'',hi:e.hi||m.hi||'',ai:e.ai||m.ai||'',date:m.date||'',time:e.time||m.time||'',comp:e.comp||m.comp||'',round:e.round||m.round||''};
   x.m=m;
+  var st=null;
+  try{if(window.ZSC_CLOCK&&ZSC_CLOCK.state)st=ZSC_CLOCK.state(x.id)}catch(err){}
+  var cp=clockParts(x);
+  var score=(st&&st.live)?((st.hs||'0')+' - '+(st.as||'0')):(e.score||'-');
+  var stateTxt=(st&&st.half==='ht')?'بين الشوطين':'مباشر';
   var href='pitch.html?m='+encodeURIComponent(x.id)+'&h='+encodeURIComponent(m.home||'')+'&a='+encodeURIComponent(m.away||'')
     +'&ch='+encodeURIComponent(m.hi||'')+'&ca='+encodeURIComponent(m.ai||'')+'&dt=e';
   var h='<div class="card">';
   /* one score per card, the one in the team row: the big copy at the top was landing on the
      home team's name and saying the same thing twice */
   h+='<div class="mid">'
-    +'<div class="st"><span class="lv"><i></i>'+esc(stateText(e))+'</span></div>'
+    +'<div class="st"><span class="lv"><i></i>'+esc(stateTxt)+'</span></div>'
     +'</div>';
   h+='<div style="display:flex;align-items:center;gap:10px;margin:12px 0">'
     +'<div style="flex:1;display:flex;align-items:center;gap:7px;min-width:0">'
     +(m.hi?'<img src="'+esc(m.hi)+'" width="28" height="28" style="flex:none" onerror="this.style.visibility=\'hidden\'">':'')
     +'<b style="font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(m.home||'')+'</b></div>'
     +'<div style="flex:none;text-align:center">'
-    +'<div class="mono" style="font-size:16px;font-weight:800;direction:ltr">'+esc(e.score||'-')+'</div>'
-    +((clockParts(x).t)?('<a class="clk" data-clk="'+esc(x.id)+'" href="'+href+'&tab=e" onclick="return nav(event,this)"><span class="ct">'+esc(clockParts(x).t)+'</span><span class="ca">'+esc(clockParts(x).add||'')+'</span></a>'):'')
+    +'<div class="mono" style="font-size:16px;font-weight:800;direction:ltr">'+esc(score)+'</div>'
+    +((cp.t)?('<a class="clk" data-clk="'+esc(x.id)+'" href="'+href+'&tab=e" onclick="return nav(event,this)"><span class="ct">'+esc(cp.t)+'</span><span class="ca">'+esc(cp.add||'')+'</span></a>'):'')
     +'</div>'
     +'<div style="flex:1;display:flex;align-items:center;gap:7px;justify-content:flex-end;min-width:0">'
     +'<b style="font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(m.away||'')+'</b>'
@@ -260,6 +302,7 @@ function matchCard(x){
     h+=ZSCEV.listHTML(items);
   }
   h+='<div style="text-align:center;margin-top:10px"><a class="tolink" style="float:none" href="'+href+'" onclick="return nav(event,this)">تفاصيل الماتش ›</a></div>';
+  if(cp.stale)h+='<div class="note" style="margin-top:6px">الدقيقة واقفة على آخر قراءة من المصدر</div>';
   h+='</div>';
   if(window.ZSCEV)try{ZSCEV.sync(items,{home:m.home||'',away:m.away||''})}catch(err){}
   return h;
@@ -272,12 +315,12 @@ function render(){
   CUR=list;
   if(!list.length){
     out.innerHTML='<div class="card"><div class="err">مفيش مباريات دلوقتي</div><div style="text-align:center;margin-top:8px"><a href="matches.html" style="color:var(--red);font-weight:700;text-decoration:none">شوف مباريات النهارده ›</a></div>'
-      +(S.fail?'<div class="note">المصدر مش رادّ دلوقتي، وبنجرب تاني لوحده.</div>':'')+'</div>';
+      +((S.fail||S.srcFail)?'<div class="note">المصدر مش رادّ دلوقتي، وبنجرب تاني لوحده.</div>':'')+'</div>';
     return;
   }
   var h='';
   for(var i=0;i<list.length;i++)h+=matchCard(list[i]);
-  if(S.fail)h+='<div class="note">المصدر مش رادّ دلوقتي، بنعرض آخر حالة معروفة وبنجرب تاني لوحده.</div>';
+  if(S.fail||S.srcFail)h+='<div class="note">المصدر مش رادّ دلوقتي، بنعرض آخر حالة معروفة وبنجرب تاني لوحده.</div>';
   out.innerHTML=h;
   stamp();
 }
@@ -293,13 +336,41 @@ function stamp(){
 
 function loop(){
   setTimeout(function(){
-    loadLive().then(function(){render();loop()});
+    loadLive().then(function(){render();return sweepNow()})
+      .then(function(){render();loop()},function(){loop()});
   },25000);
 }
 
+function loadCand(){
+  return fetch('data/live_today.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
+    .then(function(r){return r.json()})
+    .then(function(d){S.cand=(d&&d.fixtures)||[];return S.cand})
+    .catch(function(){S.cand=S.cand||[];return S.cand});
+}
+/* one sweep answers every card: the source is asked about the matches in their window, and a
+   failed sweep changes nothing on screen, it just leaves the last reading where it was */
+function sweepNow(){
+  if(document.hidden)return Promise.resolve(false);
+  if(!window.ZSC_SRC||!ZSC_SRC.sweep)return Promise.resolve(false);
+  var ids=[],i;
+  var cand=S.cand||[];
+  for(i=0;i<cand.length;i++){if(inWindow(cand[i]))ids.push(String(cand[i].id))}
+  for(var id in (S.live||{})){
+    var e=S.live[id];
+    if(e&&(e.state==='live'||e.state==='ht'))ids.push(String(id));
+  }
+  if(!ids.length)return Promise.resolve(false);
+  return ZSC_SRC.sweep(ids).then(function(ok){
+    try{S.srcFail=(ZSC_SRC.fails&&ZSC_SRC.fails())||0}catch(err){S.srcFail=0}
+    return ok;
+  }).catch(function(){return false});
+}
 function load(){
   if(window.ZSCEV)try{ZSCEV.init()}catch(e){}
-  loadMeta().then(loadLive).then(function(){render();loop()});
+  Promise.all([loadCand(),loadMeta()]).then(loadLive).then(function(){
+    render();
+    return sweepNow();
+  }).then(function(){render();loop()},function(){render();loop()});
 }
 load();
 setInterval(tickClocks,1000);

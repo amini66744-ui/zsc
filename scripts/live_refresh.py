@@ -98,8 +98,51 @@ def live_window(now):
     return out
 
 
+def write_candidates(now):
+    """data/live_today.json: the fixtures of the next few days, small enough for a phone to
+    read on every visit. The live screen needs them because the source only answers for a match
+    it is already carrying: a fixture the file has never seen can still go live, and without
+    this list the screen would not know it exists."""
+    path = os.path.join(B.DATA, 'live_today.json')
+    days = {(now + datetime.timedelta(days=n)).strftime('%Y-%m-%d') for n in range(0, 3)}
+    rows = []
+    seen = set()
+    for m in fixtures():
+        d = str(m.get('date') or '')
+        if d not in days:
+            continue
+        mid = str(m.get('id') or '')
+        if not mid:
+            continue
+        t = str(m.get('time') or '')
+        # the same fixture can arrive twice, once from the shared file and once from its own
+        # competition file, sometimes under two different ids: the live screen must not draw
+        # the same match on two cards
+        key = (d, t, m.get('home') or '', m.get('away') or '')
+        if mid in seen or key in seen:
+            continue
+        seen.add(mid)
+        seen.add(key)
+        rows.append({
+            'id': mid, 'home': m.get('home') or '', 'away': m.get('away') or '',
+            'hi': m.get('hi') or '', 'ai': m.get('ai') or '',
+            'date': d, 'time': t, 'comp': m.get('comp') or '', 'round': m.get('round') or '',
+            'ts': ('%sT%s:00+02:00' % (d, t)) if len(t) == 5 else '',
+        })
+    payload = {'updated': stamp(), 'fixtures': rows}
+    try:
+        old = json.load(open(path, encoding='utf-8'))
+    except Exception:
+        old = None
+    if old and (old.get('fixtures') == rows):
+        return False
+    json.dump(payload, open(path, 'w'), ensure_ascii=False, indent=0)
+    return True
+
+
 def main():
     now = datetime.datetime.now(B.CAIRO)
+    cand = write_candidates(now)
     path = os.path.join(B.DATA, 'live.json')
     try:
         prev = json.load(open(path, encoding='utf-8'))
@@ -170,17 +213,18 @@ def main():
         print(mid, rec['state'], rec['score'], len(rec['events']), 'events')
 
     payload = {'updated': stamp(), 'matches': out}
-    if not out:
+    if not out and not cand:
         print('nothing to publish yet')
         return 0
-    if out == old:
+    if out == old and not cand:
         print('live state unchanged')
         return 0
-    json.dump(payload, open(path, 'w'), ensure_ascii=False, indent=0)
-    print('wrote', path, 'with', len(out), 'matches')
+    if out != old:
+        json.dump(payload, open(path, 'w'), ensure_ascii=False, indent=0)
+        print('wrote', path, 'with', len(out), 'matches')
     msg = 'data: live state %s' % stamp()
     push = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'push_data.py')
-    r = subprocess.run([sys.executable, push, msg, 'data/live.json'],
+    r = subprocess.run([sys.executable, push, msg, 'data/live.json', 'data/live_today.json'],
                        cwd=os.path.dirname(B.DATA), capture_output=True, text=True)
     print((r.stdout or '').strip())
     return r.returncode
