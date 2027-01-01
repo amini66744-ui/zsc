@@ -28,7 +28,7 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:'ZSC',system-ui
 .cb{width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 /* the competition's own mark sits straight on the header's dark surface: no card, no plate and
    no tint behind it, only the mark itself */
-.clogo{width:104px;height:104px;object-fit:contain;display:block;margin:4px auto 8px;background:none;border-radius:0;padding:0;filter:drop-shadow(0 8px 18px rgba(0,0,0,.55))}
+.clogo{width:104px;height:104px;object-fit:contain;display:block;margin:4px auto 8px;background:none;border-radius:0;padding:0;filter:drop-shadow(0 8px 18px rgba(0,0,0,.55))}html.theme-dark .clogo:not(.w){background:#ffffff;border-radius:20px;padding:6px;box-sizing:border-box;filter:none}
 .clogo.none{width:96px;height:96px;border-radius:22px;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;color:#fff}
 .cname{margin:0;font-size:20px;font-weight:700;color:#fff}
 .ttabs{display:flex;flex-wrap:wrap;gap:6px;padding:12px 12px 0}
@@ -69,7 +69,7 @@ table.tb2 img{width:18px;height:18px;object-fit:contain}
 .news a{display:block;padding:9px 2px;border-bottom:1px solid var(--stroke);color:inherit;text-decoration:none;font-size:12px;line-height:1.6}
 .news a:last-child{border-bottom:0}
 
-html:not(.theme-dark) .chero{background:radial-gradient(120% 90% at 50% 0%,rgba(200,16,46,.16),rgba(255,255,255,.02) 46%,rgba(255,255,255,0) 78%),linear-gradient(165deg,#ffffff,#f7f7f8 78%)}
+html:not(.theme-dark) .chero{background:radial-gradient(120% 90% at 50% 0%,rgba(17,17,17,.05),rgba(255,255,255,.02) 46%,rgba(255,255,255,0) 78%),linear-gradient(165deg,#ffffff,#f7f7f8 78%)}
 html:not(.theme-dark) .cname{color:#1a1a1a}
 html:not(.theme-dark) .cb{background:rgba(0,0,0,.06);color:#1a1a1a}
 html:not(.theme-dark) .clogo.none{background:rgba(0,0,0,.06);color:#1a1a1a}
