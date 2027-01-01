@@ -12,7 +12,7 @@
 <style>
 @font-face{font-family:'ZSC';src:url('fonts/cairo400.ttf') format('truetype');font-weight:400;font-display:swap}
 @font-face{font-family:'ZSC';src:url('fonts/cairo700.ttf') format('truetype');font-weight:700;font-display:swap}
-:root{--red:#c8102e;--maroon:#7d0e1e;--bg:#f8f8f8;--text:#1a1a1a;--muted:#6b6b6b;--stroke:#f4e6e9;--card:#fff;color-scheme:light dark}
+:root{--red:#111111;--maroon:#111111;--bg:#f8f8f8;--text:#1a1a1a;--muted:#6b6b6b;--stroke:#ececef;--card:#fff;color-scheme:light dark}
 .theme-dark{--bg:#0d0b0c;--text:#f2ecee;--muted:#9a8f92;--stroke:#2c1c20;--card:#170f12}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{margin:0;background:var(--bg);color:var(--text);font-family:'ZSC',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
@@ -44,7 +44,7 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:'ZSC',system-ui
 .mrow .mid b{display:block;font-size:13px;color:var(--red)}
 .mrow .mid span{display:block;font-size:9.5px;color:var(--muted);line-height:1.35}
 .res{font-size:9.5px;margin-top:2px;border-radius:6px;padding:1px 5px;display:inline-block}
-.res.w{background:rgba(30,150,70,.18);color:#2ea15c}.res.d{background:rgba(180,150,20,.18);color:#c9a227}.res.l{background:rgba(200,16,46,.18);color:#e0556d}
+.res.w{background:rgba(30,150,70,.18);color:#2ea15c}.res.d{background:rgba(180,150,20,.18);color:#111111}.res.l{background:rgba(200,16,46,.18);color:#ffffff}
 .prow2{display:flex;align-items:center;gap:10px;padding:8px 2px;border-bottom:1px solid var(--stroke);text-decoration:none;color:inherit}
 .prow2:last-child{border-bottom:0}
 .prow2 img{width:38px;height:38px;border-radius:50%;object-fit:cover;background:#fff}
@@ -67,7 +67,7 @@ table.tb2 tr.me td{background:rgba(200,16,46,.12);font-weight:700}
 .news a:last-child{border-bottom:0}
 
 /* the hero header follows the theme too: light panel, dark text, readable buttons */
-html:not(.theme-dark) .thero{background:radial-gradient(120% 90% at 50% 0%,rgba(200,16,46,.16),rgba(125,14,30,.06) 46%,rgba(255,255,255,0) 78%),linear-gradient(165deg,#ffffff,#fdeef1 78%)}
+html:not(.theme-dark) .thero{background:radial-gradient(120% 90% at 50% 0%,rgba(200,16,46,.16),rgba(125,14,30,.06) 46%,rgba(255,255,255,0) 78%),linear-gradient(165deg,#ffffff,#f7f7f8 78%)}
 html:not(.theme-dark) .tname{color:#1a1a1a}
 html:not(.theme-dark) .tcountry{color:#6b6b6b}
 html:not(.theme-dark) .tb{background:rgba(0,0,0,.06);color:#1a1a1a}
@@ -101,15 +101,16 @@ thead th{font-size:9.5px;font-weight:700;letter-spacing:-.2px;white-space:nowrap
 <meta name="zsc-build" content="20261231224904">
 <style>
 /* contrast pass: the ink only, never a size, a weight or a gap.
-   Light: text black, secondary #33333a, borders #d3b7c0, round numbers #8f0b1f, table header #a80f28.
-   Dark:  text white, secondary #e2e2ea, borders #4d4d59, table header #b8122f. */
-:root{--text:#000000;--ink:#000000;--muted:#33333a;--mut:#33333a;--stroke:#d3b7c0}
+   Light: text black, secondary #33333a, borders #dcdce1, round numbers #333333, table header #111111.
+   Dark:  text white, secondary #e2e2ea, borders #4d4d59, table header #26262a. */
+:root{--text:#000000;--ink:#000000;--muted:#33333a;--mut:#33333a;--stroke:#dcdce1}
 html.theme-dark{--text:#ffffff;--ink:#ffffff;--muted:#e2e2ea;--mut:#e2e2ea;--stroke:#4d4d59}
-html:not(.theme-dark) .rank:not(.r1){color:#8f0b1f}
-html.theme-dark .rank:not(.r1){color:#ffd7de}
-html:not(.theme-dark) thead th{background:#a80f28}
-html.theme-dark thead th{background:#b8122f}
+html:not(.theme-dark) .rank:not(.r1){color:#333333}
+html.theme-dark .rank:not(.r1){color:#e8e8ec}
+html:not(.theme-dark) thead th{background:#111111}
+html.theme-dark thead th{background:#26262a}
 </style>
+<link rel="stylesheet" href="zsc-mono.css?v=1">
 </head>
 <body>
 <div id="app">
@@ -383,7 +384,7 @@ boot();
 if(window.ZSC_CLOCK)ZSC_CLOCK.start(function(){try{render()}catch(e){}});
 </script>
 <script src="ver.js?v=20261231094202"></script>
-<script src="zsc-nav.js?v=12"></script>
+<script src="zsc-nav.js?v=13"></script>
 <script src="zsc-fav.js?v=4"></script>
 </body>
 </html>

@@ -11,7 +11,7 @@
 <title>البطولة</title>
 <style>
 @font-face{font-family:'ZSC';src:url('fonts/cairo400.ttf') format('truetype');font-weight:400;font-display:swap}@font-face{font-family:'ZSC';src:url('fonts/cairo700.ttf') format('truetype');font-weight:700;font-display:swap}
-:root{--red:#c8102e;--maroon:#7d0e1e;--bg:#f8f8f8;--text:#1a1a1a;--ink:#1a1a1a;--muted:#666;--stroke:#f4e6e9;color-scheme:light dark}
+:root{--red:#111111;--maroon:#111111;--bg:#f8f8f8;--text:#1a1a1a;--ink:#1a1a1a;--muted:#666;--stroke:#ececef;color-scheme:light dark}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{margin:0;background:var(--bg);color:var(--text);font-family:'ZSC',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;padding-bottom:26px}
 .top{display:flex;align-items:center;gap:10px;background:#fff;padding:10px 14px}
@@ -23,7 +23,7 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:'ZSC',system-ui
 .tab{flex:1;text-align:center;padding:9px 6px;border-radius:18px;background:#fff;border:1px solid var(--stroke);color:var(--red);font-size:11.5px;font-weight:700}
 .tab.on{background:var(--red);color:#fff;border-color:var(--red)}
 .sub{display:flex;gap:7px;padding:0 14px 12px;background:#fff}
-.sub .s{flex:1;text-align:center;padding:7px 6px;border-radius:14px;background:#f7ebee;color:var(--red);font-size:11px;font-weight:700}
+.sub .s{flex:1;text-align:center;padding:7px 6px;border-radius:14px;background:#f4f4f6;color:var(--red);font-size:11px;font-weight:700}
 .sub .s.on{background:var(--red);color:#fff}
 .list{padding:10px 14px 0}
 .wk{font-size:11px;font-weight:700;color:var(--muted);margin:10px 2px 8px}
@@ -32,36 +32,36 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:'ZSC',system-ui
 .m.z{background:var(--red);border-color:var(--red);color:#fff}
 .m.z .nm{color:#fff}
 .mid{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:58px}
-.mid .tm{font-size:12px;font-weight:700;color:#8c0d22;background:#f7ebee;border-radius:8px;padding:3px 9px}
+.mid .tm{font-size:12px;font-weight:700;color:#111111;background:#f4f4f6;border-radius:8px;padding:3px 9px}
 .mid .sc{font-size:14px;font-weight:800;color:var(--ink)}
 .m.z .mid .tm{background:#fff;color:var(--red)}
 .m.z .mid .sc{color:#fff}
 .side{display:flex;align-items:center;gap:6px;flex:1;min-width:0}
 .side.l{justify-content:flex-start}.side.r{justify-content:flex-end}
 .side img{width:24px;height:24px;object-fit:contain}
-.side .mono{width:24px;height:24px;border-radius:50%;background:#f3e6e8;color:var(--red);font-size:9px;display:flex;align-items:center;justify-content:center}
+.side .mono{width:24px;height:24px;border-radius:50%;background:#f0f0f2;color:var(--red);font-size:9px;display:flex;align-items:center;justify-content:center}
 .side .nm{font-size:12.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .side .win{width:6px;height:6px;border-radius:50%;background:#16a765;flex:none}
 .side .lose{width:6px;height:6px;border-radius:50%;background:var(--red);flex:none}
 .load,.empty{padding:22px 16px;text-align:center;color:var(--muted);font-size:12px}
 .sc-item{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--stroke);border-radius:14px;padding:10px 12px;margin-bottom:8px}
-.sc-item .pos{width:24px;height:24px;border-radius:50%;background:#f3e6e8;color:var(--red);font-weight:700;font-size:11px;display:flex;align-items:center;justify-content:center;flex:none}
+.sc-item .pos{width:24px;height:24px;border-radius:50%;background:#f0f0f2;color:var(--red);font-weight:700;font-size:11px;display:flex;align-items:center;justify-content:center;flex:none}
 .sc-item .nm{flex:1;font-size:12.5px;font-weight:700}
 .sc-item .nm small{display:block;color:var(--muted);font-weight:400;font-size:11px;margin-top:2px}
 .sc-item .g{font-weight:800;color:var(--red)}
-.sc-item.z{background:#fdeaee}
-html.theme-dark{--red:#ff5c72;--red-bg:#a3122a;--bg:#0f0f10;--text:#f2f2f3;--ink:#f2f2f3;--muted:#a9a9b0;--stroke:#2c2c30;--card:#1b1b1d;color-scheme:dark}
+.sc-item.z{background:#f5f5f7}
+html.theme-dark{--red:#ffffff;--red-bg:#ffffff;--bg:#0f0f10;--text:#f2f2f3;--ink:#f2f2f3;--muted:#a9a9b0;--stroke:#2c2c30;--card:#1b1b1d;color-scheme:dark}
 html.theme-dark body{background:var(--bg);color:var(--text)}
 html.theme-dark .top,html.theme-dark .head,html.theme-dark .tabs,html.theme-dark .sub{background:var(--card)}
 html.theme-dark .back{background:var(--card);border-color:var(--stroke);color:var(--red)}
 html.theme-dark .tab{background:var(--card);border-color:var(--stroke);color:var(--red)}
 html.theme-dark .tab.on,html.theme-dark .sub .s.on{background:var(--red-bg);border-color:var(--red-bg);color:#fff}
-html.theme-dark .sub .s{background:#3a1f24;color:#ffc2cb}
+html.theme-dark .sub .s{background:#232326;color:#ffffff}
 html.theme-dark .m,html.theme-dark .sc-item{background:var(--card);border-color:var(--stroke)}
 html.theme-dark .m.z{background:var(--red-bg);border-color:var(--red-bg)}
-html.theme-dark .mid .tm{background:#3a1f24;color:#ffc2cb}
+html.theme-dark .mid .tm{background:#232326;color:#ffffff}
 html.theme-dark .m.z .mid .tm{background:#fff;color:var(--red-bg)}
-html.theme-dark .sc-item.z{background:#3a1f24}
+html.theme-dark .sc-item.z{background:#232326}
 </style>
 <style>
 .koround{font-size:12px;font-weight:700;color:var(--red);margin:14px 14px 6px}
@@ -86,15 +86,16 @@ body{padding-top:env(safe-area-inset-top,0px)}
 <meta name="zsc-build" content="20261231225012">
 <style>
 /* contrast pass: the ink only, never a size, a weight or a gap.
-   Light: text black, secondary #33333a, borders #d3b7c0, round numbers #8f0b1f, table header #a80f28.
-   Dark:  text white, secondary #e2e2ea, borders #4d4d59, table header #b8122f. */
-:root{--text:#000000;--ink:#000000;--muted:#33333a;--mut:#33333a;--stroke:#d3b7c0}
+   Light: text black, secondary #33333a, borders #dcdce1, round numbers #333333, table header #111111.
+   Dark:  text white, secondary #e2e2ea, borders #4d4d59, table header #26262a. */
+:root{--text:#000000;--ink:#000000;--muted:#33333a;--mut:#33333a;--stroke:#dcdce1}
 html.theme-dark{--text:#ffffff;--ink:#ffffff;--muted:#e2e2ea;--mut:#e2e2ea;--stroke:#4d4d59}
-html:not(.theme-dark) .rank:not(.r1){color:#8f0b1f}
-html.theme-dark .rank:not(.r1){color:#ffd7de}
-html:not(.theme-dark) thead th{background:#a80f28}
-html.theme-dark thead th{background:#b8122f}
+html:not(.theme-dark) .rank:not(.r1){color:#333333}
+html.theme-dark .rank:not(.r1){color:#e8e8ec}
+html:not(.theme-dark) thead th{background:#111111}
+html.theme-dark thead th{background:#26262a}
 </style>
+<link rel="stylesheet" href="zsc-mono.css?v=1">
 </head>
 <body>
 <div class="head"><svg class="mk" viewBox="0 0 24 24"><path d="M8 3h8v1h3v3a4 4 0 0 1-4 4h-.4A4.6 4.6 0 0 1 13 13.6V17h3v2H8v-2h3v-3.4A4.6 4.6 0 0 1 9.4 11H9a4 4 0 0 1-4-4V4h3V3zm-1 3v1a2 2 0 0 0 1 1.7V6H7zm10 0h-1v2.7A2 2 0 0 0 17 7V6z"/></svg><h1 id="title">البطولة</h1></div>
@@ -274,7 +275,7 @@ render();loadMatches();loadScorers();
 </script>
 <script src="theme.js"></script>
 <script src="ver.js?v=20261231094202"></script>
-<script src="zsc-nav.js?v=12"></script>
+<script src="zsc-nav.js?v=13"></script>
 <script src="zsc-fav.js?v=4"></script>
 </body>
 </html>

@@ -1,0 +1,28 @@
+/* one ink for the whole app: black on white, white on black.
+   Anything painted with the accent takes the opposite ink, so no text disappears in either theme. */
+html.theme-dark .btn{color:#0f0f10!important}
+html.theme-dark .hchip.on{color:#0f0f10!important}
+html.theme-dark .live{color:#0f0f10!important}
+html.theme-dark .livebtn{color:#0f0f10!important}
+html.theme-dark .logo{color:#0f0f10!important}
+html.theme-dark .lv{color:#0f0f10!important}
+html.theme-dark .m.z{color:#0f0f10!important}
+html.theme-dark .m.z.lv{color:#0f0f10!important}
+html.theme-dark .mc .cc .cdot.run{color:#0f0f10!important}
+html.theme-dark .rank.r1{color:#0f0f10!important}
+html.theme-dark .retry .btn{color:#0f0f10!important}
+html.theme-dark .sc .item.hdr{color:#0f0f10!important}
+html.theme-dark .scline .cclock{color:#0f0f10!important}
+html.theme-dark .send{color:#0f0f10!important}
+html.theme-dark .sub .s.on{color:#0f0f10!important}
+html.theme-dark .sw.on{color:#0f0f10!important}
+html.theme-dark .tab.on{color:#0f0f10!important}
+html.theme-dark .toggle div.on{color:#0f0f10!important}
+html.theme-dark .ttab.on{color:#0f0f10!important}
+html.theme-dark .vote div.on{color:#0f0f10!important}
+/* rank badges are black circles with white numbers, mirrored in dark */
+html:not(.theme-dark) .rank{background:#111111!important;color:#ffffff!important}
+html.theme-dark .rank{background:#ffffff!important;color:#0f0f10!important}
+/* the dot inside a live pill takes the pill's opposite ink, not the accent */
+html:not(.theme-dark) .live .lvd{background:#ffffff!important}
+html.theme-dark .live .lvd{background:#0f0f10!important}

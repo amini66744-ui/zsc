@@ -187,12 +187,12 @@
       + 'background:none;border:0;padding:0;cursor:pointer}'
       + '.zscfav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;'
       + 'stroke-linecap:round;stroke-linejoin:round}'
-      + '.zscfav.on{color:#e0a419}'
+      + '.zscfav.on{color:#111111}'
       + '.zscfav.on svg{fill:currentColor}'
       + 'html.theme-dark .zscfav{color:#a9a9b0}'
-      + 'html.theme-dark .zscfav.on{color:#e8c463}'
-      + '.m.fv{box-shadow:inset 3px 0 0 #d99a00}'
-      + 'html.theme-dark .m.fv{box-shadow:inset 3px 0 0 #e8c463}';
+      + 'html.theme-dark .zscfav.on{color:#ffffff}'
+      + '.m.fv{box-shadow:inset 3px 0 0 #111111}'
+      + 'html.theme-dark .m.fv{box-shadow:inset 3px 0 0 #ffffff}';
     document.head.appendChild(s);
   }
   function paintStar() {

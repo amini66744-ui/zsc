@@ -155,7 +155,7 @@
     s.id = 'zsc-bn-css';
     s.textContent =
       '.zsc-bn{position:fixed;top:0;left:0;right:0;z-index:99;transform:translateY(-130%);transition:transform .32s cubic-bezier(.2,.8,.2,1);'+
-      'background:linear-gradient(90deg,#9b0a22,#c8102e);color:#fff;padding:10px 14px;font-size:13px;font-weight:700;'+
+      'background:linear-gradient(90deg,#333333,#111111);color:#fff;padding:10px 14px;font-size:13px;font-weight:700;'+
       'box-shadow:0 8px 22px rgba(0,0,0,.28);display:flex;gap:9px;align-items:center;font-family:inherit;direction:rtl}'+
       '.zsc-bn.on{transform:translateY(0)}'+
       '.zsc-bn .zsc-mn{background:rgba(255,255,255,.22);border-radius:9px;padding:3px 8px;font-size:12px;font-variant-numeric:tabular-nums;flex:none}'+
