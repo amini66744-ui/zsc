@@ -21,6 +21,11 @@ sys.path.insert(0, HERE)
 import build_data as bd  # noqa: E402
 
 LEAGUES = {
+    # the two English cups: the source carries them like any competition, so they are built the
+    # same way and land in data/comps with their own fixtures, results and badge
+    'facup': {'cid': '89492', 'slug': 'FA-Cup', 'name': 'كأس إنجلترا', 'badge': ''},
+    'eflcup': {'cid': '47742', 'slug': 'EFL-Cup', 'name': 'كأس رابطة الأندية الإنجليزية المحترفة',
+               'badge': ''},
     'seriea': {'cid': '3734', 'slug': 'Serie-A', 'name': 'الدوري الإيطالي',
                'badge': 'https://imgs.ysscores.com/championship/150/6281692568873.png'},
     'laliga': {'cid': '1933', 'slug': 'LaLiga', 'name': 'الدوري الإسباني',
