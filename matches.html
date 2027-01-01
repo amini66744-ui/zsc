@@ -152,7 +152,7 @@ html.theme-dark .mc .csd .mono{background:#232326;color:#ffffff}
    come and what has finished, so the day you go back to is the day you see */
 </style>
 <script src="zsc-back.js?v=2"></script>
-<script src="zsc-clock.js?v=19"></script>
+<script src="zsc-clock.js?v=20"></script>
 <meta name="zsc-build" content="20261231224904">
 
 <style>
@@ -460,7 +460,8 @@ function loadFin(){
      empty. It merges three things: what the live feed saw finish, the results file, and the
      fixture list that holds the team names. The live feed wins, because it saw the last goal. */
   Promise.all([
-    fetch('data/live.json?t='+Math.floor(Date.now()/60000),{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return {}}),
+    ((window.ZSC_CLOCK&&ZSC_CLOCK.fetchLive)?ZSC_CLOCK.fetchLive()
+      :fetch('data/live.json?t='+Math.floor(Date.now()/60000),{cache:'no-store'}).then(function(r){return r.json()})).catch(function(){return {}}),
     fetch('data/results.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).catch(function(){return {}}),
     fetch('data/matches.json?t='+Math.floor(Date.now()/300000)).then(function(r){return r.json()}).catch(function(){return {}}),
     lsDayFetchHere(lsDayKey()).then(function(a){return a||[]})

@@ -122,7 +122,7 @@ html.theme-dark thead th{background:#26262a}
 <a class="otherbtn" href="matches.html?tab=other" onclick="return nav(event,this)">مباريات أخرى</a>
 <script src="zsc-net.js?v=1"></script>
 <script src="zsc-src.js?v=8"></script>
-<script src="zsc-clock.js?v=19"></script>
+<script src="zsc-clock.js?v=20"></script>
 <script>document.write('<scr'+'ipt src="eventfeed.js?v=20270101132000"><\/scr'+'ipt>')</script>
 <script>
 try{if(location.protocol==="file:"&&navigator.onLine){location.replace("https://amini66744-ui.github.io/zsc/live.html"+location.search);}}catch(e){}
@@ -158,7 +158,11 @@ function loadMeta(){
 }
 
 function loadLive(){
-  return fetch('data/live.json?t='+Math.floor(Date.now()/15000),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
+  /* the freshest published copy, not the Pages one: Pages only serves what its last build saw,
+     so the copy in the site can lag the data branch by half an hour */
+  var p=(window.ZSC_CLOCK&&ZSC_CLOCK.fetchLive)?ZSC_CLOCK.fetchLive()
+        :fetch('data/live.json?t='+Math.floor(Date.now()/15000),{cache:'no-store'}).then(function(r){return r.json()});
+  return p.then(function(d){
     S.live=(d&&d.matches)||{};
     S.fail=0;S.at=Date.now();S.built=true;
     return true;

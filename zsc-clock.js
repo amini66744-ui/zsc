@@ -15,33 +15,56 @@
 */
 (function(){
   var M={}, at=0, cb=null, started=false;
-  var RAW='https://raw.githubusercontent.com/amini66744-ui/zsc/data/live.json';
+  /* The file the app reads has to be the file that was just published. Every stable address
+     for it lies: GitHub Pages only serves what its last build saw, and raw.githubusercontent.com
+     caches a branch path for minutes and ignores a query string, so a fresh publish can sit
+     behind a nine-minute-old copy at the very address a phone keeps asking. A path that carries
+     the commit is immutable and never cached stale, so that is the address the app reads: the
+     newest commit on the data branch, then that commit's own copy of the file. The branch path
+     and the Pages copy stay as fallbacks for a device that cannot reach the API. */
+  var REPO='amini66744-ui/zsc';
+  var API='https://api.github.com/repos/'+REPO+'/commits?sha=data&per_page=1';
+  var SHA_RAW='https://raw.githubusercontent.com/'+REPO+'/';
+  var RAW='https://raw.githubusercontent.com/'+REPO+'/data/live.json';
   var LOCAL='data/live.json';
   var POLL=20000;
+  var sha='', shaAt=0, SHA_TTL=300000;
+  try{var _st=JSON.parse(localStorage.getItem('zsc_live_sha')||'null');if(_st&&_st.s){sha=_st.s;shaAt=_st.at||0}}catch(e){}
 
-  function fetchLive(){
-    /* two copies of the same file: the Pages build and the repository copy. Neither is fast
-       - Pages only serves what its last build saw, and the raw copy is cached for five
-       minutes - so read both and keep whichever carries the later stamp. */
-    var bust='?t='+Math.floor(Date.now()/5000);
-    function one(url,ms){
-      var opt={cache:'no-store'};
-      var ctrl=null,timer=null;
-      if(window.AbortController){
-        ctrl=new AbortController();opt.signal=ctrl.signal;
-        timer=setTimeout(function(){try{ctrl.abort()}catch(e){}},ms);
-      }
-      return fetch(url+bust,opt).then(function(r){
-        if(timer)clearTimeout(timer);
-        if(!r.ok)throw 0;
-        return r.json();
-      }).then(function(d){
-        return (d&&d.matches)?d:null;
-      }).catch(function(){
-        if(timer)clearTimeout(timer);
-        return null;
-      });
+  function one(url,ms,noBust){
+    var opt={cache:noBust?'default':'no-store'};
+    var ctrl=null,timer=null;
+    if(window.AbortController){
+      ctrl=new AbortController();opt.signal=ctrl.signal;
+      timer=setTimeout(function(){try{ctrl.abort()}catch(e){}},ms);
     }
+    var u=url+(noBust?'':('?t='+Math.floor(Date.now()/5000)));
+    return fetch(u,opt).then(function(r){
+      if(timer)clearTimeout(timer);
+      if(!r.ok)throw 0;
+      return r.json();
+    }).then(function(d){
+      return (d&&d.matches)?d:null;
+    }).catch(function(){
+      if(timer)clearTimeout(timer);
+      return null;
+    });
+  }
+
+  /* the commit the data branch is on, asked for once every five minutes and remembered */
+  function head(){
+    if(sha&&Date.now()-shaAt<SHA_TTL)return Promise.resolve(sha);
+    return fetch(API,{cache:'no-store',headers:{'Accept':'application/vnd.github+json'}})
+      .then(function(r){return r.ok?r.json():null})
+      .then(function(d){
+        var s=d&&d[0]&&d[0].sha;
+        if(s){sha=s;shaAt=Date.now();
+          try{localStorage.setItem('zsc_live_sha',JSON.stringify({s:s,at:shaAt}))}catch(e){}}
+        return sha||null;
+      }).catch(function(){return sha||null});
+  }
+
+  function fallback(){
     return Promise.all([one(RAW,5000),one(LOCAL,6000)]).then(function(res){
       var a=res[0],b=res[1];
       if(!a)return b;
@@ -49,6 +72,16 @@
       var ta=Date.parse(a.updated||'')||0, tb=Date.parse(b.updated||'')||0;
       return ta>=tb?a:b;
     });
+  }
+
+  function fetchLive(){
+    return head().then(function(s){
+      if(!s)return fallback();
+      /* an immutable address: the copy for that commit can never be an older file */
+      return one(SHA_RAW+s+'/live.json',6000,true).then(function(d){
+        return d||fallback();
+      });
+    }).catch(function(){return fallback()});
   }
 
   function load(){
