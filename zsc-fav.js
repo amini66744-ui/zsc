@@ -162,7 +162,7 @@
     var s = document.createElement('style');
     s.id = 'zsc-fav-css';
     s.textContent =
-      '.zscfav{margin-inline-start:auto;width:38px;height:38px;border-radius:50%;display:flex;'
+      '.zscfav{width:38px;height:38px;border-radius:50%;display:flex;'
       + 'align-items:center;justify-content:center;color:#8a8a90;text-decoration:none;flex:0 0 auto;'
       + 'background:none;border:0;padding:0;cursor:pointer}'
       + '.zscfav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;'
