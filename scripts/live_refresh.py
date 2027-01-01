@@ -26,25 +26,50 @@ def stamp():
     return datetime.datetime.now(B.CAIRO).strftime('%Y-%m-%dT%H:%M:%S+02:00')
 
 
+def fixtures():
+    """Every fixture the app carries: the shared matches.json, then each competition file's own
+    upcoming list. A league that is carried only by its comp file (the Saudi one) used to be
+    invisible here, so its matches never went live at all."""
+    out = []
+    try:
+        out += json.load(open(os.path.join(B.DATA, 'matches.json'), encoding='utf-8')).get('matches') or []
+    except Exception:
+        pass
+    comps = os.path.join(B.DATA, 'comps')
+    try:
+        names = sorted(os.listdir(comps))
+    except Exception:
+        names = []
+    for name in names:
+        if not name.endswith('.json'):
+            continue
+        try:
+            d = json.load(open(os.path.join(comps, name), encoding='utf-8'))
+        except Exception:
+            continue
+        for m in (d.get('upcoming') or []):
+            if isinstance(m, dict) and m.get('id'):
+                out.append(m)
+    return out
+
+
 def live_window(now):
     """Matches whose kickoff puts them in play (or about to be), newest first."""
     try:
         det = json.load(open(os.path.join(B.DATA, 'details.json'), encoding='utf-8')).get('matches') or {}
     except Exception:
         det = {}
-    try:
-        up = json.load(open(os.path.join(B.DATA, 'matches.json'), encoding='utf-8')).get('matches') or []
-    except Exception:
-        up = []
     out = []
-    for m in up:
+    seen = set()
+    for m in fixtures():
         mid = str(m.get('id') or '')
-        if not mid:
+        if not mid or mid in seen:
             continue
+        seen.add(mid)
         ts = (det.get(mid) or {}).get('ts') or ''
         if not ts:
-            # a competition scraped by its own script (the English league) has no entry in
-            # details.json, so its kick-off comes from the fixture itself, already in Cairo
+            # a competition scraped by its own script has no entry in details.json, so its
+            # kick-off comes from the fixture itself, already in Cairo
             d, t = (m.get('date') or ''), (m.get('time') or '')
             if d and len(t) == 5:
                 ts = '%sT%s:00+02:00' % (d, t)
