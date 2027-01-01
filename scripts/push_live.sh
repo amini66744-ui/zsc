@@ -44,10 +44,16 @@ fresh_push() {
   return $rc
 }
 
+# From here the script owns its own exit status: a failure is reported, never absorbed.
+set +e
 before=$(git ls-remote "https://github.com/amini66744-ui/zsc.git" refs/heads/data 2>/dev/null | cut -f1)
 commit=$(publish)
-if ! GIT_ASKPASS=/tmp/.zsc_ap.sh GIT_TERMINAL_PROMPT=0 \
-      git push -f origin "$commit:refs/heads/data" > /tmp/.zsc_push.log 2>&1; then
+ok=1
+if [ -n "$commit" ]; then
+  GIT_ASKPASS=/tmp/.zsc_ap.sh GIT_TERMINAL_PROMPT=0 \
+    git push -f origin "$commit:refs/heads/data" > /tmp/.zsc_push.log 2>&1 && ok=0
+fi
+if [ "$ok" -ne 0 ]; then
   echo "push failed, publishing from a fresh repository instead:"
   tail -3 /tmp/.zsc_push.log
   if ! fresh_push > /tmp/.zsc_push.log 2>&1; then
@@ -55,11 +61,9 @@ if ! GIT_ASKPASS=/tmp/.zsc_ap.sh GIT_TERMINAL_PROMPT=0 \
     tail -5 /tmp/.zsc_push.log
     exit 1
   fi
-  commit=$(git ls-remote "https://github.com/amini66744-ui/zsc.git" refs/heads/data 2>/dev/null | cut -f1)
 fi
-# the branch that actually moved is the only proof the publish landed: this run printed
-# "pushed" while the data branch was still on its previous commit, so the address the app reads
-# kept serving a snapshot from twenty minutes earlier. Compare the remote head before and after.
+# the branch that actually moved is the only proof the publish landed: a run once printed
+# "pushed" while the data branch still held a snapshot from twenty minutes earlier.
 now=$(git ls-remote "https://github.com/amini66744-ui/zsc.git" refs/heads/data 2>/dev/null | cut -f1)
 if [ -z "$now" ]; then echo "PUSH UNVERIFIED: could not read the data branch"; exit 1; fi
 if [ -n "$before" ] && [ "$now" = "$before" ]; then
