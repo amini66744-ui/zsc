@@ -196,10 +196,15 @@ html:not(.theme-dark) thead th{background:#111111}
 html.theme-dark thead th{background:#26262a}
 </style>
 <style>
-/* team names sit against the right edge and a long one wraps onto a second line
-   instead of being cut with an ellipsis; two lines is the cap so a card never grows
-   more than one line taller than the card beside it */
-.mc .csd .cnm{max-width:100%;width:100%;white-space:normal;overflow:hidden;text-overflow:clip;text-align:right;line-height:1.22;word-break:break-word;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+/* each team name sits hard against the outer edge of the card on its own side and its
+   crest sits inboard next to it, toward the score; a long name wraps onto a second line
+   instead of being cut with an ellipsis, capped at two lines */
+.mc .csd{flex-direction:row;align-items:center;gap:6px;justify-content:flex-end}
+.mc .csd:first-child{flex-direction:row-reverse}
+.mc .csd img,.mc .csd .mono{flex:0 0 auto}
+.mc .csd .cnm{max-width:100%;white-space:normal;overflow:hidden;text-overflow:clip;line-height:1.22;word-break:break-word;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;min-width:0;flex:0 1 auto}
+.mc .csd:first-child .cnm{text-align:right}
+.mc .csd:last-child .cnm{text-align:left}
 .side .nm{max-width:100%;width:100%;white-space:normal;overflow:hidden;text-overflow:clip;text-align:right;line-height:1.22;word-break:break-word;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;min-width:0}
 </style>
 <link rel="stylesheet" href="zsc-mono.css?v=6">
@@ -1201,7 +1206,7 @@ if(window.ZSC_SRC)ZSC_SRC.onUpdate(function(){paintLive()});
 </script>
 <script src="ver.js?v=20261231131500"></script>
 <script src="zsc-nav.js?v=13"></script>
-<script src="zsc-fav.js?v=6"></script>
+<script src="zsc-fav.js?v=7"></script>
 
 <script>
 /* the home entries: the team, the competitions with their scorers, and the news */

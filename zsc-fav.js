@@ -191,8 +191,8 @@
       + '.zscfav.on svg{fill:currentColor}'
       + 'html.theme-dark .zscfav{color:#a9a9b0}'
       + 'html.theme-dark .zscfav.on{color:#ffffff}'
-      + '.m.fv{box-shadow:inset 3px 0 0 #111111}'
-      + 'html.theme-dark .m.fv{box-shadow:inset 3px 0 0 #ffffff}';
+      + '.m.fv{box-shadow:inset 0 0 0 2px #111111}'
+      + 'html.theme-dark .m.fv{box-shadow:inset 0 0 0 2px #ffffff}';
     document.head.appendChild(s);
   }
   function paintStar() {
