@@ -705,7 +705,7 @@ function fixRow(x,g){
   var mid=x.time?'<div class="tm">'+tf(x.time)+'</div>':'<div class="more">التفاصيل ›</div>';
   return '<a class="m'+(isZ(x)?' z':'')+'" href="'+href+'" onclick="return nav(event,this)"><div class="r2">'+side(x.home,x.hi,'r')+'<div class="mid">'+mid+'</div>'+side(x.away,x.ai,'l')+'</div></a>';
 }
-try{window.ZCOMPS=window.ZCOMPS||{};if(!ZCOMPS.cl)ZCOMPS.cl={n:'دوري أبطال أوروبا',c:'https://storage.lsmedia1.com/images/competition/high/2023-champions-league.png',w:1};}catch(e){}
+try{window.ZCOMPS=window.ZCOMPS||{};if(!ZCOMPS.cl)ZCOMPS.cl={n:'دوري أبطال أوروبا',c:'data/comp_logos/cl_duo.png',w:1};}catch(e){}
 var IDXCACHE='zsc_idx_v1';
 function nameOf(k){for(var i=0;i<CHS.length;i++){if(CHS[i][0]===k)return CHS[i][1]}var b=(window.ZCOMPS||{})[k];return (b&&b.n)||''}
 function idxCacheSet(rows){
