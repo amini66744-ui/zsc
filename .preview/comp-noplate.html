@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script src="zsc-net.js?v=1"></script>
+<script src="zsc-live-stats.js?v=1"></script>
+<script src="ls-live.js?v=4"></script>
+<script>
+(function(){var d=document.documentElement;try{var m=(location.search.match(/[?&]theme=(dark|light)/)||[])[1];if(m){try{localStorage.setItem("zsc-theme",m)}catch(e){}}else{try{m=localStorage.getItem("zsc-theme")}catch(e){}}if(!m){m=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}if(m==="dark")d.className=(d.className?d.className+" ":"")+"theme-dark";}catch(e){}})();</script>
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>البطولة</title>
+<style>
+@font-face{font-family:'ZSC';src:url('fonts/cairo400.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'ZSC';src:url('fonts/cairo700.ttf') format('truetype');font-weight:700;font-display:swap}
+:root{--red:#c8102e;--maroon:#7d0e1e;--bg:#f8f8f8;--text:#1a1a1a;--muted:#6b6b6b;--stroke:#f4e6e9;--card:#fff;color-scheme:light dark}
+.theme-dark{--bg:#0d0b0c;--text:#f2ecee;--muted:#9a8f92;--stroke:#2c1c20;--card:#170f12}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'ZSC',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+#app{max-width:560px;margin:0 auto;padding-bottom:26px}
+.chero{position:relative;padding:14px 14px 20px;border-radius:0 0 26px 26px;text-align:center;overflow:hidden;
+  background:radial-gradient(120% 90% at 50% 0%,rgba(200,16,46,.42),rgba(125,14,30,.2) 46%,rgba(16,9,12,0) 78%),linear-gradient(165deg,#2b1319,#120a0d 78%)}
+.chero .bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.cb{width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+/* the competition's own mark sits straight on the header's dark surface: no card, no plate and
+   no tint behind it, only the mark itself */
+.clogo{width:104px;height:104px;object-fit:contain;display:block;margin:4px auto 8px;background:none;border-radius:0;padding:0;filter:drop-shadow(0 8px 18px rgba(0,0,0,.55))}
+.clogo.none{width:96px;height:96px;border-radius:22px;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;color:#fff}
+.cname{margin:0;font-size:20px;font-weight:700;color:#fff}
+.ttabs{display:flex;flex-wrap:wrap;gap:6px;padding:12px 12px 0}
+.ttab{flex:1 1 0;min-width:0;text-align:center;background:var(--card);border:1px solid var(--stroke);border-radius:14px;padding:8px 4px;font-size:11px;color:var(--text);cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ttab.on{background:var(--maroon);border-color:var(--red);color:#fff}
+#body{padding:12px}
+.card{background:var(--card);border:1px solid var(--stroke);border-radius:16px;padding:12px;margin-bottom:12px}
+.card h3{margin:0 0 8px;font-size:13px;color:var(--red)}
+.note{font-size:12px;color:var(--muted);line-height:1.7}
+.toggle{display:flex;gap:6px;margin-bottom:12px}
+.toggle div{flex:1;text-align:center;padding:8px;border-radius:12px;border:1px solid var(--stroke);background:var(--card);font-size:12px;cursor:pointer}
+.toggle div.on{background:var(--red);border-color:var(--red);color:#fff}
+.dayh{display:flex;align-items:center;gap:8px;margin:12px 2px 7px;padding-bottom:6px;border-bottom:1px solid var(--stroke)}
+.dayh b{font-size:12px}
+.dayh span{font-size:10.5px;color:var(--muted);margin-inline-start:auto}
+.mrow{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--stroke);border-radius:14px;padding:9px 10px;margin-bottom:8px;text-decoration:none;color:inherit}
+.mrow .side{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:0}
+.mrow .side img{width:30px;height:30px;object-fit:contain}
+.mrow .side span{font-size:10.5px;text-align:center;line-height:1.2;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.mrow .mid{flex:none;width:80px;text-align:center}
+.mrow .mid b{display:block;font-size:13px;color:var(--red)}
+table.tb2{width:100%;border-collapse:collapse;font-size:11px}
+table.tb2 th{color:var(--muted);font-weight:400;padding:5px 3px;border-bottom:1px solid var(--stroke)}
+table.tb2 td{padding:6px 3px;border-bottom:1px solid var(--stroke);text-align:center}
+table.tb2 td.tm{text-align:right}
+table.tb2 td.tm span{display:inline-flex;align-items:center;gap:6px}
+table.tb2 img{width:18px;height:18px;object-fit:contain}
+.grp{font-size:11.5px;color:var(--red);margin:10px 2px 4px}
+.srow{display:flex;align-items:center;gap:10px;padding:8px 2px;border-bottom:1px solid var(--stroke);text-decoration:none;color:inherit}
+.srow:last-child{border-bottom:0}
+.srow img{width:34px;height:34px;border-radius:50%;object-fit:cover;background:#fff}
+.srow .noimg{width:34px;height:34px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;color:var(--red);font-weight:700;font-size:11px}
+.srow .nm{flex:1;min-width:0}
+.srow .nm b{display:block;font-size:12.5px}
+.srow .nm span{font-size:10.5px;color:var(--muted);display:flex;align-items:center;gap:4px}
+.srow .nm span img.scl{width:13px;height:13px;min-width:13px;border-radius:0;object-fit:contain;background:transparent}
+.srow .g{font-weight:700;color:var(--red);font-size:13px}
+.news a{display:block;padding:9px 2px;border-bottom:1px solid var(--stroke);color:inherit;text-decoration:none;font-size:12px;line-height:1.6}
+.news a:last-child{border-bottom:0}
+
+html:not(.theme-dark) .chero{background:radial-gradient(120% 90% at 50% 0%,rgba(200,16,46,.16),rgba(125,14,30,.06) 46%,rgba(255,255,255,0) 78%),linear-gradient(165deg,#ffffff,#fdeef1 78%)}
+html:not(.theme-dark) .cname{color:#1a1a1a}
+html:not(.theme-dark) .cb{background:rgba(0,0,0,.06);color:#1a1a1a}
+html:not(.theme-dark) .clogo.none{background:rgba(0,0,0,.06);color:#1a1a1a}
+
+/* the back control: a solid, high-contrast circle that reads on a light and a dark hero */
+.phb,.tb,.cb{width:42px;height:42px;border-radius:50%;border:1px solid rgba(0,0,0,.10);background:#fff;color:#1a1a1a;
+  display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.28)}
+.phb svg,.tb svg,.cb svg{width:22px;height:22px}
+.phb svg path,.tb svg path,.cb svg path{stroke-width:2.8}
+html.theme-dark .phb,html.theme-dark .tb,html.theme-dark .cb{background:#fff;color:#1a1a1a;border-color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.55)}
+
+html:not(.theme-dark) .phb,html:not(.theme-dark) .tb,html:not(.theme-dark) .cb{background:#fff;color:#1a1a1a;border-color:rgba(0,0,0,.12);box-shadow:0 3px 10px rgba(0,0,0,.22)}
+html.theme-dark .phb,html.theme-dark .tb,html.theme-dark .cb{background:#fff;color:#1a1a1a;border-color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.55)}
+
+/* solid back control, same on every page and both themes (reference: match page) */
+.back{width:42px;height:42px;border-radius:50%;border:0;background:#fff;color:#1a1a1a;font-size:21px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.18);cursor:pointer;flex:0 0 auto}
+html.theme-dark .back{background:#fff;color:#1a1a1a;border:0}
+
+/* zsc-safe: the app draws under the phone's status bar, so every page keeps the
+   top of its header clear of the notch and the status icons */
+body{padding-top:env(safe-area-inset-top,0px)}
+.top{top:env(safe-area-inset-top,0px)}
+
+/* the table header has to be readable at phone width: real words, tight but never clipped */
+thead th{font-size:9.5px;font-weight:700;letter-spacing:-.2px;white-space:nowrap;padding:6px 2px;line-height:1.5}
+/* a single-colour white mark disappears on the light theme: flip it there, keep it white on dark */
+/* the source's Champions League mark is a white star-ball on transparency: white on a white
+   plate disappears and a recoloured black one disappears on the dark theme. Keep the mark and
+   give it a disc that contrasts with the page. */
+/* a mark that is white on nothing stays readable on the dark header by its own shadow, not by
+   a disc behind it */
+html:not(.theme-dark) .clogo.w{background:none !important;border-radius:0;padding:0;filter:drop-shadow(0 2px 10px rgba(0,0,0,.65))}
+html.theme-dark .clogo.w{background:none !important;border-radius:0;padding:0;filter:drop-shadow(0 2px 10px rgba(0,0,0,.65))}
+html:not(.theme-dark) .mk.w{background:#1c1c1e;border-radius:50%;padding:2px}
+html.theme-dark .mk.w{background:rgba(255,255,255,.18);border-radius:50%;padding:2px}
+</style>
+<script src="zsc-back.js?v=2"></script>
+<script src="zsc-clock.js?v=16"></script>
+<meta name="zsc-build" content="20261231224904">
+<style>
+/* contrast pass: the ink only, never a size, a weight or a gap.
+   Light: text black, secondary #33333a, borders #d3b7c0, round numbers #8f0b1f, table header #a80f28.
+   Dark:  text white, secondary #e2e2ea, borders #4d4d59, table header #b8122f. */
+:root{--text:#000000;--ink:#000000;--muted:#33333a;--mut:#33333a;--stroke:#d3b7c0}
+html.theme-dark{--text:#ffffff;--ink:#ffffff;--muted:#e2e2ea;--mut:#e2e2ea;--stroke:#4d4d59}
+html:not(.theme-dark) .rank:not(.r1){color:#8f0b1f}
+html.theme-dark .rank:not(.r1){color:#ffd7de}
+html:not(.theme-dark) thead th{background:#a80f28}
+html.theme-dark thead th{background:#b8122f}
+</style>
+</head>
+<body>
+<div id="app">
+  <section class="chero">
+    <div id="logoBox"></div>
+    <h1 class="cname" id="cname">البطولة</h1>
+  </section>
+  <div class="ttabs" id="tabs"></div>
+  <div id="body"></div>
+</div>
+<script src="data/comps.js"></script>
+<script>
+function q(k){var m=(location.search.match(new RegExp('[?&]'+k+'=([^&]*)'))||[])[1];return m?decodeURIComponent(m.replace(/\+/g,' ')):''}
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function goBack(){
+  if(window.ZSC_GO_BACK){window.ZSC_GO_BACK();return}
+try{if(window.ZSC_BACK){window.ZSC_BACK();return}}catch(e){}try{if(history.length>1){history.back();return}}catch(e){}location.href='matches.html'}
+function shareC(){var u=location.href;if(navigator.share){try{navigator.share({title:K||'',text:K||'',url:u});return}catch(e){}}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u)}}
+var K=q('k')||q('c')||'lge',D=null,CLF=null,CUR='m',SUB='next',LOADED=false;
+/* the competitions the app carries, with the name and the badge the list header uses */
+var REG={'lge':{'n':'الدوري المصري','c':'https://imgs.ysscores.com/championship/128/17882925978755.png','f':'lge.json'},
+         'cup':{'n':'كأس مصر','c':'https://imgs.ysscores.com/championship/128/17965660112550.png','f':'cup.json'},
+         'lc':{'n':'كأس الرابطة','c':'https://imgs.ysscores.com/championship/128/2751704301232.png','f':'lc.json'},
+         'acl':{'n':'دوري أبطال أفريقيا','c':'https://imgs.ysscores.com/championship/128/17638081961987.png','f':'acl.json'},
+         'conf':{'n':'كأس الكونفدرالية','c':'https://imgs.ysscores.com/championship/128/17638085806160.png','f':'conf.json'},
+         'super':{'n':'السوبر المصري','c':'','f':'super.json'},
+         'epl':{'n':'الدوري الإنجليزي الممتاز','c':'https://imgs.ysscores.com/championship/150/3411694791422.png','f':'epl.json'},
+         'seriea':{'n':'الدوري الإيطالي','c':'https://imgs.ysscores.com/championship/150/6281692568873.png','f':'seriea.json'},
+         'laliga':{'n':'الدوري الإسباني','c':'https://imgs.ysscores.com/championship/150/8641690196626.png','f':'laliga.json'},
+         'bundesliga':{'n':'الدوري الألماني','c':'https://imgs.ysscores.com/championship/150/6171690288722.png','f':'bundesliga.json'},
+         'ligue1':{'n':'الدوري الفرنسي','c':'https://imgs.ysscores.com/championship/150/9551719862665.png','f':'ligue1.json'},
+         'primeira':{'n':'الدوري البرتغالي الممتاز','c':'https://imgs.ysscores.com/championship/150/7301690383928.png','f':'primeira.json'},
+         'uel':{'n':'الدوري الأوروبي','c':'https://imgs.ysscores.com/championship/150/8221723403400.png','f':'uel.json'},
+         'acl_asia':{'n':'دوري أبطال آسيا للنخبة','c':'https://imgs.ysscores.com/championship/150/7731723924630.png','f':'acl_asia.json'},
+         'cl':{'n':'دوري أبطال أوروبا','c':'https://storage.lsmedia1.com/images/competition/high/2023-champions-league.png','f':'cl.json','w':1},
+         'saudi':{'n':'الدوري السعودي للمحترفين','c':'data/comp_logos/saudi.png','f':'saudi.json'}};
+var LIVEK={'epl':'epl','cl':'cl','seriea':'seriea','laliga':'laliga'};
+var LS=null,MT=[],LOADING=false,PH={},RES={};
+function phKey(x){return String(x||'').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^\w\u0600-\u06FF ]/g,' ').replace(/\s+/g,' ').trim()}
+function photoOf(n){return PH[phKey(n)]||''}
+var WD=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+function dayLabel(d){
+  var p=String(d||'').split('-');if(p.length!==3)return String(d||'');
+  var dt=new Date(+p[0],+p[1]-1,+p[2]);if(isNaN(dt.getTime()))return String(d||'');
+  return WD[dt.getDay()]+'، '+p[2]+'/'+p[1]+'/'+p[0];
+}
+function tf(t){
+  if(!t)return '—';
+  var p=String(t).split(':'),h=+p[0];
+  if(isNaN(h))return String(t);
+  var ap=h<12?'ص':'م',hh=h%12;if(hh===0)hh=12;
+  return hh+':'+(p[1]||'00')+' '+ap;
+}
+function crestImg(u,alt){return u?'<img src="'+esc(u)+'" alt="" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="mono">'+esc((alt||'').replace(/^(ال|نادي )/,'').slice(0,3))+'</span>'}
+function reg(){return REG[K]||{n:'',c:'',f:''}}
+function liveComp(){return LS&&LS.comps&&LS.comps[LIVEK[K]]?LS.comps[LIVEK[K]]:null}
+/* two sources feed this list and they spell clubs differently, so the key is the match itself:
+   date, kick-off and the two clubs compared with one spelling rule. The source's own row wins. */
+function clubKey(n){
+  var s=String(n||'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')
+    .replace(/[^\w\u0600-\u06FF ]/g,' ').replace(/\s+/g,' ').trim();
+  /* the words that only decorate a club name are dropped, so «دورتموند» and «بوروسيا دورتموند»
+     are the same club and the same fixture cannot appear twice under two spellings */
+  var drop={'بوروسيا':1,'نادي':1,'نادى':1,'اف':1,'إف':1,'سي':1,'كلوب':1,'fc':1,'club':1,'sc':1,'ac':1};
+  var t=s.split(' ');
+  var out=[];
+  for(var i=0;i<t.length;i++){
+    var w=t[i];
+    if(!w||drop[w])continue;
+    if(w.length>3&&w.indexOf('ال')===0)w=w.slice(2);
+    if(w)out.push(w);
+  }
+  return out.join(' ');
+}
+function sameClub(a,b){
+  var x=clubKey(a),y=clubKey(b);
+  if(!x||!y)return false;
+  if(x===y||x.indexOf(y)>=0||y.indexOf(x)>=0)return true;
+  var ta={},tb={},i,ax=x.split(' '),ay=y.split(' ');
+  for(i=0;i<ax.length;i++)if(ax[i].length>=3)ta[ax[i]]=1;
+  for(i=0;i<ay.length;i++)if(ay[i].length>=3)tb[ay[i]]=1;
+  for(var k in ta)if(tb[k])return true;
+  return false;
+}
+function srcId(id){return /^\d{7,8}$/.test(String(id||''))}
+function dayOf(m){var d=String(m.date||'').replace(/[^\d]/g,'');return d.slice(0,8)}
+function better(a,b){
+  /* which of two rows for the same fixture to keep: the one the source gave us, then the one with
+     the fuller Arabic names, then the one that carries a kickoff time */
+  var sa=srcId(a.id)?1:0, sb=srcId(b.id)?1:0;
+  if(sa!==sb)return sa>sb;
+  var la=String(a.home||'').length+String(a.away||'').length;
+  var lb=String(b.home||'').length+String(b.away||'').length;
+  if(la!==lb)return la>lb;
+  return !!(a.time)&&!b.time;
+}
+function dedupeList(rows){
+  var out=[];
+  rows.forEach(function(m){
+    var id=String(m.id||''), day=dayOf(m);
+    for(var i=0;i<out.length;i++){
+      var o=out[i];
+      var sameId=id&&String(o.id||'')===id;
+      var sameDay=day&&dayOf(o)===day;
+      var pair=sameDay&&((sameClub(o.home,m.home)&&sameClub(o.away,m.away))
+                      ||(sameClub(o.home,m.away)&&sameClub(o.away,m.home)));
+      if(sameId||pair){
+        if(better(m,o))out[i]=m;
+        return;
+      }
+    }
+    out.push(m);
+  });
+  return out;
+}
+/* the last list this competition showed, kept in the page so opening it draws at once and the
+   fetch only refreshes what is already there */
+var PRE=[];
+function preKey(){return 'zsc_comp_'+K}
+function loadPre(){
+  try{
+    var s=localStorage.getItem(preKey());if(!s)return;
+    var o=JSON.parse(s);
+    if(!o||!o.rows||!o.rows.length)return;
+    if(Date.now()-(o.at||0)>48*3600*1000)return;
+    PRE=o.rows;
+  }catch(e){}
+}
+function savePre(rows){
+  try{
+    localStorage.setItem(preKey(),JSON.stringify({at:Date.now(),rows:rows.slice(0,400).map(function(m){
+      return {id:m.id,home:m.home,away:m.away,hi:m.hi,ai:m.ai,date:m.date,time:m.time,round:m.round,score:m.score};
+    })}));
+  }catch(e){}
+}
+function fixtures(){
+  var now=new Date(),out={up:[],fin:[]};
+  /* every source the page has goes into one list: the competition file (whole season), the
+     Champions League file (whole league stage) and the live feed. The file used to be only a
+     fallback for the feed, so a round the feed had not reached yet rendered short. */
+  var base=[];
+  if(D){(D.upcoming||[]).forEach(function(m){base.push(m)});(D.finished||[]).forEach(function(m){base.push(m)})}
+  /* the Champions League list is the source's own league stage, whole; the live feed also
+     carries European ties the feed files under this competition, and those are not the
+     Champions League, so they stay off this page */
+  if(K==='cl'&&CLF&&CLF.length){CLF.forEach(function(m){base.push(m)})}
+  else{MT.forEach(function(m){
+    /* the live list files the English cup ties under the league, and they are not league
+       rounds, so the league page leaves them out */
+    if(K==='epl'&&!/^الجولة\s*\d+$/.test(String(m.round||'')))return;
+    base.push(m);
+  })}
+  if(K!=='cl'&&CLF&&CLF.length)CLF.forEach(function(m){base.push(m)});
+  if(!base.length&&PRE.length)base=PRE.slice();
+  MT=dedupeList(base);
+  if(base.length&&base!==PRE)savePre(MT);
+  /* a match that has a result is over, whatever day it was played: the fixture list carries no
+     score, so the result file is what marks it finished and puts the numbers on the row */
+  MT.forEach(function(m){
+    var r=RES[String(m.id)];
+    if(r&&r.score&&!m.score){m.score=r.score;m.hs=(String(r.score).split('-')[0]||'').trim();m.as=(String(r.score).split('-')[1]||'').trim()}
+  });
+  MT.forEach(function(m){
+    var p=String(m.date||'').split('-');if(p.length!==3)return;
+    var d=new Date(+p[0],+p[1]-1,+p[2]);if(isNaN(d.getTime()))return;
+    var fin=!!(m.hs||m.as||m.score)||d<new Date(now.getFullYear(),now.getMonth(),now.getDate());
+    (fin?out.fin:out.up).push(m);
+  });
+  out.up.sort(function(a,b){return String(a.date+a.time).localeCompare(String(b.date+b.time))});
+  out.fin.sort(function(a,b){return String(b.date+b.time).localeCompare(String(a.date+a.time))});
+  return out;
+}
+function tabs(){
+  var t=[],fx=fixtures(),lc=liveComp();
+  if(fx.up.length||fx.fin.length)t.push(['m','المباريات']);
+  if((lc&&(lc.table||[]).length)||(D&&D.table))t.push(['t','الترتيب']);
+  if((lc&&(lc.scorers||[]).length)||(D&&(D.scorers||[]).length))t.push(['s','الهدافون']);
+  if(D&&(D.news||[]).length)t.push(['n','الأخبار']);
+  return t;
+}
+function head(){
+  var c=(D&&D.crest)||reg().c||((window.ZCOMPS||{})[K]||{}).c||'';
+  var n=(D&&D.name)||reg().n||((window.ZCOMPS||{})[K]||{}).n||'';
+  var white=!!(reg().w||((window.ZCOMPS||{})[K]||{}).w);
+  document.getElementById('logoBox').innerHTML=c?'<img class="clogo'+(white?' w':'')+'" src="'+esc(c)+'" alt="">':'<div class="clogo none"><svg viewBox="0 0 24 24" width="52" height="52" fill="currentColor"><path d="M8 3h8v1h3v3a4 4 0 0 1-4 4h-.4A4.6 4.6 0 0 1 13 13.6V17h3v2H8v-2h3v-3.4A4.6 4.6 0 0 1 9.4 11H9a4 4 0 0 1-4-4V4h3V3zm-1 3v1a2 2 0 0 0 1 1.7V6H7zm10 0h-1v2.7A2 2 0 0 0 17 7V6z"/></svg></div>';
+  document.getElementById('cname').textContent=n||'البطولة';
+  document.title=n||'البطولة';
+  var list=tabs();
+  if(!list.length)list=[['m','المباريات']];
+  var ok=false;for(var i=0;i<list.length;i++){if(list[i][0]===CUR)ok=true}
+  if(!ok)CUR=list[0][0];
+  var h='';list.forEach(function(t){h+='<div class="ttab'+(CUR===t[0]?' on':'')+'" onclick="pick(\''+t[0]+'\')">'+t[1]+'</div>'});
+  document.getElementById('tabs').innerHTML=h;
+}
+function pick(k){CUR=k;head();render()}
+/* the club a scorer plays for opens its own page, with the crest in the link so the club page
+   resolves the badge it belongs to rather than a name two clubs may share */
+function clubGo(ev,nm,cr){
+  if(ev){ev.preventDefault();ev.stopPropagation()}
+  location.href='team.html?t='+encodeURIComponent(nm||'')+(cr?('&cr='+encodeURIComponent(cr)):'');
+}
+function empty(m){return '<div class="card"><div class="note">'+m+'</div></div>'}
+function matchRow(m,finished){
+  var mid;
+  if(finished&&m.score)mid='<b dir="ltr">'+esc(m.score)+'</b>';
+  else if((window.ZSC_CLOCK&&ZSC_CLOCK.text(m.id)))mid='<b class="clk" dir="rtl">'+esc(ZSC_CLOCK.text(m.id))+'</b>';
+  else mid='<b dir="ltr">'+esc(tf(m.time))+'</b>';
+  var href='pitch.html?h='+encodeURIComponent(m.home||'')+'&a='+encodeURIComponent(m.away||'')
+    +(m.id?('&m='+encodeURIComponent(m.id)):'')
+    +'&ch='+encodeURIComponent(m.hi||'')+'&ca='+encodeURIComponent(m.ai||'')
+    +(finished?'&fin=1':'');
+  return '<a class="mrow" href="'+href+'"><div class="side">'+crestImg(m.hi,m.home)+'<span>'+esc(m.home||'')+'</span></div>'
+    +'<div class="mid">'+mid+'</div>'
+    +'<div class="side">'+crestImg(m.ai,m.away)+'<span>'+esc(m.away||'')+'</span></div></a>';
+}
+function grouped(list,finished){
+  var order=[],by={};
+  list.forEach(function(m){var k=(m.date||'')+'|'+(m.round||'');if(!by[k]){by[k]=[];order.push(k)}by[k].push(m)});
+  var h='';
+  order.forEach(function(k){
+    var arr=by[k],f=arr[0];
+    h+='<div class="dayh"><b>'+esc(dayLabel(f.date))+'</b>'+(f.round?'<span>'+esc(f.round)+'</span>':'')+'</div>';
+    arr.forEach(function(m){h+=matchRow(m,finished)});
+  });
+  return h;
+}
+function tableHTML(t){
+  if(!t||(!t.rows&&!t.groups))return empty('مفيش جدول محفوظ للبطولة دي دلوقتي.');
+  var head='<thead><tr><th>#</th><th style="text-align:right">الفريق</th><th>لعب</th><th>فوز</th><th>تعادل</th><th>خسارة</th><th>+/-</th><th>نقاط</th></tr></thead>';
+  function rowsHTML(rows){
+    var h='<table class="tb2">'+head+'<tbody>';
+    (rows||[]).forEach(function(r){
+      var _t=(r.link!==undefined?r.link:(r.team||''));
+      var _u=_t?('team.html?t='+encodeURIComponent(_t)+(r.img?('&cr='+encodeURIComponent(r.img)):'')):'';
+      h+='<tr'+(_u?' onclick="location.href=\''+_u+'\'" style="cursor:pointer"':'')+'><td>'+esc(r.rank||'')+'</td><td class="tm"><span>'+crestImg(r.img,r.team)+esc(r.team||'')+'</span></td>'
+        +'<td>'+esc(r.p||'')+'</td><td>'+esc(r.w||'')+'</td><td>'+esc(r.d||'')+'</td><td>'+esc(r.l||'')+'</td>'
+        +'<td dir="ltr">'+esc(r.gd||'')+'</td><td><b>'+esc(r.pts||'')+'</b></td></tr>';
+    });
+    return h+'</tbody></table>';
+  }
+  if(t.groups){
+    var h='<div class="card">';
+    /* a section the source names itself (القسم الشرقي) is printed as it named it; a lettered
+       group keeps the word in front of it */
+    t.groups.forEach(function(g){var lb=esc(g.group||'');h+='<div class="grp">'+(/^(المجموعة|القسم)/.test(lb)?lb:'المجموعة '+lb)+'</div>'+rowsHTML(g.rows)});
+    return h+'</div>';
+  }
+  return '<div class="card">'+rowsHTML(t.rows)+'</div>';
+}
+function render(){
+  var b=document.getElementById('body');
+  var fx0=fixtures(),lc0=liveComp();
+  if(!D&&!fx0.up.length&&!fx0.fin.length&&!lc0){
+    b.innerHTML=LOADED?empty('مفيش بيانات للبطولة دي دلوقتي.'):'<div class="card"><div class="note">بجيب بيانات البطولة…</div></div>';
+    return;
+  }
+  if(CUR==='m'){
+    var fx=fixtures();
+    var up=fx.up.length?fx.up:((D&&D.upcoming)||[]),fin=fx.fin.length?fx.fin:((D&&D.finished)||[]);
+    var h='<div class="toggle"><div class="'+(SUB==='next'?'on':'')+'" onclick="SUB=\'next\';render()">القادمة</div>'
+      +'<div class="'+(SUB==='done'?'on':'')+'" onclick="SUB=\'done\';render()">انتهت</div></div>';
+    h+=SUB==='next'?(up.length?grouped(up,false):empty('مفيش مباريات قادمة محفوظة في البطولة دي دلوقتي.'))
+      :(fin.length?grouped(fin,true):empty('مفيش نتائج محفوظة في البطولة دي دلوقتي.'));
+    b.innerHTML=h;return;
+  }
+  if(CUR==='t'){
+    var lc=liveComp();
+    if(lc&&(lc.table||[]).length){
+      var rows=lc.table.map(function(r){return {rank:r.rank,team:r.name,img:r.img,p:r.played,w:r.won,d:r.drawn,l:r.lost,gf:r.gf,ga:r.ga,gd:r.gd,pts:r.points}});
+      rows.sort(function(a,b){return (b.pts-a.pts)||(b.gd-a.gd)||(b.gf-a.gf)||String(a.team).localeCompare(String(b.team),'ar')});
+      rows.forEach(function(r,i){r.rank=i+1});
+      b.innerHTML=tableHTML({rows:rows});return;
+    }
+    b.innerHTML=tableHTML(D&&D.table);return;
+  }
+  if(CUR==='s'){
+    /* the competition file carries the source's own scorer list with each man's picture; the
+       livescore list is the fallback for a competition whose file has no scorers */
+    var lc2=liveComp(),own=(D&&(D.scorers||[]).length)?D.scorers:[];
+    var sc=own.length?own:((lc2&&(lc2.scorers||[]).length)?lc2.scorers.map(function(p){return {id:p.id,player:p.name,club:p.team,img:p.img,goals:(p.stats||{}).g}}):[]);
+    if(!sc.length){b.innerHTML=empty('المصدر مش ناشر قائمة هدافين للبطولة دي.');return}
+    var crestOf={};((D&&D.table&&D.table.rows)||[]).forEach(function(r){if(r.team&&r.img)crestOf[r.team]=r.img});
+    var h='<div class="card"><h3>الهدافون</h3>';
+    sc.forEach(function(s){
+      /* the source's own picture for this scorer first: a name-keyed photo map can hand him another
+       player's face when two players share a name */
+      var pu=s.img||photoOf(s.player)||'';
+      h+='<a class="srow" data-pid="'+esc(s.id||'')+'" href="player.html?'+(s.id?('id='+encodeURIComponent(s.id)+'&'):'')+'n='+encodeURIComponent(s.player||'')+'&t='+encodeURIComponent(s.club||'')+'">'
+        +(pu?'<img src="'+esc(pu)+'" alt="" loading="lazy" onerror="this.onerror=null;this.replaceWith(Object.assign(document.createElement(\'span\'),{className:\'noimg\',textContent:\''+esc((s.player||'').slice(0,2))+'\'}))">':'<span class="noimg">'+esc((s.player||'').slice(0,2))+'</span>')
+        +'<span class="nm"><b>'+esc(s.player||'')+'</b><span'+(s.club?(' class="clk" onclick="clubGo(event,\''+esc(s.club).replace(/'/g,'')+'\',\''+esc(s.crest||crestOf[s.club]||'').replace(/'/g,'')+'\')"'):'')+'>'+(crestOf[s.club]?'<img class="scl" src="'+esc(crestOf[s.club])+'" alt="" loading="lazy">':'')+esc(s.club||'')+'</span></span><span class="g" data-g="1">'+esc(s.goals||'')+'</span></a>';
+    });
+    b.innerHTML=h+'</div>';
+    liveScorers(b);
+    return;
+  }
+  if(CUR==='n'){
+    var n=D.news||[];
+    if(!n.length){b.innerHTML=empty('مفيش أخبار محفوظة عن البطولة دي دلوقتي.');return}
+    var h='<div class="card news"><h3>أخبار '+esc(D.name||'')+'</h3>';
+    n.forEach(function(it){h+='<a href="'+esc(it.u)+'" target="_blank" rel="noopener">'+esc(it.t)+'</a>'});
+    b.innerHTML=h+'</div>';return;
+  }
+  if(CUR==='x'){b.innerHTML=empty('مفيش بيانات انتقالات عندنا.');return}
+}
+/* The scorer rows on this page carry the source's own player id, so their goal count is read
+   from the source when the tab is opened instead of waiting for a rebuild. Only the rows on
+   screen are asked about, one at a time, each cached five minutes by the shared reader; a row
+   the source does not answer for keeps the stored number and the page says so once. */
+function liveScorers(box){
+  if(!window.ZSCLS||!box)return;
+  var rows=[].slice.call(box.querySelectorAll('.srow[data-pid]')).filter(function(r){return r.getAttribute('data-pid')});
+  if(!rows.length)return;
+  var want=normName((D&&D.name)||'');
+  var i=0,miss=0,done=0;
+  function next(){
+    if(i>=rows.length)return;
+    var row=rows[i++];
+    var pid=row.getAttribute('data-pid');
+    ZSCLS.get(pid).then(function(live){
+      if(live&&(live.comps||[]).length){
+        var hit=null;
+        for(var k=0;k<live.comps.length;k++){
+          var cn=normName(live.comps[k].name||'');
+          if(cn&&want&&(cn.indexOf(want)>-1||want.indexOf(cn)>-1)){hit=live.comps[k];break}
+        }
+        if(hit&&hit.stats&&hit.stats['عدد الأهداف']!==undefined){
+          var g=row.querySelector('[data-g]');
+          if(g)g.textContent=hit.stats['عدد الأهداف'];
+        }else{miss++}
+      }else{miss++}
+      done++;
+      if(done===rows.length&&miss===rows.length){
+        var n=document.createElement('div');
+        n.className='note';
+        n.textContent='أرقام الهدافين من آخر قراءة محفوظة، والمصدر مش رادّ دلوقتي';
+        box.appendChild(n);
+      }
+      next();
+    });
+  }
+  next();
+}
+function normName(v){
+  return String(v||'').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^\w\u0600-\u06FF ]/g,' ').replace(/\s+/g,' ').trim();
+}
+function boot(){
+  loadPre();
+  head();render();
+  var f=reg().f||((window.ZCOMPS||{})[K]||{}).f||'';
+  var jobs=[];
+  if(f)jobs.push(fetch('data/comps/'+f+'?t='+Math.floor(Date.now()/300000),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){D=d}).catch(function(){}));
+  /* the day's results, so a match that finished today is not still listed as a kick-off time */
+  jobs.push(fetch('data/results.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
+    .then(function(r){return r.json()}).then(function(d){
+      RES={};(d.matches||[]).forEach(function(m){if(m&&m.id)RES[String(m.id)]=m});
+    }).catch(function(){}));
+  jobs.push(fetch('data/player_photos.json?t='+Math.floor(Date.now()/3600000)).then(function(r){return r.json()}).then(function(d){PH=d||{}}).catch(function(){}));
+  jobs.push(fetch('data/matches.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
+    .then(function(r){return r.json()}).then(function(d){MT=(d.matches||[]).filter(function(m){return m.comp===K})})
+    .catch(function(){}));
+  if(K==='cl')jobs.push(fetch('data/cl_fixtures.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
+    .then(function(r){return r.json()}).then(function(d){CLF=(d&&d.matches)||[]}).catch(function(){}));
+  if(LIVEK[K]&&window.ZSC_LS){
+    jobs.push(window.ZSC_LS.load().then(function(d){LS=d}).catch(function(){}));
+  }
+  Promise.all(jobs).then(function(){LOADED=true;head();render()});
+}
+boot();
+</script>
+<script src="team-link.js"></script>
+<script src="theme.js">
+if(window.ZSC_CLOCK)ZSC_CLOCK.start(function(){try{render()}catch(e){}});
+</script>
+<script src="ver.js?v=20261231094202"></script>
+<script src="zsc-nav.js?v=12"></script>
+</body>
+</html>
