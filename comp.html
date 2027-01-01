@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script src="zsc-net.js?v=1"></script>
+<script src="zsc-comp-live.js?v=1"></script>
 <script src="zsc-live-stats.js?v=1"></script>
 <script src="ls-live.js?v=4"></script>
 <script>
@@ -137,7 +138,7 @@ function goBack(){
   if(window.ZSC_GO_BACK){window.ZSC_GO_BACK();return}
 try{if(window.ZSC_BACK){window.ZSC_BACK();return}}catch(e){}try{if(history.length>1){history.back();return}}catch(e){}location.href='matches.html'}
 function shareC(){var u=location.href;if(navigator.share){try{navigator.share({title:K||'',text:K||'',url:u});return}catch(e){}}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u)}}
-var K=q('k')||q('c')||'lge',D=null,CLF=null,CUR='m',SUB='next',LOADED=false;
+var K=q('k')||q('c')||'lge',D=null,CLF=null,CUR='m',SUB='next',LOADED=false,LIVE=null,LIVEFAIL=0;
 /* the competitions the app carries, with the name and the badge the list header uses */
 var REG={'lge':{'n':'الدوري المصري','c':'https://imgs.ysscores.com/championship/128/17882925978755.png','f':'lge.json'},
          'cup':{'n':'كأس مصر','c':'https://imgs.ysscores.com/championship/128/17965660112550.png','f':'cup.json'},
@@ -321,6 +322,8 @@ function clubGo(ev,nm,cr){
   location.href='team.html?t='+encodeURIComponent(nm||'')+(cr?('&cr='+encodeURIComponent(cr)):'');
 }
 function empty(m){return '<div class="card"><div class="note">'+m+'</div></div>'}
+/* said once, only when the source did not answer and the stored list is what is on screen */
+function note(){return '<div class="card"><div class="note">الأرقام من آخر قراءة محفوظة، والمصدر مش رادّ دلوقتي</div></div>'}
 function matchRow(m,finished){
   var mid;
   if(finished&&m.score)mid='<b dir="ltr">'+esc(m.score)+'</b>';
@@ -385,6 +388,11 @@ function render(){
     b.innerHTML=h;return;
   }
   if(CUR==='t'){
+    /* the source's own table, read in the page when this tab was opened or while it stayed
+       open, so a match that has just ended is already in it */
+    if(LIVE&&LIVE.table&&((LIVE.table.rows||[]).length||(LIVE.table.groups||[]).length)){
+      b.innerHTML=tableHTML(LIVE.table);return;
+    }
     var lc=liveComp();
     if(lc&&(lc.table||[]).length){
       var rows=lc.table.map(function(r){return {rank:r.rank,team:r.name,img:r.img,p:r.played,w:r.won,d:r.drawn,l:r.lost,gf:r.gf,ga:r.ga,gd:r.gd,pts:r.points}});
@@ -392,12 +400,21 @@ function render(){
       rows.forEach(function(r,i){r.rank=i+1});
       b.innerHTML=tableHTML({rows:rows});return;
     }
-    b.innerHTML=tableHTML(D&&D.table);return;
+    b.innerHTML=tableHTML(D&&D.table)+(LIVEFAIL?note():'');return;
   }
   if(CUR==='s'){
     /* the competition file carries the source's own scorer list with each man's picture; the
        livescore list is the fallback for a competition whose file has no scorers */
     var lc2=liveComp(),own=(D&&(D.scorers||[]).length)?D.scorers:[];
+    /* the source's own scorer list, re-read as its round closes; the ids we already linked to
+       our players are carried onto the rows that come back, so a row still opens his page */
+    if(LIVE&&(LIVE.scorers||[]).length){
+      var by={};(D&&D.scorers||[]).forEach(function(s){if(s.id&&s.player)by[s.player]=s.id});
+      own=LIVE.scorers.map(function(s){
+        if(!s.id&&by[s.player])s.id=by[s.player];
+        return s;
+      });
+    }
     var sc=own.length?own:((lc2&&(lc2.scorers||[]).length)?lc2.scorers.map(function(p){return {id:p.id,player:p.name,club:p.team,img:p.img,goals:(p.stats||{}).g}}):[]);
     if(!sc.length){b.innerHTML=empty('المصدر مش ناشر قائمة هدافين للبطولة دي.');return}
     var crestOf={};((D&&D.table&&D.table.rows)||[]).forEach(function(r){if(r.team&&r.img)crestOf[r.team]=r.img});
@@ -481,6 +498,13 @@ function boot(){
     .catch(function(){}));
   if(K==='cl')jobs.push(fetch('data/cl_fixtures.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'})
     .then(function(r){return r.json()}).then(function(d){CLF=(d&&d.matches)||[]}).catch(function(){}));
+  if(window.ZSC_COMP&&ZSC_COMP.reg[K]){
+    ZSC_COMP.watch(K,function(v){
+      if(v&&((v.table&&(v.table.rows||v.table.groups))||(v.scorers||[]).length)){LIVE=v;LIVEFAIL=0;try{document.body.setAttribute('data-comp','live')}catch(e){}}
+      else{LIVEFAIL=1;try{document.body.setAttribute('data-comp','file')}catch(e){}}
+      if(CUR==='t'||CUR==='s')render();
+    });
+  }
   if(LIVEK[K]&&window.ZSC_LS){
     jobs.push(window.ZSC_LS.load().then(function(d){LS=d}).catch(function(){}));
   }

@@ -102,6 +102,7 @@ html.theme-dark thead th{background:#b8122f}
 </div>
 <div id="out"><div class="load">جاري التحميل…</div></div>
 <script src="zsc-net.js?v=1"></script>
+<script src="zsc-comp-live.js?v=1"></script>
 <script>document.write('<scr'+'ipt src="standings_data.js?t='+Math.floor(Date.now()/60000)+'"><\/scr'+'ipt>')</script>
 <script>document.write('<scr'+'ipt src="standings-live.js?t='+Math.floor(Date.now()/900000)+'"><\/scr'+'ipt>')</script>
 <script>document.write('<scr'+'ipt src="ls-live.js?v=4"><\/scr'+'ipt>')</script>
@@ -119,7 +120,19 @@ var PL={'Mahmoud Mamdouh':'محمود ممدوح','Salah Mohsen':'صلاح مح�
 var D={standings:[],scorers:[],africa:null,cafscorers:[],updated:''},cur='s',LST=null;
 var C={},LOADING={};
 function tr(t){return CLUB[t]||t}
-function show(w){if(w==='g')w='s';/* the scorers live under the table now, so an old link lands there */cur=w;['s','g','a','k','e','l','i','v','sa','bl','f1','p1','eu','as'].forEach(function(k){var e=document.getElementById('tab'+k.toUpperCase());if(e)e.className='tab'+(k===w?' on':'');});if(w==='a')loadComp('acl');if(w==='k')loadComp('conf');if(w==='e'||w==='l'||w==='i'||w==='v'||w==='s')loadLs();if(w==='sa')loadSaudi();if(CFKEY[w])loadCompFile(w);render();}
+/* every tab that shows a competition asks the source for its table and its scorers as soon as
+   it opens, and again as those clocks run out while the tab stays in front of him */
+var LIVEC={},LIVEASK={};
+var CKEY={s:'lge',sa:'saudi',a:'acl',k:'conf',bl:'bundesliga',f1:'ligue1',p1:'primeira',eu:'uel',as:'acl_asia'};
+function liveAsk(w){
+  var key=CKEY[w];
+  if(!key||!window.ZSC_COMP||LIVEASK[w])return;
+  LIVEASK[w]=1;
+  ZSC_COMP.watch(key,function(v){LIVEC[key]=v||null;
+    try{document.body.setAttribute('data-comp',v?'live':'file')}catch(e){}
+    if(cur===w)render();});
+}
+function show(w){if(w==='g')w='s';/* the scorers live under the table now, so an old link lands there */cur=w;['s','g','a','k','e','l','i','v','sa','bl','f1','p1','eu','as'].forEach(function(k){var e=document.getElementById('tab'+k.toUpperCase());if(e)e.className='tab'+(k===w?' on':'');});if(w==='a')loadComp('acl');if(w==='k')loadComp('conf');if(w==='e'||w==='l'||w==='i'||w==='v'||w==='s')loadLs();if(w==='sa')loadSaudi();if(CFKEY[w])loadCompFile(w);liveAsk(w);render();}
 function nrm(s){return String(s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[\s\-_.·()]/g,'').replace(/^نادي/,'').replace(/^ال/,'')}
 var CI={},PI={};
 function buildIdx(){var k;for(k in (window.ZCREST||{})){CI[nrm(k)]=window.ZCREST[k]}for(k in (window.ZPHOTO||{})){PI[nrm(k)]=window.ZPHOTO[k]}}
@@ -266,11 +279,14 @@ function compHTML(key){
   if(!d) return '<div class="load">'+(LOADING[key]?'بجيب جداول المجموعات…':'جاري التحميل…')+'</div>';
   if(d.err) return '<div class="load">مش قادر أجيب جداول البطولة دي دلوقتي. جرّب تحديث الصفحة.</div>';
   var h='';
-  if(!d.groups.length&&!d.scorers.length) return '<div class="load">مفيش جداول مجموعات للبطولة دي دلوقتي.</div>';
-  d.groups.forEach(function(g){
+  var lv=LIVEC[key]||null;
+  var groups=(lv&&lv.table&&(lv.table.groups||[]).length)?lv.table.groups:(d.groups||[]);
+  var scs=(lv&&(lv.scorers||[]).length)?lv.scorers:(d.scorers||[]);
+  if(!groups.length&&!scs.length) return '<div class="load">مفيش جداول مجموعات للبطولة دي دلوقتي.</div>';
+  groups.forEach(function(g){
     h+='<div class="sect"><div class="sh">المجموعة '+esc(g.group)+'</div>'+tableHTML(g.rows,'')+'</div>';
   });
-  h+='<div class="sect"><div class="sh">هدافو '+(d.name||'البطولة')+'</div>'+(d.scorers.length?scHTML(d.scorers):'<div class="load">مفيش قائمة هدافين للبطولة دي دلوقتي.</div>')+'</div>';
+  h+='<div class="sect"><div class="sh">هدافو '+(d.name||'البطولة')+'</div>'+(scs.length?scHTML(scs):'<div class="load">مفيش قائمة هدافين للبطولة دي دلوقتي.</div>')+'</div>';
   return h;
 }
 function loadComp(key){
@@ -356,7 +372,8 @@ function loadCompFile(k){
 function cfHTML(k){
   var d=CFD[k];
   if(!d) return '<div class="load">بجيب بيانات البطولة…</div>';
-  var h='', t=d.table||null;
+  var lv=LIVEC[CFKEY[k]]||null;
+  var h='', t=(lv&&lv.table)||d.table||null;
   function rowsOf(list){
     return (list||[]).map(function(r){return {rank:r.rank,team:r.team,img:r.img||'',p:r.p,w:r.w,d:r.d,l:r.l,gf:r.gf,ga:r.ga,gd:r.gd,pts:r.pts}});
   }
@@ -368,7 +385,7 @@ function cfHTML(k){
   } else if(t&&(t.rows||[]).length){
     h+=tableHTML(rowsOf(t.rows),'');
   }
-  var sc=(d.scorers||[]).map(function(s){
+  var sc=((lv&&(lv.scorers||[]).length)?lv.scorers:(d.scorers||[])).map(function(s){
     return {player:s.player,club:s.club,goals:s.goals,id:s.id,img:s.img||''};
   });
   if(sc.length) h+='<div class="sect"><div class="sh">هدافي '+esc(d.name||'البطولة')+'</div>'+scHTML(sc,1)+'</div>';
@@ -387,9 +404,12 @@ function loadSaudi(){
 function saudiHTML(){
   var d=SAD;
   if(!d)return '<div class="load">بجيب جدول الدوري السعودي…</div>';
-  var rows=((d.table&&d.table.rows)||[]).map(function(r){return {rank:r.rank,team:r.team,img:r.img||'',p:r.p,w:r.w,d:r.d,l:r.l,gf:'',ga:'',gd:r.gd,pts:r.pts}});
+  var lv=LIVEC.saudi||null;
+  var src=(lv&&lv.table&&(lv.table.rows||[]).length)?lv.table.rows:((d.table&&d.table.rows)||[]);
+  var rows=src.map(function(r){return {rank:r.rank,team:r.team,img:r.img||'',p:r.p,w:r.w,d:r.d,l:r.l,gf:'',ga:'',gd:r.gd,pts:r.pts}});
   var h=rows.length?tableHTML(rows,''):'<div class="load">مفيش جدول محفوظ للدوري السعودي دلوقتي.</div>';
-  if((d.scorers||[]).length)h+='<div class="sect"><div class="sh">هدافو الدوري السعودي</div>'+scHTML(d.scorers)+'</div>';
+  var sc=(lv&&(lv.scorers||[]).length)?lv.scorers:(d.scorers||[]);
+  if(sc.length)h+='<div class="sect"><div class="sh">هدافو الدوري السعودي</div>'+scHTML(sc)+'</div>';
   return h;
 }
 function render(){
@@ -400,14 +420,17 @@ function render(){
   else if(cur==='v') o.innerHTML=LS?lsHTML('v'):'<div class="load">بجيب جدول الدوري الإسباني…</div>';
   else if(cur==='s'){
     var eg=(LS&&LS.comps&&LS.comps.eg)||null;
-    var rows=eg?(eg.table||[]).map(function(r){return {rank:r.rank,team:r.name,img:r.img||'',p:r.played,w:r.won,d:r.drawn,l:r.lost,gf:r.gf,ga:r.ga,gd:r.gd,pts:r.points}}):((D&&D.standings)||[]);
+    var lv=LIVEC.lge||null;
+    var rows=(lv&&lv.table&&(lv.table.rows||[]).length)?lv.table.rows
+      :(eg?(eg.table||[]).map(function(r){return {rank:r.rank,team:r.name,img:r.img||'',p:r.played,w:r.won,d:r.drawn,l:r.lost,gf:r.gf,ga:r.ga,gd:r.gd,pts:r.points}}):((D&&D.standings)||[]));
     if(rows.length){
       rows.sort(function(a,b){return (b.pts-a.pts)||((b.gd||0)-(a.gd||0))||((b.gf||0)-(a.gf||0))});
       rows.forEach(function(r,i){r.rank=i+1});
     }
     var h=rows.length?tableHTML(rows,''):'<div class="load">بجيب جدول الدوري…</div>';
     /* the league's own top scorers, under its table, the same shape as the other competitions */
-    if(D&&D.scorers&&D.scorers.length)h+='<div class="sect"><div class="sh">هدافو الدوري المصري</div>'+scHTML(D.scorers)+'</div>';
+    var scEg=(lv&&(lv.scorers||[]).length)?lv.scorers:((D&&D.scorers)||[]);
+    if(scEg.length)h+='<div class="sect"><div class="sh">هدافو الدوري المصري</div>'+scHTML(scEg)+'</div>';
     o.innerHTML=h;
   }
 
