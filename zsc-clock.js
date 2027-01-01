@@ -15,7 +15,7 @@
 */
 (function(){
   var M={}, at=0, cb=null, started=false;
-  var RAW='https://raw.githubusercontent.com/amini66744-ui/zsc/data/data/live.json';
+  var RAW='https://raw.githubusercontent.com/amini66744-ui/zsc/data/live.json';
   var LOCAL='data/live.json';
   var POLL=20000;
 
