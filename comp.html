@@ -199,14 +199,23 @@ function sameClub(a,b){
 }
 function srcId(id){return /^\d{7,8}$/.test(String(id||''))}
 function dayOf(m){var d=String(m.date||'').replace(/[^\d]/g,'');return d.slice(0,8)}
+function appName(n){
+  try{if(window.ZTEAMS&&window.ZTEAMS[n])return 1}catch(e){}
+  try{if(window.ZCREST&&window.ZCREST[n])return 1}catch(e){}
+  return 0;
+}
 function better(a,b){
-  /* which of two rows for the same fixture to keep: the one the source gave us, then the one with
-     the fuller Arabic names, then the one that carries a kickoff time */
+  /* which of two rows for the same fixture to keep: the one the source gave us, then the one
+     whose club names are the app's own («كالياري», not «نادي كالياري»), then the one that
+     carries a kickoff time. A longer spelling used to win, which is how the «نادي» copy of a
+     row could survive next to the clean one. */
   var sa=srcId(a.id)?1:0, sb=srcId(b.id)?1:0;
   if(sa!==sb)return sa>sb;
-  var la=String(a.home||'').length+String(a.away||'').length;
-  var lb=String(b.home||'').length+String(b.away||'').length;
-  if(la!==lb)return la>lb;
+  var ka=appName(a.home)+appName(a.away), kb=appName(b.home)+appName(b.away);
+  if(ka!==kb)return ka>kb;
+  var pa=(/^\s*(نادي|نادى)\s/.test(String(a.home||''))?0:1)+(/^\s*(نادي|نادى)\s/.test(String(a.away||''))?0:1);
+  var pb=(/^\s*(نادي|نادى)\s/.test(String(b.home||''))?0:1)+(/^\s*(نادي|نادى)\s/.test(String(b.away||''))?0:1);
+  if(pa!==pb)return pa>pb;
   return !!(a.time)&&!b.time;
 }
 function dedupeList(rows){

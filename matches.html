@@ -283,7 +283,85 @@ function renderStatic(list){
    A match both sides know is drawn once. The fixture row is the richer card (kickoff, crests,
    the live clock) and keeps the match while it is in play; once it is over the results row wins
    because that is the row that carries the final score. */
-function pairKey(h,a){var x=nmKey(h),y=nmKey(a);return (x||y)?(x+'|'+y):''}
+function pairKey(h,a){var x=clKey(h),y=clKey(a);return (x&&y)?(x+'|'+y):''}
+/* One match is one row. Two feeds spell a club two ways («كالياري» and «نادي كالياري»), so the
+   rows are collapsed on the match itself: the source id when both carry one, otherwise the two
+   club keys with the day. The row kept is the one the app's own team list knows, the one that
+   carries a score, and the one the running clock agrees with; a score that disagrees is not
+   hidden, it is recorded in ZSC_DUPES so it can be reported. */
+function knownName(n){
+  try{if(LOCAL[n])return 1}catch(e){}
+  try{if(window.ZTEAMS&&window.ZTEAMS[n])return 1}catch(e){}
+  return 0;
+}
+function scOf(x){var h=x&&x.hs,a=x&&x.as;return (h!==null&&h!==undefined&&a!==null&&a!==undefined)?(h+' - '+a):''}
+function canonName(x){
+  var k=knownName(x.home)+knownName(x.away);
+  var p=(/^\s*(نادي|نادى)\s/.test(String(x.home||''))?0:1)+(/^\s*(نادي|نادى)\s/.test(String(x.away||''))?0:1);
+  return k*4+p*2+(scOf(x)?1:0);
+}
+function noteDup(a,b,why){
+  try{
+    (window.ZSC_DUPES=window.ZSC_DUPES||[]).push({day:(a.e&&a.e.key)||'',comp:(a.e&&a.e.comp)||'',
+      id:String((a.e.x&&a.e.x.id)||(b.e.x&&b.e.x.id)||''),
+      home:(a.e.x&&a.e.x.home)||'',away:(a.e.x&&a.e.x.away)||'',
+      kept:why.kept,dropped:why.dropped,scores:why.scores,reason:why.reason});
+  }catch(e){}
+}
+function pickRow(a,b){
+  var xa=a.e.x||{},xb=b.e.x||{};
+  var sa=scOf(xa),sb=scOf(xb);
+  if(sa&&sb&&sa!==sb){
+    var st=clockState(String(xa.id||xb.id||''));
+    var want=(st&&st.hs!==null&&st.hs!==undefined)?(st.hs+' - '+st.as):'';
+    var w=(want&&sa===want)?a:((want&&sb===want)?b:null);
+    var pick=w||(canonName(xa)>=canonName(xb)?a:b);
+    noteDup(a,b,{kept:(pick===a?sa:sb),dropped:(pick===a?sb:sa),scores:sa+' / '+sb,reason:'score'});
+    return pick;
+  }
+  return canonName(xa)>=canonName(xb)?a:b;
+}
+/* the same club under two spellings: the two feeds write «برايتون» and «برايتون أند هوف ألبيون»,
+   «مان يونايتد» and «مانشستر يونايتد», «كالياري» and «نادي كالياري». One shared word of four
+   letters or more is the club; «مان» alone is not, so Manchester City and Manchester United
+   never collapse into one. */
+function teamSame(a,b){
+  var x=clKey(a),y=clKey(b);
+  if(!x||!y)return false;
+  if(x===y)return true;
+  var ta=x.split(' '),tb=y.split(' '),i;
+  for(i=0;i<ta.length;i++){if(ta[i].length>=4&&tb.indexOf(ta[i])>=0)return true}
+  return false;
+}
+function timeOf(x){var t=String((x&&x.time)||'');return /^\d{1,2}:\d{2}/.test(t)?t:''}
+function sameFixture(a,b){
+  var xa=a.e.x||{},xb=b.e.x||{};
+  var ida=xa.id?String(xa.id):'',idb=xb.id?String(xb.id):'';
+  if(ida&&idb&&ida===idb)return true;
+  if(String(a.e.key||'')!==String(b.e.key||''))return false;
+  if(!(teamSame(xa.home,xb.home)&&teamSame(xa.away,xb.away)))return false;
+  var ta=timeOf(xa),tb=timeOf(xb);
+  return !ta||!tb||ta===tb;
+}
+function dedupeDay(items){
+  var out=[],byId={},byPair={};
+  (items||[]).forEach(function(it){
+    var x=it.e.x||{};
+    var id=x.id?String(x.id):'';
+    var pk=(pairKey(x.home,x.away)||'')+'@'+String(it.e.key||'');
+    var hit=(id&&byId[id])||(pk&&byPair[pk])||null;
+    if(!hit){
+      for(var i=0;i<out.length;i++){if(sameFixture(out[i],it)){hit=out[i];break}}
+    }
+    if(!hit){if(id)byId[id]=it;if(pk)byPair[pk]=it;out.push(it);return}
+    var pick=pickRow(hit,it);
+    if(pick===it){
+      var j=out.indexOf(hit);if(j>=0)out[j]=it;
+      if(id)byId[id]=it;if(pk)byPair[pk]=it;
+    }
+  });
+  return out;
+}
 function clockState(id){
   try{return (window.ZSC_CLOCK&&ZSC_CLOCK.state&&id)?ZSC_CLOCK.state(id):null}catch(e){return null}
 }
@@ -319,7 +397,7 @@ function dayItems(){
     if(id)ids[id]=1;if(pk)pairs[pk]=1;
     out.push({e:e,fin:true});
   });
-  return out;
+  return dedupeDay(out);
 }
 function tkey(e){
   var x=(e&&e.x)||{},t=String(x.time||e.t||'');
@@ -395,6 +473,23 @@ function lsStoreSave(o){try{
   var ks=Object.keys(o).sort();if(ks.length>400){ks.slice(0,ks.length-400).forEach(function(k){delete o[k]})}
   localStorage.setItem(LSFINKEY,JSON.stringify(o));
 }catch(e){}}
+/* The livescore feed numbers a match differently from us, so data/lsmap.json is read once and
+   turned round: livescore id -> our own match id. A stored livescore row then carries our id,
+   and the same match can no longer sit twice under two ids and two spellings. */
+var LS_EID2APP={};
+(function(){
+  try{
+    fetch('data/lsmap.json?t='+Math.floor(Date.now()/600000),{cache:'no-store'})
+      .then(function(r){return r.json()})
+      .then(function(d){
+        var p=(d&&d.pairs)||{},k;
+        for(k in p){if(p[k]&&p[k].eid)LS_EID2APP[String(p[k].eid)]=k}
+        window.LS_EID2APP=LS_EID2APP;
+        try{render()}catch(e){}
+      })
+      .catch(function(){});
+  }catch(e){}
+})();
 /* The source's own competition decides the group, matched exactly against the competitions this
    app already carries: its code first, then its competition name. It used to match a single word,
    and that filed the FA Cup, the Welsh league and the Libyan league under the English Premier
@@ -466,11 +561,14 @@ function lsDayFetch(key){
   }).catch(function(){return []});
 }
 function lsFinRows(store){
-  var rows=[];
+  var rows=[],rev=(window.LS_EID2APP||{});
   Object.keys(store).forEach(function(id){
     var r=store[id];
     if(!WL[r.comp])return;              /* an old stored row from a competition we no longer carry */
-    rows.push({x:{id:id,home:r.home,away:r.away,hi:r.hi||'',ai:r.ai||'',hs:r.hs,as:r.as},
+    /* the livescore id is not ours: data/lsmap.json pairs it with our own match id, and the
+       row takes that id so the same match cannot sit twice under two ids */
+    var ourId=rev[String(id)]||id;
+    rows.push({x:{id:ourId,home:r.home,away:r.away,hi:r.hi||'',ai:r.ai||'',hs:r.hs,as:r.as},
                comp:r.comp,name:r.cname||nameOf(r.comp),d:new Date(r.key+'T12:00:00'),key:r.key,date:r.key,round:''});
   });
   return rows;
