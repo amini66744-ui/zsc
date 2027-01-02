@@ -119,8 +119,8 @@ function age(ts){
 }
 function subLine(){
   var n=(window.ITEMS||[]).length, s='';
-  if(n)s+=arD(n)+' خبر · ';
-  s+=(lastLoad?('آخر تحديث '+clock(new Date(lastLoad))):'بيجيب الأخبار…');
+  if(n)s+=arD(n)+' خبر جديد· ';
+  s+=(lastLoad?('آخر خبرlock(new Date(lastLoad))):'بيجيب الأخبار…');
   if(lastLoad&&(Date.now()-lastLoad)>REFRESH_MS*2)s+=' · ';
   var el=document.getElementById('sub');
   if(el)el.textContent=s;
