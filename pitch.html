@@ -265,6 +265,33 @@ html:not(.theme-dark) .rank:not(.r1){color:#333333}
 html.theme-dark .rank:not(.r1){color:#e8e8ec}
 html:not(.theme-dark) thead th{background:#111111}
 html.theme-dark thead th{background:#26262a}
+/* ---------- آخر المواجهات: the last meetings between the two teams ----------
+   one row per meeting the source printed: its date and competition above, the two sides and
+   the score below. The chrome is the page's own monochrome; only the crests carry colour,
+   and the winner is read by weight rather than by a badge. */
+.h2h{display:block}
+.h2h .hm{padding:10px 0;border-bottom:1px solid var(--stroke)}
+.h2h .hm:last-child{border-bottom:0;padding-bottom:2px}
+.h2h .hm:first-child{padding-top:2px}
+.h2h .hd{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:9.5px;
+  font-weight:600;color:var(--muted);margin-bottom:6px;line-height:1.3}
+.h2h .hd .cm{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.h2h .hd .dt{flex:none;font-variant-numeric:tabular-nums;letter-spacing:0}
+.h2h .hl{display:flex;align-items:center;gap:8px}
+.h2h .sd{flex:1;display:flex;align-items:center;gap:6px;min-width:0}
+.h2h .sd.h{justify-content:flex-start}
+.h2h .sd.a{justify-content:flex-end}
+.h2h .sd b{font-size:11.5px;font-weight:500;color:#8b8f97;white-space:nowrap;overflow:hidden;
+  text-overflow:ellipsis;min-width:0}
+html.theme-dark .h2h .sd b{color:#8f939b}
+.h2h .sd.w b{font-weight:800;color:var(--text)}
+.h2h .sd img{width:17px;height:17px;object-fit:contain;flex:none}
+.h2h .sd .mono{width:17px;height:17px;border-radius:50%;background:#f4f4f6;color:#111111;
+  font-size:7px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
+html.theme-dark .h2h .sd .mono{background:#232326;color:#ffffff}
+.h2h .sc{flex:none;min-width:46px;display:flex;align-items:center;justify-content:center;gap:5px;
+  font-size:12.5px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.5px}
+.h2h .sc i{font-style:normal;font-weight:600;color:#b9bcc2}
 </style>
 <link rel="stylesheet" href="zsc-mono.css?v=6">
 </head>
@@ -1271,6 +1298,56 @@ function detailsHTML(){
   h+=formHTML();
   return h+'</div>';
 }
+/* ---------- آخر المواجهات: the last meetings between the two teams ----------
+   Built from the source's own match page at build time (scripts/build_h2h.py) and filed per
+   match id, so the page reads its own file instead of asking a third party. A pair the source
+   has no history for has no entry, and the block draws nothing at all rather than an empty box. */
+var H2H=null,H2H_MID='',H2H_WAIT=null;
+function h2hLoad(){
+  if(!S.mid)return Promise.resolve(null);
+  if(H2H_MID===S.mid)return H2H_WAIT||Promise.resolve(H2H);
+  H2H_MID=S.mid;H2H=null;H2H_WAIT=null;
+  H2H_WAIT=fetch('data/h2h.json?t='+Math.floor(Date.now()/600000))
+    .then(function(r){return r.ok?r.json():null})
+    .then(function(d){
+      if(H2H_MID!==S.mid)return null;
+      var e=(d&&d.matches)?d.matches[S.mid]:null;
+      H2H=(e&&e.rows)?e.rows:[];
+      render();
+      return H2H;
+    }).catch(function(){if(H2H_MID===S.mid)H2H=[];return H2H});
+  return H2H_WAIT;
+}
+function h2hDate(d){
+  var x=String(d||'');
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(x))return '';
+  try{return new Date(x+'T12:00:00').toLocaleDateString('ar-EG',{day:'numeric',month:'short',year:'numeric'})}
+  catch(e){return ''}
+}
+function scoreCell(s){
+  /* the two numbers are placed by hand rather than left to the bidi algorithm: the first side
+     of the row is the one on the right, so its number has to sit on the right of the dash */
+  var m=/^\s*(\d+)\s*-\s*(\d+)\s*$/.exec(String(s||''));
+  if(!m)return '<b>'+esc(arDigits(String(s||'')))+'</b>';
+  return '<b>'+esc(arDigits(m[1]))+'</b><i>-</i><b>'+esc(arDigits(m[2]))+'</b>';
+}
+function h2hHTML(){
+  if(!H2H||!H2H.length)return '';
+  var h='<div class="card h2h"><h2>آخر المواجهات</h2>';
+  for(var i=0;i<H2H.length;i++){
+    var r=H2H[i]||{},hm=r.h||'',aw=r.a||'',w=r.w||'';
+    /* the row keeps the source's own orientation: its first side sits hard right with its
+       crest inboard, its second side hard left, the score between them */
+    h+='<div class="hm">'
+      +'<div class="hd"><span class="dt">'+esc(h2hDate(r.d))+'</span><span class="cm">'+esc(r.c||'')+'</span></div>'
+      +'<div class="hl">'
+      +'<span class="sd h'+(w==='h'?' w':'')+'"><b>'+esc(hm)+'</b>'+crest(crestOf(hm),hm)+'</span>'
+      +'<span class="sc">'+scoreCell(r.s)+'</span>'
+      +'<span class="sd a'+(w==='a'?' w':'')+'">'+crest(crestOf(aw),aw)+'<b>'+esc(aw)+'</b></span>'
+      +'</div></div>';
+  }
+  return h+'</div>';
+}
 function plinkFor(p,side){
   var tn=(side==='home'?H:A)||'', cr=crestOf(tn)||'';
   return 'player.html?'+(p.id?('id='+encodeURIComponent(p.id)+'&'):'')
@@ -1441,7 +1518,7 @@ function render(){
     if(k==='e')body=eventsPane();
     else if(k==='l')body=lineupPane();
     else if(k==='s')body=standingsPane();
-    else body=detailsHTML();
+    else{body=detailsHTML()+h2hHTML();if(H2H_MID!==S.mid)h2hLoad();}
   }
   if(body!==_lastBody){o.innerHTML=body;_lastBody=body}
   if(S.phase==='live'||S.phase==='ht')paintClock();
