@@ -224,9 +224,13 @@ def main():
     if limit:
         todo = todo[:limit]
 
-    done = empty = failed = rows_total = 0
+    done = empty = failed = rows_total = kept = 0
 
     def save():
+        # a run that read nothing new must not replace a good file with an empty one
+        if not store:
+            print('nothing filed and nothing held: file left as it was')
+            return
         out = {'updated': stamp.isoformat(timespec='seconds'), 'matches': store}
         tmp = OUT + '.tmp'
         json.dump(out, open(tmp, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
@@ -244,6 +248,16 @@ def main():
             if rows is None:
                 failed += 1
                 continue
+            prev = (store.get(mid) or {}).get('rows') or []
+            # a refresh may only add: rows already filed for this pair stay, so a page that
+            # answers with less than it did before can never shrink what the card shows
+            merged = {r['d']: r for r in prev if r.get('d')}
+            for r in rows:
+                merged[r['d']] = r
+            rows = sorted(merged.values(), key=lambda r: r['d'], reverse=True)[:KEEP]
+            if prev and not rows:
+                kept += 1
+                continue
             store[mid] = {'at': stamp.isoformat(timespec='seconds'), 'rows': rows}
             done += 1
             rows_total += len(rows)
@@ -253,8 +267,9 @@ def main():
                 save()
 
     save()
-    print('read %d pages: %d filed, %d with no history, %d failed; %d rows; file holds %d matches'
-          % (done + failed, done, empty, failed, rows_total, len(store)))
+    print('read %d pages: %d filed, %d with no history, %d failed, %d kept as they were; '
+          '%d rows; file holds %d matches'
+          % (done + failed + kept, done, empty, failed, kept, rows_total, len(store)))
     print('left to read: %d' % max(0, len(targets) - len([m for m in store if m in seen])))
 
 
