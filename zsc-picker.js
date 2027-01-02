@@ -60,14 +60,6 @@
       '.zpk-b{flex:1;height:42px;border-radius:14px;border:0;font-family:inherit;font-size:14px;font-weight:800;cursor:pointer}',
       '.zpk-ok{background:#111111;color:#fff}',
       '.zpk-no{background:#faf4f5;color:#1b1b1d}',
-      'html.theme-dark .zpk{background:#17161a;color:#f2f2f3}',
-      'html.theme-dark .zpk-d{color:#f2f2f3}',
-      'html.theme-dark .zpk-d.out{color:#5a545a}',
-      'html.theme-dark .zpk-nav{background:#232227;border-color:#2c2c30}',
-      'html.theme-dark .zpk-ft{border-top-color:#2c2c30}',
-      'html.theme-dark .zpk-no{background:#232227;color:#e8e8ec}',
-      'html.theme-dark .zpk-d.today{color:#ffffff;box-shadow:inset 0 0 0 1.5px #ffffff}',
-      'html.theme-dark .zpk-d.sel{background:#111111;color:#fff}'
     ].join('');
     document.head.appendChild(s);
   }

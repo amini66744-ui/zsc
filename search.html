@@ -2,8 +2,8 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<script>(function(){var d=document.documentElement;try{var m=(location.search.match(/[?&]theme=(dark|light)/)||[])[1];if(m){try{localStorage.setItem("zsc-theme",m)}catch(e){}}else{try{m=localStorage.getItem("zsc-theme")}catch(e){}}if(!m){m=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}if(m==="dark")d.className=(d.className?d.className+" ":"")+"theme-dark";}catch(e){}})();</script>
-<meta name="color-scheme" content="light dark">
+<script>(function(){var d=document.documentElement;try{d.classList.remove('theme-dark')}catch(e){}try{localStorage.removeItem('zsc-theme')}catch(e){}try{d.style.colorScheme='light'}catch(e){}})();</script><style>html{background:#f8f8f8;color-scheme:light}</style>
+<meta name="color-scheme" content="light">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>بحث</title>
@@ -31,14 +31,7 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:'ZSC',system-ui
 .empty{margin:26px 14px;background:var(--card);border:1px solid var(--stroke);border-radius:16px;padding:22px;text-align:center;color:var(--muted);font-size:13px;line-height:1.8}
 .empty b{color:var(--text)}
 .lead{margin:14px 14px 0;background:var(--card);border:1px solid var(--stroke);border-radius:16px;padding:16px;font-size:12.5px;color:var(--muted);line-height:1.9}
-html.theme-dark{--red:#ffffff;--bg:#0f0f10;--text:#f2f2f3;--muted:#a9a9b0;--stroke:#2c2c30;--card:#1b1b1d;color-scheme:dark}
-html.theme-dark body{background:var(--bg);color:var(--text)}
-html.theme-dark .top{background:var(--card);border-color:var(--stroke)}
-html.theme-dark .box{background:#232326;border-color:var(--stroke)}
-html.theme-dark .r,html.theme-dark .empty,html.theme-dark .lead{background:var(--card);border-color:var(--stroke)}
-html.theme-dark .r img,html.theme-dark .r .no{background:#232326}
 </style>
-<script src="theme.js"></script>
 <script src="data/teams.js"></script>
 <script src="data/comps.js"></script>
 <script src="data/player_index.js"></script>
@@ -49,11 +42,8 @@ html.theme-dark .r img,html.theme-dark .r .no{background:#232326}
    Light: text black, secondary #33333a, borders #dcdce1, round numbers #333333, table header #111111.
    Dark:  text white, secondary #e2e2ea, borders #4d4d59, table header #26262a. */
 :root{--text:#000000;--ink:#000000;--muted:#33333a;--mut:#33333a;--stroke:#dcdce1}
-html.theme-dark{--text:#ffffff;--ink:#ffffff;--muted:#e2e2ea;--mut:#e2e2ea;--stroke:#4d4d59}
 html:not(.theme-dark) .rank:not(.r1){color:#333333}
-html.theme-dark .rank:not(.r1){color:#e8e8ec}
 html:not(.theme-dark) thead th{background:#111111}
-html.theme-dark thead th{background:#26262a}
 </style>
 <link rel="stylesheet" href="zsc-mono.css?v=6">
 </head>
@@ -155,7 +145,7 @@ window.ZSC_BACK=goBack;
 render('');
 </script>
 <script src="ver.js?v=20270102113248"></script>
-<script src="zsc-nav.js?v=13"></script>
-<script src="zsc-fav.js?v=7"></script>
+<script src="zsc-nav.js?v=14"></script>
+<script src="zsc-fav.js?v=8"></script>
 </body>
 </html>

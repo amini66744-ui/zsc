@@ -189,10 +189,7 @@
       + 'stroke-linecap:round;stroke-linejoin:round}'
       + '.zscfav.on{color:#111111}'
       + '.zscfav.on svg{fill:currentColor}'
-      + 'html.theme-dark .zscfav{color:#a9a9b0}'
-      + 'html.theme-dark .zscfav.on{color:#ffffff}'
       + '.m.fv{box-shadow:inset 0 0 0 2px #111111}'
-      + 'html.theme-dark .m.fv{box-shadow:inset 0 0 0 2px #ffffff}';
     document.head.appendChild(s);
   }
   function paintStar() {

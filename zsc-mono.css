@@ -1,64 +1,15 @@
-/* one ink for the whole app: black on white, white on black.
-   Anything painted with the accent takes the opposite ink, so no text disappears in either theme. */
-html.theme-dark .btn{color:#0f0f10!important}
-html.theme-dark .hchip.on{color:#0f0f10!important}
-html.theme-dark .live{color:#0f0f10!important}
-html.theme-dark .livebtn{color:#0f0f10!important}
-html.theme-dark .logo{color:#0f0f10!important}
-html.theme-dark .mc .cc .cdot.run{color:#0f0f10!important}
-html.theme-dark .rank.r1{color:#0f0f10!important}
-html.theme-dark .retry .btn{color:#0f0f10!important}
-html.theme-dark .sc .item.hdr{color:#0f0f10!important}
-html.theme-dark .scline .cclock{color:#0f0f10!important}
-html.theme-dark .send{color:#0f0f10!important}
-html.theme-dark .sub .s.on{color:#0f0f10!important}
-html.theme-dark .sw.on{color:#0f0f10!important}
-html.theme-dark .tab.on{color:#0f0f10!important}
-html.theme-dark .toggle div.on{color:#0f0f10!important}
-html.theme-dark .ttab.on{color:#0f0f10!important}
-html.theme-dark .vote div.on{color:#0f0f10!important}
+
 /* rank badges are black circles with white numbers, mirrored in dark */
 html:not(.theme-dark) .rank{background:#111111!important;color:#ffffff!important}
-html.theme-dark .rank{background:#ffffff!important;color:#0f0f10!important}
 /* the dot inside a live pill takes the pill's opposite ink, not the accent */
 html:not(.theme-dark) .live .lvd{background:#ffffff!important}
-html.theme-dark .live .lvd{background:#0f0f10!important}
-
-/* an active pill in light is ink on paper; in dark it is paper on ink, never ink on ink */
-html.theme-dark .chip.on,
-html.theme-dark .tab.on,
-html.theme-dark .ttab.on,
-html.theme-dark .sw.on,
-html.theme-dark .s.on,
-html.theme-dark .hchip.on,
-html.theme-dark .toggle div.on,
-html.theme-dark .vote div.on{background:#ffffff!important;border-color:#ffffff!important;color:#0f0f10!important}
-html.theme-dark .chip.on svg,
-html.theme-dark .tab.on svg,
-html.theme-dark .ttab.on svg{fill:currentColor!important}
-
-/* the live row is a row, not a pill: its names take the theme ink */
-html.theme-dark .lv{color:#f2f2f3!important}
-html.theme-dark .lv .nm,html.theme-dark .lv .r1{color:#f2f2f3!important}
 /* a highlighted (favourite-club) match row is an ordinary card: no filled plate in
    either theme, the same surface and the same ink as every other row */
 .m.z,.m.z.lv{background:#fff!important;border-color:var(--stroke)!important;color:#111111!important}
-html.theme-dark .m.z,html.theme-dark .m.z.lv{background:var(--card)!important;border-color:var(--stroke)!important;color:#f2f2f3!important}
 .m.z .r1,.m.z .mid .more{color:var(--muted)!important}
 .m.z .nm,.m.z .cnm{color:inherit!important}
 .m.z .side .mono{background:#f4f4f6!important;color:#111111!important}
-html.theme-dark .m.z .side .mono{background:#232326!important;color:#ffffff!important}
 .m.z .mid .tm{background:#f4f4f6!important;color:#111111!important}
-html.theme-dark .m.z .mid .tm{background:#232326!important;color:#ffffff!important}
 .m.z.lv .mc .cc .cnum{color:#111111!important}
-html.theme-dark .m.z.lv .mc .cc .cnum{color:#f2f2f3!important}
 .m.z.lv .mc .cc .cph{color:var(--muted)!important}
-/* the live dot pill */
-html.theme-dark .mc .cc .cdot.run{background:#ffffff!important;color:#0f0f10!important}
-
-/* the live row's own labels: the score line is white in dark, ink in light */
-html.theme-dark .m.lv .cnm{color:#f2f2f3!important}
 html:not(.theme-dark) .m.lv .cnm{color:#111111!important}
-
-/* the score pill in dark: white background with the white ink made the digits invisible */
-html.theme-dark .mid .tm.sc{background:#232326!important;color:#ffffff!important}

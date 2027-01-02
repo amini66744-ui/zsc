@@ -2,8 +2,8 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<script>(function(){var d=document.documentElement;try{var m=(location.search.match(/[?&]theme=(dark|light)/)||[])[1];if(m){try{localStorage.setItem("zsc-theme",m)}catch(e){}}else{try{m=localStorage.getItem("zsc-theme")}catch(e){}}if(!m){m=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}if(m==="dark")d.className=(d.className?d.className+" ":"")+"theme-dark";}catch(e){}})();</script>
-<meta name="color-scheme" content="light dark">
+<script>(function(){var d=document.documentElement;try{d.classList.remove('theme-dark')}catch(e){}try{localStorage.removeItem('zsc-theme')}catch(e){}try{d.style.colorScheme='light'}catch(e){}})();</script><style>html{background:#f8f8f8;color-scheme:light}</style>
+<meta name="color-scheme" content="light">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
@@ -12,7 +12,7 @@
 <style>
   @font-face{font-family:'ZSC';src:url('fonts/cairo400.ttf') format('truetype');font-weight:400}
   @font-face{font-family:'ZSC';src:url('fonts/cairo700.ttf') format('truetype');font-weight:700}
-  :root{--red:#111111;--bg:#f8f8f8;--text:#1a1a1a;--muted:#666;--stroke:#ececef;--card:#fff;color-scheme:light dark}
+  :root{--red:#111111;--bg:#f8f8f8;--text:#1a1a1a;--muted:#666;--stroke:#ececef;--card:#fff;color-scheme:light}
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{height:100%}
   body{margin:0;background:var(--bg);color:var(--text);font-family:'ZSC',system-ui,sans-serif;
@@ -62,13 +62,6 @@
   .off{margin:26px 14px;background:#fff;border:1px solid var(--stroke);border-radius:16px;padding:16px;
        font-size:12px;line-height:1.9;color:var(--muted);text-align:center}
   .off b{color:var(--text);font-size:13px;display:block;margin-bottom:6px}
-  html.theme-dark{--red:#ffffff;--bg:#0f0f10;--text:#f2f2f3;--muted:#a9a9b0;--stroke:#2c2c30;--card:#1b1b1d;color-scheme:dark}
-  html.theme-dark body{background:var(--bg);color:var(--text)}
-  html.theme-dark .top,html.theme-dark .bar,html.theme-dark .b,html.theme-dark .off,html.theme-dark .chip{background:var(--card)}
-  html.theme-dark .b{border-color:var(--stroke)}
-  html.theme-dark .row.me .b{background:#111111;border-color:#111111;color:#fff}
-  html.theme-dark .logo.has-img{background:none;border:0;border-radius:0}
-  html.theme-dark .logo img,html.theme-dark .av img{filter:invert(1)}
   body{padding-top:env(safe-area-inset-top,0px)}
   .top{top:env(safe-area-inset-top,0px)}
   .chat{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
@@ -79,11 +72,8 @@
    Light: text black, secondary #33333a, borders #dcdce1, round numbers #333333, table header #111111.
    Dark:  text white, secondary #e2e2ea, borders #4d4d59, table header #26262a. */
 :root{--text:#000000;--ink:#000000;--muted:#33333a;--mut:#33333a;--stroke:#dcdce1}
-html.theme-dark{--text:#ffffff;--ink:#ffffff;--muted:#e2e2ea;--mut:#e2e2ea;--stroke:#4d4d59}
 html:not(.theme-dark) .rank:not(.r1){color:#333333}
-html.theme-dark .rank:not(.r1){color:#e8e8ec}
 html:not(.theme-dark) thead th{background:#111111}
-html.theme-dark thead th{background:#26262a}
 </style>
 <link rel="stylesheet" href="zsc-mono.css?v=6">
 <meta name="zsc-build" content="20270102113248">
@@ -114,8 +104,8 @@ html.theme-dark thead th{background:#26262a}
 </div>
 
 <script src="chat-config.js?v=1"></script>
-<script src="zsc-nav.js?v=13"></script>
-<script src="zsc-fav.js?v=7"></script>
+<script src="zsc-nav.js?v=14"></script>
+<script src="zsc-fav.js?v=8"></script>
 <script>
 (function(){
   var CFG=window.ZSC_CHAT||{};
