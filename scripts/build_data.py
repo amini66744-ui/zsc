@@ -539,6 +539,42 @@ def lineup(mid):
     return None
 
 
+
+def lineup_players(path):
+    """How many players a stored lineup file actually names."""
+    try:
+        d = json.load(open(path, encoding='utf-8'))
+    except Exception:
+        return 0
+    n = 0
+    for _tid, team in (d.get('lineup') or {}).items():
+        if not isinstance(team, dict):
+            continue
+        for g in ('G', 'D', 'M', 'F'):
+            grp = team.get(g) or {}
+            items = grp.items() if isinstance(grp, dict) else enumerate(grp or [])
+            for _k, row in items:
+                if ((row or {}).get('player') or {}).get('title'):
+                    n += 1
+    return n
+
+
+
+def lineup_players_payload(lu):
+    """The same count, for a payload that has not been written to disk yet."""
+    n = 0
+    for _tid, team in (lu.get('lineup') or {}).items():
+        if not isinstance(team, dict):
+            continue
+        for g in ('G', 'D', 'M', 'F'):
+            grp = team.get(g) or {}
+            items = grp.items() if isinstance(grp, dict) else enumerate(grp or [])
+            for _k, row in items:
+                if ((row or {}).get('player') or {}).get('title'):
+                    n += 1
+    return n
+
+
 def build_lineups(fixtures, det):
     """Static lineups so the match page never depends on the phone reaching the source.
     One small file per match plus a tiny index, so a phone never downloads them all."""
@@ -546,8 +582,14 @@ def build_lineups(fixtures, det):
     os.makedirs(d, exist_ok=True)
     ids = set()
     for fn in os.listdir(d):
-        if fn.endswith('.json'):
-            ids.add(fn[:-5])
+        if not fn.endswith('.json'):
+            continue
+        mid = fn[:-5]
+        # a file that carries the two teams but not one player is a read that came back before
+        # the source published the eleven: it is worth nothing on screen, so it counts as
+        # missing and is read again on a later run
+        if lineup_players(os.path.join(d, fn)) > 0:
+            ids.add(mid)
     today = datetime.datetime.now(CAIRO).date()
     want = []
     for f in fixtures:
@@ -564,7 +606,9 @@ def build_lineups(fixtures, det):
     if want:
         with ThreadPoolExecutor(max_workers=4) as ex:
             for mid, lu in zip(want, ex.map(lineup, want)):
-                if lu:
+                # never write a lineup with no player in it: an empty pitch is worse than a
+                # page that keeps asking, and a later run fills it the moment the source does
+                if lu and lineup_players_payload(lu):
                     json.dump(lu, open(os.path.join(d, '%s.json' % mid), 'w'), ensure_ascii=False, indent=0)
                     ids.add(mid)
                     got += 1
