@@ -18,7 +18,7 @@
 "away_r_coach": null,
 "home_formation": "3-4-2-1",
 "away_formation": "4-2-3-1",
-"type_formation": 2,
+"type_formation": 0,
 "match_status": 0
 },
 "lineup": {
@@ -65,13 +65,13 @@
 "1": {
 "team_id": 8686,
 "player": {
-"row_id": 1386006,
-"title": "جيلاردي",
-"player_number": 87,
-"image": "https://imgs.ysscores.com/player/64/17888658056517.png",
-"age": 23,
+"row_id": 958464,
+"title": "باليردي",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/17888656813229.png",
+"age": 27,
 "position": "قلب دفاع",
-"link": "https://www.ysscores.com/ar/player/1386006/Daniele-Ghilardi",
+"link": "https://www.ysscores.com/ar/player/958464/Leonardo-Balerdi",
 "team": {
 "row_id": 8686,
 "title": "روما",
@@ -137,13 +137,13 @@
 "3": {
 "team_id": 8686,
 "player": {
-"row_id": 958464,
-"title": "باليردي",
-"player_number": 26,
-"image": "https://imgs.ysscores.com/player/64/17888656813229.png",
-"age": 27,
+"row_id": 1386006,
+"title": "جيلاردي",
+"player_number": 87,
+"image": "https://imgs.ysscores.com/player/64/17888658056517.png",
+"age": 23,
 "position": "قلب دفاع",
-"link": "https://www.ysscores.com/ar/player/958464/Leonardo-Balerdi",
+"link": "https://www.ysscores.com/ar/player/1386006/Daniele-Ghilardi",
 "team": {
 "row_id": 8686,
 "title": "روما",
@@ -175,13 +175,13 @@
 "1": {
 "team_id": 8686,
 "player": {
-"row_id": 1800491,
-"title": "لولي",
-"player_number": 77,
-"image": "https://imgs.ysscores.com/player/64/17888659629553.png",
-"age": 19,
+"row_id": 1320176,
+"title": "ويسلي",
+"player_number": 43,
+"image": "https://imgs.ysscores.com/player/64/17807786569813.png",
+"age": 23,
 "position": "الظهير الأيمن",
-"link": "https://www.ysscores.com/ar/player/1800491/Emanuele-Lulli",
+"link": "https://www.ysscores.com/ar/player/1320176/Wesley",
 "team": {
 "row_id": 8686,
 "title": "روما",
@@ -211,13 +211,13 @@
 "2": {
 "team_id": 8686,
 "player": {
-"row_id": 1016132,
-"title": "كونيه",
-"player_number": 17,
-"image": "https://imgs.ysscores.com/player/64/9631690543602.png",
-"age": 25,
-"position": "خط وسط",
-"link": "https://www.ysscores.com/ar/player/1016132/Manu-Koné",
+"row_id": 198559,
+"title": "دي رون",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/17818736234338.png",
+"age": 35,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/198559/Marten-de-Roon",
 "team": {
 "row_id": 8686,
 "title": "روما",
@@ -283,13 +283,13 @@
 "4": {
 "team_id": 8686,
 "player": {
-"row_id": 1320176,
-"title": "ويسلي",
-"player_number": 43,
-"image": "https://imgs.ysscores.com/player/64/17807786569813.png",
+"row_id": 1180321,
+"title": "رينش",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/191691418988.png",
 "age": 23,
 "position": "الظهير الأيمن",
-"link": "https://www.ysscores.com/ar/player/1320176/Wesley",
+"link": "https://www.ysscores.com/ar/player/1180321/Devyne-Rensch",
 "team": {
 "row_id": 8686,
 "title": "روما",
@@ -321,13 +321,13 @@
 "1": {
 "team_id": 8686,
 "player": {
-"row_id": 325916,
-"title": "ديبالا",
-"player_number": 21,
-"image": "https://imgs.ysscores.com/player/64/371690710247.png",
-"age": 33,
-"position": "مهاجم ثاني",
-"link": "https://www.ysscores.com/ar/player/325916/Paulo-Dybala",
+"row_id": 1451196,
+"title": "بيسيلي",
+"player_number": 61,
+"image": "https://imgs.ysscores.com/player/64/17888657579807.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1451196/Niccolò-Pisilli",
 "team": {
 "row_id": 8686,
 "title": "روما",
@@ -506,7 +506,7 @@
 "substitute_plus": null,
 "player_lineup": null
 },
-"2": {
+"3": {
 "team_id": 9891,
 "player": {
 "row_id": 1415326,
@@ -528,7 +528,7 @@
 },
 "type": "lineup",
 "position": "D",
-"formation_position": 2,
+"formation_position": 3,
 "rating": null,
 "captain": 0,
 "man_match": null,
@@ -542,16 +542,16 @@
 "substitute_plus": null,
 "player_lineup": null
 },
-"3": {
+"2": {
 "team_id": 9891,
 "player": {
-"row_id": 1117058,
-"title": "مونتيريسي",
-"player_number": 30,
-"image": "https://imgs.ysscores.com/player/64/17888663406989.png",
-"age": 25,
+"row_id": 1327513,
+"title": "سيتاديني",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/1551690283036.png",
+"age": 24,
 "position": "قلب دفاع",
-"link": "https://www.ysscores.com/ar/player/1117058/Ilario-Monterisi",
+"link": "https://www.ysscores.com/ar/player/1327513/Giorgio-Cittadini",
 "team": {
 "row_id": 9891,
 "title": "فروزينوني",
@@ -564,9 +564,9 @@
 },
 "type": "lineup",
 "position": "D",
-"formation_position": 3,
+"formation_position": 2,
 "rating": null,
-"captain": 1,
+"captain": 0,
 "man_match": null,
 "yellow": null,
 "red": null,
@@ -616,7 +616,7 @@
 }
 },
 "M": {
-"1": {
+"2": {
 "team_id": 9891,
 "player": {
 "row_id": 746829,
@@ -626,42 +626,6 @@
 "age": 29,
 "position": "خط وسط مدافع",
 "link": "https://www.ysscores.com/ar/player/746829/Giacomo-Calò",
-"team": {
-"row_id": 9891,
-"title": "فروزينوني",
-"short_title": "فروزينوني",
-"full_title": "فروزينوني",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
-"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
-}
-},
-"type": "lineup",
-"position": "M",
-"formation_position": 1,
-"rating": null,
-"captain": 0,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-},
-"2": {
-"team_id": 9891,
-"player": {
-"row_id": 1189223,
-"title": "ماسيني",
-"player_number": 73,
-"image": "https://imgs.ysscores.com/player/64/17888665577401.png",
-"age": 25,
-"position": "خط وسط",
-"link": "https://www.ysscores.com/ar/player/1189223/Patrizio-Masini",
 "team": {
 "row_id": 9891,
 "title": "فروزينوني",
@@ -687,19 +651,55 @@
 "substitute_time": null,
 "substitute_plus": null,
 "player_lineup": null
+},
+"1": {
+"team_id": 9891,
+"player": {
+"row_id": 1189223,
+"title": "ماسيني",
+"player_number": 73,
+"image": "https://imgs.ysscores.com/player/64/17888665577401.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1189223/Patrizio-Masini",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
 }
 },
 "F": {
 "1": {
 "team_id": 9891,
 "player": {
-"row_id": 1342748,
-"title": "كفيرنادزي",
-"player_number": 17,
-"image": "https://imgs.ysscores.com/player/64/17888663615624.png",
-"age": 23,
-"position": "الجناح الأيسر",
-"link": "https://www.ysscores.com/ar/player/1342748/Giorgi-Kvernadze",
+"row_id": 850295,
+"title": "زيربين",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/17888663195451.png",
+"age": 27,
+"position": "خط الوسط الأيسر",
+"link": "https://www.ysscores.com/ar/player/850295/Alessio-Zerbin",
 "team": {
 "row_id": 9891,
 "title": "فروزينوني",
@@ -767,7 +767,7 @@
 "player": {
 "row_id": 1523327,
 "title": "قدجيميس",
-"player_number": 0,
+"player_number": 7,
 "image": "https://imgs.ysscores.com/player/64/17888665138320.png",
 "age": 24,
 "position": "الجناح الأيمن",
@@ -837,6 +837,880 @@
 "player_lineup": null
 }
 }
+}
+},
+"substitutions": {
+"8686": {
+"sub": [
+{
+"team_id": 8686,
+"player": {
+"row_id": 553849,
+"title": "جوليني",
+"player_number": 95,
+"image": "https://imgs.ysscores.com/player/64/17888655847180.png",
+"age": 31,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/553849/Pierluigi-Gollini",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 1337884,
+"title": "كوليراكيس",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888658407140.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1337884/Konstantinos-Koulierakis",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 540307,
+"title": "بيليغريني",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17888656031809.png",
+"age": 30,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/540307/Lorenzo-Pellegrini",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 1282008,
+"title": "كاسترو",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/17888658265996.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1282008/Santiago-Castro",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 1016132,
+"title": "كونيه",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/9631690543602.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1016132/Manu-Koné",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 325916,
+"title": "ديبالا",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/371690710247.png",
+"age": 33,
+"position": "مهاجم ثاني",
+"link": "https://www.ysscores.com/ar/player/325916/Paulo-Dybala",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 1800491,
+"title": "لولي",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17888659629553.png",
+"age": 19,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1800491/Emanuele-Lulli",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 1525065,
+"title": "مورا",
+"player_number": 86,
+"image": "https://imgs.ysscores.com/player/64/7681722685383.png",
+"age": 19,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1525065/Rodrigo-Mora",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8686,
+"player": {
+"row_id": 1667016,
+"title": "دي مارزي",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/17888659136124.png",
+"age": 19,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1667016/Giorgio-De-Marzi",
+"team": {
+"row_id": 8686,
+"title": "روما",
+"short_title": "روما",
+"full_title": "روما",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/17722024059541.png",
+"link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"9891": {
+"sub": [
+{
+"team_id": 9891,
+"player": {
+"row_id": 415425,
+"title": "بيسيري",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/17888665667199.png",
+"age": 35,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/415425/Matteo-Pisseri",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1280112,
+"title": "ديسبلانشيس",
+"player_number": 91,
+"image": "https://imgs.ysscores.com/player/64/17888665996266.png",
+"age": 23,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1280112/Sebastiano-Desplanches",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1250568,
+"title": "أما",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17888666481497.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1250568/Wisdom-Amey",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1342748,
+"title": "كفيرنادزي",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17888663615624.png",
+"age": 23,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1342748/Giorgi-Kvernadze",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1136003,
+"title": "ابراهيم",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/5831723114052.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1136003/Paulos-Abraham",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 353519,
+"title": "أكبوجوما",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/3221690288862.png",
+"age": 31,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/353519/Kevin-Akpoguma",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 617044,
+"title": "جريليتش",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17811154323112.png",
+"age": 31,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/617044/Florian-Grillitsch",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1117058,
+"title": "مونتيريسي",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17888663406989.png",
+"age": 25,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1117058/Ilario-Monterisi",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1285119,
+"title": "العزوزي",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/17888664205416.png",
+"age": 25,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1285119/Anouar-El-Azzouzi",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1445163,
+"title": "فيني",
+"player_number": 40,
+"image": "https://imgs.ysscores.com/player/64/7611690765249.png",
+"age": 20,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1445163/Seydou-Fini",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1402924,
+"title": "هاسا",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/8771691926599.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1402924/Luis-Hasa",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 992025,
+"title": "تيرزيتش",
+"player_number": 71,
+"image": "https://imgs.ysscores.com/player/64/121695096707.png",
+"age": 27,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/992025/Aleksa-Terzić",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1510384,
+"title": "فايد",
+"player_number": 74,
+"image": "https://imgs.ysscores.com/player/64/17903648488450.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1510384/Omar-Fayed",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1024946,
+"title": "بوبتشيك",
+"player_number": 89,
+"image": "https://imgs.ysscores.com/player/64/8631757008102.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1024946/Tomas-Bobcek",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9891,
+"player": {
+"row_id": 1670272,
+"title": "شيكيلا",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17888666374003.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1670272/Matteo-Cichella",
+"team": {
+"row_id": 9891,
+"title": "فروزينوني",
+"short_title": "فروزينوني",
+"full_title": "فروزينوني",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
+"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": null,
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
 }
 },
 "lineup_injureds": {
@@ -927,8 +1801,8 @@
 "link": "https://www.ysscores.com/ar/team/8686/AS-Roma"
 }
 },
-"type": 8,
-"type_name": "مصاب (هناك شك في مشاركته)",
+"type": 1,
+"type_name": "مصاب",
 "injury": []
 }
 ],
@@ -963,39 +1837,6 @@
 {
 "label": "العودة المتوقعة",
 "value": "25/01/2027"
-}
-]
-},
-{
-"team_id": 9891,
-"player": {
-"row_id": 1510384,
-"title": "عمر فايد",
-"player_number": 74,
-"image": "https://imgs.ysscores.com/player/64/17903648488450.png",
-"age": 23,
-"position": "قلب دفاع",
-"link": "https://www.ysscores.com/ar/player/1510384/Omar-Fayed",
-"team": {
-"row_id": 9891,
-"title": "فروزينوني",
-"short_title": "فروزينوني",
-"full_title": "فروزينوني",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/5761690283004.png",
-"link": "https://www.ysscores.com/ar/team/9891/Frosinone-Calcio"
-}
-},
-"type": 1,
-"type_name": "مصاب",
-"injury": [
-{
-"label": "نوع الإصابة",
-"value": "إصابة غير معروفة"
-},
-{
-"label": "العودة المتوقعة",
-"value": "05/01/2027"
 }
 ]
 }
