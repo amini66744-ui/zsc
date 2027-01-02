@@ -95,8 +95,9 @@ html.theme-dark .top .back{background:transparent;border-color:var(--stroke);col
 .f5{margin-top:14px;padding-top:12px;border-top:1px solid var(--stroke)}
 .f5 h3{margin:0 0 10px;font-size:12.5px;font-weight:700;color:var(--muted);text-align:start}
 .f5 .f5line{display:flex;align-items:center;justify-content:space-between;gap:10px;direction:ltr}
-.f5 .g{display:flex;gap:6px;direction:ltr}
-.f5 .g b{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+.f5 .g{display:flex;gap:6px;direction:ltr;flex:1 1 0;min-width:0}
+.f5 .g b{width:calc((100% - 24px)/5);max-width:26px;height:auto;aspect-ratio:1/1;flex:none;
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
   font-size:11.5px;font-weight:800;color:#fff;font-family:inherit}
 .f5 .g b.w{background:#2f9e44}
 /* the draw is the one that used to disappear: white on #8a8f98 is barely readable, so the
@@ -213,12 +214,22 @@ html:not(.theme-dark) .kv{border-bottom-color:#f1f1f3}
 .kv .v{font-weight:600}
 .f5{margin-top:16px;padding-top:14px}
 .f5 h3{font-size:12.5px;margin-bottom:12px}
-.f5 .f5line{position:relative;gap:10px}
+.f5 .f5line{position:relative;gap:10px;align-items:center}
+/* the two strips share the card's width instead of each holding a fixed 5×28px: at 360 the
+   circles come out a little smaller, at 390 they sit at their full size, and neither edge
+   ever runs past the card's padding */
+.f5 .g{flex:1 1 0;min-width:0}
+.f5 .g.a{justify-content:flex-start}
+.f5 .g.h{justify-content:flex-end}
 /* a hairline down the middle so the two teams read as two rows, not one run of ten circles */
 .f5 .f5line:before{content:'';position:absolute;inset-inline-start:50%;top:50%;width:1px;height:22px;
   transform:translate(-50%,-50%);background:currentColor;opacity:.18}
 .f5 .g{gap:5px}
-.f5 .g b{width:28px;height:28px;font-size:12px;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.f5 .g b{width:calc((100% - 20px)/5);max-width:28px;height:auto;aspect-ratio:1/1;font-size:12px;
+  box-shadow:0 2px 6px rgba(0,0,0,.18)}
+/* a browser without aspect-ratio, or the narrowest phone: a fixed circle that still fits the
+   card with room to spare, rather than a shape whose height could collapse */
+@media (max-width:374px){.f5 .g{gap:3px}.f5 .g b{width:24px;height:24px;max-width:24px;font-size:11px}}
 </style>
 <style>
 html.theme-dark{--red:#ffffff;--red-d:#e8e8ec;--red-bg:#ffffff;--maroon:#ffffff;--bg:#0f0f10;--text:#f2f2f3;--ink:#f2f2f3;--muted:#a9a9b0;--mut:#a9a9b0;--stroke:#2c2c30;--card:#1b1b1d;--gold:#ffffff;color-scheme:dark}html.theme-dark{background:var(--bg);min-height:100%}html.theme-dark body{background:var(--bg);color:var(--text);min-height:100vh}html.theme-dark .card,html.theme-dark .m,html.theme-dark .wrap,html.theme-dark .lu,html.theme-dark .kvs,html.theme-dark .vote div,html.theme-dark .stblank,html.theme-dark .switch,html.theme-dark .fm,html.theme-dark .noimg{background:var(--card);border-color:var(--stroke)}html.theme-dark .tab,html.theme-dark .sw{background:var(--card);color:var(--red);border-color:var(--stroke)}html.theme-dark .tab.on,html.theme-dark .sw.on,html.theme-dark .btn,html.theme-dark .livebtn{background:var(--red-bg);border-color:var(--red-bg);color:#fff}html.theme-dark .live,html.theme-dark .vote div.on,html.theme-dark .logo,html.theme-dark .rank.r1,html.theme-dark .sc .item.hdr{background:var(--red-bg);border-color:var(--red-bg);color:#fff}html.theme-dark thead th{background:var(--red-bg);color:#fff}html.theme-dark tbody td{border-color:var(--stroke);color:var(--text)}html.theme-dark .note,html.theme-dark .empty,html.theme-dark .msg,html.theme-dark .load,html.theme-dark .loading,html.theme-dark .lu .fmt,html.theme-dark .sub,html.theme-dark .kv .k,html.theme-dark .m .r1,html.theme-dark .mid .d,html.theme-dark .stblank{color:var(--muted)}html.theme-dark .det,html.theme-dark .kv,html.theme-dark .pos,html.theme-dark .wk,html.theme-dark .h2h li,html.theme-dark .sc .item,html.theme-dark .tabs,html.theme-dark .top,html.theme-dark .tab,html.theme-dark .sw,html.theme-dark .card,html.theme-dark .m,html.theme-dark .wrap,html.theme-dark .kvs{border-color:var(--stroke)}html.theme-dark .back{background:var(--card);border-color:var(--stroke);color:var(--red)}html.theme-dark .kvs{background:#232326}html.theme-dark .mid .tm,html.theme-dark .side .mono,html.theme-dark .rank,html.theme-dark .sc .pos,html.theme-dark .mid .when{background:#232326;color:#ffffff}html.theme-dark tr.zsc td,html.theme-dark .sc .item.zsc{background:#232326;color:#ffffff}html.theme-dark .err{background:#232326;border-color:#3a3a40;color:#ffffff}html.theme-dark .head{background:var(--card)}html.theme-dark .otherbtn{background:var(--card);color:var(--red);border-color:var(--red)}html.theme-dark .top{background:var(--card)}html.theme-dark .switch,html.theme-dark .tabs{background:var(--card)}html.theme-dark .fm{background:var(--card);color:var(--red)}
@@ -1261,7 +1272,7 @@ function formRow(team){
   var five=lastFive(team,MID);
   if(!five.length)return '<span class="none">مفيش نتائج محفوظة</span>';
   /* drawn oldest first so the newest result sits at the right end of both strips */
-  var h='<span class="g">';
+  var h='<span class="g '+(team===H?'h':'a')+'">';
   for(var i=five.length-1;i>=0;i--)h+='<b class="'+five[i].r+'">'+F5LETTER[five[i].r]+'</b>';
   return h+'</span>';
 }
