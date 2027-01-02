@@ -18,416 +18,10 @@
 "away_r_coach": null,
 "home_formation": "3-5-2",
 "away_formation": "3-5-2",
-"type_formation": 2,
-"match_status": 0
+"type_formation": 0,
+"match_status": 3
 },
 "lineup": {
-"9804": {
-"G": {
-"1": {
-"team_id": 9804,
-"player": {
-"row_id": 637656,
-"title": "بيري",
-"player_number": 20,
-"image": "https://imgs.ysscores.com/player/64/5711693823424.png",
-"age": 29,
-"position": "حارس المرمى",
-"link": "https://www.ysscores.com/ar/player/637656/Lucas-Perri",
-"team": {
-"row_id": 9804,
-"title": "تورينو",
-"short_title": "تورينو",
-"full_title": "تورينو",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
-"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
-}
-},
-"type": "lineup",
-"position": "G",
-"formation_position": 1,
-"rating": null,
-"captain": 0,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-}
-},
-"D": {
-"1": {
-"team_id": 9804,
-"player": {
-"row_id": 1421505,
-"title": "جينيتيس",
-"player_number": 66,
-"image": "https://imgs.ysscores.com/player/64/9011690729929.png",
-"age": 22,
-"position": "خط وسط",
-"link": "https://www.ysscores.com/ar/player/1421505/Gvidas-Gineitis",
-"team": {
-"row_id": 9804,
-"title": "تورينو",
-"short_title": "تورينو",
-"full_title": "تورينو",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
-"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
-}
-},
-"type": "lineup",
-"position": "D",
-"formation_position": 1,
-"rating": null,
-"captain": 0,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-},
-"2": {
-"team_id": 9804,
-"player": {
-"row_id": 941953,
-"title": "كوكو",
-"player_number": 23,
-"image": "https://imgs.ysscores.com/player/64/17888687827510.png",
-"age": 27,
-"position": "قلب دفاع",
-"link": "https://www.ysscores.com/ar/player/941953/Saúl-Coco",
-"team": {
-"row_id": 9804,
-"title": "تورينو",
-"short_title": "تورينو",
-"full_title": "تورينو",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
-"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
-}
-},
-"type": "lineup",
-"position": "D",
-"formation_position": 2,
-"rating": null,
-"captain": 0,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-},
-"3": {
-"team_id": 9804,
-"player": {
-"row_id": 1529222,
-"title": "كوموزو",
-"player_number": 15,
-"image": "https://imgs.ysscores.com/player/64/9021694327456.png",
-"age": 21,
-"position": "قلب دفاع",
-"link": "https://www.ysscores.com/ar/player/1529222/Pietro-Comuzzo",
-"team": {
-"row_id": 9804,
-"title": "تورينو",
-"short_title": "تورينو",
-"full_title": "تورينو",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
-"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
-}
-},
-"type": "lineup",
-"position": "D",
-"formation_position": 3,
-"rating": null,
-"captain": 0,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-}
-},
-"M": {
-"1": {
-"team_id": 9804,
-"player": {
-"row_id": 1746591,
-"title": "كاتشاماني",
-"player_number": 77,
-"image": "https://imgs.ysscores.com/player/64/17888689248885.png",
-"age": 19,
-"position": "خط الوسط الأيمن",
-"link": "https://www.ysscores.com/ar/player/1746591/Alessio-Cacciamani",
-"team": {
-"row_id": 9804,
-"title": "تورينو",
-"short_title": "تورينو",
-"full_title": "تورينو",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
-"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
-}
-},
-"type": "lineup",
-"position": "M",
-"formation_position": 1,
-"rating": null,
-"captain": 0,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-},
-"2": {
-"team_id": 9804,
-"player": {
-"row_id": 1014980,
-"title": "براغانزا",
-"player_number": 21,
-"image": "https://imgs.ysscores.com/player/64/2861690385198.png",
-"age": 27,
-"position": "خط وسط",
-"link": "https://www.ysscores.com/ar/player/1014980/Daniel-Bragança",
-"team": {
-"row_id": 9804,
-"title": "تورينو",
-"short_title": "تورينو",
-"full_title": "تورينو",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
-"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
-}
-},
-"type": "lineup",
-"position": "M",
-"formation_position": 2,
-"rating": null,
-"captain": 0,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-},
-"3": {
-"team_id": 9804,
-"player": {
-"row_id": 1339372,
-"title": "كاسادي",
-"player_number": 22,
-"image": "https://imgs.ysscores.com/player/64/17888687422878.png",
-"age": 23,
-"position": "خط وسط",
-"link": "https://www.ysscores.com/ar/player/1339372/Cesare-Casadei",
-"team": {
-"row_id": 9804,
-"title": "تورينو",
-"short_title": "تورينو",
-"full_title": "تورينو",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
-"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
-}
-},
-"type": "lineup",
-"position": "M",
-"formation_position": 3,
-"rating": null,
-"captain": 0,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-},
-"4": {
-"team_id": 9804,
-"player": {
-"row_id": 557677,
-"title": "فلاسيتش",
-"player_number": 10,
-"image": "https://imgs.ysscores.com/player/64/17888687549701.png",
-"age": 29,
-"position": "خط وسط مهاجم",
-"link": "https://www.ysscores.com/ar/player/557677/Nikola-Vlašić",
-"team": {
-"row_id": 9804,
-"title": "تورينو",
-"short_title": "تورينو",
-"full_title": "تورينو",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
-"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
-}
-},
-"type": "lineup",
-"position": "M",
-"formation_position": 4,
-"rating": null,
-"captain": 1,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-},
-"5": {
-"team_id": 9804,
-"player": {
-"row_id": 1112684,
-"title": "باتيرسون",
-"player_number": 2,
-"image": "https://imgs.ysscores.com/player/64/5881690117436.png",
-"age": 25,
-"position": "الظهير الأيمن",
-"link": "https://www.ysscores.com/ar/player/1112684/Nathan-Patterson",
-"team": {
-"row_id": 9804,
-"title": "تورينو",
-"short_title": "تورينو",
-"full_title": "تورينو",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
-"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
-}
-},
-"type": "lineup",
-"position": "M",
-"formation_position": 5,
-"rating": null,
-"captain": 0,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-}
-},
-"F": {
-"1": {
-"team_id": 9804,
-"player": {
-"row_id": 469615,
-"title": "سيميوني",
-"player_number": 18,
-"image": "https://imgs.ysscores.com/player/64/7001690283245.png",
-"age": 31,
-"position": "قلب الهجوم",
-"link": "https://www.ysscores.com/ar/player/469615/Giovanni-Simeone",
-"team": {
-"row_id": 9804,
-"title": "تورينو",
-"short_title": "تورينو",
-"full_title": "تورينو",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
-"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
-}
-},
-"type": "lineup",
-"position": "F",
-"formation_position": 1,
-"rating": null,
-"captain": 0,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-},
-"2": {
-"team_id": 9804,
-"player": {
-"row_id": 599353,
-"title": "آدامز",
-"player_number": 19,
-"image": "https://imgs.ysscores.com/player/64/8811695419286.png",
-"age": 30,
-"position": "قلب الهجوم",
-"link": "https://www.ysscores.com/ar/player/599353/Ché-Adams",
-"team": {
-"row_id": 9804,
-"title": "تورينو",
-"short_title": "تورينو",
-"full_title": "تورينو",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
-"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
-}
-},
-"type": "lineup",
-"position": "F",
-"formation_position": 2,
-"rating": null,
-"captain": 0,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-}
-}
-},
 "7881": {
 "G": {
 "1": {
@@ -453,7 +47,7 @@
 "type": "lineup",
 "position": "G",
 "formation_position": 1,
-"rating": null,
+"rating": "6.6",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -469,42 +63,6 @@
 },
 "D": {
 "1": {
-"team_id": 7881,
-"player": {
-"row_id": 1298186,
-"title": "هلهال",
-"player_number": 25,
-"image": "https://imgs.ysscores.com/player/64/17811032588267.png",
-"age": 23,
-"position": "قلب دفاع",
-"link": "https://www.ysscores.com/ar/player/1298186/Redouane-Halhal",
-"team": {
-"row_id": 7881,
-"title": "فينيسا",
-"short_title": "فينيسا",
-"full_title": "فينيسا",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
-"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
-}
-},
-"type": "lineup",
-"position": "D",
-"formation_position": 1,
-"rating": null,
-"captain": 0,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-},
-"2": {
 "team_id": 7881,
 "player": {
 "row_id": 951765,
@@ -526,8 +84,8 @@
 },
 "type": "lineup",
 "position": "D",
-"formation_position": 2,
-"rating": null,
+"formation_position": 1,
+"rating": "6.5",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -540,7 +98,7 @@
 "substitute_plus": null,
 "player_lineup": null
 },
-"3": {
+"2": {
 "team_id": 7881,
 "player": {
 "row_id": 1605748,
@@ -562,8 +120,8 @@
 },
 "type": "lineup",
 "position": "D",
-"formation_position": 3,
-"rating": null,
+"formation_position": 2,
+"rating": "6.9",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -575,19 +133,55 @@
 "substitute_time": null,
 "substitute_plus": null,
 "player_lineup": null
+},
+"3": {
+"team_id": 7881,
+"player": {
+"row_id": 1298186,
+"title": "هلهال",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17811032588267.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1298186/Redouane-Halhal",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
 }
 },
 "M": {
 "1": {
 "team_id": 7881,
 "player": {
-"row_id": 414232,
-"title": "هابس",
-"player_number": 5,
-"image": "https://imgs.ysscores.com/player/64/17888732046377.png",
-"age": 33,
-"position": "الظهير الأيسر",
-"link": "https://www.ysscores.com/ar/player/414232/Ridgeciano-Haps",
+"row_id": 675327,
+"title": "ماتزوكي",
+"player_number": 70,
+"image": "https://imgs.ysscores.com/player/64/17888731115757.png",
+"age": 31,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/675327/Pasquale-Mazzocchi",
 "team": {
 "row_id": 7881,
 "title": "فينيسا",
@@ -601,7 +195,7 @@
 "type": "lineup",
 "position": "M",
 "formation_position": 1,
-"rating": null,
+"rating": "6.9",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -615,6 +209,78 @@
 "player_lineup": null
 },
 "2": {
+"team_id": 7881,
+"player": {
+"row_id": 888167,
+"title": "كيكي",
+"player_number": 71,
+"image": "https://imgs.ysscores.com/player/64/6441692643051.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/888167/Kike-Pérez",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "8.2",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 7881,
+"player": {
+"row_id": 1592168,
+"title": "داغاسو",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17805089728641.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1592168/Matteo-Dagasso",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.8",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
 "team_id": 7881,
 "player": {
 "row_id": 651435,
@@ -636,80 +302,8 @@
 },
 "type": "lineup",
 "position": "M",
-"formation_position": 2,
-"rating": null,
-"captain": 0,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-},
-"3": {
-"team_id": 7881,
-"player": {
-"row_id": 924431,
-"title": "بوسيو",
-"player_number": 6,
-"image": "https://imgs.ysscores.com/player/64/621720887708.png",
-"age": 24,
-"position": "خط وسط مدافع",
-"link": "https://www.ysscores.com/ar/player/924431/Gianluca-Busio",
-"team": {
-"row_id": 7881,
-"title": "فينيسا",
-"short_title": "فينيسا",
-"full_title": "فينيسا",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
-"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
-}
-},
-"type": "lineup",
-"position": "M",
-"formation_position": 3,
-"rating": null,
-"captain": 1,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-},
-"4": {
-"team_id": 7881,
-"player": {
-"row_id": 975242,
-"title": "سوهم",
-"player_number": 19,
-"image": "https://imgs.ysscores.com/player/64/3531719479865.png",
-"age": 25,
-"position": "خط وسط",
-"link": "https://www.ysscores.com/ar/player/975242/Simon-Sohm",
-"team": {
-"row_id": 7881,
-"title": "فينيسا",
-"short_title": "فينيسا",
-"full_title": "فينيسا",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
-"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
-}
-},
-"type": "lineup",
-"position": "M",
 "formation_position": 4,
-"rating": null,
+"rating": "6.7",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -745,7 +339,7 @@
 "type": "lineup",
 "position": "M",
 "formation_position": 5,
-"rating": null,
+"rating": "6.8",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -761,42 +355,6 @@
 },
 "F": {
 "1": {
-"team_id": 7881,
-"player": {
-"row_id": 958640,
-"title": "آدامز",
-"player_number": 45,
-"image": "https://imgs.ysscores.com/player/64/17888731663708.png",
-"age": 26,
-"position": "قلب الهجوم",
-"link": "https://www.ysscores.com/ar/player/958640/Akor-Adams",
-"team": {
-"row_id": 7881,
-"title": "فينيسا",
-"short_title": "فينيسا",
-"full_title": "فينيسا",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
-"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
-}
-},
-"type": "lineup",
-"position": "F",
-"formation_position": 1,
-"rating": null,
-"captain": 0,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-},
-"2": {
 "team_id": 7881,
 "player": {
 "row_id": 845368,
@@ -818,8 +376,44 @@
 },
 "type": "lineup",
 "position": "F",
+"formation_position": 1,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 7881,
+"player": {
+"row_id": 958640,
+"title": "آدامز",
+"player_number": 45,
+"image": "https://imgs.ysscores.com/player/64/17888731663708.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/958640/Akor-Adams",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": "lineup",
+"position": "F",
 "formation_position": 2,
-"rating": null,
+"rating": "6.8",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -833,10 +427,1443 @@
 "player_lineup": null
 }
 }
+},
+"9804": {
+"G": {
+"1": {
+"team_id": 9804,
+"player": {
+"row_id": 637656,
+"title": "بيري",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/5711693823424.png",
+"age": 29,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/637656/Lucas-Perri",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "lineup",
+"position": "G",
+"formation_position": 1,
+"rating": "6.9",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"D": {
+"1": {
+"team_id": 9804,
+"player": {
+"row_id": 941953,
+"title": "كوكو",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/17888687827510.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/941953/Saúl-Coco",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9804,
+"player": {
+"row_id": 1529222,
+"title": "كوموزو",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/9021694327456.png",
+"age": 21,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1529222/Pietro-Comuzzo",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9804,
+"player": {
+"row_id": 1112684,
+"title": "باتيرسون",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/5881690117436.png",
+"age": 25,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1112684/Nathan-Patterson",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 3,
+"rating": "6.1",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"M": {
+"1": {
+"team_id": 9804,
+"player": {
+"row_id": 1746591,
+"title": "كاتشاماني",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17888689248885.png",
+"age": 19,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/1746591/Alessio-Cacciamani",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 1,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9804,
+"player": {
+"row_id": 1014980,
+"title": "براغانزا",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/2861690385198.png",
+"age": 27,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1014980/Daniel-Bragança",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"3": {
+"team_id": 9804,
+"player": {
+"row_id": 1301633,
+"title": "إلخان",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17888688354390.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1301633/Emirhan-İlkhan",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 3,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"4": {
+"team_id": 9804,
+"player": {
+"row_id": 1339372,
+"title": "كاسادي",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/17888687422878.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1339372/Cesare-Casadei",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 4,
+"rating": "8.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"5": {
+"team_id": 9804,
+"player": {
+"row_id": 1421505,
+"title": "جينيتيس",
+"player_number": 66,
+"image": "https://imgs.ysscores.com/player/64/9011690729929.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1421505/Gvidas-Gineitis",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 5,
+"rating": "7.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 9804,
+"player": {
+"row_id": 599353,
+"title": "آدامز",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/8811695419286.png",
+"age": 30,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/599353/Ché-Adams",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.6",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 9804,
+"player": {
+"row_id": 817844,
+"title": "بيليري",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/3821690283224.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/817844/Pietro-Pellegri",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 2,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": 1,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+}
+}
+},
+"substitutions": {
+"7881": {
+"sub": [
+{
+"team_id": 7881,
+"player": {
+"row_id": 414232,
+"title": "هابس",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/17888732046377.png",
+"age": 33,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/414232/Ridgeciano-Haps",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7881,
+"player": {
+"row_id": 992052,
+"title": "كوريا",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/17888730964157.png",
+"age": 27,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/992052/Thierry-Correia",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7881,
+"player": {
+"row_id": 491784,
+"title": "مونتيبو",
+"player_number": 96,
+"image": "https://imgs.ysscores.com/player/64/2481690283257.png",
+"age": 30,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/491784/Lorenzo-Montipò",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7881,
+"player": {
+"row_id": 924431,
+"title": "بوسيو",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/621720887708.png",
+"age": 24,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/924431/Gianluca-Busio",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7881,
+"player": {
+"row_id": 866165,
+"title": "لوبيرباخ",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/5681696039882.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/866165/Lion-Lauberbach",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7881,
+"player": {
+"row_id": 1024432,
+"title": "أدورانتي",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/1201758669257.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1024432/Andrea-Adorante",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7881,
+"player": {
+"row_id": 939593,
+"title": "هيلجاسون",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/6861719761755.png",
+"age": 26,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/939593/Thórir-Jóhann-Helgason",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7881,
+"player": {
+"row_id": 1379468,
+"title": "رحماني",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17888731573508.png",
+"age": 26,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1379468/Albion-Rrahmani",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7881,
+"player": {
+"row_id": 1460862,
+"title": "فان",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17888733229005.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1460862/Lamine-Fanne",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7881,
+"player": {
+"row_id": 1352744,
+"title": "شينجتين",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17888731771366.png",
+"age": 24,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1352744/Joël-Schingtienne",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1298186,
+"title": "هلهال",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/17811032588267.png",
+"age": 23,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1298186/Redouane-Halhal",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+}
+},
+{
+"team_id": 7881,
+"player": {
+"row_id": 1665438,
+"title": "فرنانديز",
+"player_number": 77,
+"image": "https://imgs.ysscores.com/player/64/17868242985461.png",
+"age": 18,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1665438/Toni-Fernández",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7881,
+"player": {
+"row_id": 1681811,
+"title": "محمد",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17754767011873.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1681811/Rufai-Mohammed",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7881,
+"player": {
+"row_id": 1842921,
+"title": "غوميز",
+"player_number": 95,
+"image": "https://imgs.ysscores.com/player/64/17888733492772.png",
+"age": 18,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1842921/Ale-Gomes",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 7881,
+"player": {
+"row_id": 1072710,
+"title": "فرانيتش",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/4481690541639.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1072710/Bartol-Franjic",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"9804": {
+"sub": [
+{
+"team_id": 9804,
+"player": {
+"row_id": 1577119,
+"title": "ماسكاردي",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/761758668611.png",
+"age": 20,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1577119/Diego-Mascardi",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9804,
+"player": {
+"row_id": 1817264,
+"title": "سيفييرو",
+"player_number": 76,
+"image": "https://imgs.ysscores.com/player/64/7001759067637.png",
+"age": 20,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/1817264/Lapo-Siviero",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9804,
+"player": {
+"row_id": 239350,
+"title": "بيراغي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/7881690283145.png",
+"age": 34,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/239350/Cristiano-Biraghi",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9804,
+"player": {
+"row_id": 846761,
+"title": "أبوخلال",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/9381740695633.png",
+"age": 26,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/846761/Zakaria-Aboukhlal",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9804,
+"player": {
+"row_id": 557677,
+"title": "فلاسيتش",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/17888687549701.png",
+"age": 29,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/557677/Nikola-Vlašić",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9804,
+"player": {
+"row_id": 1110045,
+"title": "أوريستانيو",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/6121690283125.png",
+"age": 24,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1110045/Gaetano-Oristanio",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9804,
+"player": {
+"row_id": 823113,
+"title": "كولينوفيتش",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/17888688553951.png",
+"age": 27,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/823113/Sandro-Kulenović",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9804,
+"player": {
+"row_id": 469615,
+"title": "سيميوني",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/7001690283245.png",
+"age": 31,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/469615/Giovanni-Simeone",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9804,
+"player": {
+"row_id": 1218556,
+"title": "فيتز",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/17888688654391.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1218556/Kian-Fitz-Jim",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 46,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1301633,
+"title": "إلخان",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/17888688354390.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1301633/Emirhan-İlkhan",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+}
+},
+{
+"team_id": 9804,
+"player": {
+"row_id": 1642351,
+"title": "فورتيني",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17888689131466.png",
+"age": 20,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1642351/Niccolò-Fortini",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 9804,
+"player": {
+"row_id": 2182262,
+"title": "كراسكوثا",
+"player_number": 63,
+"image": "https://imgs.ysscores.com/player/64/17882888153561.png",
+"age": 18,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/2182262/Manuel-Carrascosa",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
 }
 },
 "lineup_injureds": {
+"7881": [
+{
+"team_id": 7881,
+"player": {
+"row_id": 197352,
+"title": "خوان خيسوس",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/8891690283244.png",
+"age": 35,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/197352/Juan-Jesus",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": 2,
+"type_name": "تراكم البطاقات الصفراء",
+"injury": []
+},
+{
+"team_id": 7881,
+"player": {
+"row_id": 782703,
+"title": "مارين سفيركو",
+"player_number": 33,
+"image": "https://imgs.ysscores.com/player/64/7401721331478.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/782703/Marin-Šverko",
+"team": {
+"row_id": 7881,
+"title": "فينيسا",
+"short_title": "فينيسا",
+"full_title": "فينيسا",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
+"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة في الفخذ"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+}
+],
 "9804": [
+{
+"team_id": 9804,
+"player": {
+"row_id": 116555,
+"title": "دوفان زاباتا",
+"player_number": 91,
+"image": "https://imgs.ysscores.com/player/64/17888688023731.png",
+"age": 35,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/116555/Duván-Zapata",
+"team": {
+"row_id": 9804,
+"title": "تورينو",
+"short_title": "تورينو",
+"full_title": "تورينو",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
+"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": []
+},
 {
 "team_id": 9804,
 "player": {
@@ -972,30 +1999,6 @@
 {
 "team_id": 9804,
 "player": {
-"row_id": 116555,
-"title": "دوفان زاباتا",
-"player_number": 91,
-"image": "https://imgs.ysscores.com/player/64/17888688023731.png",
-"age": 35,
-"position": "قلب الهجوم",
-"link": "https://www.ysscores.com/ar/player/116555/Duván-Zapata",
-"team": {
-"row_id": 9804,
-"title": "تورينو",
-"short_title": "تورينو",
-"full_title": "تورينو",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/7501690283003.png",
-"link": "https://www.ysscores.com/ar/team/9804/Torino-FC"
-}
-},
-"type": 8,
-"type_name": "مصاب (هناك شك في مشاركته)",
-"injury": []
-},
-{
-"team_id": 9804,
-"player": {
 "row_id": 115591,
 "title": "ريكاردو رودريجيز",
 "player_number": 13,
@@ -1023,98 +2026,6 @@
 {
 "label": "العودة المتوقعة",
 "value": "05/01/2027"
-}
-]
-}
-],
-"7881": [
-{
-"team_id": 7881,
-"player": {
-"row_id": 197352,
-"title": "خوان خيسوس",
-"player_number": 15,
-"image": "https://imgs.ysscores.com/player/64/8891690283244.png",
-"age": 35,
-"position": "قلب دفاع",
-"link": "https://www.ysscores.com/ar/player/197352/Juan-Jesus",
-"team": {
-"row_id": 7881,
-"title": "فينيسا",
-"short_title": "فينيسا",
-"full_title": "فينيسا",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
-"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
-}
-},
-"type": 2,
-"type_name": "تراكم البطاقات الصفراء",
-"injury": []
-},
-{
-"team_id": 7881,
-"player": {
-"row_id": 1072710,
-"title": "بارتول فرانيتش",
-"player_number": 4,
-"image": "https://imgs.ysscores.com/player/64/4481690541639.png",
-"age": 26,
-"position": "قلب دفاع",
-"link": "https://www.ysscores.com/ar/player/1072710/Bartol-Franjic",
-"team": {
-"row_id": 7881,
-"title": "فينيسا",
-"short_title": "فينيسا",
-"full_title": "فينيسا",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
-"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
-}
-},
-"type": 1,
-"type_name": "مصاب",
-"injury": [
-{
-"label": "نوع الإصابة",
-"value": "إصابة الكتف"
-},
-{
-"label": "العودة المتوقعة",
-"value": "لم يتعاف بعد"
-}
-]
-},
-{
-"team_id": 7881,
-"player": {
-"row_id": 782703,
-"title": "مارين سفيركو",
-"player_number": 33,
-"image": "https://imgs.ysscores.com/player/64/7401721331478.png",
-"age": 28,
-"position": "قلب دفاع",
-"link": "https://www.ysscores.com/ar/player/782703/Marin-Šverko",
-"team": {
-"row_id": 7881,
-"title": "فينيسا",
-"short_title": "فينيسا",
-"full_title": "فينيسا",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/64/771690370510.png",
-"link": "https://www.ysscores.com/ar/team/7881/Venezia-FC"
-}
-},
-"type": 1,
-"type_name": "مصاب",
-"injury": [
-{
-"label": "نوع الإصابة",
-"value": "إصابة في الفخذ"
-},
-{
-"label": "العودة المتوقعة",
-"value": "لم يحدد بعد"
 }
 ]
 }

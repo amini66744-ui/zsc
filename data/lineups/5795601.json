@@ -18,8 +18,8 @@
 "away_r_coach": null,
 "home_formation": "4-2-3-1",
 "away_formation": "3-4-2-1",
-"type_formation": 2,
-"match_status": 0
+"type_formation": 0,
+"match_status": 1
 },
 "lineup": {
 "8650": {
@@ -40,14 +40,14 @@
 "short_title": "ليفربول",
 "full_title": "ليفربول",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
 "link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
 }
 },
 "type": "lineup",
 "position": "G",
 "formation_position": 1,
-"rating": null,
+"rating": "6.8",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -78,14 +78,14 @@
 "short_title": "ليفربول",
 "full_title": "ليفربول",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
 "link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
 }
 },
 "type": "lineup",
 "position": "D",
 "formation_position": 1,
-"rating": null,
+"rating": "6.5",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -114,14 +114,14 @@
 "short_title": "ليفربول",
 "full_title": "ليفربول",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
 "link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
 }
 },
 "type": "lineup",
 "position": "D",
 "formation_position": 2,
-"rating": null,
+"rating": "6.6",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -150,14 +150,14 @@
 "short_title": "ليفربول",
 "full_title": "ليفربول",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
 "link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
 }
 },
 "type": "lineup",
 "position": "D",
 "formation_position": 3,
-"rating": null,
+"rating": "6.8",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -173,28 +173,28 @@
 "4": {
 "team_id": 8650,
 "player": {
-"row_id": 568571,
-"title": "غوميز",
-"player_number": 2,
-"image": "https://imgs.ysscores.com/player/64/2721690212193.png",
-"age": 29,
-"position": "قلب دفاع",
-"link": "https://www.ysscores.com/ar/player/568571/Joe-Gomez",
+"row_id": 966018,
+"title": "فريمبونغ",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/1211690491393.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/966018/Jeremie-Frimpong",
 "team": {
 "row_id": 8650,
 "title": "ليفربول",
 "short_title": "ليفربول",
 "full_title": "ليفربول",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
 "link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
 }
 },
 "type": "lineup",
 "position": "D",
 "formation_position": 4,
-"rating": null,
-"captain": 1,
+"rating": "6.6",
+"captain": 0,
 "man_match": null,
 "yellow": null,
 "red": null,
@@ -224,88 +224,14 @@
 "short_title": "ليفربول",
 "full_title": "ليفربول",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
 "link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
 }
 },
 "type": "lineup",
 "position": "M",
 "formation_position": 1,
-"rating": null,
-"captain": 0,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-},
-"2": {
-"team_id": 8650,
-"player": {
-"row_id": 1436258,
-"title": "نيوني",
-"player_number": 42,
-"image": "https://imgs.ysscores.com/player/64/8431704644064.png",
-"age": 19,
-"position": "خط وسط",
-"link": "https://www.ysscores.com/ar/player/1436258/Trey-Nyoni",
-"team": {
-"row_id": 8650,
-"title": "ليفربول",
-"short_title": "ليفربول",
-"full_title": "ليفربول",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
-"link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
-}
-},
-"type": "lineup",
-"position": "M",
-"formation_position": 2,
-"rating": null,
-"captain": 0,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-}
-},
-"F": {
-"1": {
-"team_id": 8650,
-"player": {
-"row_id": 1152455,
-"title": "فيرتز",
-"player_number": 7,
-"image": "https://imgs.ysscores.com/player/64/17986675655273.png",
-"age": 23,
-"position": "خط وسط مهاجم",
-"link": "https://www.ysscores.com/ar/player/1152455/Florian-Wirtz",
-"team": {
-"row_id": 8650,
-"title": "ليفربول",
-"short_title": "ليفربول",
-"full_title": "ليفربول",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
-"link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
-}
-},
-"type": "lineup",
-"position": "F",
-"formation_position": 1,
-"rating": null,
+"rating": "6.5",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -334,14 +260,88 @@
 "short_title": "ليفربول",
 "full_title": "ليفربول",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
+"link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "6.7",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"F": {
+"1": {
+"team_id": 8650,
+"player": {
+"row_id": 1297165,
+"title": "باركولا",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17810469797846.png",
+"age": 24,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1297165/Bradley-Barcola",
+"team": {
+"row_id": 8650,
+"title": "ليفربول",
+"short_title": "ليفربول",
+"full_title": "ليفربول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
+"link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
+}
+},
+"type": "lineup",
+"position": "F",
+"formation_position": 1,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 8650,
+"player": {
+"row_id": 1152455,
+"title": "فيرتز",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/17986675655273.png",
+"age": 23,
+"position": "خط وسط مهاجم",
+"link": "https://www.ysscores.com/ar/player/1152455/Florian-Wirtz",
+"team": {
+"row_id": 8650,
+"title": "ليفربول",
+"short_title": "ليفربول",
+"full_title": "ليفربول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
 "link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
 }
 },
 "type": "lineup",
 "position": "F",
 "formation_position": 2,
-"rating": null,
+"rating": "6.5",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -370,14 +370,14 @@
 "short_title": "ليفربول",
 "full_title": "ليفربول",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
 "link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
 }
 },
 "type": "lineup",
 "position": "F",
 "formation_position": 3,
-"rating": null,
+"rating": "6.4",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -408,14 +408,14 @@
 "short_title": "ليفربول",
 "full_title": "ليفربول",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
 "link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
 }
 },
 "type": "lineup",
 "position": "S",
 "formation_position": 1,
-"rating": null,
+"rating": "6.6",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -448,14 +448,14 @@
 "short_title": "كوفنتري",
 "full_title": "كوفنتري سيتي",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/3861690370535.png",
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
 "link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
 }
 },
 "type": "lineup",
 "position": "G",
 "formation_position": 1,
-"rating": null,
+"rating": "6.8",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -473,27 +473,27 @@
 "1": {
 "team_id": 8669,
 "player": {
-"row_id": 711357,
-"title": "بينوك",
-"player_number": 2,
-"image": "https://imgs.ysscores.com/player/64/9621690117497.png",
-"age": 33,
+"row_id": 1613300,
+"title": "مفوني",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/8541722116534.png",
+"age": 18,
 "position": "قلب دفاع",
-"link": "https://www.ysscores.com/ar/player/711357/Ethan-Pinnock",
+"link": "https://www.ysscores.com/ar/player/1613300/Stephen-Mfuni",
 "team": {
 "row_id": 8669,
 "title": "كوفنتري",
 "short_title": "كوفنتري",
 "full_title": "كوفنتري سيتي",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/3861690370535.png",
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
 "link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
 }
 },
 "type": "lineup",
 "position": "D",
 "formation_position": 1,
-"rating": null,
+"rating": "6.7",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -522,14 +522,14 @@
 "short_title": "كوفنتري",
 "full_title": "كوفنتري سيتي",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/3861690370535.png",
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
 "link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
 }
 },
 "type": "lineup",
 "position": "D",
 "formation_position": 2,
-"rating": null,
+"rating": "7.0",
 "captain": 1,
 "man_match": null,
 "yellow": null,
@@ -558,14 +558,14 @@
 "short_title": "كوفنتري",
 "full_title": "كوفنتري سيتي",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/3861690370535.png",
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
 "link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
 }
 },
 "type": "lineup",
 "position": "D",
 "formation_position": 3,
-"rating": null,
+"rating": "6.5",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -596,14 +596,14 @@
 "short_title": "كوفنتري",
 "full_title": "كوفنتري سيتي",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/3861690370535.png",
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
 "link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
 }
 },
 "type": "lineup",
 "position": "M",
 "formation_position": 1,
-"rating": null,
+"rating": "6.5",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -619,27 +619,27 @@
 "2": {
 "team_id": 8669,
 "player": {
-"row_id": 775355,
-"title": "هامر",
-"player_number": 38,
-"image": "https://imgs.ysscores.com/player/64/1061692626660.png",
-"age": 29,
+"row_id": 1615927,
+"title": "يرنكاي",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17810480058836.png",
+"age": 20,
 "position": "خط وسط",
-"link": "https://www.ysscores.com/ar/player/775355/Gustavo-Hamer",
+"link": "https://www.ysscores.com/ar/player/1615927/Caleb-Yirenkyi",
 "team": {
 "row_id": 8669,
 "title": "كوفنتري",
 "short_title": "كوفنتري",
 "full_title": "كوفنتري سيتي",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/3861690370535.png",
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
 "link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
 }
 },
 "type": "lineup",
 "position": "M",
 "formation_position": 2,
-"rating": null,
+"rating": "6.5",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -668,14 +668,14 @@
 "short_title": "كوفنتري",
 "full_title": "كوفنتري سيتي",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/3861690370535.png",
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
 "link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
 }
 },
 "type": "lineup",
 "position": "M",
 "formation_position": 3,
-"rating": null,
+"rating": "6.5",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -704,14 +704,14 @@
 "short_title": "كوفنتري",
 "full_title": "كوفنتري سيتي",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/3861690370535.png",
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
 "link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
 }
 },
 "type": "lineup",
 "position": "M",
 "formation_position": 4,
-"rating": null,
+"rating": "6.5",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -742,14 +742,14 @@
 "short_title": "كوفنتري",
 "full_title": "كوفنتري سيتي",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/3861690370535.png",
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
 "link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
 }
 },
 "type": "lineup",
 "position": "F",
 "formation_position": 1,
-"rating": null,
+"rating": "6.5",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -765,27 +765,27 @@
 "2": {
 "team_id": 8669,
 "player": {
-"row_id": 1025603,
-"title": "ساكاموتو",
-"player_number": 7,
-"image": "https://imgs.ysscores.com/player/64/5471695608122.png",
-"age": 30,
-"position": "الجناح الأيمن",
-"link": "https://www.ysscores.com/ar/player/1025603/Tatsuhiro-Sakamoto",
+"row_id": 775355,
+"title": "هامر",
+"player_number": 38,
+"image": "https://imgs.ysscores.com/player/64/1061692626660.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/775355/Gustavo-Hamer",
 "team": {
 "row_id": 8669,
 "title": "كوفنتري",
 "short_title": "كوفنتري",
 "full_title": "كوفنتري سيتي",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/3861690370535.png",
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
 "link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
 }
 },
 "type": "lineup",
 "position": "F",
 "formation_position": 2,
-"rating": null,
+"rating": "6.5",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -816,14 +816,14 @@
 "short_title": "كوفنتري",
 "full_title": "كوفنتري سيتي",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/3861690370535.png",
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
 "link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
 }
 },
 "type": "lineup",
 "position": "S",
 "formation_position": 1,
-"rating": null,
+"rating": "6.4",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -839,13 +839,194 @@
 }
 }
 },
-"lineup_injureds": {
-"8650": [
+"substitutions": {
+"8650": {
+"sub": [
+{
+"team_id": 8650,
+"player": {
+"row_id": 948800,
+"title": "مامارداشفيلي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/8571724785655.png",
+"age": 26,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/948800/Giorgi-Mamardashvili",
+"team": {
+"row_id": 8650,
+"title": "ليفربول",
+"short_title": "ليفربول",
+"full_title": "ليفربول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
+"link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8650,
+"player": {
+"row_id": 568571,
+"title": "غوميز",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/2721690212193.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/568571/Joe-Gomez",
+"team": {
+"row_id": 8650,
+"title": "ليفربول",
+"short_title": "ليفربول",
+"full_title": "ليفربول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
+"link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8650,
+"player": {
+"row_id": 784510,
+"title": "كييزا",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/5491718476679.png",
+"age": 29,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/784510/Federico-Chiesa",
+"team": {
+"row_id": 8650,
+"title": "ليفربول",
+"short_title": "ليفربول",
+"full_title": "ليفربول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
+"link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8650,
+"player": {
+"row_id": 1609209,
+"title": "ليوني",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/3561725129722.png",
+"age": 20,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1609209/Giovanni-Leoni",
+"team": {
+"row_id": 8650,
+"title": "ليفربول",
+"short_title": "ليفربول",
+"full_title": "ليفربول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
+"link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8650,
+"player": {
+"row_id": 671529,
+"title": "تسيميكاس",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/4441724685779.png",
+"age": 30,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/671529/Konstantinos-Tsimikas",
+"team": {
+"row_id": 8650,
+"title": "ليفربول",
+"short_title": "ليفربول",
+"full_title": "ليفربول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
+"link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
 {
 "team_id": 8650,
 "player": {
 "row_id": 1553105,
-"title": "فيكتور مونيوز",
+"title": "مونيوز",
 "player_number": 23,
 "image": "https://imgs.ysscores.com/player/64/17818086724960.png",
 "age": 23,
@@ -857,14 +1038,467 @@
 "short_title": "ليفربول",
 "full_title": "ليفربول",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
 "link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
 }
 },
-"type": 8,
-"type_name": "مصاب (هناك شك في مشاركته)",
-"injury": []
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
 },
+{
+"team_id": 8650,
+"player": {
+"row_id": 1436258,
+"title": "نيوني",
+"player_number": 42,
+"image": "https://imgs.ysscores.com/player/64/8431704644064.png",
+"age": 19,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1436258/Trey-Nyoni",
+"team": {
+"row_id": 8650,
+"title": "ليفربول",
+"short_title": "ليفربول",
+"full_title": "ليفربول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
+"link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8650,
+"player": {
+"row_id": 1231075,
+"title": "ماكونيل",
+"player_number": 53,
+"image": "https://imgs.ysscores.com/player/64/5181692623684.png",
+"age": 22,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1231075/James-McConnell",
+"team": {
+"row_id": 8650,
+"title": "ليفربول",
+"short_title": "ليفربول",
+"full_title": "ليفربول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
+"link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8650,
+"player": {
+"row_id": 1364042,
+"title": "كوماس",
+"player_number": 67,
+"image": "https://imgs.ysscores.com/player/64/17929609844202.png",
+"age": 21,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1364042/Lewis-Koumas",
+"team": {
+"row_id": 8650,
+"title": "ليفربول",
+"short_title": "ليفربول",
+"full_title": "ليفربول",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
+"link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+},
+"8669": {
+"sub": [
+{
+"team_id": 8669,
+"player": {
+"row_id": 189103,
+"title": "بنتلي",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/7131690117375.png",
+"age": 33,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/189103/Dan-Bentley",
+"team": {
+"row_id": 8669,
+"title": "كوفنتري",
+"short_title": "كوفنتري",
+"full_title": "كوفنتري سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
+"link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8669,
+"player": {
+"row_id": 711357,
+"title": "بينوك",
+"player_number": 2,
+"image": "https://imgs.ysscores.com/player/64/9621690117497.png",
+"age": 33,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/711357/Ethan-Pinnock",
+"team": {
+"row_id": 8669,
+"title": "كوفنتري",
+"short_title": "كوفنتري",
+"full_title": "كوفنتري سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
+"link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8669,
+"player": {
+"row_id": 863822,
+"title": "لاتيبودير",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/4051695608494.png",
+"age": 26,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/863822/Joel-Latibeaudiere",
+"team": {
+"row_id": 8669,
+"title": "كوفنتري",
+"short_title": "كوفنتري",
+"full_title": "كوفنتري سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
+"link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8669,
+"player": {
+"row_id": 478357,
+"title": "جرايمز",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/6671695603756.png",
+"age": 31,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/478357/Matt-Grimes",
+"team": {
+"row_id": 8669,
+"title": "كوفنتري",
+"short_title": "كوفنتري",
+"full_title": "كوفنتري سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
+"link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8669,
+"player": {
+"row_id": 1025603,
+"title": "ساكاموتو",
+"player_number": 7,
+"image": "https://imgs.ysscores.com/player/64/5471695608122.png",
+"age": 30,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1025603/Tatsuhiro-Sakamoto",
+"team": {
+"row_id": 8669,
+"title": "كوفنتري",
+"short_title": "كوفنتري",
+"full_title": "كوفنتري سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
+"link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8669,
+"player": {
+"row_id": 982284,
+"title": "سيمس",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/6391695608009.png",
+"age": 25,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/982284/Ellis-Simms",
+"team": {
+"row_id": 8669,
+"title": "كوفنتري",
+"short_title": "كوفنتري",
+"full_title": "كوفنتري سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
+"link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8669,
+"player": {
+"row_id": 1524069,
+"title": "شريف",
+"player_number": 49,
+"image": "https://imgs.ysscores.com/player/64/1411721377206.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1524069/Sidiki-Chérif",
+"team": {
+"row_id": 8669,
+"title": "كوفنتري",
+"short_title": "كوفنتري",
+"full_title": "كوفنتري سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
+"link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8669,
+"player": {
+"row_id": 955411,
+"title": "جبوهو",
+"player_number": 34,
+"image": "https://imgs.ysscores.com/player/64/9441696128724.png",
+"age": 25,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/955411/Yann-Gboho",
+"team": {
+"row_id": 8669,
+"title": "كوفنتري",
+"short_title": "كوفنتري",
+"full_title": "كوفنتري سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
+"link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 8669,
+"player": {
+"row_id": 848268,
+"title": "رايت",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/3891695608035.png",
+"age": 28,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/848268/Haji-Wright",
+"team": {
+"row_id": 8669,
+"title": "كوفنتري",
+"short_title": "كوفنتري",
+"full_title": "كوفنتري سيتي",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
+"link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+]
+}
+},
+"lineup_injureds": {
+"8650": [
 {
 "team_id": 8650,
 "player": {
@@ -881,7 +1515,7 @@
 "short_title": "ليفربول",
 "full_title": "ليفربول",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
 "link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
 }
 },
@@ -901,30 +1535,6 @@
 {
 "team_id": 8650,
 "player": {
-"row_id": 806552,
-"title": "كودي جاكبو",
-"player_number": 18,
-"image": "https://imgs.ysscores.com/player/64/17818736292653.png",
-"age": 27,
-"position": "الجناح الأيسر",
-"link": "https://www.ysscores.com/ar/player/806552/Cody-Gakpo",
-"team": {
-"row_id": 8650,
-"title": "ليفربول",
-"short_title": "ليفربول",
-"full_title": "ليفربول",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
-"link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
-}
-},
-"type": 8,
-"type_name": "مصاب (هناك شك في مشاركته)",
-"injury": []
-},
-{
-"team_id": 8650,
-"player": {
 "row_id": 956683,
 "title": "ريان جرافنبيرخ",
 "player_number": 38,
@@ -938,7 +1548,7 @@
 "short_title": "ليفربول",
 "full_title": "ليفربول",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
 "link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
 }
 },
@@ -971,7 +1581,7 @@
 "short_title": "ليفربول",
 "full_title": "ليفربول",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
 "link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
 }
 },
@@ -991,39 +1601,6 @@
 {
 "team_id": 8650,
 "player": {
-"row_id": 1297165,
-"title": "برادلي باركولا",
-"player_number": 29,
-"image": "https://imgs.ysscores.com/player/64/17810469797846.png",
-"age": 24,
-"position": "الجناح الأيسر",
-"link": "https://www.ysscores.com/ar/player/1297165/Bradley-Barcola",
-"team": {
-"row_id": 8650,
-"title": "ليفربول",
-"short_title": "ليفربول",
-"full_title": "ليفربول",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
-"link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
-}
-},
-"type": 1,
-"type_name": "مصاب",
-"injury": [
-{
-"label": "نوع الإصابة",
-"value": "إصابة في الساق"
-},
-{
-"label": "العودة المتوقعة",
-"value": "لم يحدد بعد"
-}
-]
-},
-{
-"team_id": 8650,
-"player": {
 "row_id": 582276,
 "title": "فريدري ودمان",
 "player_number": 28,
@@ -1037,7 +1614,7 @@
 "short_title": "ليفربول",
 "full_title": "ليفربول",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
 "link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
 }
 },
@@ -1070,7 +1647,7 @@
 "short_title": "ليفربول",
 "full_title": "ليفربول",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
 "link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
 }
 },
@@ -1103,7 +1680,7 @@
 "short_title": "ليفربول",
 "full_title": "ليفربول",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
 "link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
 }
 },
@@ -1136,7 +1713,7 @@
 "short_title": "ليفربول",
 "full_title": "ليفربول",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4081724601375.png",
+"image": "https://imgs.ysscores.com/teams/64/4081724601375.png",
 "link": "https://www.ysscores.com/ar/team/8650/Liverpool-FC"
 }
 },
@@ -1158,30 +1735,6 @@
 {
 "team_id": 8669,
 "player": {
-"row_id": 856685,
-"title": "فرانك أونيكا",
-"player_number": 16,
-"image": "https://imgs.ysscores.com/player/64/2621690117498.png",
-"age": 28,
-"position": "خط وسط",
-"link": "https://www.ysscores.com/ar/player/856685/Frank-Onyeka",
-"team": {
-"row_id": 8669,
-"title": "كوفنتري",
-"short_title": "كوفنتري",
-"full_title": "كوفنتري سيتي",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/128/3861690370535.png",
-"link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
-}
-},
-"type": 3,
-"type_name": "بطاقة حمراء",
-"injury": []
-},
-{
-"team_id": 8669,
-"player": {
 "row_id": 643717,
 "title": "تايوو أونيي",
 "player_number": 14,
@@ -1195,7 +1748,7 @@
 "short_title": "كوفنتري",
 "full_title": "كوفنتري سيتي",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/3861690370535.png",
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
 "link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
 }
 },
@@ -1228,7 +1781,7 @@
 "short_title": "كوفنتري",
 "full_title": "كوفنتري سيتي",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/3861690370535.png",
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
 "link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
 }
 },
@@ -1261,7 +1814,7 @@
 "short_title": "كوفنتري",
 "full_title": "كوفنتري سيتي",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/3861690370535.png",
+"image": "https://imgs.ysscores.com/teams/64/3861690370535.png",
 "link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
 }
 },
@@ -1275,39 +1828,6 @@
 {
 "label": "العودة المتوقعة",
 "value": "لم يحدد بعد"
-}
-]
-},
-{
-"team_id": 8669,
-"player": {
-"row_id": 848268,
-"title": "حاجي رايت",
-"player_number": 11,
-"image": "https://imgs.ysscores.com/player/64/3891695608035.png",
-"age": 28,
-"position": "قلب الهجوم",
-"link": "https://www.ysscores.com/ar/player/848268/Haji-Wright",
-"team": {
-"row_id": 8669,
-"title": "كوفنتري",
-"short_title": "كوفنتري",
-"full_title": "كوفنتري سيتي",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/128/3861690370535.png",
-"link": "https://www.ysscores.com/ar/team/8669/Coventry-City"
-}
-},
-"type": 1,
-"type_name": "مصاب",
-"injury": [
-{
-"label": "نوع الإصابة",
-"value": "إصابة عضلية"
-},
-{
-"label": "العودة المتوقعة",
-"value": "لم يتعاف بعد"
 }
 ]
 }

@@ -14,12 +14,12 @@
 "image": "https://imgs.ysscores.com/coach/48/17795774595655.png",
 "link": "https://www.ysscores.com/ar/coach/37915/Mauricio-Pochettino"
 },
-"home_r_coach": null,
-"away_r_coach": null,
+"home_r_coach": 7,
+"away_r_coach": 6.4,
 "home_formation": "4-2-3-1",
 "away_formation": "4-2-3-1",
-"type_formation": 2,
-"match_status": 0
+"type_formation": 0,
+"match_status": 4
 },
 "lineup": {
 "10204": {
@@ -40,14 +40,14 @@
 "short_title": "برايتون",
 "full_title": "برايتون",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/2271696710594.png",
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
 "link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
 }
 },
 "type": "lineup",
 "position": "G",
 "formation_position": 1,
-"rating": null,
+"rating": "7.0",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -62,36 +62,72 @@
 }
 },
 "D": {
-"4": {
+"1": {
 "team_id": 10204,
 "player": {
-"row_id": 774448,
-"title": "كاديوغلو",
-"player_number": 24,
-"image": "https://imgs.ysscores.com/player/64/3471690927801.png",
-"age": 27,
-"position": "الظهير الأيسر",
-"link": "https://www.ysscores.com/ar/player/774448/Ferdi-Kadıoğlu",
+"row_id": 613715,
+"title": "بوسكاجلي",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/6451690820093.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/613715/Olivier-Boscagli",
 "team": {
 "row_id": 10204,
 "title": "برايتون",
 "short_title": "برايتون",
 "full_title": "برايتون",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/2271696710594.png",
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
 "link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
 }
 },
 "type": "lineup",
 "position": "D",
-"formation_position": 4,
-"rating": null,
+"formation_position": 1,
+"rating": "7.3",
 "captain": 0,
 "man_match": null,
 "yellow": null,
 "red": null,
 "goal": null,
 "own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10204,
+"player": {
+"row_id": 796974,
+"title": "سترويك",
+"player_number": 4,
+"image": "https://imgs.ysscores.com/player/64/7031695350384.png",
+"age": 27,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/796974/Pascal-Struijk",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+},
+"type": "lineup",
+"position": "D",
+"formation_position": 2,
+"rating": "6.0",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": 1,
 "assist": null,
 "substitute": null,
 "substitute_time": null,
@@ -114,14 +150,14 @@
 "short_title": "برايتون",
 "full_title": "برايتون",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/2271696710594.png",
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
 "link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
 }
 },
 "type": "lineup",
 "position": "D",
 "formation_position": 3,
-"rating": null,
+"rating": "7.1",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -134,73 +170,37 @@
 "substitute_plus": null,
 "player_lineup": null
 },
-"2": {
+"4": {
 "team_id": 10204,
 "player": {
-"row_id": 796974,
-"title": "سترويك",
-"player_number": 4,
-"image": "https://imgs.ysscores.com/player/64/7031695350384.png",
+"row_id": 774448,
+"title": "كاديوغلو",
+"player_number": 24,
+"image": "https://imgs.ysscores.com/player/64/3471690927801.png",
 "age": 27,
-"position": "قلب دفاع",
-"link": "https://www.ysscores.com/ar/player/796974/Pascal-Struijk",
-"team": {
-"row_id": 10204,
-"title": "برايتون",
-"short_title": "برايتون",
-"full_title": "برايتون",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/128/2271696710594.png",
-"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
-}
-},
-"type": "lineup",
-"position": "D",
-"formation_position": 2,
-"rating": null,
-"captain": 0,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-},
-"1": {
-"team_id": 10204,
-"player": {
-"row_id": 1178324,
-"title": "حجام",
-"player_number": 3,
-"image": "https://imgs.ysscores.com/player/64/8541726572492.png",
-"age": 23,
 "position": "الظهير الأيسر",
-"link": "https://www.ysscores.com/ar/player/1178324/Jaouen-Hadjam",
+"link": "https://www.ysscores.com/ar/player/774448/Ferdi-Kadıoğlu",
 "team": {
 "row_id": 10204,
 "title": "برايتون",
 "short_title": "برايتون",
 "full_title": "برايتون",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/2271696710594.png",
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
 "link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
 }
 },
 "type": "lineup",
 "position": "D",
-"formation_position": 1,
-"rating": null,
+"formation_position": 4,
+"rating": "7.2",
 "captain": 0,
 "man_match": null,
-"yellow": null,
+"yellow": 1,
 "red": null,
 "goal": null,
 "own_goal": null,
-"assist": null,
+"assist": 1,
 "substitute": null,
 "substitute_time": null,
 "substitute_plus": null,
@@ -208,42 +208,6 @@
 }
 },
 "M": {
-"2": {
-"team_id": 10204,
-"player": {
-"row_id": 167008,
-"title": "غروس",
-"player_number": 13,
-"image": "https://imgs.ysscores.com/player/64/1731690117519.png",
-"age": 35,
-"position": "خط وسط",
-"link": "https://www.ysscores.com/ar/player/167008/Pascal-Groß",
-"team": {
-"row_id": 10204,
-"title": "برايتون",
-"short_title": "برايتون",
-"full_title": "برايتون",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/128/2271696710594.png",
-"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
-}
-},
-"type": "lineup",
-"position": "M",
-"formation_position": 2,
-"rating": null,
-"captain": 0,
-"man_match": null,
-"yellow": null,
-"red": null,
-"goal": null,
-"own_goal": null,
-"assist": null,
-"substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
-},
 "1": {
 "team_id": 10204,
 "player": {
@@ -260,19 +224,55 @@
 "short_title": "برايتون",
 "full_title": "برايتون",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/2271696710594.png",
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
 "link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
 }
 },
 "type": "lineup",
 "position": "M",
 "formation_position": 1,
-"rating": null,
+"rating": "7.2",
 "captain": 0,
 "man_match": null,
 "yellow": null,
 "red": null,
 "goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+"2": {
+"team_id": 10204,
+"player": {
+"row_id": 167008,
+"title": "غروس",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/1731690117519.png",
+"age": 35,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/167008/Pascal-Groß",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+},
+"type": "lineup",
+"position": "M",
+"formation_position": 2,
+"rating": "7.9",
+"captain": 1,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
 "own_goal": null,
 "assist": null,
 "substitute": null,
@@ -282,37 +282,37 @@
 }
 },
 "F": {
-"3": {
+"1": {
 "team_id": 10204,
 "player": {
-"row_id": 1354561,
-"title": "غوميز",
-"player_number": 25,
-"image": "https://imgs.ysscores.com/player/64/9021693973237.png",
-"age": 23,
-"position": "خط وسط",
-"link": "https://www.ysscores.com/ar/player/1354561/Diego-Gómez",
+"row_id": 1134871,
+"title": "دي كويبر",
+"player_number": 29,
+"image": "https://imgs.ysscores.com/player/64/17836956028606.png",
+"age": 26,
+"position": "خط الوسط الأيمن",
+"link": "https://www.ysscores.com/ar/player/1134871/Maxim-De-Cuyper",
 "team": {
 "row_id": 10204,
 "title": "برايتون",
 "short_title": "برايتون",
 "full_title": "برايتون",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/2271696710594.png",
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
 "link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
 }
 },
 "type": "lineup",
 "position": "F",
-"formation_position": 3,
-"rating": null,
+"formation_position": 1,
+"rating": "8.6",
 "captain": 0,
-"man_match": null,
+"man_match": 1,
 "yellow": null,
 "red": null,
-"goal": null,
+"goal": 1,
 "own_goal": null,
-"assist": null,
+"assist": 1,
 "substitute": null,
 "substitute_time": null,
 "substitute_plus": null,
@@ -334,58 +334,58 @@
 "short_title": "برايتون",
 "full_title": "برايتون",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/2271696710594.png",
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
 "link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
 }
 },
 "type": "lineup",
 "position": "F",
 "formation_position": 2,
-"rating": null,
+"rating": "7.7",
 "captain": 0,
 "man_match": null,
 "yellow": null,
 "red": null,
-"goal": null,
+"goal": 1,
 "own_goal": null,
 "assist": null,
-"substitute": null,
+"substitute": 1,
 "substitute_time": null,
 "substitute_plus": null,
 "player_lineup": null
 },
-"1": {
+"3": {
 "team_id": 10204,
 "player": {
-"row_id": 1134871,
-"title": "دي كويبر",
-"player_number": 29,
-"image": "https://imgs.ysscores.com/player/64/17836956028606.png",
-"age": 26,
-"position": "الظهير الأيسر",
-"link": "https://www.ysscores.com/ar/player/1134871/Maxim-De-Cuyper",
+"row_id": 1354561,
+"title": "غوميز",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/9021693973237.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1354561/Diego-Gómez",
 "team": {
 "row_id": 10204,
 "title": "برايتون",
 "short_title": "برايتون",
 "full_title": "برايتون",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/2271696710594.png",
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
 "link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
 }
 },
 "type": "lineup",
 "position": "F",
-"formation_position": 1,
-"rating": null,
+"formation_position": 3,
+"rating": "7.4",
 "captain": 0,
 "man_match": null,
-"yellow": null,
+"yellow": 1,
 "red": null,
-"goal": null,
+"goal": 1,
 "own_goal": null,
 "assist": null,
-"substitute": null,
+"substitute": 1,
 "substitute_time": null,
 "substitute_plus": null,
 "player_lineup": null
@@ -408,14 +408,14 @@
 "short_title": "برايتون",
 "full_title": "برايتون",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/2271696710594.png",
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
 "link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
 }
 },
 "type": "lineup",
 "position": "S",
 "formation_position": 1,
-"rating": null,
+"rating": "6.5",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -423,7 +423,7 @@
 "goal": null,
 "own_goal": null,
 "assist": null,
-"substitute": null,
+"substitute": 1,
 "substitute_time": null,
 "substitute_plus": null,
 "player_lineup": null
@@ -448,14 +448,14 @@
 "short_title": "مان يونايتد",
 "full_title": "مانشستر يونايتد",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
 "link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
 }
 },
 "type": "lineup",
 "position": "G",
 "formation_position": 1,
-"rating": null,
+"rating": "6.2",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -486,14 +486,14 @@
 "short_title": "مان يونايتد",
 "full_title": "مانشستر يونايتد",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
 "link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
 }
 },
 "type": "lineup",
 "position": "D",
 "formation_position": 1,
-"rating": null,
+"rating": "6.5",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -509,27 +509,27 @@
 "2": {
 "team_id": 10260,
 "player": {
-"row_id": 362694,
-"title": "شاو",
-"player_number": 23,
-"image": "https://imgs.ysscores.com/player/64/17790183629535.png",
-"age": 31,
-"position": "الظهير الأيسر",
-"link": "https://www.ysscores.com/ar/player/362694/Luke-Shaw",
+"row_id": 847983,
+"title": "مارتينيز",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/5121693752117.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/847983/Lisandro-Martínez",
 "team": {
 "row_id": 10260,
 "title": "مان يونايتد",
 "short_title": "مان يونايتد",
 "full_title": "مانشستر يونايتد",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
 "link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
 }
 },
 "type": "lineup",
 "position": "D",
 "formation_position": 2,
-"rating": null,
+"rating": "6.3",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -537,7 +537,7 @@
 "goal": null,
 "own_goal": null,
 "assist": null,
-"substitute": null,
+"substitute": 1,
 "substitute_time": null,
 "substitute_plus": null,
 "player_lineup": null
@@ -558,14 +558,14 @@
 "short_title": "مان يونايتد",
 "full_title": "مانشستر يونايتد",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
 "link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
 }
 },
 "type": "lineup",
 "position": "D",
 "formation_position": 3,
-"rating": null,
+"rating": "6.3",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -594,14 +594,14 @@
 "short_title": "مان يونايتد",
 "full_title": "مانشستر يونايتد",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
 "link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
 }
 },
 "type": "lineup",
 "position": "D",
 "formation_position": 4,
-"rating": null,
+"rating": "6.4",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -609,7 +609,7 @@
 "goal": null,
 "own_goal": null,
 "assist": null,
-"substitute": null,
+"substitute": 1,
 "substitute_time": null,
 "substitute_plus": null,
 "player_lineup": null
@@ -632,14 +632,14 @@
 "short_title": "مان يونايتد",
 "full_title": "مانشستر يونايتد",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
 "link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
 }
 },
 "type": "lineup",
 "position": "M",
 "formation_position": 1,
-"rating": null,
+"rating": "6.8",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -668,14 +668,14 @@
 "short_title": "مان يونايتد",
 "full_title": "مانشستر يونايتد",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
 "link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
 }
 },
 "type": "lineup",
 "position": "M",
 "formation_position": 2,
-"rating": null,
+"rating": "5.9",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -683,7 +683,7 @@
 "goal": null,
 "own_goal": null,
 "assist": null,
-"substitute": null,
+"substitute": 1,
 "substitute_time": null,
 "substitute_plus": null,
 "player_lineup": null
@@ -693,34 +693,34 @@
 "1": {
 "team_id": 10260,
 "player": {
-"row_id": 696365,
-"title": "راشفورد",
-"player_number": 9,
-"image": "https://imgs.ysscores.com/player/64/551690117550.png",
-"age": 29,
+"row_id": 1526560,
+"title": "دورغو",
+"player_number": 13,
+"image": "https://imgs.ysscores.com/player/64/4261692634128.png",
+"age": 22,
 "position": "الجناح الأيسر",
-"link": "https://www.ysscores.com/ar/player/696365/Marcus-Rashford",
+"link": "https://www.ysscores.com/ar/player/1526560/Patrick-Dorgu",
 "team": {
 "row_id": 10260,
 "title": "مان يونايتد",
 "short_title": "مان يونايتد",
 "full_title": "مانشستر يونايتد",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
 "link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
 }
 },
 "type": "lineup",
 "position": "F",
 "formation_position": 1,
-"rating": null,
+"rating": "7.4",
 "captain": 0,
 "man_match": null,
 "yellow": null,
 "red": null,
 "goal": null,
 "own_goal": null,
-"assist": null,
+"assist": 1,
 "substitute": null,
 "substitute_time": null,
 "substitute_plus": null,
@@ -742,14 +742,14 @@
 "short_title": "مان يونايتد",
 "full_title": "مانشستر يونايتد",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
 "link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
 }
 },
 "type": "lineup",
 "position": "F",
 "formation_position": 2,
-"rating": null,
+"rating": "6.4",
 "captain": 1,
 "man_match": null,
 "yellow": null,
@@ -778,14 +778,52 @@
 "short_title": "مان يونايتد",
 "full_title": "مانشستر يونايتد",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
 "link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
 }
 },
 "type": "lineup",
 "position": "F",
 "formation_position": 3,
-"rating": null,
+"rating": "7.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": 1,
+"own_goal": null,
+"assist": null,
+"substitute": 1,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+}
+},
+"S": {
+"1": {
+"team_id": 10260,
+"player": {
+"row_id": 696365,
+"title": "راشفورد",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/551690117550.png",
+"age": 29,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/696365/Marcus-Rashford",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "lineup",
+"position": "S",
+"formation_position": 1,
+"rating": "6.9",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -798,9 +836,765 @@
 "substitute_plus": null,
 "player_lineup": null
 }
+}
+}
 },
-"S": {
-"1": {
+"substitutions": {
+"10204": {
+"sub": [
+{
+"team_id": 10204,
+"player": {
+"row_id": 107917,
+"title": "ستيل",
+"player_number": 23,
+"image": "https://imgs.ysscores.com/player/64/8221690117519.png",
+"age": 36,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/107917/Jason-Steele",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10204,
+"player": {
+"row_id": 1178324,
+"title": "حجام",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/8541726572492.png",
+"age": 23,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1178324/Jaouen-Hadjam",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.7",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 78,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 613715,
+"title": "بوسكاجلي",
+"player_number": 21,
+"image": "https://imgs.ysscores.com/player/64/6451690820093.png",
+"age": 29,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/613715/Olivier-Boscagli",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+}
+},
+{
+"team_id": 10204,
+"player": {
+"row_id": 1079456,
+"title": "كوستينيا",
+"player_number": 20,
+"image": "https://imgs.ysscores.com/player/64/7921690384286.png",
+"age": 26,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/1079456/Costinha",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 89,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1354561,
+"title": "غوميز",
+"player_number": 25,
+"image": "https://imgs.ysscores.com/player/64/9021693973237.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1354561/Diego-Gómez",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+}
+},
+{
+"team_id": 10204,
+"player": {
+"row_id": 970243,
+"title": "ويفر",
+"player_number": 27,
+"image": "https://imgs.ysscores.com/player/64/17818733119983.png",
+"age": 27,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/970243/Mats-Wieffer",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.6",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 66,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1586552,
+"title": "شيما",
+"player_number": 14,
+"image": "https://imgs.ysscores.com/player/64/7671726337425.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1586552/Chema-Andrés",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+}
+},
+{
+"team_id": 10204,
+"player": {
+"row_id": 951921,
+"title": "سفوبودا",
+"player_number": 30,
+"image": "https://imgs.ysscores.com/player/64/17892989992691.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/951921/Michael-Svoboda",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10204,
+"player": {
+"row_id": 1400227,
+"title": "مينتيه",
+"player_number": 11,
+"image": "https://imgs.ysscores.com/player/64/8921691420928.png",
+"age": 22,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1400227/Yankuba-Minteh",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10204,
+"player": {
+"row_id": 1215410,
+"title": "عثمان",
+"player_number": 15,
+"image": "https://imgs.ysscores.com/player/64/9921692766299.png",
+"age": 22,
+"position": "الجناح الأيسر",
+"link": "https://www.ysscores.com/ar/player/1215410/Ibrahim-Osman",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10204,
+"player": {
+"row_id": 1168311,
+"title": "عياري",
+"player_number": 26,
+"image": "https://imgs.ysscores.com/player/64/17819357221291.png",
+"age": 23,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1168311/Yasin-Ayari",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 78,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1251334,
+"title": "هينشلوود",
+"player_number": 8,
+"image": "https://imgs.ysscores.com/player/64/17892989844979.png",
+"age": 21,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1251334/Jack-Hinshelwood",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+}
+},
+{
+"team_id": 10204,
+"player": {
+"row_id": 956925,
+"title": "روتر",
+"player_number": 10,
+"image": "https://imgs.ysscores.com/player/64/6661695349631.png",
+"age": 24,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/956925/Georginio-Rutter",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "7.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": 1,
+"substitute": null,
+"substitute_time": 66,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 1561249,
+"title": "كوستولاس",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17898274037468.png",
+"age": 19,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1561249/Charalampos-Kostoulas",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+}
+}
+]
+},
+"10260": {
+"sub": [
+{
+"team_id": 10260,
+"player": {
+"row_id": 163604,
+"title": "دارلو",
+"player_number": 12,
+"image": "https://imgs.ysscores.com/player/64/1141695350406.png",
+"age": 36,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/163604/Karl-Darlow",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 24155,
+"title": "هيتون",
+"player_number": 22,
+"image": "https://imgs.ysscores.com/player/64/891690117546.png",
+"age": 40,
+"position": "حارس المرمى",
+"link": "https://www.ysscores.com/ar/player/24155/Tom-Heaton",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1726964,
+"title": "أرمر",
+"player_number": 57,
+"image": "https://imgs.ysscores.com/player/64/2771748714966.png",
+"age": 19,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/1726964/Daniel-Armer",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 90,
+"substitute_plus": 3,
+"player_lineup": {
+"row_id": 847983,
+"title": "مارتينيز",
+"player_number": 6,
+"image": "https://imgs.ysscores.com/player/64/5121693752117.png",
+"age": 28,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/847983/Lisandro-Martínez",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+}
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1430832,
+"title": "أماس",
+"player_number": 41,
+"image": "https://imgs.ysscores.com/player/64/5371712500027.png",
+"age": 19,
+"position": "الظهير الأيسر",
+"link": "https://www.ysscores.com/ar/player/1430832/Harry-Amass",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1436333,
+"title": "موسا",
+"player_number": 53,
+"image": "https://imgs.ysscores.com/player/64/17988887403849.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1436333/Victor-Musa",
+"team": {
+"row_id": 357204,
+"title": "مان يونايتد U21",
+"short_title": "مان يونايتد U21",
+"full_title": "مانشستر يونايتد U21",
+"status": 0,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "javascript:void(0)"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1676985,
+"title": "فليتشر",
+"player_number": 39,
+"image": "https://imgs.ysscores.com/player/64/2171748436723.png",
+"age": 19,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1676985/Tyler-Fletcher",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.5",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": null,
+"substitute_plus": null,
+"player_lineup": null
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1070052,
+"title": "ديالو",
+"player_number": 16,
+"image": "https://imgs.ysscores.com/player/64/17707580649014.png",
+"age": 24,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1070052/Amad-Diallo",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.4",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 78,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 775539,
+"title": "مزراوي",
+"player_number": 3,
+"image": "https://imgs.ysscores.com/player/64/17937009555300.png",
+"age": 29,
+"position": "الظهير الأيمن",
+"link": "https://www.ysscores.com/ar/player/775539/Noussair-Mazraoui",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+}
+},
+{
+"team_id": 10260,
+"player": {
+"row_id": 1436260,
+"title": "لاسي",
+"player_number": 31,
+"image": "https://imgs.ysscores.com/player/64/17934038131852.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1436260/Shea-Lacey",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.2",
+"captain": 0,
+"man_match": null,
+"yellow": null,
+"red": null,
+"goal": null,
+"own_goal": null,
+"assist": null,
+"substitute": null,
+"substitute_time": 90,
+"substitute_plus": 3,
+"player_lineup": {
+"row_id": 923312,
+"title": "مبويمو",
+"player_number": 19,
+"image": "https://imgs.ysscores.com/player/64/17934036894521.png",
+"age": 27,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/923312/Bryan-Mbeumo",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+}
+},
+{
 "team_id": 10260,
 "player": {
 "row_id": 950830,
@@ -816,14 +1610,14 @@
 "short_title": "مان يونايتد",
 "full_title": "مانشستر يونايتد",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
 "link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
 }
 },
-"type": "lineup",
-"position": "S",
-"formation_position": 1,
-"rating": null,
+"type": "substitutions",
+"position": null,
+"formation_position": 0,
+"rating": "6.3",
 "captain": 0,
 "man_match": null,
 "yellow": null,
@@ -832,11 +1626,28 @@
 "own_goal": null,
 "assist": null,
 "substitute": null,
-"substitute_time": null,
-"substitute_plus": null,
-"player_lineup": null
+"substitute_time": 81,
+"substitute_plus": 0,
+"player_lineup": {
+"row_id": 465960,
+"title": "تيليمانس",
+"player_number": 18,
+"image": "https://imgs.ysscores.com/player/64/9801690117535.png",
+"age": 29,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/465960/Youri-Tielemans",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
 }
 }
+}
+]
 }
 },
 "lineup_injureds": {
@@ -857,12 +1668,12 @@
 "short_title": "برايتون",
 "full_title": "برايتون",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/2271696710594.png",
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
 "link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
 }
 },
-"type": 8,
-"type_name": "مصاب (هناك شك في مشاركته)",
+"type": 1,
+"type_name": "مصاب",
 "injury": [
 {
 "label": "نوع الإصابة",
@@ -873,9 +1684,198 @@
 "value": "لم يتعاف بعد"
 }
 ]
+},
+{
+"team_id": 10204,
+"player": {
+"row_id": 201690,
+"title": "لويس دانك",
+"player_number": 5,
+"image": "https://imgs.ysscores.com/player/64/2781690117519.png",
+"age": 35,
+"position": "قلب دفاع",
+"link": "https://www.ysscores.com/ar/player/201690/Lewis-Dunk",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كدمة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "05/01/2027"
+}
+]
+},
+{
+"team_id": 10204,
+"player": {
+"row_id": 1602352,
+"title": "مالك يالكوي",
+"player_number": 35,
+"image": "https://imgs.ysscores.com/player/64/17892989938680.png",
+"age": 21,
+"position": "خط وسط",
+"link": "https://www.ysscores.com/ar/player/1602352/Malick-Yalcouyé",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "التهاب الزائدة الدودية"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
+},
+{
+"team_id": 10204,
+"player": {
+"row_id": 1423616,
+"title": "ستيفانوس تيماس",
+"player_number": 9,
+"image": "https://imgs.ysscores.com/player/64/2221696535177.png",
+"age": 20,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1423616/Stefanos-Tzimas",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الرباط الصليبي"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+},
+{
+"team_id": 10204,
+"player": {
+"row_id": 1782648,
+"title": "زادوك يوهنا",
+"player_number": 36,
+"image": "https://imgs.ysscores.com/player/64/17753905584346.png",
+"age": 19,
+"position": "الجناح الأيمن",
+"link": "https://www.ysscores.com/ar/player/1782648/Zadok-Yohanna",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "كدمة"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يتعاف بعد"
+}
+]
+},
+{
+"team_id": 10204,
+"player": {
+"row_id": 1068482,
+"title": "إيفان فيرغسون",
+"player_number": 28,
+"image": "https://imgs.ysscores.com/player/64/711758644658.png",
+"age": 22,
+"position": "قلب الهجوم",
+"link": "https://www.ysscores.com/ar/player/1068482/Evan-Ferguson",
+"team": {
+"row_id": 10204,
+"title": "برايتون",
+"short_title": "برايتون",
+"full_title": "برايتون",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+"link": "https://www.ysscores.com/ar/team/10204/Brighton-Hove-Albion"
+}
+},
+"type": 1,
+"type_name": "مصاب",
+"injury": [
+{
+"label": "نوع الإصابة",
+"value": "إصابة الكاحل"
+},
+{
+"label": "العودة المتوقعة",
+"value": "لم يحدد بعد"
+}
+]
 }
 ],
 "10260": [
+{
+"team_id": 10260,
+"player": {
+"row_id": 1372921,
+"title": "أندري سانتوس",
+"player_number": 17,
+"image": "https://imgs.ysscores.com/player/64/9421690117347.png",
+"age": 22,
+"position": "خط وسط مدافع",
+"link": "https://www.ysscores.com/ar/player/1372921/Andrey-Santos",
+"team": {
+"row_id": 10260,
+"title": "مان يونايتد",
+"short_title": "مان يونايتد",
+"full_title": "مانشستر يونايتد",
+"status": 1,
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
+"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
+}
+},
+"type": 2,
+"type_name": "تراكم البطاقات الصفراء",
+"injury": []
+},
 {
 "team_id": 10260,
 "player": {
@@ -892,7 +1892,7 @@
 "short_title": "مان يونايتد",
 "full_title": "مانشستر يونايتد",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
 "link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
 }
 },
@@ -925,7 +1925,7 @@
 "short_title": "مان يونايتد",
 "full_title": "مانشستر يونايتد",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
 "link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
 }
 },
@@ -945,72 +1945,6 @@
 {
 "team_id": 10260,
 "player": {
-"row_id": 769895,
-"title": "ماتياس دي ليخت",
-"player_number": 4,
-"image": "https://imgs.ysscores.com/player/64/1331690289075.png",
-"age": 27,
-"position": "قلب دفاع",
-"link": "https://www.ysscores.com/ar/player/769895/Matthijs-de-Ligt",
-"team": {
-"row_id": 10260,
-"title": "مان يونايتد",
-"short_title": "مان يونايتد",
-"full_title": "مانشستر يونايتد",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
-"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
-}
-},
-"type": 1,
-"type_name": "مصاب",
-"injury": [
-{
-"label": "نوع الإصابة",
-"value": "كدمة"
-},
-{
-"label": "العودة المتوقعة",
-"value": "لم يحدد بعد"
-}
-]
-},
-{
-"team_id": 10260,
-"player": {
-"row_id": 847983,
-"title": "ليساندرو مارتينيز",
-"player_number": 6,
-"image": "https://imgs.ysscores.com/player/64/5121693752117.png",
-"age": 28,
-"position": "قلب دفاع",
-"link": "https://www.ysscores.com/ar/player/847983/Lisandro-Martínez",
-"team": {
-"row_id": 10260,
-"title": "مان يونايتد",
-"short_title": "مان يونايتد",
-"full_title": "مانشستر يونايتد",
-"status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
-"link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
-}
-},
-"type": 1,
-"type_name": "مصاب",
-"injury": [
-{
-"label": "نوع الإصابة",
-"value": "كدمة"
-},
-{
-"label": "العودة المتوقعة",
-"value": "لم يحدد بعد"
-}
-]
-},
-{
-"team_id": 10260,
-"player": {
 "row_id": 1358581,
 "title": "ليني يورو",
 "player_number": 15,
@@ -1024,7 +1958,7 @@
 "short_title": "مان يونايتد",
 "full_title": "مانشستر يونايتد",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
 "link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
 }
 },
@@ -1057,7 +1991,7 @@
 "short_title": "مان يونايتد",
 "full_title": "مانشستر يونايتد",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
 "link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
 }
 },
@@ -1090,7 +2024,7 @@
 "short_title": "مان يونايتد",
 "full_title": "مانشستر يونايتد",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
 "link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
 }
 },
@@ -1123,7 +2057,7 @@
 "short_title": "مان يونايتد",
 "full_title": "مانشستر يونايتد",
 "status": 1,
-"image": "https://imgs.ysscores.com/teams/128/4871690119302.png",
+"image": "https://imgs.ysscores.com/teams/64/4871690119302.png",
 "link": "https://www.ysscores.com/ar/team/10260/Manchester-United"
 }
 },
