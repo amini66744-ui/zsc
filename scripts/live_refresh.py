@@ -187,6 +187,22 @@ def main():
             st = 'ht'
         elif not st:
             st = 'live' if (ph or str(d.get('minute') or '') not in ('', '0')) else st
+        # the source prints its finished template the moment the clock passes, even when it has
+        # published no result at all - two Saudi matches today came back 'full-match' with no
+        # score. A finished row with an empty score is worse than no row: keep a score we
+        # already know, keep the state we last saw, and publish nothing for a match we never saw
+        # in play.
+        if st == 'finished' and not new_score:
+            prev_rec = old.get(mid) or {}
+            if (prev_rec.get('score') or '').strip():
+                new_score = prev_rec['score']
+            elif prev_rec.get('state') in ('live', 'ht'):
+                st = prev_rec['state']
+                print(mid, 'finished with no score; keeping the state', st)
+            else:
+                out.pop(mid, None)
+                print(mid, 'finished with no score and nothing known; left out')
+                continue
         rec = {
             'state': st,
             'score': new_score,
