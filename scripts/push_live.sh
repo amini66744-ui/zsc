@@ -12,7 +12,10 @@ set -e
 cd "$(dirname "$0")/.."
 [ -n "$GIT_PASS_FILE" ] || { echo "GIT_PASS_FILE missing"; exit 2; }
 [ -s "$GIT_PASS_FILE" ] || { echo "token file empty"; exit 2; }
-python3 scripts/live_refresh.py
+# The refresh writes the file and, when it can, also pushes a copy of it to main. That second
+# push is housekeeping: if it loses a rebase race with another writer, the live screen must still
+# get its file, so its failure cannot stop the publish to the data branch below.
+python3 scripts/live_refresh.py || echo "main copy left unpushed; publishing the live file anyway"
 printf '#!/bin/sh\ncase "$1" in *sername*) printf "amini66744-ui" ;; *) cat "%s" ;; esac\n' "$GIT_PASS_FILE" > /tmp/.zsc_ap.sh
 chmod +x /tmp/.zsc_ap.sh
 trap 'rm -f /tmp/.zsc_ap.sh' EXIT
