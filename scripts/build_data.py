@@ -1238,7 +1238,8 @@ def main():
     else:
         print('keeping previous standings.json')
     try:
-        build_lineups(fixtures, det)
+        # the lineup files are filled by scripts/build_lineups.py, after the merge, so every
+        # competition the app carries is in the fixture list by the time it runs
         build_lastxi()
         build_players()
     except Exception as e:
