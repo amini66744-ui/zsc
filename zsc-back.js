@@ -17,7 +17,8 @@
   var ROOT={'matches.html':'news.html','live.html':'matches.html','standings.html':'matches.html',
             'news.html':'news.html','index.html':'news.html','competition.html':'matches.html',
             'pitch.html':'matches.html','player.html':'matches.html','team.html':'matches.html',
-            'comp.html':'matches.html','match.html':'matches.html','search.html':'matches.html'};
+            'comp.html':'matches.html','match.html':'matches.html','search.html':'matches.html',
+            'rights.html':'matches.html'};
 
   /* record this screen; a page opened twice in a row keeps one entry */
   var cur=here(), k=key(cur), st=stack();

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>(function(){var d=document.documentElement;try{d.classList.remove('theme-dark')}catch(e){}try{localStorage.removeItem('zsc-theme')}catch(e){}try{d.style.colorScheme='light'}catch(e){}})();</script><style>html{background:#f8f8f8;color-scheme:light}</style>
+<meta name="color-scheme" content="light">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>حقوق الملكية</title>
+<style>
+@font-face{font-family:'ZSC';src:url('fonts/cairo400.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'ZSC';src:url('fonts/cairo700.ttf') format('truetype');font-weight:700;font-display:swap}
+:root{--red:#111111;--bg:#f8f8f8;--text:#1a1a1a;--muted:#5a5a63;--stroke:#e6e6ea;--card:#fff;--gold:#111111}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'ZSC',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;padding-bottom:96px}
+.top{display:flex;align-items:center;gap:10px;background:#fff;padding:10px 14px;position:sticky;top:0;z-index:9;border-bottom:1px solid var(--stroke);padding-top:calc(10px + env(safe-area-inset-top,0px))}
+.back{width:38px;height:38px;border-radius:50%;border:1px solid var(--stroke);background:#fff;color:var(--red);display:flex;align-items:center;justify-content:center;font-size:20px;line-height:1;cursor:pointer;flex:0 0 auto}
+.ttl{font-size:16px;font-weight:700}
+/* the notice itself: one card, one paragraph per line, nothing else on the page */
+.doc{margin:12px 14px 0;background:var(--card);border:1px solid var(--stroke);border-radius:16px;padding:15px 15px 4px}
+.doc p{margin:0 0 13px;font-size:13px;line-height:1.95;color:var(--text)}
+.doc p:last-child{margin-bottom:11px}
+</style>
+<link rel="stylesheet" href="zsc-mono.css?v=6">
+<meta name="zsc-build" content="20270102113248">
+</head>
+<body>
+<div class="top">
+  <button class="back" aria-label="رجوع" onclick="goBack()">&#8249;</button>
+  <div class="ttl">حقوق الملكية</div>
+</div>
+
+<div class="doc">
+  <p>تطبيق غير رسمي، وغير تابع لنادي الزمالك للألعاب الرياضية ولا لأي جهة رسمية، ولا يمثلها.</p>
+  <p>جميع أسماء الأندية وشعاراتها وعلاماتها التجارية ملك لأصحابها، وتُستخدم هنا للتعريف فقط.</p>
+  <p>الأخبار والمقالات ملك لمواقعها الأصلية، ونعرض العنوان مع رابط المصدر.</p>
+  <p>بيانات المباريات والنتائج لأغراض إعلامية فقط، وقد تحتوي أخطاء.</p>
+  <p>ولأي طلب إزالة محتوى أو اعتراض على حقوق، تواصل معنا على إنستجرام، وسيتم الحذف فوراً.</p>
+</div>
+
+<script src="zsc-back.js"></script>
+<script>
+function goBack(){try{if(window.ZSC_GO_BACK){ZSC_GO_BACK();return}}catch(e){}location.href='matches.html'}
+</script>
+<script src="ver.js?v=20270102113248"></script>
+</body>
+</html>
