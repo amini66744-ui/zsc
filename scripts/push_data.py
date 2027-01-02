@@ -56,8 +56,10 @@ def main():
     # knows which build it came from, and ver.js reloads it once when the repo has moved on
     try:
         import re
+        # only a page that is part of this push is stamped: a data-only push must not touch
+        # the pages, or two agents pushing data would collide on the stamp line every time
         for f in sorted(os.listdir(ROOT)):
-            if not f.endswith('.html'):
+            if not f.endswith('.html') or f not in paths:
                 continue
             fp = os.path.join(ROOT, f)
             src = io.open(fp, encoding='utf-8').read()
