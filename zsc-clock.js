@@ -243,16 +243,16 @@
     if(el<LHF){var m=Math.floor(el/60000)+1;return {phase:'live',half:1,minute:m,secs:secs,text:m+':'+two(secs)}}
     if(el<LHF+LFHSTOP*60000){
       var st=Math.floor((el-LHF)/60000)+1;
-      return {phase:'live',half:1,minute:45,stoppage:st,secs:secs,text:'45+'+st+':'+two(secs)};
+      return {phase:'live',half:1,minute:45+st,stoppage:st,secs:secs,text:(45+st)+':'+two(secs)};
     }
     if(el<LHF+LBREAK)return {phase:'ht',half:'ht',text:'استراحة'};
     var e2=el-(LHF+LBREAK);if(e2<0)e2=0;
     if(e2<LHF){var m2=Math.floor(e2/60000)+46;return {phase:'live',half:2,minute:m2,secs:secs,text:m2+':'+two(secs)}}
     if(e2<LHF+LSHSTOP*60000){
       var s2=Math.floor((e2-LHF)/60000)+1;
-      return {phase:'live',half:2,minute:90,stoppage:s2,secs:secs,text:'90+'+s2+':'+two(secs)};
+      return {phase:'live',half:2,minute:90+s2,stoppage:s2,secs:secs,text:(90+s2)+':'+two(secs)};
     }
-    return {phase:'live',half:2,minute:90,stoppage:LSHSTOP,secs:0,held:true,text:'90+'+LSHSTOP};
+    return {phase:'live',half:2,minute:90+LSHSTOP,stoppage:LSHSTOP,secs:0,held:true,text:(90+LSHSTOP)+':00'};
   }
 
   /* The clock that continues from the source's own minute. The source prints a minute; the
@@ -287,20 +287,25 @@
        figure is shown beside it, never folded into the minute */
     var total=base*60+(age<=360?age:0);
     var m=Math.floor(total/60), secs=two(total%60);
+    var _limEarly=extraTime(r)?120:((r.half===2||base>=90)?90:45);
+    if(r.stoppage>0&&base>=_limEarly){base=_limEarly+r.stoppage;total=base*60+(age<=360?age:0);m=Math.floor(total/60);secs=two(total%60)}
     /* past the end of the half it reads the way football prints it, 45+2 and 90+3, and it keeps
        counting through stoppage. The only thing that stops a match being live is the source
        saying it is over, or the settle rule for a kickoff hours in the past */
     var lim=extraTime(r)?120:((r.half===2||base>=90)?90:45);
-    /* the source printed the added minute: it shows as 45+2 the moment it arrives, not a minute
-       later once the clock rolls past the end of the half */
-    if(r.stoppage>0&&base>=lim)return lim+'+'+r.stoppage;
-    if(m>lim){
-      /* the source prints the added minutes itself, 45+2 or 90+3. Count through the minute it
-         printed and no further: when it does not print one, the clock holds at the end of the
-         half rather than inventing a number */
-      if(r.stoppage>0)return lim+'+'+r.stoppage;
+    /* The clock never freezes at the end of the half: a minute the source printed as 90+3 is
+       the minute the match is in, so it counts on 91, 92, 93 like any other minute, and the
+       announced figure is printed on its own line under the clock. Past the announced minutes
+       it holds where the announcement says the half ends, so it cannot run on into a match
+       nobody is playing. */
+    if(r.stoppage>0&&base>=lim)base=lim+r.stoppage;
+    if(m>lim&&!(r.addedAnnounced||r.stoppage)){
+      /* the source has printed no added minutes at all: hold at the end of the half rather
+         than invent a number */
       return String(lim);
     }
+    var _cap=lim+(r.addedAnnounced||r.stoppage||0);
+    if(m>_cap)return String(_cap)+':00';
     return m+':'+secs;
   }
 

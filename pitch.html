@@ -372,8 +372,14 @@ function qs(k){var m=new RegExp('[?&]'+k+'=([^&]*)').exec(location.search);retur
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function parse(h){return new DOMParser().parseFromString(h,'text/html')}
 function withTimeout(p,ms){return Promise.race([p,new Promise(function(res){setTimeout(function(){res(null)},ms)})])}
-function get(u,html){
-  var req=fetch(u,html?{headers:{'X-Return-Format':'html','X-No-Cache':'true'},cache:'no-store'}:{cache:'no-store'})
+function get(u,html,json){
+  /* The reader in front of the source returns the page as markdown unless it is told what to
+     return. The lineup endpoint answers JSON, and it was asked for without that header, so what
+     came back was not the JSON the parser expects and the التشكيلة tab stayed empty while the
+     source had the eleven. json=true asks for the text itself. */
+  var req=fetch(u,html?{headers:{'X-Return-Format':'html','X-No-Cache':'true'},cache:'no-store'}
+                   :(json?{headers:{'X-Return-Format':'text','X-No-Cache':'true'},cache:'no-store'}
+                         :{cache:'no-store'}))
     .then(function(r){if(!r.ok)throw new Error(r.status);return r.text()});
   return withTimeout(req,9000).then(function(t){if(t===null)throw new Error('timeout');return t});
 }
@@ -502,9 +508,11 @@ function localClock(now){
     return {phase:'live',half:1,minute:m,secs:secs,text:m+':'+two(secs)};
   }
   if(el<LHF+LFHSTOP*60000){
-    /* the first half running out is stoppage, printed as 45+1 and never as 46 */
+    /* the first half running out counts on - 45, 46, 47 - and the announced figure is a line
+       of its own under the clock, never folded into the number */
     var st=Math.floor((el-LHF)/60000)+1;
-    return {phase:'live',half:1,minute:45,stoppage:st,secs:secs,text:'45+'+st+':'+two(secs)};
+    var m1=45+st;
+    return {phase:'live',half:1,minute:m1,stoppage:st,secs:secs,text:m1+':'+two(secs)};
   }
   if(el<LHF+LBREAK)return {phase:'ht',half:'ht',text:'استراحة'};
   var e2=el-(LHF+LBREAK);            /* the second half kicks off an hour after kickoff */
@@ -513,13 +521,16 @@ function localClock(now){
     var m2=Math.floor(e2/60000)+46;
     return {phase:'live',half:2,minute:m2,secs:secs,text:m2+':'+two(secs)};
   }
-  if(e2<LHF+LSHSTOP*60000){
+  var stop2=Math.max(LSHSTOP,(S.addedAnnounced||0));
+  if(e2<LHF+stop2*60000){
     var s2=Math.floor((e2-LHF)/60000)+1;
-    return {phase:'live',half:2,minute:90,stoppage:s2,secs:secs,text:'90+'+s2+':'+two(secs)};
+    var m2b=90+s2;
+    return {phase:'live',half:2,minute:m2b,stoppage:s2,secs:secs,text:m2b+':'+two(secs)};
   }
-  /* past the last minute of stoppage the clock holds: it never ticks on into a match that
-     is not being played any more */
-  return {phase:'live',half:2,minute:90,stoppage:LSHSTOP,secs:0,held:true,text:'90+'+LSHSTOP};
+  /* past the last minute the announcement allows the clock holds: it never ticks on into a
+     match that is not being played any more */
+  var holdM=90+stop2;
+  return {phase:'live',half:2,minute:holdM,stoppage:stop2,secs:0,held:true,text:holdM+':00'};
 }
 /* The clock stops on the second it stopped. The last running reading is kept, and when the
    source says the half or the match is over that reading is what stays on the card: the phase
@@ -738,7 +749,7 @@ function lastLineup(teamId){
   return get(J+'https://www.ysscores.com/ar/team/'+teamId+'/x',true).then(function(t){
     var info=teamInfo(parse(t),null);
     if(!info)return null;
-    return get(J+'https://www.ysscores.com/ar/match_lineup?match_code='+info.id).then(function(x){
+    return get(J+'https://www.ysscores.com/ar/match_lineup?match_code='+info.id,false,true).then(function(x){
       var lu=parseLineup(x);if(!lu)return null;
       var team=lu.teams[String(teamId)];
       if(!team)return null;
@@ -1009,8 +1020,15 @@ function headHTML(){
   if(startedNow){
     /* a score the source has not printed yet is a dash, never a made-up 0: the clock still
        belongs on the screen the moment the whistle goes */
-    var clockInner='<div class="cclock'+(S.phase==='ft'?' ft':'')+'" id="clock">'+esc(arDigits(clockText()))+'</div>';
-    mid='<div class="scline"><span class="snum">'+esc(hs||'–')+'</span>'+clockInner+'<span class="snum">'+esc(as_||'–')+'</span></div>';
+    if(S.phase==='ft'){
+      /* the whistle has gone: the score is the whole story, and no clock sits beside it */
+      mid='<div class="scline"><span class="snum">'+esc(hs||'–')+'</span>'
+         +'<span class="snum" style="font-size:17px;opacity:.6">–</span>'
+         +'<span class="snum">'+esc(as_||'–')+'</span></div>';
+    }else{
+      var clockInner='<div class="cclock" id="clock">'+esc(arDigits(clockText()))+'</div>';
+      mid='<div class="scline"><span class="snum">'+esc(hs||'–')+'</span>'+clockInner+'<span class="snum">'+esc(as_||'–')+'</span></div>';
+    }
     if(S.phase==='live'){
       var ph2='';
       if(window.ZSC_CLOCK&&ZSC_CLOCK.read){var rr=ZSC_CLOCK.read(S.mid)||ZSC_CLOCK.read(S.mid,S.liveRec);if(rr)ph2=rr.phase||''}
@@ -1018,7 +1036,10 @@ function headHTML(){
       mid+='<div class="phase">'+esc(ph2||S.livePhase||'الشوط الأول')+'</div>';
       /* the referee's added minutes sit under the clock, beside the minute that keeps rolling */
       var _add=S.addedAnnounced||0;
-      if(_add)mid+='<div class="phase" style="color:var(--red);font-weight:700">وقت بدل ضايع: '+esc(arDigits(String(_add)))+'</div>';
+      if(!_add){
+        try{var _r=ZSC_CLOCK.read(S.mid)||ZSC_CLOCK.read(S.mid,S.liveRec);if(_r)_add=ZSC_CLOCK.added?ZSC_CLOCK.added(_r):0}catch(e){}
+      }
+      if(_add)mid+='<div class="phase" style="color:var(--red);font-weight:700">وقت بدل ضايع '+esc(arDigits(String(_add)))+'</div>';
     }
     /* halftime is already inside the pill: a line under it would say the same word twice, and the
        stadium name below keeps its own place */
@@ -2022,11 +2043,11 @@ function loadLineup(){
   if(!S.mid)return Promise.resolve();
   if(LU[String(S.mid)])return staticLineup(S.mid).then(function(st){
     if(st){applyLineup(parseLineup(JSON.stringify(st)));return}
-    return get(J+'https://www.ysscores.com/ar/match_lineup?match_code='+S.mid).then(function(x){
+    return get(J+'https://www.ysscores.com/ar/match_lineup?match_code='+S.mid,false,true).then(function(x){
       var lu=parseLineup(x);if(lu)applyLineup(lu);
     }).catch(function(){});
   });
-  return get(J+'https://www.ysscores.com/ar/match_lineup?match_code='+S.mid).then(function(x){
+  return get(J+'https://www.ysscores.com/ar/match_lineup?match_code='+S.mid,false,true).then(function(x){
     var lu=parseLineup(x);
     if(!lu)return;
     applyLineup(lu);
