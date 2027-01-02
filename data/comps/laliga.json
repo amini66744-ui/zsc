@@ -285,8 +285,9 @@
 "date": "2027-01-16",
 "round": "الجولة 20",
 "comp": "laliga",
-"time": "",
-"ts": ""
+"time": "15:00",
+"ts": "2027-01-16T15:00:00+02:00",
+"venue": "لا سيراميكا"
 },
 {
 "id": "5868201",
@@ -328,16 +329,17 @@
 "venue": "لا روزاليدا"
 },
 {
-"id": "5868203",
-"home": "سيلتا فيغو",
-"away": "فالنسيا",
-"hi": "https://imgs.ysscores.com/teams/64/9611690196747.png",
-"ai": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"id": "5868205",
+"home": "خيتافي",
+"away": "أتلتيك بلباو",
+"hi": "https://imgs.ysscores.com/teams/64/3451691957863.png",
+"ai": "https://imgs.ysscores.com/teams/64/1061690197944.png",
 "date": "2027-01-17",
 "round": "الجولة 20",
 "comp": "laliga",
-"time": "",
-"ts": ""
+"time": "15:00",
+"ts": "2027-01-17T15:00:00+02:00",
+"venue": "كولوسيوم"
 },
 {
 "id": "5868204",
@@ -348,20 +350,9 @@
 "date": "2027-01-17",
 "round": "الجولة 20",
 "comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868205",
-"home": "خيتافي",
-"away": "أتلتيك بلباو",
-"hi": "https://imgs.ysscores.com/teams/64/3451691957863.png",
-"ai": "https://imgs.ysscores.com/teams/64/1061690197944.png",
-"date": "2027-01-17",
-"round": "الجولة 20",
-"comp": "laliga",
-"time": "",
-"ts": ""
+"time": "17:15",
+"ts": "2027-01-17T17:15:00+02:00",
+"venue": "سبوتيفاي كامب نو"
 },
 {
 "id": "5868209",
@@ -377,6 +368,19 @@
 "venue": "تيريزا ريفيرو"
 },
 {
+"id": "5868203",
+"home": "سيلتا فيغو",
+"away": "فالنسيا",
+"hi": "https://imgs.ysscores.com/teams/64/9611690196747.png",
+"ai": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"date": "2027-01-17",
+"round": "الجولة 20",
+"comp": "laliga",
+"time": "22:00",
+"ts": "2027-01-17T22:00:00+02:00",
+"venue": "بالايدوس"
+},
+{
 "id": "5868208",
 "home": "راسينغ",
 "away": "أوساسونا",
@@ -385,68 +389,9 @@
 "date": "2027-01-18",
 "round": "الجولة 20",
 "comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868220",
-"home": "فالنسيا",
-"away": "إشبيلية",
-"hi": "https://imgs.ysscores.com/teams/64/7881690196747.png",
-"ai": "https://imgs.ysscores.com/teams/64/6931690196743.png",
-"date": "2027-01-24",
-"round": "الجولة 21",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868219",
-"home": "ريال سوسيداد",
-"away": "ملقا",
-"hi": "https://imgs.ysscores.com/teams/64/9441690196745.png",
-"ai": "https://imgs.ysscores.com/teams/64/1171690458315.png",
-"date": "2027-01-24",
-"round": "الجولة 21",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868216",
-"home": "خيتافي",
-"away": "أوساسونا",
-"hi": "https://imgs.ysscores.com/teams/64/3451691957863.png",
-"ai": "https://imgs.ysscores.com/teams/64/7961690196745.png",
-"date": "2027-01-24",
-"round": "الجولة 21",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868211",
-"home": "ألافيس",
-"away": "برشلونة",
-"hi": "https://imgs.ysscores.com/teams/64/2381690196746.png",
-"ai": "https://imgs.ysscores.com/teams/64/9541690196746.png",
-"date": "2027-01-24",
-"round": "الجولة 21",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868218",
-"home": "ريال مدريد",
-"away": "ريال بيتيس",
-"hi": "https://imgs.ysscores.com/teams/64/1871690196746.png",
-"ai": "https://imgs.ysscores.com/teams/64/17645945054618.png",
-"date": "2027-01-24",
-"round": "الجولة 21",
-"comp": "laliga",
-"time": "",
-"ts": ""
+"time": "22:00",
+"ts": "2027-01-18T22:00:00+02:00",
+"venue": "ملعب إل ساردينيرو"
 },
 {
 "id": "5868214",
@@ -488,6 +433,45 @@
 "venue": "سان ماميس"
 },
 {
+"id": "5868220",
+"home": "فالنسيا",
+"away": "إشبيلية",
+"hi": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"ai": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"date": "2027-01-24",
+"round": "الجولة 21",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-01-24T16:00:00+02:00",
+"venue": "ميستايا"
+},
+{
+"id": "5868219",
+"home": "ريال سوسيداد",
+"away": "ملقا",
+"hi": "https://imgs.ysscores.com/teams/64/9441690196745.png",
+"ai": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"date": "2027-01-24",
+"round": "الجولة 21",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-01-24T16:00:00+02:00",
+"venue": "أنويتا"
+},
+{
+"id": "5868216",
+"home": "خيتافي",
+"away": "أوساسونا",
+"hi": "https://imgs.ysscores.com/teams/64/3451691957863.png",
+"ai": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"date": "2027-01-24",
+"round": "الجولة 21",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-01-24T16:00:00+02:00",
+"venue": "كولوسيوم"
+},
+{
 "id": "5868215",
 "home": "إسبانيول",
 "away": "فياريال",
@@ -501,6 +485,32 @@
 "venue": "ستاد ستيج فرونت"
 },
 {
+"id": "5868211",
+"home": "ألافيس",
+"away": "برشلونة",
+"hi": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"ai": "https://imgs.ysscores.com/teams/64/9541690196746.png",
+"date": "2027-01-24",
+"round": "الجولة 21",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-01-24T16:00:00+02:00",
+"venue": "مينديزوروزا"
+},
+{
+"id": "5868218",
+"home": "ريال مدريد",
+"away": "ريال بيتيس",
+"hi": "https://imgs.ysscores.com/teams/64/1871690196746.png",
+"ai": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"date": "2027-01-24",
+"round": "الجولة 21",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-01-24T16:00:00+02:00",
+"venue": "ملعب سانتياغو برنابيو"
+},
+{
 "id": "5868217",
 "home": "راسينغ",
 "away": "سيلتا فيغو",
@@ -512,66 +522,6 @@
 "time": "16:00",
 "ts": "2027-01-24T16:00:00+02:00",
 "venue": "ملعب إل ساردينيرو"
-},
-{
-"id": "5868225",
-"home": "ليفانتي",
-"away": "ريال سوسيداد",
-"hi": "https://imgs.ysscores.com/teams/64/2601690370530.png",
-"ai": "https://imgs.ysscores.com/teams/64/9441690196745.png",
-"date": "2027-01-31",
-"round": "الجولة 22",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868224",
-"home": "برشلونة",
-"away": "فالنسيا",
-"hi": "https://imgs.ysscores.com/teams/64/9541690196746.png",
-"ai": "https://imgs.ysscores.com/teams/64/7881690196747.png",
-"date": "2027-01-31",
-"round": "الجولة 22",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868227",
-"home": "أوساسونا",
-"away": "لاكورونيا",
-"hi": "https://imgs.ysscores.com/teams/64/7961690196745.png",
-"ai": "https://imgs.ysscores.com/teams/64/2961698772258.png",
-"date": "2027-01-31",
-"round": "الجولة 22",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868230",
-"home": "فياريال",
-"away": "راسينغ",
-"hi": "https://imgs.ysscores.com/teams/64/7121690196747.png",
-"ai": "https://imgs.ysscores.com/teams/64/3011761516113.png",
-"date": "2027-01-31",
-"round": "الجولة 22",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868226",
-"home": "ملقا",
-"away": "ألافيس",
-"hi": "https://imgs.ysscores.com/teams/64/1171690458315.png",
-"ai": "https://imgs.ysscores.com/teams/64/2381690196746.png",
-"date": "2027-01-31",
-"round": "الجولة 22",
-"comp": "laliga",
-"time": "",
-"ts": ""
 },
 {
 "id": "5868228",
@@ -600,6 +550,58 @@
 "venue": "طيران الرياض ميتروبوليتانو"
 },
 {
+"id": "5868225",
+"home": "ليفانتي",
+"away": "ريال سوسيداد",
+"hi": "https://imgs.ysscores.com/teams/64/2601690370530.png",
+"ai": "https://imgs.ysscores.com/teams/64/9441690196745.png",
+"date": "2027-01-31",
+"round": "الجولة 22",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-01-31T16:00:00+02:00",
+"venue": "ملعب سيوداد دي فالنسيا"
+},
+{
+"id": "5868224",
+"home": "برشلونة",
+"away": "فالنسيا",
+"hi": "https://imgs.ysscores.com/teams/64/9541690196746.png",
+"ai": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"date": "2027-01-31",
+"round": "الجولة 22",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-01-31T16:00:00+02:00",
+"venue": "سبوتيفاي كامب نو"
+},
+{
+"id": "5868227",
+"home": "أوساسونا",
+"away": "لاكورونيا",
+"hi": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"ai": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"date": "2027-01-31",
+"round": "الجولة 22",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-01-31T16:00:00+02:00",
+"venue": "أل سادار"
+},
+{
+"id": "5868230",
+"home": "فياريال",
+"away": "راسينغ",
+"hi": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"ai": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"date": "2027-01-31",
+"round": "الجولة 22",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-01-31T16:00:00+02:00",
+"venue": "لا سيراميكا"
+},
+{
 "id": "5868229",
 "home": "إشبيلية",
 "away": "أتلتيك بلباو",
@@ -626,6 +628,19 @@
 "venue": "بالايدوس"
 },
 {
+"id": "5868226",
+"home": "ملقا",
+"away": "ألافيس",
+"hi": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"ai": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"date": "2027-01-31",
+"round": "الجولة 22",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-01-31T16:00:00+02:00",
+"venue": "لا روزاليدا"
+},
+{
 "id": "5868222",
 "home": "ريال بيتيس",
 "away": "إلتشي",
@@ -637,54 +652,6 @@
 "time": "16:00",
 "ts": "2027-01-31T16:00:00+02:00",
 "venue": "لا كارتوخا"
-},
-{
-"id": "5868240",
-"home": "فالنسيا",
-"away": "راسينغ",
-"hi": "https://imgs.ysscores.com/teams/64/7881690196747.png",
-"ai": "https://imgs.ysscores.com/teams/64/3011761516113.png",
-"date": "2027-02-07",
-"round": "الجولة 23",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868232",
-"home": "أتلتيك بلباو",
-"away": "أوساسونا",
-"hi": "https://imgs.ysscores.com/teams/64/1061690197944.png",
-"ai": "https://imgs.ysscores.com/teams/64/7961690196745.png",
-"date": "2027-02-07",
-"round": "الجولة 23",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868233",
-"home": "ريال بيتيس",
-"away": "إشبيلية",
-"hi": "https://imgs.ysscores.com/teams/64/17645945054618.png",
-"ai": "https://imgs.ysscores.com/teams/64/6931690196743.png",
-"date": "2027-02-07",
-"round": "الجولة 23",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868234",
-"home": "لاكورونيا",
-"away": "ملقا",
-"hi": "https://imgs.ysscores.com/teams/64/2961698772258.png",
-"ai": "https://imgs.ysscores.com/teams/64/1171690458315.png",
-"date": "2027-02-07",
-"round": "الجولة 23",
-"comp": "laliga",
-"time": "",
-"ts": ""
 },
 {
 "id": "5868236",
@@ -713,6 +680,32 @@
 "venue": "ملعب مانويل مارتينيز فاليرو"
 },
 {
+"id": "5868240",
+"home": "فالنسيا",
+"away": "راسينغ",
+"hi": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"ai": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"date": "2027-02-07",
+"round": "الجولة 23",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-07T16:00:00+02:00",
+"venue": "ميستايا"
+},
+{
+"id": "5868232",
+"home": "أتلتيك بلباو",
+"away": "أوساسونا",
+"hi": "https://imgs.ysscores.com/teams/64/1061690197944.png",
+"ai": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"date": "2027-02-07",
+"round": "الجولة 23",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-07T16:00:00+02:00",
+"venue": "سان ماميس"
+},
+{
 "id": "5868238",
 "home": "خيتافي",
 "away": "فياريال",
@@ -726,6 +719,32 @@
 "venue": "كولوسيوم"
 },
 {
+"id": "5868233",
+"home": "ريال بيتيس",
+"away": "إشبيلية",
+"hi": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"ai": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"date": "2027-02-07",
+"round": "الجولة 23",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-07T16:00:00+02:00",
+"venue": "لا كارتوخا"
+},
+{
+"id": "5868234",
+"home": "لاكورونيا",
+"away": "ملقا",
+"hi": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"ai": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"date": "2027-02-07",
+"round": "الجولة 23",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-07T16:00:00+02:00",
+"venue": "ملعب ريازور"
+},
+{
 "id": "5868231",
 "home": "ألافيس",
 "away": "سيلتا فيغو",
@@ -737,54 +756,6 @@
 "time": "16:00",
 "ts": "2027-02-07T16:00:00+02:00",
 "venue": "مينديزوروزا"
-},
-{
-"id": "5868247",
-"home": "ريال سوسيداد",
-"away": "ريال بيتيس",
-"hi": "https://imgs.ysscores.com/teams/64/9441690196745.png",
-"ai": "https://imgs.ysscores.com/teams/64/17645945054618.png",
-"date": "2027-02-14",
-"round": "الجولة 24",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868250",
-"home": "فياريال",
-"away": "برشلونة",
-"hi": "https://imgs.ysscores.com/teams/64/7121690196747.png",
-"ai": "https://imgs.ysscores.com/teams/64/9541690196746.png",
-"date": "2027-02-14",
-"round": "الجولة 24",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868246",
-"home": "ريال مدريد",
-"away": "أتلتيك بلباو",
-"hi": "https://imgs.ysscores.com/teams/64/1871690196746.png",
-"ai": "https://imgs.ysscores.com/teams/64/1061690197944.png",
-"date": "2027-02-14",
-"round": "الجولة 24",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868245",
-"home": "راسينغ",
-"away": "خيتافي",
-"hi": "https://imgs.ysscores.com/teams/64/3011761516113.png",
-"ai": "https://imgs.ysscores.com/teams/64/3451691957863.png",
-"date": "2027-02-14",
-"round": "الجولة 24",
-"comp": "laliga",
-"time": "",
-"ts": ""
 },
 {
 "id": "5868241",
@@ -839,6 +810,19 @@
 "venue": "ميستايا"
 },
 {
+"id": "5868247",
+"home": "ريال سوسيداد",
+"away": "ريال بيتيس",
+"hi": "https://imgs.ysscores.com/teams/64/9441690196745.png",
+"ai": "https://imgs.ysscores.com/teams/64/17645945054618.png",
+"date": "2027-02-14",
+"round": "الجولة 24",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-14T16:00:00+02:00",
+"venue": "أنويتا"
+},
+{
 "id": "5868248",
 "home": "إشبيلية",
 "away": "إسبانيول",
@@ -850,6 +834,45 @@
 "time": "16:00",
 "ts": "2027-02-14T16:00:00+02:00",
 "venue": "رامون سانشيز بيزخوان"
+},
+{
+"id": "5868250",
+"home": "فياريال",
+"away": "برشلونة",
+"hi": "https://imgs.ysscores.com/teams/64/7121690196747.png",
+"ai": "https://imgs.ysscores.com/teams/64/9541690196746.png",
+"date": "2027-02-14",
+"round": "الجولة 24",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-14T16:00:00+02:00",
+"venue": "لا سيراميكا"
+},
+{
+"id": "5868246",
+"home": "ريال مدريد",
+"away": "أتلتيك بلباو",
+"hi": "https://imgs.ysscores.com/teams/64/1871690196746.png",
+"ai": "https://imgs.ysscores.com/teams/64/1061690197944.png",
+"date": "2027-02-14",
+"round": "الجولة 24",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-14T16:00:00+02:00",
+"venue": "ملعب سانتياغو برنابيو"
+},
+{
+"id": "5868245",
+"home": "راسينغ",
+"away": "خيتافي",
+"hi": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"ai": "https://imgs.ysscores.com/teams/64/3451691957863.png",
+"date": "2027-02-14",
+"round": "الجولة 24",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-14T16:00:00+02:00",
+"venue": "ملعب إل ساردينيرو"
 },
 {
 "id": "5868242",
@@ -865,78 +888,6 @@
 "venue": "ملعب مانويل مارتينيز فاليرو"
 },
 {
-"id": "5868256",
-"home": "برشلونة",
-"away": "ليفانتي",
-"hi": "https://imgs.ysscores.com/teams/64/9541690196746.png",
-"ai": "https://imgs.ysscores.com/teams/64/2601690370530.png",
-"date": "2027-02-21",
-"round": "الجولة 25",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868255",
-"home": "إسبانيول",
-"away": "أوساسونا",
-"hi": "https://imgs.ysscores.com/teams/64/4481690370529.png",
-"ai": "https://imgs.ysscores.com/teams/64/7961690196745.png",
-"date": "2027-02-21",
-"round": "الجولة 25",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868259",
-"home": "إشبيلية",
-"away": "ريال مدريد",
-"hi": "https://imgs.ysscores.com/teams/64/6931690196743.png",
-"ai": "https://imgs.ysscores.com/teams/64/1871690196746.png",
-"date": "2027-02-21",
-"round": "الجولة 25",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868253",
-"home": "أتلتيكو مدريد",
-"away": "إلتشي",
-"hi": "https://imgs.ysscores.com/teams/64/1431719588699.png",
-"ai": "https://imgs.ysscores.com/teams/64/6441698766179.png",
-"date": "2027-02-21",
-"round": "الجولة 25",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868251",
-"home": "ألافيس",
-"away": "راسينغ",
-"hi": "https://imgs.ysscores.com/teams/64/2381690196746.png",
-"ai": "https://imgs.ysscores.com/teams/64/3011761516113.png",
-"date": "2027-02-21",
-"round": "الجولة 25",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868252",
-"home": "أتلتيك بلباو",
-"away": "سيلتا فيغو",
-"hi": "https://imgs.ysscores.com/teams/64/1061690197944.png",
-"ai": "https://imgs.ysscores.com/teams/64/9611690196747.png",
-"date": "2027-02-21",
-"round": "الجولة 25",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
 "id": "5868258",
 "home": "رايو فاليكانو",
 "away": "خيتافي",
@@ -948,6 +899,19 @@
 "time": "16:00",
 "ts": "2027-02-21T16:00:00+02:00",
 "venue": "تيريزا ريفيرو"
+},
+{
+"id": "5868256",
+"home": "برشلونة",
+"away": "ليفانتي",
+"hi": "https://imgs.ysscores.com/teams/64/9541690196746.png",
+"ai": "https://imgs.ysscores.com/teams/64/2601690370530.png",
+"date": "2027-02-21",
+"round": "الجولة 25",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-21T16:00:00+02:00",
+"venue": "سبوتيفاي كامب نو"
 },
 {
 "id": "5868260",
@@ -963,6 +927,32 @@
 "venue": "لا سيراميكا"
 },
 {
+"id": "5868255",
+"home": "إسبانيول",
+"away": "أوساسونا",
+"hi": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"ai": "https://imgs.ysscores.com/teams/64/7961690196745.png",
+"date": "2027-02-21",
+"round": "الجولة 25",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-21T16:00:00+02:00",
+"venue": "ستاد ستيج فرونت"
+},
+{
+"id": "5868259",
+"home": "إشبيلية",
+"away": "ريال مدريد",
+"hi": "https://imgs.ysscores.com/teams/64/6931690196743.png",
+"ai": "https://imgs.ysscores.com/teams/64/1871690196746.png",
+"date": "2027-02-21",
+"round": "الجولة 25",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-21T16:00:00+02:00",
+"venue": "رامون سانشيز بيزخوان"
+},
+{
 "id": "5868257",
 "home": "ملقا",
 "away": "ريال بيتيس",
@@ -974,6 +964,45 @@
 "time": "16:00",
 "ts": "2027-02-21T16:00:00+02:00",
 "venue": "لا روزاليدا"
+},
+{
+"id": "5868253",
+"home": "أتلتيكو مدريد",
+"away": "إلتشي",
+"hi": "https://imgs.ysscores.com/teams/64/1431719588699.png",
+"ai": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"date": "2027-02-21",
+"round": "الجولة 25",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-21T16:00:00+02:00",
+"venue": "طيران الرياض ميتروبوليتانو"
+},
+{
+"id": "5868251",
+"home": "ألافيس",
+"away": "راسينغ",
+"hi": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"ai": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"date": "2027-02-21",
+"round": "الجولة 25",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-21T16:00:00+02:00",
+"venue": "مينديزوروزا"
+},
+{
+"id": "5868252",
+"home": "أتلتيك بلباو",
+"away": "سيلتا فيغو",
+"hi": "https://imgs.ysscores.com/teams/64/1061690197944.png",
+"ai": "https://imgs.ysscores.com/teams/64/9611690196747.png",
+"date": "2027-02-21",
+"round": "الجولة 25",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-21T16:00:00+02:00",
+"venue": "سان ماميس"
 },
 {
 "id": "5868254",
@@ -989,54 +1018,6 @@
 "venue": "ملعب ريازور"
 },
 {
-"id": "5868265",
-"home": "ليفانتي",
-"away": "لاكورونيا",
-"hi": "https://imgs.ysscores.com/teams/64/2601690370530.png",
-"ai": "https://imgs.ysscores.com/teams/64/2961698772258.png",
-"date": "2027-02-28",
-"round": "الجولة 26",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868269",
-"home": "ريال مدريد",
-"away": "فالنسيا",
-"hi": "https://imgs.ysscores.com/teams/64/1871690196746.png",
-"ai": "https://imgs.ysscores.com/teams/64/7881690196747.png",
-"date": "2027-02-28",
-"round": "الجولة 26",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868264",
-"home": "خيتافي",
-"away": "ألافيس",
-"hi": "https://imgs.ysscores.com/teams/64/3451691957863.png",
-"ai": "https://imgs.ysscores.com/teams/64/2381690196746.png",
-"date": "2027-02-28",
-"round": "الجولة 26",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868270",
-"home": "ريال سوسيداد",
-"away": "إلتشي",
-"hi": "https://imgs.ysscores.com/teams/64/9441690196745.png",
-"ai": "https://imgs.ysscores.com/teams/64/6441698766179.png",
-"date": "2027-02-28",
-"round": "الجولة 26",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
 "id": "5868268",
 "home": "راسينغ",
 "away": "رايو فاليكانو",
@@ -1048,6 +1029,32 @@
 "time": "16:00",
 "ts": "2027-02-28T16:00:00+02:00",
 "venue": "ملعب إل ساردينيرو"
+},
+{
+"id": "5868265",
+"home": "ليفانتي",
+"away": "لاكورونيا",
+"hi": "https://imgs.ysscores.com/teams/64/2601690370530.png",
+"ai": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"date": "2027-02-28",
+"round": "الجولة 26",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-28T16:00:00+02:00",
+"venue": "ملعب سيوداد دي فالنسيا"
+},
+{
+"id": "5868269",
+"home": "ريال مدريد",
+"away": "فالنسيا",
+"hi": "https://imgs.ysscores.com/teams/64/1871690196746.png",
+"ai": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"date": "2027-02-28",
+"round": "الجولة 26",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-28T16:00:00+02:00",
+"venue": "ملعب سانتياغو برنابيو"
 },
 {
 "id": "5868267",
@@ -1076,6 +1083,19 @@
 "venue": "بالايدوس"
 },
 {
+"id": "5868264",
+"home": "خيتافي",
+"away": "ألافيس",
+"hi": "https://imgs.ysscores.com/teams/64/3451691957863.png",
+"ai": "https://imgs.ysscores.com/teams/64/2381690196746.png",
+"date": "2027-02-28",
+"round": "الجولة 26",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-28T16:00:00+02:00",
+"venue": "كولوسيوم"
+},
+{
 "id": "5868266",
 "home": "ملقا",
 "away": "أتلتيكو مدريد",
@@ -1087,6 +1107,19 @@
 "time": "16:00",
 "ts": "2027-02-28T16:00:00+02:00",
 "venue": "لا روزاليدا"
+},
+{
+"id": "5868270",
+"home": "ريال سوسيداد",
+"away": "إلتشي",
+"hi": "https://imgs.ysscores.com/teams/64/9441690196745.png",
+"ai": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"date": "2027-02-28",
+"round": "الجولة 26",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-02-28T16:00:00+02:00",
+"venue": "أنويتا"
 },
 {
 "id": "5868261",
@@ -1102,54 +1135,6 @@
 "venue": "سان ماميس"
 },
 {
-"id": "5868279",
-"home": "فالنسيا",
-"away": "ليفانتي",
-"hi": "https://imgs.ysscores.com/teams/64/7881690196747.png",
-"ai": "https://imgs.ysscores.com/teams/64/2601690370530.png",
-"date": "2027-03-07",
-"round": "الجولة 27",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868275",
-"home": "إسبانيول",
-"away": "راسينغ",
-"hi": "https://imgs.ysscores.com/teams/64/4481690370529.png",
-"ai": "https://imgs.ysscores.com/teams/64/3011761516113.png",
-"date": "2027-03-07",
-"round": "الجولة 27",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868273",
-"home": "لاكورونيا",
-"away": "خيتافي",
-"hi": "https://imgs.ysscores.com/teams/64/2961698772258.png",
-"ai": "https://imgs.ysscores.com/teams/64/3451691957863.png",
-"date": "2027-03-07",
-"round": "الجولة 27",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
-"id": "5868274",
-"home": "إلتشي",
-"away": "ملقا",
-"hi": "https://imgs.ysscores.com/teams/64/6441698766179.png",
-"ai": "https://imgs.ysscores.com/teams/64/1171690458315.png",
-"date": "2027-03-07",
-"round": "الجولة 27",
-"comp": "laliga",
-"time": "",
-"ts": ""
-},
-{
 "id": "5868277",
 "home": "رايو فاليكانو",
 "away": "أوساسونا",
@@ -1161,6 +1146,58 @@
 "time": "16:00",
 "ts": "2027-03-07T16:00:00+02:00",
 "venue": "تيريزا ريفيرو"
+},
+{
+"id": "5868279",
+"home": "فالنسيا",
+"away": "ليفانتي",
+"hi": "https://imgs.ysscores.com/teams/64/7881690196747.png",
+"ai": "https://imgs.ysscores.com/teams/64/2601690370530.png",
+"date": "2027-03-07",
+"round": "الجولة 27",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-03-07T16:00:00+02:00",
+"venue": "ميستايا"
+},
+{
+"id": "5868275",
+"home": "إسبانيول",
+"away": "راسينغ",
+"hi": "https://imgs.ysscores.com/teams/64/4481690370529.png",
+"ai": "https://imgs.ysscores.com/teams/64/3011761516113.png",
+"date": "2027-03-07",
+"round": "الجولة 27",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-03-07T16:00:00+02:00",
+"venue": "ستاد ستيج فرونت"
+},
+{
+"id": "5868273",
+"home": "لاكورونيا",
+"away": "خيتافي",
+"hi": "https://imgs.ysscores.com/teams/64/2961698772258.png",
+"ai": "https://imgs.ysscores.com/teams/64/3451691957863.png",
+"date": "2027-03-07",
+"round": "الجولة 27",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-03-07T16:00:00+02:00",
+"venue": "ملعب ريازور"
+},
+{
+"id": "5868274",
+"home": "إلتشي",
+"away": "ملقا",
+"hi": "https://imgs.ysscores.com/teams/64/6441698766179.png",
+"ai": "https://imgs.ysscores.com/teams/64/1171690458315.png",
+"date": "2027-03-07",
+"round": "الجولة 27",
+"comp": "laliga",
+"time": "16:00",
+"ts": "2027-03-07T16:00:00+02:00",
+"venue": "ملعب مانويل مارتينيز فاليرو"
 }
 ],
 "finished": [
@@ -2044,12 +2081,12 @@
 "team": "أتلتيكو مدريد",
 "img": "https://imgs.ysscores.com/teams/64/1431719588699.png",
 "tid": "9906",
-"p": "18",
-"w": "12",
+"p": "19",
+"w": "13",
 "d": "2",
 "l": "4",
-"gd": "17",
-"pts": "38"
+"gd": "18",
+"pts": "41"
 },
 {
 "rank": "4",
@@ -2140,11 +2177,11 @@
 "team": "رايو فاليكانو",
 "img": "https://imgs.ysscores.com/teams/64/1511690196745.png",
 "tid": "8370",
-"p": "17",
+"p": "18",
 "w": "6",
 "d": "3",
-"l": "8",
-"gd": "-11",
+"l": "9",
+"gd": "-12",
 "pts": "21"
 },
 {
@@ -2373,14 +2410,20 @@
 "ts": 1798840800
 },
 {
-"t": "جدول مباريات اليوم السبت 2-1-2027 والقنوات الناقلة - المصري اليوم",
-"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FX3NaSm41cFY3NEdtVU9RUjdhbFRXdjVfSlpVM0cxdWp5Mldwcno3dDZwTXJiVjFGRlpJT1hKX25qSWxuakRubVNSOGQxWWN3MF81eV9zWkZma2NtUjVz?oc=5",
+"t": "الدوري الإسباني، 5 غيابات تضرب ريال مدريد قبل مواجهة خيتافي (فيديو) - فيتو",
+"u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Dam5qWlFpNGpna1BVWjNwRXNWVzRCUV9HOEFLOExucTlCVjFxZEQyOXZDVkZwbWltQTJyUGx2LUlKN01nRnJ3?oc=5",
 "d": "2 يناير 2027",
 "ts": 1798840800
 },
 {
-"t": "مورينيو: لاعب ريال مدريد \"محطم\".. وهذا موقفنا من الميركاتو الشتوي - Kooora",
-"u": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxPT09pR2lZc2tPdjkyaTM1MWpkMVNsTGlSSFRQVWN2YnB3ZVN4alZDYklqWVM4cnhHSjl1RWZ0NGRUcnNjZWQ0MFBkVEdzYlNpdjNzVjJNR1pKdk9JRDJDWVAyRTBxUGJXd0JxbHd2VG15azVhaC1VNXJ0WGdxLXo0b1dYbGhObzRqQzZ2bXZZRUVXLTBfMmRNS1hqazlpYlloQ29pUG1MY09zN1cxU00yWjV4UGNFUHE2dmtlRTBfR1RhNTNlcFdsR19SNThYaHMzZ25nR2RvWm9RMzRhcmdTSU1aWnU1N3Z2a3FSUHVMcGJJSUFKRlVlN2FNbXBYXzZtOVZhTE1ibVkycEgtVDQ1Y1JoWW5SdkszaVRsbUhBcTVkX1hIZ0VfQy0zYU0zaDFWV1dsX0R3SUNBbG83akNsb0tuaTlUN0NGc2lBTEh3dzBESFA4NGw3b0hPblRRUi1PZ285ZXNYRTh2SERxZ3JQVU1nM3dtS1BnUTg1aDZ2bEhqdkxBTmJtRl9wYXNCRlUxaUFwT2RIR3NnVHQxa2loakp2UDI5M21OaTBNTi1VV25HdHZaeEhxV0x2OUpUT0d2bXdCOS1YWXM0dlV4T1JKdW1WNzBtYTRncDdDMlBtdGpXUGxiNzZoZ2JweU1USWJjSFU1Zy1WeXNrSW5BeUJBb19yVndfbFVfaE42V1JRZ1F0aUxaaGRDZFYtcGE0eFlQeHdXTnZvT0N0akVoM3RBS2dKcXdZZ3FRSjFrWXlZbWRBME9tRlYzS1FrTEFqd2JEZ1dkQUF6UQ?oc=5",
+"t": "حدث مفاجئ يعيد رجل الإطفاء إلى الواجهة في ريال مدريد - Kooora",
+"u": "https://news.google.com/rss/articles/CBMirgRBVV95cUxQSG01YnVNN21Mc3pBZkViaTYybUZlTm5keW84dEd5WGNYc0stY3VqSHRyLW5OMEVhUGdGTmplU3ZleUQ4YV9QTFZHWDMzS0NVYTI0LUR6TEwzUWlSUWhqbVJPQVZqQnpOTC1ZRXBLLTdHMk9aQm02a29jck9ON05TYmtrUE80YW1ER0NKM1M1VVRwWUphM2VPbnBtdnRCellQQkVUS0FtaVdLcnJiVjRPMnpOMlNYZU9UOEVyZWZlYUo3aU9zNmVyM19YeTR4YjNqVEJNQ1hOUU9qRUVPU1NqZmZkVjFPWndTWllMTmJaQXI5cmdkZnRvNjNYMENWV3piTndpQV93RC1HeGthVWhxd2pNWXA5Q2JQYkkySmRiWjVmNUlXdUtkcFA5dlg2akJLWmdTektLOGxlODNhbl9vM0JEd2RjUEFhejVzVDVaSnlYeHd4NmFLbXpqM3BXN2dGWU91NmVadWtVYmg0dWthYW55cWJXV3JsUzdENml2cTJ2MnB2eFVvM24xTHVWOWV4aTJ5b3lHU3lNZTJlQnpQUWw1WjBpRzJRY2tJV2Yzek11WG5kS21kWG9MWDNlVTJoRno4UlktR1NzanQ1LVg3LXBGb0tFWHBINnpuWERjazVOeWNLVjdxNGtRZG9lR3UtbjMzMnZBNXZkeXJ2c0k0ZHRnLWhBOXJTWXpRVG1Pb0JQNUdDREhIdWMxa0VEY1VQX1lRYmJkUjI4V2ptOVE?oc=5",
+"d": "2 يناير 2027",
+"ts": 1798840800
+},
+{
+"t": "غياب عبد الكريم.. قائمة برشلونة أمام إسبانيول في الدوري الإسباني - يلاكورة",
+"u": "https://news.google.com/rss/articles/CBMilARBVV95cUxNcnNreVVfVHhOS1ZDMGdGMnNUQnlDR01wc3NESHJnNGZmTWg5NmFCTm5TV2MwckFzdk8zZGY4TkNaREdBYmhVUDAwWlZzWUg2eV9jbmRKNklPamo0dWZlTFpNMHhZWVVtUVREelZJSjBBRTN4QjZYTW5kNlZJZFF3MlZlRTNEYV9QeDZlYXA4bGN6QWtlaTdBMF9WeGc0Mlg5cmdZS0ltX0Rza21Tb3Flb1VrLUxuVGFuMnNQQWc2SWxtRVVodVR5eHBlZGQxTmpQX3YxUDZZMEJtdzU0M1dweHRtTzdSS1pOdTlhZENzeG5ZcGo0U3l3eFdDRTFVeGt1dEl5TFh1dGRwVkRvYXY2Rmd3WmJtY3F4ZC1Md3pOMzV1dTFRSUFUcV83dW45aUEzeDREelRXSWF5emhoSTNhd2I5ODJ5LXIyMHBKc2p2clRNZU1DbHBfNkJEZE1IVWQ1cUZpbDJnN0RsUWRMNzJYYzVOUndDak5yQTZVbU40akJqZGRMUUkwV3Y0ZzhFd2oxdlpPbXdwRGhvT1E0eXZJTW5CZUFwaXJPWjBobWhHSWdVWlRxYk56QXdITkV6RjFDaG5wcTg5aml0QjN2S3BDYmlKTFJLU1J2UlA4d2RPRW1kNnRQYWdYMjVGQ29UbTNHdHp4Z2ZhY3RtQWpjdURkY0ZFWW9mZHFRUXd1S2tIMURoeFI20gGaBEFVX3lxTFB4RVVjazhjODJXN2NianhHemNCVldkR2hUMnVUMkx0clRXRnZzNE5PV0d2dVhWUzdVSW1vaXd1WjNaNXZqNGRtcXgyUDNwa2MtSTd4eWxQZGVwU1piS1VFeWVnaGliV0dsUnlEcmo3VWdFUkl6bWg3eC02M3FQSlRRTnpfM1lFMWNicnN4Xy1yRjBoRFN6ZDJhelM3d3BTTWI3OEUwdmJGMnJvbGFHMmhNaVk3Zl9XYjJaLVBtaVNVX2hmT3FnWHBCNVVkZU9fMVB1Q0lhU181OHo5QkxkVWRGVXlVSHZaRkNKSHRLR3FRbDhILTQ1dEtnMm90OVlndE93d2ljTnFOaktuSHN4S3FZYm5pR29tY1pVZUQ5XzZUZ0hRYzI3VTBJY0xvODJpRDNtZWRyS2d5QS1BdDFfcjJOTUdzUFBvMGZxU1g0OUREYmtHY2FFZXZ2WGQ5dEd0clh3U2FDMUVLcXRGclUtaXg4S2J1aTFGYW9aYlhqck1lVDJJTXJTTjRLU1hGd2NvUmItaFZrSHYzMFg4d2VwcThYRngyOTFZa1NGUE1Idy1hTTI1YjVWX3NPNHpQY3Buek9hZEdWRFBuSGhpRHdzV1NPcnlzYjlDQzE4aUlVd19lWm10WXBjX2lTampuZFRsNWprRXhmMnQzYWZYTEk0LWt0NUQ1Q0l6Vnd5RWlyYV80R25oR3pIYnUzQUE?oc=5",
 "d": "2 يناير 2027",
 "ts": 1798840800
 },
@@ -2391,20 +2434,14 @@
 "ts": 1798840800
 },
 {
-"t": "برشلونة يطارد التاريخ.. رقم قياسي على المحك أمام إسبانيول - يلاكورة",
-"u": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxPaXo5OC1VOTlzQjcxcnJuM1B6bmNKRDZ1OHpPMFJPam5qT2NOekFvcE5zTUtJM0tWRE5GYnMzaEQ0WGgwNUtjSzdkbW15bTJRd29ReXBkUEdfY1l3YWI4eDYtd2lzTXpNVVdSdmFWYTFHOGVOdEY0S1Y5cDAtU2lhWjJDZ29lZVdnYkVsYk50M1ZuNjlaM1Blc0pPVmRxMUtibExWdVktVmt1eWQ2X2JYSDhCRFpWcUtMTW8yVjc1RzZQb251SEFBd1NJUmFPUHRlRERLdHMzNE1tU0c1dENQaFh5cEpPNDJjOXhyU0k3SXVfbTg3bWVZOWFxaUgzcFJ2STZCU2otOUw5N2FtTDU5bHo1TElMajhEWjJXZjRpZFg0TENVR19PWjJyNXp2T0hWSnl2dWd2OEJKVUVPQUhsc2dGYnc3eVpPN3pwRzFqQ1RsN21uZW8yV0VsM1lmd3JwdEppOTBlMTFJOXJzZ09sc1Z0dldTdy1OT2F0WGtIYUJlcEZDdUxKUmtBR1dBQWx4T09BZ2hCUzR1YU55MjRYT3NNekdGRVRtTlByV0NuaW44ZzFNeDJJTGhnZlJwMzNZLTh5VDlmWmx4dGhpQlhGdXBwZHlBdFdyWG1TeFRsUjVqbEHSAegDQVVfeXFMUHRHMWxjLTJoSk5xRkEyY19DUkNhNS1NLXBCYm5aMEdaaU9kR3BGMlY4bGhQajhybTJYNk9taEs5dWY2RUI0QVNnRFNWVEwwUm9LNGI1SWMzNkw2SFBtYUVQQWdCaGZwX0Vhbzd2emNlOG55R3BPVnQ2U09XdC1yc1FKX3lobTItcDduOGtxdkFNbjkwcS12N200X3lIVmlEalVaRFZsb0hfQTVDZlZIQmR4Ukh4TEtTcTJUa2ZDZWxDQjdGMUswaWl1R2tPYzZ6cEdFSnBURUdUMnJ2UnRlZGRRcHBxc2o1OUlMRldFWTI2V0JIb09McDUyXzNxMXNrejBwRFZ0Vmh1Sm14LXhWeDJNQVVzOXZ3OEtJTEtvWWtSN3VILUNGZnd1S1FPVjM0bWc3VDJ6WTdJRlNTa0VhTEJxdFZOTkZRdGY3Qm91bGc1TktZOGwtMXE4Zkxkb2NBMHBsWEpqZGk5al9zMTVZU1k5Qnk4alIzWTFRdjRSS1RWdmw1MHVqR1QzckZjT2t3Y2FhaUE5emJMVllXTkZjalhfX3JqMHFYZ0k5UTJiek5FWjNsajVNWDQ3Q1Y3VkM1a2NCTUtVTGNFYVhYbUI3aVNVS2VXSVhBR1hCWDBlRm82LXZnQjhKOUc?oc=5",
+"t": "مباراة ريال مدريد وخيتافي في الدوري الإسباني 2026-2027.. القنوات الناقلة وطريقة المشاهدة عبر الإنترنت - Goal.com",
+"u": "https://news.google.com/rss/articles/CBMilgZBVV95cUxNc1lCN2hKSEoyTzh4b01INngtNWhmcGpLa1F2aXJVX3hxc1NJa3VJc082aXRJR2ZHQmFpLW1nNVQtdDduUWVOTVY1bXhyN0NLYjdRbjZIMEsyRmU2UzhXMVFlMmJETDRYYkc4aEtnZUVCWmJSSXFGcFNPWTFzdzh4aEVqQjZDRDhpSElXTFF2VlVVODdxT3pmTDFaS2tGRVAyamYxLWRsNXJjYURMZTBYakxoQk42VTRobVZOWktaZlJKYklQNVl1eFQzN1cwbkV0NXdBNmU4cENfaktFMndzZVBwR3JkVTlpQ2VUMy1vcWJFVVQ5Q0czMjJ3SDFPcGRPYkxLM1Boa3JKdFU1V2x4MU1lM2doUXduWUlVTV9IemlZMnVSbjFBTmZVTkpNVkh1Z2RwZl9mcHFwT2x3YU12UkJVclpLRnktZ2cwVlAtcUV0ZFFhMURjalA2OURELVd2Vk1BcjJSWFkzSE52b3ExdE5WRW01ZVplTnJUeHJES0Z4V3U0T0gzeG83SllERXZJRmdUUExMbnNleEJieFhLTFdCRHI4T2lUaEZjYVZHUGU0LW9CQUMxSTkyRWV0bkpUd2VFUE1QdWRkR2JpOW9FNGg1TU1SMkdPTm9SNy1kWUFOamY2R0NQQmhmdXVicUx3VW9seWpLTTBfUVM3QmYwQ0ZyU2sxUW12a1k5Qy1fRHVIeS1ubERta3Fzek01YUlEUHc0SVdFVUdGRTBFVDlpemVnZXlBNVZqaVV2cjlkQmVycXAzeEZLVFIxWE9yNlBINFpmeTFPd0FGMkdHMk00TDRpQ1RlaVBjek5vQmxCdHp4YlpJaEpXTWpRNWpFdGt1VFlxdzhYOEpUMEJGNXp3aWZ6Njl4b0Y0VTZZclBHT1J3OWQ4TGg3TnlOVTN6eFFsQ0taTFg1U0o1ZVZqTWJ2a2lmd2FpSFlDX2tKQThxN0RFUHRGTTRSMzZEMzZRUXBaUjFHY2o2b2ZmVlRPU0NHNE9PYmxjTFJxUVU2YXhQa0xHb3VPS2ZrUnhHQzZjUTkzQ0t3NllB?oc=5",
 "d": "2 يناير 2027",
 "ts": 1798840800
 },
 {
-"t": "تشكيل أتلتيكو مدريد المتوقع لمواجهة رايو فاييكانو في الدوري الإسباني - بوابة الأهرام",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iZGJOd29UYUxwZzRyUzdFTnQyNEh6T2ViYWxheDVSWTRtdTVXMzdRdjVqZnA1T1paUzVxbWx2bkltYllaUUJwTUpEa0FuS19CcmFxLWpR?oc=5",
-"d": "2 يناير 2027",
-"ts": 1798840800
-},
-{
-"t": "موعد مباراة رايو فاييكانو وأتلتيكو مدريد في الدوري الإسباني - فيتو",
-"u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBHQUFGaFUtQkFVUkZLVThuSWJZOFdHdnlBQXhuMHlReGJrTGNsYjhVVUVYRlViWlBrWlMzZENBdkdqQVZDSlRR?oc=5",
+"t": "تشكيل مباراة رايو فاييكانو وأتلتيكو مدريد بالدوري الإسباني - فيتو",
+"u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5MX3ZxSTVjUnBNZVlDTXd1U3FZSHIwN3ZQZEJ5MUZ5RGJrUEhjbURDcGR3WUx4ek9icFpFdUJVZHpnWlEzU3dz?oc=5",
 "d": "2 يناير 2027",
 "ts": 1798840800
 },
@@ -2415,26 +2452,26 @@
 "ts": 1798840800
 },
 {
-"t": "الدوري الإسباني، 5 غيابات تضرب ريال مدريد قبل مواجهة خيتافي (فيديو) - فيتو",
-"u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Dam5qWlFpNGpna1BVWjNwRXNWVzRCUV9HOEFLOExucTlCVjFxZEQyOXZDVkZwbWltQTJyUGx2LUlKN01nRnJ3?oc=5",
+"t": "موعد مباراة برشلونة أمام إسبانيول في ديربي كتالونيا.. والقناة الناقلة - بوابة أخبار اليوم الإلكترونية",
+"u": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNMm8wSldZdG5qVjh2TmN0bUZCYjV6OWVNTlVvcnlQUDdRM2EtVmY3S0FLZUxGR1UxamtoTkpuV0hKaWRQYkhJLTVfZmhkWWxlMGhkTVE4Ykt6TjR6NHBYX2N4YnJsV0VsVTJpZGlhcFRGeFNhMDVka1RaV0VVQ2VQS0p3VE1FM2pvMFR4SEFrb09obm0yNkpwbzVMNHhwZ01TNVVLd2ZKZXRTc05DUnE1N25CU1k4MGZQSkhMcUVuY0JoOWZDbUlvR1JrZDJCY1lia0J4eEV2VUlLR2t2aXp5TURVZVZ5ZlJzZmZYWHN6d3VIT2FwY3kydnNzVG1aeW41UlEyVDFMNm5vSDNUU3dUWllMV3VyVkpjaUJJSk9qZEw0aDZtbTM0VWgxUVdCeEFvWWZyU2xPcUlQZlhVNHJWSTg4X3Fqck5ST01OY1BPeG03S3R5MF9QM2puVWRfMVRCdnRaRDl5dTVfbGgxOE1MSzNsTU9WeUk?oc=5",
 "d": "2 يناير 2027",
 "ts": 1798840800
 },
 {
-"t": "برشلونة وإسبانيول في الدوري الإسباني.. الموعد والقناة الناقلة - يلاكورة",
-"u": "https://news.google.com/rss/articles/CBMiigRBVV95cUxOQ18xQ1NIT2V3RHVacHZmR3FoenJael9CNU4tZWR2dkU5d005Y1A3aHBYNWNObTFTa3YxTUFEbEFOcnBRMkxIYzd6VVU0bWhzUEt5TjJ6ZDdzamJ1b2ZsamZOT1h2MkxJZFJWSmdmQnBqaU5oanF2SjFpYnNPNVhyUWREb2dDamRWb3BrXzY3TTB3TkZ1bU1UNFpUdEc5X3I2d20wM2ZYbC1vcU56eUNuQlljd2pibm5EUjBHcTc2SklZeDdfZDdKTFJmWl9EVnUwbEExd1dlSUs5Z3N3VjJzTTY0R0xGdUtQc3RSbWNEVE9MMk1LaHFiWVVleGgxMU9nalhpSnExNUdZVkZxUThJcnBPQ2dTTnhROUlwRjFoNGpSdDl2anFGVlRFUUNDd1E5UXVldEIxYWxJa1ZQdDR5V3NMcTU0SFl2SndKTmNkVVAyVzBwT3lFYVRXcFZSOFJxTlhVdU9hckRFRXBxNEVsejNlNnJCcjJxUmItTXVmajQzVUxzZFN0d1VsRjZKdVlSOVN0bjdKdDR4Q2d2Tjd4UUZXb0F3YjFWbG1MYXlRTWc5Yk5STU04OWxNdHBjNGxLVGJBNk54aXFnVkljYkt3ZDhZN3IwdElZN2NrX1VFY2pqMUNxaWoxdjN2WE4yVWhDRTJ6T3VYY05iNEwydnVJYVR1NXVmYkw1M1HSAY8EQVVfeXFMT2JNQ0dEeXlwOFVJQTRnaVlBbEM4eFQ4M2JtY0hGcDlZVjY4S1I4LUF2ZEktNXN0dTMzbUcxTTYwWkFCZm8yeC10Q0oycWJTb3RlQlNzLUtFUmNxZ3VmSkotQkhxN1FDZkphRktNaV9lWERuN1U3cEt3aTV4ak1hT3oxVGV5NkktcWNPaVV6ZWFnSDZ1R1ZyRnVwdjducllhUGV5M3RzMFpSV0l6aUxGS051cHczUEJwazd0MHdadS13Qnp4T0k3TWhQN0pKUmtQT18wQV9wNXI4Q1ltTk8zR3k1WFJ3bmdnSW5ySFdpV05aLVRXT3hna3dUZkUtTGdDWHVuRmdvZDVyQkhSMmpQYTRWcjYxMGZnMkVZU1pKY2s2ZnJqWi1lSHZ4ekYtWEZwOTVZd09MS2w2RTFKb2F3Z2tCRF8tYm5PQmZCMkFFeUc0WW9INEROM09nZGpmS1h1dlk0UkFrLVFkaHZpb2thTnBhZFpta0tKRW1ndmxkTUdrRFYxSVVDVnJuOGRTUTBmMHR3NVdmX1dadE5pSGIxcXo2ejgzd3c5NjlTZkxXdlI1d2diLVNialJEaFNsQ3AxcDNFUHNRYWE0U3hSY21kMjVVanJIRFl0VE1UcTYta0xubXV2S3dIR3VSMGRldGs1WkVpMFBKeUlXVlZtbmtvR1ZNVEZCZkYxc0dISFZyaFU?oc=5",
+"t": "قائمة برشلونة لمباراة إسبانيول في الدوري الإسباني - المصري اليوم",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sQUZvTTcxNWFZRVAxWjNDUTlMRkNFaU04T2xURGwySDFyU3Y5WXBmSlhoX1lkZHJ2MzQwaTVvRWhadk14YlFuUzVMU3FnX0FDNDZkUUxGdkN6TmRXTUhv?oc=5",
+"d": "2 يناير 2027",
+"ts": 1798840800
+},
+{
+"t": "مشاهدة مباراة برشلونة وإسبانيول في الدوري الإسباني.. الموعد والقنوات الناقلة - صحيفة الخليج",
+"u": "https://news.google.com/rss/articles/CBMi5AVBVV95cUxQSjA3eVByT1ZTOHdWR2tPNUZjSEdUZkZHNG0zQmNQYVRYOVNrYVNtTVhCbWlzbmNBSXBTandidGF0S1pFXzEzaGtacWVRWkd6Tks5am5kNnRZUjRnZFdwbmE2WFFyMzg4OTdublNndk14ZG5JWS1SaW9jeUZnRGJrSzR5RF93NnlNamM0V0NHOHFqcmkwaTdBcDlONVE4TWs2dWEzZ1Z5NEhfUXctOGFkcnpWYU9yNVVQMVluNVdqTUhEaGJLcnZaUi04U3NGM0J1RG9aamdGMTBQNFVyejRwNjlHVEdlYV84RmtfNGZmeTZUUkpxYkJOcGxHbWxYNXN5bTl5M3ExRmZYQThRQ01rV2laalUxWGI0T3U1X0Q5Sm9NUFFSbURJUFMyZmhXN3ZHaGdrU09Xa2ZJbUZrNXNVU3FrZEstVUo3bnhQLVNKSERvdHFWVFlUcl9fcTVFMzVVa2loeUtzRXRpb0ZNbXRCSUJkQkt2NmdPNTF5S1l5OXpENk5DMjR0aTFySmFEdjFPWVN2N1ZncVlXR0UzUEZfZ1ZyMUl6Z2h4UkZTTGsyUDdVenNEbWJkOEFOb2dRa1RIODh5bFRPREJlc0FIRHM1NEtjc0oxR0pMWjdKeDJBMU51LWN2dFFVeE1iX082Q0F3MDYxZmYybEJhNVlMckNlRGlGWXA0NFQwYkJDeVBjMFR1VzRrVEZHLUxIS1dCNzFkRk1kZFZabi1xVXRELVp3ZWo5VEN6enhKckx0UnMxZXlIWUZ6Y19NWTJMT3ZHcHNEZFJENE5jNEZiem44TWJnc1ZGZm1HX3lXdkJESndDMXJFYzJOQW4wYURMV3pHdVh6ZFlwa1VEbXRrTEIwekNaM0cyYmp0V2dLQ250ejZBcDh3czhHSm9raTlEUENHem9CR1Jac2tBQ1FNZ2pDTGZ1UkZ4N2hzTWZVVFdsWnpOUGdBZV9UWWNPb0dSdU5MTzFvNFNEWA?oc=5",
 "d": "2 يناير 2027",
 "ts": 1798840800
 },
 {
 "t": "مواعيد مباريات السبت 2-1-2027 في الدوري الإسباني.. أبرزها برشلونة وإسبانيول - بوابة دار الهلال",
 "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3RnlJek8tR2s3c25LX2tLWDFYNS1yTV9XME9zaS1vOHFoZkd2bEUxRllKYjdEWjNHbVZ2bEVUckEzbjJhT1RTYlZaYk8zNEg0NHc?oc=5",
-"d": "2 يناير 2027",
-"ts": 1798840800
-},
-{
-"t": "جدول ترتيب الدوري الإسباني قبل مباراة برشلونة وإسبانيول.. صدارة كتالونية - الوطن",
-"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PcGkwRm9JU2o0Mmp2UnpNR2ZMdEZ5V0ZwM285NjVlc1VRWmlPVDZ6Z0JaVzZfd251ejBoeGlUQlJBWDFZWXZsYlhSYzg0b3p2THhoQVVhSmdtVklN?oc=5",
 "d": "2 يناير 2027",
 "ts": 1798840800
 }
